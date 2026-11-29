@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-11-29 01:58 UTC",
+ "ultima_ejecucion": "2026-11-29 15:28 UTC",
  "web": "https://ivanjalda.github.io/Aprende-Idiomas/",
  "motores": [
   {
@@ -78,6 +78,11 @@
  },
  "avisos": [],
  "ejecuciones": [
+  {
+   "cuando": "2026-11-29 15:28 UTC",
+   "ok": true,
+   "avisos": 0
+  },
   {
    "cuando": "2026-11-29 01:58 UTC",
    "ok": true,

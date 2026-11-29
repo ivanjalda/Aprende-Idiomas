@@ -52,7 +52,7 @@ const T = {
   botHola:"¡Hola! Soy el asistente de Aprende Idiomas. Pregúntame, por ejemplo: «¿cómo se dice gracias en japonés?», «exámenes de inglés», «plan rápido de alemán» o «cómo memorizar más rápido».",
   botNo:"No he encontrado eso exactamente. Prueba con: «cómo se dice …en francés», «exámenes de …», «plan rápido de …», «verbos de …» o «técnicas de memoria».",
   chips:["¿Cómo se dice gracias en japonés?","Exámenes de inglés","Plan rápido de alemán","¿Qué idioma es más fácil?","Cómo memorizar más rápido"],
-  bienvenido:"Bienvenido",guardado:"Guardado ✔",quitado:"Quitado"},
+  bienvenido:"Bienvenido",guardado:"Guardado ✔",quitado:"Quitado",reto:"Reto del día",retoP:"¿Qué significa?",aciertos:"aciertos",otraVez:"Repetir",mant:"Mantenimiento automático",mejoras:"Mejora diaria: ideas y novedades",hechoHoy:"Hecho hoy",ideas:"Ideas para crecer",enlacesRotos:"Enlaces que no responden",enLinea:"Web en línea",arreglados:"Arreglados solos"},
  en:{lema:"Learn fast, direct and simple",inicio:"Home",idiomas:"Languages",examenes:"Exams",metodos:"Methods",cerebro:"Brain & memory",entrenador:"Trainer",biblioteca:"Library",blog:"Blog",planes:"Plans",como:"How it works",cuenta:"My space",entrar:"Join free",asistente:"Assistant",
   heroT:"Learn any language starting with what people actually use",heroP:"15 languages explained directly: key verbs, the most common phrases, fast, medium and slow study plans, official exams and techniques so your brain memorises more and better.",
   empezar:"Choose your language",entrenar:"Train now",sIdiomas:"languages",sVerbos:"key verbs",sFrases:"useful phrases",sExamenes:"official exams",sTecnicas:"study techniques",sRecursos:"free resources",
@@ -84,7 +84,7 @@ const T = {
   botHola:"Hi! I'm the Aprende Idiomas assistant. Ask me, for example: «how do you say thank you in Japanese?», «English exams», «fast plan for German» or «how to memorise faster».",
   botNo:"I couldn't find that exactly. Try: «how do you say … in French», «… exams», «fast plan for …», «… verbs» or «memory techniques».",
   chips:["How do you say thank you in Japanese?","English exams","Fast plan for German","Which language is easiest?","How to memorise faster"],
-  bienvenido:"Welcome",guardado:"Saved ✔",quitado:"Removed"}
+  bienvenido:"Welcome",guardado:"Saved ✔",quitado:"Removed",reto:"Daily challenge",retoP:"What does it mean?",aciertos:"correct",otraVez:"Try again",mant:"Automatic maintenance",mejoras:"Daily improvement: ideas and news",hechoHoy:"Done today",ideas:"Ideas to grow",enlacesRotos:"Links not responding",enLinea:"Website online",arreglados:"Fixed automatically"}
 };
 
 /* ====== ESTADO ====== */
@@ -197,6 +197,7 @@ V.inicio = () => {
     ${tr ? `<p><b>💡 ${t("truco")}:</b> ${esc(tx(tr))}</p>` : ""}
     ${p.idioma ? `<button class="btn sm" onclick="hablar('${esc((v.w || "").replace(/'/g, ""))}','${p.idioma}')">🔊 ${t("escuchar")}</button> <a class="btn sm" href="#idioma/${p.idioma}">${t("abrir")} →</a>` : ""}
    </div>
+   ${retoHTML()}
    <div class="card"><h3>🌍 ${t("palabraDia")}</h3><div class="word-list">${idx.idiomas.map(i => { const w = (h.palabras || {})[i.code]; return w ? `<div><span>${i.flag} <b>${esc(w.w)}</b></span><span class="muted">${esc(L === "es" ? w.es : w.en)}</span></div>` : ""; }).join("")}</div></div>
   </aside>
   <section>
@@ -314,6 +315,23 @@ function lector() {
   window._rs = setInterval(() => { if (i >= w.length) { clearInterval(window._rs); $("#rs-o").textContent = "✔"; return; } $("#rs-o").textContent = w[i++]; }, ms);
 }
 
+
+/* ====== RETO DEL DÍA ====== */
+function retoHTML() {
+  const r = DB.reto || {}; const ps = r.preguntas || []; if (!ps.length) return "";
+  const st = window._reto || (window._reto = { i: 0, ok: 0 });
+  if (st.i >= ps.length) return `<div class="card" id="reto"><h3>🏆 ${t("reto")} ${r.flag || ""}</h3><p class="pill-big">${st.ok}/${ps.length} ${t("aciertos")}</p><button class="btn sm" onclick="window._reto={i:0,ok:0};document.getElementById('reto').outerHTML=retoHTML();banderas(document.getElementById('reto'))">${t("otraVez")}</button> <a class="btn sm" href="#idioma/${r.idioma}">${t("abrir")} →</a></div>`;
+  const p = ps[st.i];
+  return `<div class="card" id="reto"><h3>🏆 ${t("reto")} ${r.flag || ""} <span class="muted" style="font-size:13px">${st.i + 1}/${ps.length}</span></h3><p class="muted" style="margin:0">${t("retoP")}</p>
+   <p class="pill-big" style="margin:6px 0">${esc(p.w)} <span class="pron">${esc(p.pron)}</span></p>
+   ${p.opciones.map((o, k) => `<button class="btn sm" style="display:block;width:100%;margin:5px 0;text-align:left" onclick="retoResp(${k})">${esc(L === "es" ? o.es : o.en)}</button>`).join("")}</div>`;
+}
+function retoResp(k) {
+  const r = DB.reto; const st = window._reto; const p = r.preguntas[st.i]; const ok = p.opciones[k].ok;
+  if (ok) st.ok++; toast(ok ? "✅" : "❌ " + (p.opciones.find(o => o.ok) || {})[L]);
+  st.i++; const e = document.getElementById("reto"); e.outerHTML = retoHTML(); banderas(document.getElementById("reto"));
+}
+
 /* ====== ENTRENADOR (cajas de Leitner) ====== */
 const INTERVALO = [0, 1, 3, 7, 14, 30];
 V.entrenador = async (code, mazo) => {
@@ -394,6 +412,7 @@ V.cuenta = async () => {
 V.admin = async () => {
   if (!P.esAdmin()) { location.hash = "cuenta"; return ""; }
   const e = await j("estado.json", {}) || {}; const pub = await j("publicaciones.json", {}) || {}; const h = pub.hoy || {};
+  const mt = await j("mantenimiento.json", {}) || {}; const mj = await j("mejoras.json", {}) || {};
   const tot = e.totales || {}; const ej = (e.ejecuciones || []).slice().reverse();
   const redes = [["instagram", "Instagram"], ["facebook", "Facebook"], ["tiktok", "TikTok"], ["pinterest", "Pinterest"], ["x", "X"], ["telegram", "Telegram"]];
   const conex = [["Telegram", !!(e.motores || []).find(m => m.id === "telegram" && m.ok)], ["Instagram", !!CFG.redes.instagram], ["Facebook", !!CFG.redes.facebook], ["TikTok", !!CFG.redes.tiktok], ["Pinterest", !!CFG.redes.pinterest], ["Google Search Console", false], ["Bing Webmaster", false]];
@@ -405,6 +424,8 @@ V.admin = async () => {
    </div><aside>
     <div class="card"><h3>📈 ${t("historial")}</h3><div class="bars">${ej.map(x => `<i title="${esc(x.cuando)}" style="height:${x.ok ? 100 : 40}%;background:${x.ok ? "var(--ok)" : "var(--bad)"}"></i>`).join("")}</div></div>
     <div class="card"><h3>⚠️ ${t("avisos")}</h3>${(e.avisos || []).length ? e.avisos.map(a => `<p style="font-size:14px;margin:0 0 8px"><span class="${a.nivel === "error" ? "bad" : a.nivel === "arreglado" ? "ok" : "warn"}">●</span> <b>${esc(a.idioma)}</b>: ${esc(a.texto)}</p>`).join("") : `<p class="ok">${t("sinAvisos")}</p>`}</div>
+    <div class="card"><h3>🛡️ ${t("mant")}</h3><p style="font-size:14px;margin:0">✔ ${mt.revisado || 0} · ${t("arreglados")}: <b>${(mt.arreglado || []).length}</b><br>${t("enLinea")}: <span class="${mt.web_en_linea ? "ok" : "warn"}">${mt.web_en_linea ? "● OK" : "● …"}</span><br>${t("enlacesRotos")}: <b>${(mt.enlaces_rotos || []).length}</b></p>${(mt.arreglado || []).map(x => `<span class="tag">🔧 ${esc(x)}</span>`).join("")}</div>
+    <div class="card"><h3>🚀 ${t("mejoras")}</h3><p style="font-size:14px"><b>${t("hechoHoy")}:</b> ${esc(((mj.hechas || [])[0] || {}).hecho ? mj.hechas[0].hecho.join(", ") : "—")}</p><b style="font-size:14px">${t("ideas")}:</b><ul style="padding-left:18px;font-size:14px;margin:6px 0">${(mj.ideas || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
     <div class="card"><h3>🔌 ${t("conexiones")}</h3>${conex.map(c => `<div class="motor" style="padding:8px"><span>${c[0]}</span><span class="${c[1] ? "ok" : "warn"}">${c[1] ? "● OK" : "● " + t("pronto")}</span></div>`).join("")}</div>
    </aside></div>`;
 };
@@ -486,7 +507,7 @@ async function ruta() {
 async function arrancar() {
   const th = localStorage.getItem("ai:tema") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
   document.documentElement.dataset.theme = th;
-  [DB.idx, DB.hoy, DB.arts, DB.tec, DB.bib] = await Promise.all([j("idiomas.json", { idiomas: [], totales: {} }), j("hoy.json", {}), j("articulos.json", []), j("tecnicas.json", []), j("biblioteca.json", [])]);
+  [DB.idx, DB.hoy, DB.arts, DB.tec, DB.bib, DB.reto] = await Promise.all([j("idiomas.json", { idiomas: [], totales: {} }), j("hoy.json", {}), j("articulos.json", []), j("tecnicas.json", []), j("biblioteca.json", []), j("reto.json", {})]);
   $("#seg-lang").onclick = e => { const l = e.target.dataset.l; if (l) { L = l; localStorage.setItem("ai:ui", l); ruta(); } };
   $("#theme").onclick = () => { const n = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = n; localStorage.setItem("ai:tema", n); cabecera(); banderas(document.querySelector("header")); };
   $("#burger").onclick = () => $("#menu").classList.toggle("open");

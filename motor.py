@@ -235,12 +235,194 @@ def generar_paginas(idiomas):
     return [SLUG[c] + ".html" for c in idiomas]
 
 
+# ------------------------------------------------------------------ MOTOR DE MANTENIMIENTO (busca errores y los arregla solo)
+import subprocess
+ARCHIVOS_WEB = ["index.html", "app.js", "style.css", "logo.svg", "logo.png", "favicon.png", "icon-192.png", "og.png",
+                "manifest.json", "robots.txt", "privacidad.html", "legal.html", "tecnicas.json", "biblioteca.json"]
+
+
+def git(*a):
+    try:
+        return subprocess.run(["git"] + list(a), cwd=AQUI, capture_output=True, text=True, timeout=60)
+    except Exception:
+        return None
+
+
+def restaurar(nombre):
+    """Recupera la ultima version buena de un archivo desde el historial de GitHub."""
+    r = git("log", "--format=%H", "-n", "15", "--", nombre)
+    if not r or r.returncode != 0:
+        return False
+    for sha in r.stdout.split():
+        c = git("show", "%s:%s" % (sha, nombre))
+        if c and c.returncode == 0 and c.stdout.strip():
+            if nombre.endswith(".json"):
+                try:
+                    json.loads(c.stdout)
+                except Exception:
+                    continue
+            with open(ruta(nombre), "w", encoding="utf-8") as f:
+                f.write(c.stdout)
+            return True
+    return False
+
+
+def comprobar_url(u):
+    try:
+        req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (AprendeIdiomas revisor)"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.status < 400
+    except urllib.error.HTTPError as e:
+        return e.code in (401, 403, 405, 429)   # la web existe aunque no deje entrar a robots
+    except Exception:
+        return False
+
+
+def mantenimiento(hoy):
+    informe = {"fecha": str(hoy), "revisado": 0, "arreglado": [], "pendiente": [], "enlaces_rotos": []}
+    # 1) archivos de la web: si falta uno o esta vacio, se recupera del historial
+    for n in ARCHIVOS_WEB:
+        informe["revisado"] += 1
+        p = ruta(n)
+        mal = (not os.path.exists(p)) or os.path.getsize(p) == 0
+        if not mal and n.endswith(".json"):
+            try:
+                json.load(open(p, encoding="utf-8"))
+            except Exception:
+                mal = True
+        if mal:
+            (informe["arreglado"] if restaurar(n) else informe["pendiente"]).append(n)
+    # 2) todos los datos .json deben poder leerse
+    for n in sorted(os.listdir(AQUI)):
+        if n.endswith(".json") and n not in ARCHIVOS_WEB:
+            informe["revisado"] += 1
+            try:
+                json.load(open(ruta(n), encoding="utf-8"))
+            except Exception:
+                (informe["arreglado"] if restaurar(n) else informe["pendiente"]).append(n)
+    # 3) los enlaces a webs oficiales y recursos (una vez por semana, los lunes, o si se pide)
+    if hoy.weekday() == 0 or os.environ.get("REVISAR_ENLACES"):
+        urls = set()
+        for c in CODIGOS:
+            for e in (leer("lang_%s.json" % c, {}) or {}).get("exams", []):
+                urls.add(e.get("url"))
+        for b in leer("biblioteca.json", []) or []:
+            urls.add(b.get("url"))
+        for u in sorted(x for x in urls if x):
+            if not comprobar_url(u):
+                informe["enlaces_rotos"].append(u)
+    else:
+        prev = leer("mantenimiento.json", {}) or {}
+        informe["enlaces_rotos"] = prev.get("enlaces_rotos", [])
+    # 4) la web publicada responde
+    informe["web_en_linea"] = comprobar_url(WEB)
+    guardar("mantenimiento.json", informe)
+    return informe
+
+
+# ------------------------------------------------------------------ MOTOR DE MEJORA DIARIA (la web crece cada dia)
+def reto_del_dia(idiomas, hoy):
+    """5 preguntas nuevas cada dia, de un idioma distinto."""
+    codes = [c for c in CODIGOS if c in idiomas]
+    c = codes[((hoy - datetime(2026, 1, 1).date()).days + 7) % len(codes)]
+    L = idiomas[c]
+    pool = [x for x in L.get("verbs", []) + L.get("phrases", []) if x.get("w") and x.get("es")]
+    preguntas = []
+    for i in range(min(5, len(pool))):
+        ok = elegir(pool, "reto%s%d" % (hoy, i))
+        malas = [x for x in pool if x is not ok]
+        opciones = [ok] + [elegir(malas, "m%s%d%d" % (hoy, i, k)) for k in range(3)]
+        vistos, ops = set(), []
+        for o in opciones:
+            if o and o.get("w") not in vistos:
+                vistos.add(o.get("w"))
+                ops.append(o)
+        ops.sort(key=lambda o: hashlib.md5((o.get("w", "") + str(hoy)).encode()).hexdigest())
+        preguntas.append({"w": ok.get("w"), "pron": ok.get("pron", ""),
+                          "opciones": [{"es": o.get("es"), "en": o.get("en"), "ok": o is ok} for o in ops]})
+    return {"fecha": str(hoy), "idioma": c, "flag": L.get("flag"), "nombre": L.get("name"), "preguntas": preguntas}
+
+
+def gemini(prompt):
+    """Opcional y gratis: si existe el secreto GEMINI_API_KEY, Gemini escribe contenido nuevo cada dia."""
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        return None
+    modelo = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s" % (modelo, key)
+    cuerpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode()
+    try:
+        req = urllib.request.Request(url, data=cuerpo, headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            d = json.loads(r.read().decode())
+        return d["candidates"][0]["content"]["parts"][0]["text"]
+    except Exception as ex:
+        print("Gemini: sin respuesta (%s)" % ex.__class__.__name__)
+        return None
+
+
+def mejora_diaria(idiomas, hoy, estado_prev):
+    mejoras = leer("mejoras.json", {}) or {}
+    hechas = mejoras.get("hechas", [])
+    nuevas = []
+    # a) reto del dia (contenido nuevo cada dia)
+    guardar("reto.json", reto_del_dia(idiomas, hoy))
+    nuevas.append("Reto del día nuevo (5 preguntas)")
+    # b) articulo extra escrito por Gemini, si esta conectado
+    pildora = (leer("hoy.json", {}) or {}).get("pildora", {})
+    nombre = (pildora.get("nombre") or {}).get("es", "idiomas")
+    txt = gemini("Eres redactor de la web Aprende Idiomas. Escribe un artículo práctico y original de unas 350 palabras "
+                 "en español sobre cómo aprender %s más rápido, con consejos concretos y sin inventar datos ni cifras. "
+                 "Devuelve solo JSON con las claves titulo_es, texto_es, titulo_en, texto_en (texto_en es la traducción al inglés). "
+                 "Separa los párrafos con \\n\\n." % nombre)
+    if txt:
+        try:
+            j = json.loads(txt[txt.find("{"): txt.rfind("}") + 1])
+            arts = leer("articulos.json", []) or []
+            arts.insert(0, {"fecha": str(hoy) + "-ia", "idioma": pildora.get("idioma"), "flag": pildora.get("flag"),
+                            "titulo": {"es": j["titulo_es"], "en": j["titulo_en"]}, "texto": {"es": j["texto_es"], "en": j["texto_en"]}})
+            guardar("articulos.json", arts[:90])
+            nuevas.append("Artículo nuevo escrito por IA")
+        except Exception:
+            pass
+    # c) ideas de mejora para el panel del administrador
+    ideas = []
+    for c in CODIGOS:
+        d = idiomas.get(c, {})
+        if len(d.get("phrases", [])) < 30:
+            ideas.append("Ampliar las frases de %s (ahora %d)" % ((d.get("name") or {}).get("es", c), len(d.get("phrases", []))))
+    m = leer("mantenimiento.json", {}) or {}
+    for u in m.get("enlaces_rotos", [])[:5]:
+        ideas.append("Revisar enlace que no responde: %s" % u)
+    if not os.environ.get("TELEGRAM_TOKEN"):
+        ideas.append("Conectar el bot de Telegram para publicar solo cada día")
+    if not os.environ.get("GEMINI_API_KEY"):
+        ideas.append("Conectar Gemini (gratis) para que la web escriba un artículo nuevo cada día")
+    sug = gemini("Eres consultor de crecimiento de la web educativa Aprende Idiomas (15 idiomas, exámenes oficiales, "
+                 "entrenador, blog, plan gratis y Premium). Da 3 ideas concretas, gratuitas y realistas para conseguir más "
+                 "suscriptores esta semana. Solo una línea por idea, en español, sin numerar.")
+    if sug:
+        ideas = [x.strip("-• ").strip() for x in sug.splitlines() if x.strip()][:3] + ideas
+    hechas.insert(0, {"fecha": str(hoy), "hecho": nuevas})
+    mejoras = {"fecha": str(hoy), "ideas": ideas[:12], "hechas": hechas[:30],
+               "crecimiento": (mejoras.get("crecimiento", []) + [{"fecha": str(hoy), "articulos": len(leer("articulos.json", []) or [])}])[-60:]}
+    guardar("mejoras.json", mejoras)
+    return mejoras
+
+
 # ------------------------------------------------------------------ principal
 def main():
     ahora = datetime.now(timezone.utc)
     hoy = (ahora + timedelta(hours=1)).date()   # hora de Madrid (aprox.)
     estado = leer("estado.json", {}) or {}
+    mant = mantenimiento(hoy)
     idiomas, avisos = cargar_idiomas(estado)
+    for n in mant["arreglado"]:
+        avisos.append({"nivel": "arreglado", "idioma": "-", "texto": "%s estaba dañado y se ha recuperado solo" % n})
+    for n in mant["pendiente"]:
+        avisos.append({"nivel": "error", "idioma": "-", "texto": "%s esta dañado y no se pudo recuperar" % n})
+    for u in mant["enlaces_rotos"]:
+        avisos.append({"nivel": "pendiente", "idioma": "-", "texto": "enlace que no responde: %s" % u})
     tecnicas = leer("tecnicas.json", []) or []
     biblioteca = leer("biblioteca.json", []) or []
     if not tecnicas:
@@ -311,6 +493,8 @@ def main():
     with open(ruta("sitemap.xml"), "w", encoding="utf-8") as f:
         f.write("\n".join(sm) + "\n")
 
+    mej = mejora_diaria(idiomas, hoy, estado)
+
     # estado para el panel del administrador
     errores = [a for a in avisos if a["nivel"] == "error"]
     ejec = estado.get("ejecuciones", [])
@@ -329,6 +513,10 @@ def main():
              "ok": True, "dato": "Instagram, Facebook, TikTok, Pinterest, X"},
             {"id": "telegram", "es": "Envío a Telegram", "en": "Telegram sending",
              "ok": bool(tg.get("es") or tg.get("en")), "dato": "conectado" if (tg.get("es") or tg.get("en")) else "pendiente de llaves"},
+            {"id": "mantenimiento", "es": "Mantenimiento automático", "en": "Automatic maintenance",
+             "ok": not mant["pendiente"], "dato": "%d archivos revisados, %d arreglados, web %s" % (mant["revisado"], len(mant["arreglado"]), "en línea" if mant.get("web_en_linea") else "sin comprobar")},
+            {"id": "mejora", "es": "Mejora diaria", "en": "Daily improvement",
+             "ok": True, "dato": ", ".join((mej.get("hechas") or [{}])[0].get("hecho", []))},
             {"id": "seo", "es": "Google y Bing (mapa del sitio)", "en": "Google and Bing (sitemap)",
              "ok": True, "dato": "sitemap.xml + 15 paginas de idiomas"},
         ],

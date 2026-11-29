@@ -1,0 +1,141 @@
+{
+ "fecha": "2026-11-29",
+ "idioma": "ar",
+ "flag": "🇸🇦",
+ "nombre": {
+  "es": "Árabe (estándar moderno)",
+  "en": "Arabic (Modern Standard)"
+ },
+ "preguntas": [
+  {
+   "w": "اسمي...",
+   "pron": "ismii...",
+   "opciones": [
+    {
+     "es": "Me llamo...",
+     "en": "My name is...",
+     "ok": true
+    },
+    {
+     "es": "Sí / No",
+     "en": "Yes / No",
+     "ok": false
+    },
+    {
+     "es": "La cuenta, por favor",
+     "en": "The check, please",
+     "ok": false
+    },
+    {
+     "es": "leer",
+     "en": "to read",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "كَانَ",
+   "pron": "kaana",
+   "opciones": [
+    {
+     "es": "ser, estar (en pasado: era, estaba)",
+     "en": "to be (past: was)",
+     "ok": true
+    },
+    {
+     "es": "escribir",
+     "en": "to write",
+     "ok": false
+    },
+    {
+     "es": "¿Habla inglés?",
+     "en": "Do you speak English?",
+     "ok": false
+    },
+    {
+     "es": "Buenos días",
+     "en": "Good morning",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "لا أفهم",
+   "pron": "laa afham",
+   "opciones": [
+    {
+     "es": "Adiós",
+     "en": "Goodbye",
+     "ok": false
+    },
+    {
+     "es": "¿Habla inglés?",
+     "en": "Do you speak English?",
+     "ok": false
+    },
+    {
+     "es": "No entiendo",
+     "en": "I don't understand",
+     "ok": true
+    },
+    {
+     "es": "De nada / Perdón",
+     "en": "You're welcome / Excuse me",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "كم الثمن؟",
+   "pron": "kam ath-thaman?",
+   "opciones": [
+    {
+     "es": "Me llamo...",
+     "en": "My name is...",
+     "ok": false
+    },
+    {
+     "es": "¿Cuánto cuesta?",
+     "en": "How much is it?",
+     "ok": true
+    },
+    {
+     "es": "hablar",
+     "en": "to speak",
+     "ok": false
+    },
+    {
+     "es": "La cuenta, por favor",
+     "en": "The check, please",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "مرحبًا",
+   "pron": "marhaban",
+   "opciones": [
+    {
+     "es": "Me llamo...",
+     "en": "My name is...",
+     "ok": false
+    },
+    {
+     "es": "Adiós",
+     "en": "Goodbye",
+     "ok": false
+    },
+    {
+     "es": "Hola",
+     "en": "Hi",
+     "ok": true
+    },
+    {
+     "es": "leer",
+     "en": "to read",
+     "ok": false
+    }
+   ]
+  }
+ ]
+}

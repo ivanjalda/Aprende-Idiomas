@@ -1,6 +1,6 @@
 name: Motor diario
 
-# Cada dia a las 7:10 (hora de Madrid) el motor revisa la web, prepara la pildora, el articulo,
+# Dos veces al dia (7:10 y 19:40, hora de Madrid) el motor revisa la web, prepara la pildora, el articulo,
 # las publicaciones para redes y lo envia a Telegram. Si encuentra un error, termina en rojo
 # y GitHub avisa por correo al dueno. Tambien se puede lanzar a mano con "Run workflow".
 on:
@@ -10,6 +10,7 @@ on:
     paths: ["lang_*.json", "tecnicas.json", "biblioteca.json", "motor.py"]
   schedule:
     - cron: "10 6 * * *"
+    - cron: "40 18 * * *"
 
 permissions:
   contents: write
@@ -24,6 +25,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Ejecutar el motor
         id: motor
         env:
@@ -31,6 +34,7 @@ jobs:
           TELEGRAM_CHAT_ES: ${{ secrets.TELEGRAM_CHAT_ES }}
           TELEGRAM_CHAT_EN: ${{ secrets.TELEGRAM_CHAT_EN }}
           TELEGRAM_CHAT_PREMIUM: ${{ secrets.TELEGRAM_CHAT_PREMIUM }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python3 -u motor.py && echo "fallo=no" >> "$GITHUB_OUTPUT" || echo "fallo=si" >> "$GITHUB_OUTPUT"
       - name: Guardar el contenido nuevo

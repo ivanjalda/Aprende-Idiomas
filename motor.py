@@ -361,10 +361,54 @@ def gemini(prompt):
         return None
 
 
+def crecer_contenido(idiomas, hoy):
+    """Cada dia: el idioma con menos frases recibe 5 frases nuevas escritas por Gemini.
+    Solo se guardan si pasan el control de calidad (campos completos, sin repetir, tamano razonable)."""
+    if not os.environ.get("GEMINI_API_KEY"):
+        return None
+    c = min((x for x in CODIGOS if x in idiomas), key=lambda x: len(idiomas[x].get("phrases", [])))
+    d = leer("lang_%s.json" % c)
+    if not d or len(d.get("phrases", [])) >= 300:
+        return None
+    nombre = d.get("name", {}).get("es", c)
+    ya = {p.get("w", "").strip().lower() for p in d.get("phrases", [])}
+    txt = gemini("Eres profesor nativo de %s. Escribe 5 frases nuevas, muy útiles y frecuentes en la vida diaria "
+                 "(viajes, trabajo, compras, médico, amigos), distintas de estas: %s. Devuelve SOLO una lista JSON de 5 "
+                 "objetos con las claves w (frase en %s), pron (pronunciación sencilla para hispanohablantes), "
+                 "es (traducción al español) y en (traducción al inglés)."
+                 % (nombre, "; ".join(list(ya)[:60]), nombre))
+    if not txt:
+        return None
+    try:
+        lista = json.loads(txt[txt.find("["): txt.rfind("]") + 1])
+    except Exception:
+        return None
+    buenas = []
+    for p in lista if isinstance(lista, list) else []:
+        if not isinstance(p, dict):
+            continue
+        p = {k: str(p.get(k, "")).strip() for k in ("w", "pron", "es", "en")}
+        if p["w"] and p["es"] and p["en"] and len(p["w"]) <= 120 and p["w"].lower() not in ya:
+            buenas.append(p)
+            ya.add(p["w"].lower())
+    if not buenas:
+        return None
+    d["phrases"] = d.get("phrases", []) + buenas[:5]
+    if revisar_idioma(c, d):
+        return None
+    guardar("lang_%s.json" % c, d)
+    idiomas[c] = d
+    return "%d frases nuevas de %s" % (len(buenas[:5]), nombre)
+
+
 def mejora_diaria(idiomas, hoy, estado_prev):
     mejoras = leer("mejoras.json", {}) or {}
     hechas = mejoras.get("hechas", [])
     nuevas = []
+    # 0) la web crece: frases nuevas cada dia (con Gemini)
+    crec = crecer_contenido(idiomas, hoy)
+    if crec:
+        nuevas.append(crec)
     # a) reto del dia (contenido nuevo cada dia)
     guardar("reto.json", reto_del_dia(idiomas, hoy))
     nuevas.append("Reto del día nuevo (5 preguntas)")

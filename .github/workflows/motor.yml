@@ -1,0 +1,51 @@
+name: Motor diario
+
+# Cada dia a las 7:10 (hora de Madrid) el motor revisa la web, prepara la pildora, el articulo,
+# las publicaciones para redes y lo envia a Telegram. Si encuentra un error, termina en rojo
+# y GitHub avisa por correo al dueno. Tambien se puede lanzar a mano con "Run workflow".
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["lang_*.json", "tecnicas.json", "biblioteca.json", "motor.py"]
+  schedule:
+    - cron: "10 6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: motor
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ejecutar el motor
+        id: motor
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ES: ${{ secrets.TELEGRAM_CHAT_ES }}
+          TELEGRAM_CHAT_EN: ${{ secrets.TELEGRAM_CHAT_EN }}
+          TELEGRAM_CHAT_PREMIUM: ${{ secrets.TELEGRAM_CHAT_PREMIUM }}
+        run: |
+          python3 -u motor.py && echo "fallo=no" >> "$GITHUB_OUTPUT" || echo "fallo=si" >> "$GITHUB_OUTPUT"
+      - name: Guardar el contenido nuevo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Motor diario: contenido del dia"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 10; done
+          exit 1
+      - name: Resultado
+        run: |
+          if [ "${{ steps.motor.outputs.fallo }}" = "si" ]; then
+            echo "El motor ha encontrado ERRORES. Abre el paso 'Ejecutar el motor' para verlos."
+            exit 1
+          fi
+          echo "Todo correcto."

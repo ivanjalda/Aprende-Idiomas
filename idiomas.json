@@ -1,0 +1,346 @@
+{
+ "actualizado": "2026-11-29 01:26 UTC",
+ "idiomas": [
+  {
+   "code": "en",
+   "flag": "🇬🇧",
+   "name": {
+    "es": "Inglés",
+    "en": "English"
+   },
+   "native": "English",
+   "speakers_millions": 1500,
+   "difficulty": 3,
+   "fsi_hours": null,
+   "script": {
+    "es": "Alfabeto latino",
+    "en": "Latin alphabet"
+   },
+   "exams": [
+    "B1 Preliminary (PET)",
+    "B2 First (FCE)",
+    "C1 Advanced (CAE)",
+    "C2 Proficiency (CPE)",
+    "IELTS",
+    "TOEFL iBT",
+    "Trinity ISE (Integrated Skills in English)",
+    "Certificado de la Escuela Oficial de Idiomas (EOI) - Inglés",
+    "Aptis"
+   ]
+  },
+  {
+   "code": "es",
+   "flag": "🇪🇸",
+   "name": {
+    "es": "Español",
+    "en": "Spanish"
+   },
+   "native": "Español",
+   "speakers_millions": 600,
+   "difficulty": 2,
+   "fsi_hours": 600,
+   "script": {
+    "es": "Alfabeto latino (con la letra ñ)",
+    "en": "Latin alphabet (with the letter ñ)"
+   },
+   "exams": [
+    "DELE (Diplomas de Español como Lengua Extranjera)",
+    "SIELE (Servicio Internacional de Evaluación de la Lengua Española)",
+    "Certificado de la Escuela Oficial de Idiomas (EOI) - Español para extranjeros",
+    "AP Spanish Language and Culture",
+    "ACTFL OPI (Oral Proficiency Interview) - Spanish"
+   ]
+  },
+  {
+   "code": "fr",
+   "flag": "🇫🇷",
+   "name": {
+    "es": "Francés",
+    "en": "French"
+   },
+   "native": "Français",
+   "speakers_millions": 320,
+   "difficulty": 2,
+   "fsi_hours": 750,
+   "script": {
+    "es": "Alfabeto latino (con acentos y cedilla)",
+    "en": "Latin alphabet (with accents and cedilla)"
+   },
+   "exams": [
+    "DELF (Diplôme d'études en langue française)",
+    "DALF (Diplôme approfondi de langue française)",
+    "TCF (Test de connaissance du français)",
+    "Certificado de la Escuela Oficial de Idiomas (EOI) - Francés",
+    "AP French Language and Culture",
+    "ACTFL OPI (Oral Proficiency Interview) - French"
+   ]
+  },
+  {
+   "code": "de",
+   "flag": "🇩🇪",
+   "name": {
+    "es": "Alemán",
+    "en": "German"
+   },
+   "native": "Deutsch",
+   "speakers_millions": 130,
+   "difficulty": 4,
+   "fsi_hours": 900,
+   "script": {
+    "es": "Alfabeto latino (con ä, ö, ü y ß)",
+    "en": "Latin alphabet (with ä, ö, ü and ß)"
+   },
+   "exams": [
+    "Goethe-Zertifikat",
+    "TestDaF",
+    "telc Deutsch",
+    "ÖSD (Österreichisches Sprachdiplom Deutsch)",
+    "Certificado de la Escuela Oficial de Idiomas (EOI) - Alemán",
+    "AP German Language and Culture",
+    "ACTFL OPI (Oral Proficiency Interview) - German"
+   ]
+  },
+  {
+   "code": "it",
+   "flag": "🇮🇹",
+   "name": {
+    "es": "Italiano",
+    "en": "Italian"
+   },
+   "native": "Italiano",
+   "speakers_millions": 70,
+   "difficulty": 1,
+   "fsi_hours": 600,
+   "script": {
+    "es": "Alfabeto latino",
+    "en": "Latin alphabet"
+   },
+   "exams": [
+    "CILS (Certificazione di Italiano come Lingua Straniera)",
+    "CELI (Certificati di Conoscenza della Lingua Italiana)",
+    "PLIDA (Progetto Lingua Italiana Dante Alighieri)",
+    "Certificado de la Escuela Oficial de Idiomas (EOI) - Italiano",
+    "AP Italian Language and Culture",
+    "ACTFL OPI (Oral Proficiency Interview) - Italian"
+   ]
+  },
+  {
+   "code": "pt",
+   "flag": "🇵🇹",
+   "name": {
+    "es": "Portugués",
+    "en": "Portuguese"
+   },
+   "native": "Português",
+   "speakers_millions": 260,
+   "difficulty": 1,
+   "fsi_hours": 600,
+   "script": {
+    "es": "Alfabeto latino con tildes y signos propios (ã, õ, ç, â, ê, ô, à).",
+    "en": "Latin alphabet with its own accents and marks (ã, õ, ç, â, ê, ô, à)."
+   },
+   "exams": [
+    "CAPLE (ACESSO, CIPLE, DEPLE, DIPLE, DAPLE, DUPLE)",
+    "Celpe-Bras",
+    "Certificado de la Escuela Oficial de Idiomas (EOI)",
+    "ACTFL OPI / OPIc / WPT"
+   ]
+  },
+  {
+   "code": "zh",
+   "flag": "🇨🇳",
+   "name": {
+    "es": "Chino mandarín",
+    "en": "Mandarin Chinese"
+   },
+   "native": "中文（普通话）",
+   "speakers_millions": 1100,
+   "difficulty": 5,
+   "fsi_hours": 2200,
+   "script": {
+    "es": "Caracteres chinos (hanzi): simplificados en China continental y Singapur, tradicionales en Taiwán. Se romaniza con el sistema pinyin.",
+    "en": "Chinese characters (hanzi): simplified in mainland China and Singapore, traditional in Taiwan. Romanized with the pinyin system."
+   },
+   "exams": [
+    "HSK (Hanyu Shuiping Kaoshi)",
+    "HSKK (examen oral)",
+    "Certificado de la Escuela Oficial de Idiomas (EOI)",
+    "AP Chinese Language and Culture",
+    "ACTFL OPI / OPIc / WPT"
+   ]
+  },
+  {
+   "code": "ja",
+   "flag": "🇯🇵",
+   "name": {
+    "es": "Japonés",
+    "en": "Japanese"
+   },
+   "native": "日本語",
+   "speakers_millions": 125,
+   "difficulty": 5,
+   "fsi_hours": 2200,
+   "script": {
+    "es": "Tres sistemas combinados: hiragana y katakana (silabarios) y kanji (caracteres de origen chino). Se romaniza con el rōmaji.",
+    "en": "Three combined systems: hiragana and katakana (syllabaries) and kanji (characters of Chinese origin). Romanized as rōmaji."
+   },
+   "exams": [
+    "JLPT (Japanese-Language Proficiency Test / 日本語能力試験)",
+    "Certificado de la Escuela Oficial de Idiomas (EOI)",
+    "AP Japanese Language and Culture",
+    "ACTFL OPI / OPIc / WPT"
+   ]
+  },
+  {
+   "code": "ko",
+   "flag": "🇰🇷",
+   "name": {
+    "es": "Coreano",
+    "en": "Korean"
+   },
+   "native": "한국어",
+   "speakers_millions": 80,
+   "difficulty": 4,
+   "fsi_hours": 2200,
+   "script": {
+    "es": "Hangul: alfabeto creado en el siglo XV bajo el rey Sejong, con 14 consonantes y 10 vocales básicas que se agrupan en bloques silábicos.",
+    "en": "Hangul: an alphabet created in the 15th century under King Sejong, with 14 basic consonants and 10 basic vowels grouped into syllable blocks."
+   },
+   "exams": [
+    "TOPIK (Test of Proficiency in Korean / 한국어능력시험)",
+    "Certificado de la Escuela Oficial de Idiomas (EOI)",
+    "ACTFL OPI / OPIc / WPT"
+   ]
+  },
+  {
+   "code": "ar",
+   "flag": "🇸🇦",
+   "name": {
+    "es": "Árabe (estándar moderno)",
+    "en": "Arabic (Modern Standard)"
+   },
+   "native": "العربية الفصحى",
+   "speakers_millions": 400,
+   "difficulty": 5,
+   "fsi_hours": 2200,
+   "script": {
+    "es": "Alfabeto árabe de 28 letras que se escribe de derecha a izquierda; las letras se unen entre sí y las vocales cortas normalmente no se escriben.",
+    "en": "Arabic alphabet of 28 letters written right to left; letters join together and short vowels are usually not written."
+   },
+   "exams": [
+    "Certificado de la Escuela Oficial de Idiomas (EOI)",
+    "ACTFL OPI / OPIc / WPT"
+   ]
+  },
+  {
+   "code": "ru",
+   "flag": "🇷🇺",
+   "name": {
+    "es": "Ruso",
+    "en": "Russian"
+   },
+   "native": "Русский",
+   "speakers_millions": 255,
+   "difficulty": 4,
+   "fsi_hours": 1100,
+   "script": {
+    "es": "Alfabeto cirílico (33 letras)",
+    "en": "Cyrillic alphabet (33 letters)"
+   },
+   "exams": [
+    "TORFL / ТРКИ (Test of Russian as a Foreign Language)",
+    "Certificado de ruso de la Escuela Oficial de Idiomas (EOI)",
+    "ACTFL OPI / OPIc (ruso)"
+   ]
+  },
+  {
+   "code": "hi",
+   "flag": "🇮🇳",
+   "name": {
+    "es": "Hindi",
+    "en": "Hindi"
+   },
+   "native": "हिन्दी",
+   "speakers_millions": 600,
+   "difficulty": 4,
+   "fsi_hours": 1100,
+   "script": {
+    "es": "Devanagari (देवनागरी), escritura silábica de izquierda a derecha con una línea horizontal superior",
+    "en": "Devanagari (देवनागरी), an abugida written left to right with a horizontal top line"
+   },
+   "exams": [
+    "ACTFL OPI / OPIc (hindi)"
+   ]
+  },
+  {
+   "code": "tr",
+   "flag": "🇹🇷",
+   "name": {
+    "es": "Turco",
+    "en": "Turkish"
+   },
+   "native": "Türkçe",
+   "speakers_millions": 90,
+   "difficulty": 4,
+   "fsi_hours": 1100,
+   "script": {
+    "es": "Alfabeto latino (29 letras, con ç, ğ, ı, ö, ş, ü)",
+    "en": "Latin alphabet (29 letters, including ç, ğ, ı, ö, ş, ü)"
+   },
+   "exams": [
+    "TYS (Türkçe Yeterlik Sınavı)",
+    "Certificado de turco de la Escuela Oficial de Idiomas (EOI)",
+    "ACTFL OPI / OPIc (turco)"
+   ]
+  },
+  {
+   "code": "nl",
+   "flag": "🇳🇱",
+   "name": {
+    "es": "Neerlandés",
+    "en": "Dutch"
+   },
+   "native": "Nederlands",
+   "speakers_millions": 30,
+   "difficulty": 3,
+   "fsi_hours": 600,
+   "script": {
+    "es": "Alfabeto latino",
+    "en": "Latin alphabet"
+   },
+   "exams": [
+    "CNaVT (Certificaat Nederlands als Vreemde Taal)",
+    "Staatsexamen NT2 (Nederlands als tweede taal)",
+    "Certificado de neerlandés de la Escuela Oficial de Idiomas (EOI)"
+   ]
+  },
+  {
+   "code": "el",
+   "flag": "🇬🇷",
+   "name": {
+    "es": "Griego",
+    "en": "Greek"
+   },
+   "native": "Ελληνικά",
+   "speakers_millions": 13,
+   "difficulty": 3,
+   "fsi_hours": 1100,
+   "script": {
+    "es": "Alfabeto griego (24 letras)",
+    "en": "Greek alphabet (24 letters)"
+   },
+   "exams": [
+    "Certificado de Griego (Πιστοποιητικό Ελληνομάθειας / Certificate of Attainment in Greek)",
+    "Certificado de griego moderno de la Escuela Oficial de Idiomas (EOI)",
+    "ACTFL OPI / OPIc (griego moderno)"
+   ]
+  }
+ ],
+ "totales": {
+  "verbos": 225,
+  "frases": 300,
+  "estructuras": 90,
+  "examenes": 64,
+  "trucos": 75
+ }
+}

@@ -1,0 +1,374 @@
+[
+ {
+  "id": "repeticion-espaciada",
+  "icono": "🔁",
+  "velocidad": "todos",
+  "titulo": {
+   "es": "Repetición espaciada",
+   "en": "Spaced repetition"
+  },
+  "resumen": {
+   "es": "Repasa cada palabra justo antes de olvidarla: al día siguiente, a los 3 días, a la semana y al mes.",
+   "en": "Review each word right before you forget it: the next day, after 3 days, a week and a month."
+  },
+  "pasos": {
+   "es": [
+    "Crea tarjetas con la palabra delante y el significado detrás.",
+    "Repasa solo las que tocan hoy (nuestro Entrenador lo hace solo).",
+    "Si fallas una, vuelve al principio; si aciertas, sube de caja.",
+    "10-15 minutos al día valen más que 2 horas el domingo."
+   ],
+   "en": [
+    "Make cards with the word on the front and the meaning on the back.",
+    "Review only the ones due today (our Trainer does it for you).",
+    "If you miss one, it goes back to the start; if you get it right, it moves up a box.",
+    "10-15 minutes a day beat 2 hours on Sunday."
+   ]
+  },
+  "ciencia": {
+   "es": "Se basa en la curva del olvido estudiada por Hermann Ebbinghaus: repasar en el momento justo hace que el recuerdo dure mucho más.",
+   "en": "Based on Hermann Ebbinghaus's forgetting curve: reviewing at the right moment makes memories last much longer."
+  }
+ },
+ {
+  "id": "recuerdo-activo",
+  "icono": "🧠",
+  "velocidad": "todos",
+  "titulo": {
+   "es": "Recuerdo activo",
+   "en": "Active recall"
+  },
+  "resumen": {
+   "es": "En vez de releer, tápate la respuesta e intenta sacarla de tu cabeza. Ese esfuerzo es lo que fija el recuerdo.",
+   "en": "Instead of rereading, cover the answer and try to pull it out of your head. That effort is what fixes the memory."
+  },
+  "pasos": {
+   "es": [
+    "Lee una frase y tápala.",
+    "Dila en voz alta o escríbela de memoria.",
+    "Compara y corrige.",
+    "Repite con las que fallaste."
+   ],
+   "en": [
+    "Read a sentence and cover it.",
+    "Say it aloud or write it from memory.",
+    "Compare and correct.",
+    "Repeat the ones you missed."
+   ]
+  },
+  "ciencia": {
+   "es": "Los estudios sobre el 'efecto de la prueba' muestran que ponerse a prueba recuerda mejor que volver a leer.",
+   "en": "Research on the 'testing effect' shows that testing yourself beats rereading."
+  }
+ },
+ {
+  "id": "palacio-memoria",
+  "icono": "🏰",
+  "velocidad": "rapido",
+  "titulo": {
+   "es": "Palacio de la memoria",
+   "en": "Memory palace"
+  },
+  "resumen": {
+   "es": "Coloca cada palabra nueva en un lugar de tu casa con una imagen exagerada. Luego recorre la casa con la mente y aparecen solas.",
+   "en": "Place each new word in a spot in your home with an exaggerated image. Then walk through the house in your mind and they pop up."
+  },
+  "pasos": {
+   "es": [
+    "Elige un recorrido que conozcas bien (tu casa).",
+    "Pon cada palabra en un punto (puerta, sofá, nevera...).",
+    "Crea una imagen absurda que una la palabra con ese sitio.",
+    "Recorre el camino mentalmente al día siguiente."
+   ],
+   "en": [
+    "Pick a route you know well (your home).",
+    "Put each word in a spot (door, sofa, fridge...).",
+    "Create an absurd image linking the word to that spot.",
+    "Walk the route mentally the next day."
+   ]
+  },
+  "ciencia": {
+   "es": "Es la técnica del 'método de loci', usada desde la antigua Grecia y por los campeones de memoria actuales.",
+   "en": "It's the 'method of loci', used since ancient Greece and by today's memory champions."
+  }
+ },
+ {
+  "id": "palabra-clave",
+  "icono": "🔗",
+  "velocidad": "rapido",
+  "titulo": {
+   "es": "Palabra clave (asociación)",
+   "en": "Keyword method"
+  },
+  "resumen": {
+   "es": "Une la palabra extranjera con una palabra de tu idioma que suene parecido y crea una imagen con las dos.",
+   "en": "Link the foreign word to a word in your language that sounds similar and create an image with both."
+  },
+  "pasos": {
+   "es": [
+    "Busca algo que suene parecido en español.",
+    "Imagina una escena que mezcle los dos significados.",
+    "Cuanto más rara y visual, mejor se recuerda.",
+    "Repasa la imagen 2 o 3 veces."
+   ],
+   "en": [
+    "Find something that sounds similar in your language.",
+    "Imagine a scene mixing both meanings.",
+    "The weirder and more visual, the better.",
+    "Review the image 2 or 3 times."
+   ]
+  },
+  "ciencia": {
+   "es": "El 'método de la palabra clave' lleva décadas estudiándose en psicología para aprender vocabulario.",
+   "en": "The 'keyword method' has been studied in psychology for decades for vocabulary learning."
+  }
+ },
+ {
+  "id": "shadowing",
+  "icono": "🗣️",
+  "velocidad": "medio",
+  "titulo": {
+   "es": "Shadowing (hablar como un eco)",
+   "en": "Shadowing"
+  },
+  "resumen": {
+   "es": "Pon un audio corto y repítelo a la vez, como un eco, copiando el ritmo y la entonación.",
+   "en": "Play a short audio and repeat it at the same time, like an echo, copying rhythm and intonation."
+  },
+  "pasos": {
+   "es": [
+    "Elige un audio de 1-2 minutos con texto.",
+    "Escúchalo una vez leyendo el texto.",
+    "Repítelo a la vez que el audio, sin parar.",
+    "Grábate y compárate con el original."
+   ],
+   "en": [
+    "Pick a 1-2 minute audio with a transcript.",
+    "Listen once while reading.",
+    "Repeat at the same time as the audio, without stopping.",
+    "Record yourself and compare."
+   ]
+  },
+  "ciencia": {
+   "es": "Muy usado en la formación de intérpretes para mejorar pronunciación y fluidez.",
+   "en": "Widely used in interpreter training to improve pronunciation and fluency."
+  }
+ },
+ {
+  "id": "frecuencia",
+  "icono": "📊",
+  "velocidad": "rapido",
+  "titulo": {
+   "es": "Lo más usado primero (80/20)",
+   "en": "Most frequent first (80/20)"
+  },
+  "resumen": {
+   "es": "Unas pocas palabras forman la mayor parte de lo que se dice cada día. Apréndelas primero y entenderás mucho muy rápido.",
+   "en": "A few words make up most of what people say every day. Learn them first and you'll understand a lot very fast."
+  },
+  "pasos": {
+   "es": [
+    "Empieza por los 15 verbos clave de cada idioma (en nuestra web).",
+    "Añade las 20 frases de supervivencia.",
+    "Aprende las estructuras que sirven para todo (quiero + verbo...).",
+    "Deja la gramática rara para más adelante."
+   ],
+   "en": [
+    "Start with the 15 key verbs of each language (on our site).",
+    "Add the 20 survival phrases.",
+    "Learn all-purpose structures (I want + verb...).",
+    "Leave rare grammar for later."
+   ]
+  },
+  "ciencia": {
+   "es": "En la mayoría de idiomas, las palabras más frecuentes cubren gran parte de cualquier texto corriente.",
+   "en": "In most languages, the most frequent words cover a large share of everyday text."
+  }
+ },
+ {
+  "id": "chunking",
+  "icono": "🧩",
+  "velocidad": "medio",
+  "titulo": {
+   "es": "Aprender en bloques (chunks)",
+   "en": "Learning in chunks"
+  },
+  "resumen": {
+   "es": "No aprendas palabras sueltas: aprende frases enteras listas para usar. El cerebro las guarda como una sola pieza.",
+   "en": "Don't learn isolated words: learn whole ready-to-use phrases. The brain stores them as one piece."
+  },
+  "pasos": {
+   "es": [
+    "Copia frases completas, no listas de palabras.",
+    "Cambia una sola parte para crear frases nuevas.",
+    "Úsalas el mismo día en voz alta.",
+    "Agrupa de 3 en 3 o de 5 en 5."
+   ],
+   "en": [
+    "Copy whole phrases, not word lists.",
+    "Change just one part to make new sentences.",
+    "Use them aloud the same day.",
+    "Group them in 3s or 5s."
+   ]
+  },
+  "ciencia": {
+   "es": "La memoria de trabajo maneja pocos elementos a la vez; agrupar en bloques permite manejar más información.",
+   "en": "Working memory handles few items at once; chunking lets you handle more information."
+  }
+ },
+ {
+  "id": "pomodoro",
+  "icono": "⏱️",
+  "velocidad": "todos",
+  "titulo": {
+   "es": "Pomodoro de idiomas",
+   "en": "Language Pomodoro"
+  },
+  "resumen": {
+   "es": "25 minutos de estudio con el móvil lejos y 5 de descanso. Tras 4 rondas, descanso largo.",
+   "en": "25 minutes of study with your phone away and 5 minutes of rest. After 4 rounds, a long break."
+  },
+  "pasos": {
+   "es": [
+    "Pon un temporizador de 25 minutos.",
+    "Una sola tarea: verbos, frases o escucha.",
+    "Descansa 5 minutos de verdad (muévete, agua).",
+    "Apunta lo aprendido al terminar."
+   ],
+   "en": [
+    "Set a 25-minute timer.",
+    "One task only: verbs, phrases or listening.",
+    "Really rest 5 minutes (move, water).",
+    "Write down what you learned at the end."
+   ]
+  },
+  "ciencia": {
+   "es": "Bloques cortos con descansos ayudan a mantener la atención y reducen la fatiga.",
+   "en": "Short blocks with breaks help keep attention and reduce fatigue."
+  }
+ },
+ {
+  "id": "sueno",
+  "icono": "😴",
+  "velocidad": "todos",
+  "titulo": {
+   "es": "Estudia antes de dormir",
+   "en": "Study before sleeping"
+  },
+  "resumen": {
+   "es": "Un repaso corto antes de dormir y otro al despertar ayuda a fijar lo aprendido.",
+   "en": "A short review before sleeping and another on waking helps fix what you learned."
+  },
+  "pasos": {
+   "es": [
+    "10 minutos de repaso antes de dormir.",
+    "Sin pantallas brillantes después.",
+    "Al despertar, intenta recordar sin mirar.",
+    "Duerme bien: el cansancio borra lo aprendido."
+   ],
+   "en": [
+    "10 minutes of review before bed.",
+    "No bright screens afterwards.",
+    "On waking, try to recall without looking.",
+    "Sleep well: tiredness erases learning."
+   ]
+  },
+  "ciencia": {
+   "es": "Durante el sueño el cerebro consolida los recuerdos del día.",
+   "en": "During sleep the brain consolidates the day's memories."
+  }
+ },
+ {
+  "id": "lectura-rapida",
+  "icono": "⚡",
+  "velocidad": "rapido",
+  "titulo": {
+   "es": "Lectura rápida y comprensión",
+   "en": "Speed reading and comprehension"
+  },
+  "resumen": {
+   "es": "Lee por grupos de palabras, sin volver atrás y con una pregunta en la cabeza. Velocidad sí, pero entendiendo.",
+   "en": "Read in groups of words, without going back, with a question in mind. Speed, yes, but understanding."
+  },
+  "pasos": {
+   "es": [
+    "Antes de leer, mira títulos y negritas (2 minutos).",
+    "Usa el dedo o un bolígrafo como guía para no volver atrás.",
+    "Lee grupos de 3-4 palabras de un vistazo.",
+    "Al terminar, resume en 3 frases sin mirar."
+   ],
+   "en": [
+    "Before reading, skim titles and bold text (2 minutes).",
+    "Use a finger or pen as a guide so you don't go back.",
+    "Read groups of 3-4 words at a glance.",
+    "At the end, summarise in 3 sentences without looking."
+   ]
+  },
+  "ciencia": {
+   "es": "Las mejoras reales vienen de reducir relecturas y de leer con un objetivo; leer demasiado rápido baja la comprensión.",
+   "en": "Real gains come from fewer re-reads and reading with a goal; reading too fast lowers comprehension."
+  }
+ },
+ {
+  "id": "lectura-graduada",
+  "icono": "📚",
+  "velocidad": "medio",
+  "titulo": {
+   "es": "Lecturas graduadas",
+   "en": "Graded readers"
+  },
+  "resumen": {
+   "es": "Lee textos a tu nivel donde entiendas casi todo. Aprenderás palabras nuevas por el contexto sin diccionario.",
+   "en": "Read texts at your level where you understand almost everything. You'll learn new words from context without a dictionary."
+  },
+  "pasos": {
+   "es": [
+    "Elige textos donde entiendas casi todo.",
+    "No pares en cada palabra: sigue leyendo.",
+    "Apunta solo las palabras que se repiten.",
+    "Sube de nivel cuando te resulte fácil."
+   ],
+   "en": [
+    "Choose texts where you understand almost everything.",
+    "Don't stop at every word: keep reading.",
+    "Note only words that repeat.",
+    "Level up when it feels easy."
+   ]
+  },
+  "ciencia": {
+   "es": "La lectura abundante y comprensible es una de las formas más eficaces de adquirir vocabulario.",
+   "en": "Extensive, comprehensible reading is one of the most effective ways to acquire vocabulary."
+  }
+ },
+ {
+  "id": "hablar-dia-uno",
+  "icono": "🎙️",
+  "velocidad": "rapido",
+  "titulo": {
+   "es": "Habla desde el primer día",
+   "en": "Speak from day one"
+  },
+  "resumen": {
+   "es": "No esperes a 'saber suficiente'. Habla desde el primer día con frases hechas, aunque sea contigo mismo.",
+   "en": "Don't wait to 'know enough'. Speak from day one with set phrases, even to yourself."
+  },
+  "pasos": {
+   "es": [
+    "Describe en voz alta lo que haces (cocino, camino...).",
+    "Grábate 1 minuto al día.",
+    "Habla con alguien nativo una vez por semana.",
+    "Equivocarse es parte del método."
+   ],
+   "en": [
+    "Describe aloud what you're doing (cooking, walking...).",
+    "Record yourself 1 minute a day.",
+    "Talk to a native speaker once a week.",
+    "Mistakes are part of the method."
+   ]
+  },
+  "ciencia": {
+   "es": "Producir el idioma obliga al cerebro a buscar palabras y estructuras, lo que refuerza lo aprendido.",
+   "en": "Producing the language forces the brain to search for words and structures, which reinforces learning."
+  }
+ }
+]

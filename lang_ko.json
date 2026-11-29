@@ -1,0 +1,442 @@
+{
+ "code": "ko",
+ "flag": "🇰🇷",
+ "name": {
+  "es": "Coreano",
+  "en": "Korean"
+ },
+ "native": "한국어",
+ "speakers_millions": 80,
+ "countries": {
+  "es": [
+   "Corea del Sur",
+   "Corea del Norte"
+  ],
+  "en": [
+   "South Korea",
+   "North Korea"
+  ]
+ },
+ "script": {
+  "es": "Hangul: alfabeto creado en el siglo XV bajo el rey Sejong, con 14 consonantes y 10 vocales básicas que se agrupan en bloques silábicos.",
+  "en": "Hangul: an alphabet created in the 15th century under King Sejong, with 14 basic consonants and 10 basic vowels grouped into syllable blocks."
+ },
+ "difficulty": 4,
+ "fsi_hours": 2200,
+ "intro": {
+  "es": "El coreano es la lengua de Corea del Sur y Corea del Norte, y vive un auge mundial gracias al K-pop, los K-dramas y la tecnología coreana. Su alfabeto, el hangul, es tan lógico que se puede aprender a leer en pocos días. La gramática, con el verbo al final y distintos niveles de cortesía, requiere más práctica.",
+  "en": "Korean is the language of South and North Korea, and it is booming worldwide thanks to K-pop, K-dramas and Korean technology. Its alphabet, Hangul, is so logical that you can learn to read it in a few days. The grammar, with the verb at the end and different politeness levels, takes more practice."
+ },
+ "verbs": [
+  {
+   "w": "하다",
+   "pron": "hada",
+   "es": "hacer",
+   "en": "to do",
+   "ex": "저는 매일 운동해요. (Jeoneun maeil undonghaeyo.)",
+   "ex_es": "Hago ejercicio todos los días.",
+   "ex_en": "I exercise every day."
+  },
+  {
+   "w": "있다",
+   "pron": "itda",
+   "es": "haber; tener; estar (en un lugar)",
+   "en": "there is; to have; to be (somewhere)",
+   "ex": "시간 있어요? (Sigan isseoyo?)",
+   "ex_es": "¿Tienes tiempo?",
+   "ex_en": "Do you have time?"
+  },
+  {
+   "w": "없다",
+   "pron": "eopda",
+   "es": "no haber; no tener",
+   "en": "there isn't; not to have",
+   "ex": "돈이 없어요. (Doni eopseoyo.)",
+   "ex_es": "No tengo dinero.",
+   "ex_en": "I don't have money."
+  },
+  {
+   "w": "이다",
+   "pron": "ida",
+   "es": "ser",
+   "en": "to be (identity)",
+   "ex": "저는 학생이에요. (Jeoneun haksaengieyo.)",
+   "ex_es": "Soy estudiante.",
+   "ex_en": "I am a student."
+  },
+  {
+   "w": "가다",
+   "pron": "gada",
+   "es": "ir",
+   "en": "to go",
+   "ex": "학교에 가요. (Hakgyoe gayo.)",
+   "ex_es": "Voy a la escuela.",
+   "ex_en": "I'm going to school."
+  },
+  {
+   "w": "오다",
+   "pron": "oda",
+   "es": "venir",
+   "en": "to come",
+   "ex": "친구가 와요. (Chinguga wayo.)",
+   "ex_es": "Viene un amigo.",
+   "ex_en": "A friend is coming."
+  },
+  {
+   "w": "보다",
+   "pron": "boda",
+   "es": "ver, mirar",
+   "en": "to see, to watch",
+   "ex": "영화를 봐요. (Yeonghwareul bwayo.)",
+   "ex_es": "Veo una película.",
+   "ex_en": "I watch a movie."
+  },
+  {
+   "w": "먹다",
+   "pron": "meokda",
+   "es": "comer",
+   "en": "to eat",
+   "ex": "김치를 먹어요. (Gimchireul meogeoyo.)",
+   "ex_es": "Como kimchi.",
+   "ex_en": "I eat kimchi."
+  },
+  {
+   "w": "마시다",
+   "pron": "masida",
+   "es": "beber",
+   "en": "to drink",
+   "ex": "커피를 마셔요. (Keopireul masyeoyo.)",
+   "ex_es": "Bebo café.",
+   "ex_en": "I drink coffee."
+  },
+  {
+   "w": "알다",
+   "pron": "alda",
+   "es": "saber, conocer",
+   "en": "to know",
+   "ex": "알아요. (Arayo.)",
+   "ex_es": "Lo sé.",
+   "ex_en": "I know."
+  },
+  {
+   "w": "모르다",
+   "pron": "moreuda",
+   "es": "no saber, no conocer",
+   "en": "not to know",
+   "ex": "잘 몰라요. (Jal mollayo.)",
+   "ex_es": "No lo sé bien.",
+   "ex_en": "I don't really know."
+  },
+  {
+   "w": "주다",
+   "pron": "juda",
+   "es": "dar",
+   "en": "to give",
+   "ex": "물 좀 주세요. (Mul jom juseyo.)",
+   "ex_es": "Deme agua, por favor.",
+   "ex_en": "Some water, please."
+  },
+  {
+   "w": "말하다",
+   "pron": "malhada",
+   "es": "hablar, decir",
+   "en": "to speak, to say",
+   "ex": "천천히 말해 주세요. (Cheoncheonhi malhae juseyo.)",
+   "ex_es": "Hable despacio, por favor.",
+   "ex_en": "Please speak slowly."
+  },
+  {
+   "w": "좋아하다",
+   "pron": "joahada",
+   "es": "gustar",
+   "en": "to like",
+   "ex": "한국 음식을 좋아해요. (Hanguk eumsigeul joahaeyo.)",
+   "ex_es": "Me gusta la comida coreana.",
+   "ex_en": "I like Korean food."
+  },
+  {
+   "w": "되다",
+   "pron": "doeda",
+   "es": "convertirse en, llegar a ser",
+   "en": "to become",
+   "ex": "의사가 되고 싶어요. (Uisaga doego sipeoyo.)",
+   "ex_es": "Quiero ser médico.",
+   "ex_en": "I want to become a doctor."
+  }
+ ],
+ "phrases": [
+  {
+   "w": "안녕하세요",
+   "pron": "annyeonghaseyo",
+   "es": "Hola",
+   "en": "Hello"
+  },
+  {
+   "w": "감사합니다",
+   "pron": "gamsahamnida",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  {
+   "w": "죄송합니다",
+   "pron": "joesonghamnida",
+   "es": "Lo siento (formal)",
+   "en": "I'm sorry (formal)"
+  },
+  {
+   "w": "미안해요",
+   "pron": "mianhaeyo",
+   "es": "Perdón (menos formal)",
+   "en": "Sorry (less formal)"
+  },
+  {
+   "w": "네 / 아니요",
+   "pron": "ne / aniyo",
+   "es": "Sí / No",
+   "en": "Yes / No"
+  },
+  {
+   "w": "괜찮아요",
+   "pron": "gwaenchanayo",
+   "es": "Está bien / No pasa nada",
+   "en": "It's okay"
+  },
+  {
+   "w": "처음 뵙겠습니다",
+   "pron": "cheoeum boepgetseumnida",
+   "es": "Encantado (primera vez que nos vemos)",
+   "en": "Nice to meet you (first meeting)"
+  },
+  {
+   "w": "만나서 반갑습니다",
+   "pron": "mannaseo bangapseumnida",
+   "es": "Encantado de conocerle",
+   "en": "Pleased to meet you"
+  },
+  {
+   "w": "저는 …입니다",
+   "pron": "jeoneun … imnida",
+   "es": "Yo soy...",
+   "en": "I am..."
+  },
+  {
+   "w": "이름이 뭐예요?",
+   "pron": "ireumi mwoyeyo?",
+   "es": "¿Cómo te llamas?",
+   "en": "What's your name?"
+  },
+  {
+   "w": "이해 못 했어요",
+   "pron": "ihae mot haesseoyo",
+   "es": "No he entendido",
+   "en": "I didn't understand"
+  },
+  {
+   "w": "다시 한번 말해 주세요",
+   "pron": "dasi hanbeon malhae juseyo",
+   "es": "Repítalo, por favor",
+   "en": "Please say it again"
+  },
+  {
+   "w": "영어 할 수 있어요?",
+   "pron": "yeongeo hal su isseoyo?",
+   "es": "¿Habla inglés?",
+   "en": "Can you speak English?"
+  },
+  {
+   "w": "얼마예요?",
+   "pron": "eolmayeyo?",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "이거 주세요",
+   "pron": "igeo juseyo",
+   "es": "Deme esto, por favor",
+   "en": "This one, please"
+  },
+  {
+   "w": "화장실이 어디예요?",
+   "pron": "hwajangsiri eodiyeyo?",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the restroom?"
+  },
+  {
+   "w": "계산서 주세요",
+   "pron": "gyesanseo juseyo",
+   "es": "La cuenta, por favor",
+   "en": "The check, please"
+  },
+  {
+   "w": "잘 먹겠습니다",
+   "pron": "jal meokgetseumnida",
+   "es": "Se dice antes de comer (≈ ¡que aproveche!)",
+   "en": "Said before eating"
+  },
+  {
+   "w": "안녕히 가세요",
+   "pron": "annyeonghi gaseyo",
+   "es": "Adiós (a quien se va)",
+   "en": "Goodbye (to someone leaving)"
+  },
+  {
+   "w": "안녕히 계세요",
+   "pron": "annyeonghi gyeseyo",
+   "es": "Adiós (a quien se queda)",
+   "en": "Goodbye (to someone staying)"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "[N]은/는 [N]이에요/예요",
+   "es": "[A] es [B]",
+   "en": "[A] is [B]",
+   "ex": "저는 마리아예요. (Jeoneun Mariayeyo.)"
+  },
+  {
+   "pattern": "[N]이/가 있어요 / 없어요",
+   "es": "Hay / no hay; tengo / no tengo [N]",
+   "en": "There is / isn't; I have / don't have [N]",
+   "ex": "질문이 있어요. (Jilmuni isseoyo.)"
+  },
+  {
+   "pattern": "[N] 주세요",
+   "es": "Deme [N], por favor",
+   "en": "[N], please",
+   "ex": "커피 주세요. (Keopi juseyo.)"
+  },
+  {
+   "pattern": "[V]-고 싶어요",
+   "es": "Quiero + [verbo]",
+   "en": "I want to + [verb]",
+   "ex": "한국에 가고 싶어요. (Hanguge gago sipeoyo.)"
+  },
+  {
+   "pattern": "[N]이/가 어디예요?",
+   "es": "¿Dónde está [N]?",
+   "en": "Where is [N]?",
+   "ex": "역이 어디예요? (Yeogi eodiyeyo?)"
+  },
+  {
+   "pattern": "[V]-(으)ㄹ 수 있어요",
+   "es": "Puedo / sé + [verbo]",
+   "en": "I can + [verb]",
+   "ex": "한국어를 할 수 있어요. (Hangugeoreul hal su isseoyo.)"
+  }
+ ],
+ "numbers": [
+  "하나 / 일 (hana / il)",
+  "둘 / 이 (dul / i)",
+  "셋 / 삼 (set / sam)",
+  "넷 / 사 (net / sa)",
+  "다섯 / 오 (daseot / o)",
+  "여섯 / 육 (yeoseot / yuk)",
+  "일곱 / 칠 (ilgop / chil)",
+  "여덟 / 팔 (yeodeol / pal)",
+  "아홉 / 구 (ahop / gu)",
+  "열 / 십 (yeol / sip)"
+ ],
+ "exams": [
+  {
+   "name": "TOPIK (Test of Proficiency in Korean / 한국어능력시험)",
+   "body": "National Institute for International Education (NIIED), Ministerio de Educación de Corea",
+   "levels": "TOPIK I (niveles 1–2), TOPIK II (niveles 3–6)",
+   "url": "https://www.topik.go.kr",
+   "es": "El certificado oficial de coreano de Corea del Sur; se usa para estudiar, trabajar y en trámites de visado.",
+   "en": "South Korea's official Korean certificate; used for study, work and visa procedures.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de la Escuela Oficial de Idiomas (EOI)",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación y comunidades autónomas de España)",
+   "levels": "A2, B1, B2, C1, C2 (según idioma y escuela)",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial público en España, alineado con el Marco Común Europeo. El coreano se ofrece solo en algunas EOI de España.",
+   "en": "Official public certificate in Spain, aligned with the CEFR. Korean is offered only at some EOIs in Spain.",
+   "region": "ES"
+  },
+  {
+   "name": "ACTFL OPI / OPIc / WPT",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior",
+   "url": "https://www.actfl.org",
+   "es": "Pruebas de competencia oral y escrita muy usadas en EE. UU. por universidades, empresas y la administración.",
+   "en": "Oral and written proficiency tests widely used in the US by universities, employers and government.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "Aprende el hangul en tu primera semana: cada letra representa un sonido y la forma de las consonantes imita la posición de la boca.",
+   "en": "Learn Hangul in your first week: each letter stands for one sound, and consonant shapes mimic the position of the mouth."
+  },
+  {
+   "es": "Acostúmbrate al orden sujeto–objeto–verbo y a las partículas (은/는, 이/가, 을/를): marcan la función de cada palabra.",
+   "en": "Get used to subject–object–verb order and particles (은/는, 이/가, 을/를): they mark each word's role."
+  },
+  {
+   "es": "Empieza con la forma cortés en -요 (-yo): sirve en casi todas las situaciones cotidianas.",
+   "en": "Start with the polite -요 (-yo) form: it works in almost every everyday situation."
+  },
+  {
+   "es": "Hay dos sistemas de números: el nativo (하나, 둘...) para contar cosas y la edad, y el chino-coreano (일, 이...) para precios, fechas y teléfonos.",
+   "en": "There are two number systems: native (하나, 둘...) for counting things and age, and Sino-Korean (일, 이...) for prices, dates and phone numbers."
+  },
+  {
+   "es": "Usa K-dramas y K-pop con subtítulos en coreano para entrenar el oído y aprender expresiones reales.",
+   "en": "Use K-dramas and K-pop with Korean subtitles to train your ear and learn real expressions."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "30 días intensivos: 1–2 horas diarias. Semana 1, hangul completo; semanas 2–3, las 20 frases y los 15 verbos en forma -요; semana 4, números, diálogos de viaje y nivel TOPIK I básico.",
+   "en": "30 intensive days: 1–2 hours daily. Week 1, all of Hangul; weeks 2–3, the 20 phrases and 15 verbs in -요 form; week 4, numbers, travel dialogues and basic TOPIK I level."
+  },
+  "medio": {
+   "es": "90 días: 45 minutos al día. Primer mes, hangul y frases; segundo mes, partículas, conjugación en presente y pasado; tercer mes, conversación sencilla y preparación del TOPIK I nivel 1.",
+   "en": "90 days: 45 minutes a day. Month one, Hangul and phrases; month two, particles and present/past conjugation; month three, simple conversation and TOPIK I level 1 preparation."
+  },
+  "lento": {
+   "es": "6 meses: 20–30 minutos al día. Un punto de gramática por semana, vocabulario con repaso espaciado y un episodio de K-drama semanal; al final podrás preparar el TOPIK I nivel 2.",
+   "en": "6 months: 20–30 minutes a day. One grammar point per week, vocabulary with spaced review and one K-drama episode weekly; by the end you can prepare for TOPIK I level 2."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "네 (ne)",
+   "looks_like_es": "Suena como 'no'",
+   "real_es": "Significa 'sí'",
+   "real_en": "It means 'yes'"
+  },
+  {
+   "w": "ㄹ (r/l)",
+   "looks_like_es": "Siempre una 'r' o siempre una 'l'",
+   "real_es": "Entre vocales es una 'r' suave; al final de sílaba suena 'l'",
+   "real_en": "Between vowels it is a soft 'r'; at the end of a syllable it sounds like 'l'"
+  },
+  {
+   "w": "ㅓ (eo)",
+   "looks_like_es": "Se pronuncian dos vocales, 'e' y 'o'",
+   "real_es": "Es una sola vocal, parecida a una 'o' muy abierta",
+   "real_en": "It is a single vowel, close to a very open 'o' (like 'u' in 'cup')"
+  },
+  {
+   "w": "불 / 풀 / 뿔",
+   "looks_like_es": "Son la misma palabra con 'b' o 'p'",
+   "real_es": "Son consonantes distintas (suave, aspirada, tensa): fuego / hierba / cuerno",
+   "real_en": "They are different consonants (plain, aspirated, tense): fire / grass / horn"
+  },
+  {
+   "w": "안녕히 가세요 / 안녕히 계세요",
+   "looks_like_es": "Hay un solo 'adiós'",
+   "real_es": "Depende de quién se va: 가세요 a quien se va, 계세요 a quien se queda",
+   "real_en": "It depends on who leaves: 가세요 to the one leaving, 계세요 to the one staying"
+  },
+  {
+   "w": "이에요 / 있어요",
+   "looks_like_es": "Los dos significan 'ser/estar'",
+   "real_es": "이에요 es 'ser' (identidad); 있어요 es 'haber', 'tener' o 'estar en un lugar'",
+   "real_en": "이에요 is 'to be' (identity); 있어요 is 'there is', 'to have' or 'to be somewhere'"
+  }
+ ]
+}

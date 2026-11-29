@@ -1,0 +1,473 @@
+{
+ "code": "it",
+ "flag": "🇮🇹",
+ "name": {
+  "es": "Italiano",
+  "en": "Italian"
+ },
+ "native": "Italiano",
+ "speakers_millions": 70,
+ "countries": {
+  "es": [
+   "Italia",
+   "Suiza",
+   "San Marino",
+   "Ciudad del Vaticano"
+  ],
+  "en": [
+   "Italy",
+   "Switzerland",
+   "San Marino",
+   "Vatican City"
+  ]
+ },
+ "script": {
+  "es": "Alfabeto latino",
+  "en": "Latin alphabet"
+ },
+ "difficulty": 1,
+ "fsi_hours": 600,
+ "intro": {
+  "es": "El italiano es la lengua del arte, la música, la moda y la gastronomía, y es oficial en Italia, Suiza, San Marino y el Vaticano. Lo hablan aproximadamente 70 millones de personas (cifra aproximada). Es probablemente el idioma más fácil para un hispanohablante por su vocabulario y pronunciación tan parecidos.",
+  "en": "Italian is the language of art, music, fashion and food, and is official in Italy, Switzerland, San Marino and Vatican City. It is spoken by approximately 70 million people (approximate figure). It is probably the easiest language for Spanish speakers thanks to very similar vocabulary and pronunciation."
+ },
+ "verbs": [
+  {
+   "w": "essere",
+   "pron": "ésere",
+   "es": "ser / estar",
+   "en": "to be",
+   "ex": "Sono stanco.",
+   "ex_es": "Estoy cansado.",
+   "ex_en": "I am tired."
+  },
+  {
+   "w": "avere",
+   "pron": "avére",
+   "es": "tener / haber",
+   "en": "to have",
+   "ex": "Ho fame.",
+   "ex_es": "Tengo hambre.",
+   "ex_en": "I am hungry."
+  },
+  {
+   "w": "fare",
+   "pron": "fáre",
+   "es": "hacer",
+   "en": "to do / to make",
+   "ex": "Che cosa fai?",
+   "ex_es": "¿Qué haces?",
+   "ex_en": "What are you doing?"
+  },
+  {
+   "w": "dire",
+   "pron": "díre",
+   "es": "decir",
+   "en": "to say",
+   "ex": "Che cosa dici?",
+   "ex_es": "¿Qué dices?",
+   "ex_en": "What are you saying?"
+  },
+  {
+   "w": "potere",
+   "pron": "potére",
+   "es": "poder",
+   "en": "can / to be able to",
+   "ex": "Posso entrare?",
+   "ex_es": "¿Puedo entrar?",
+   "ex_en": "May I come in?"
+  },
+  {
+   "w": "volere",
+   "pron": "volére",
+   "es": "querer",
+   "en": "to want",
+   "ex": "Voglio un gelato.",
+   "ex_es": "Quiero un helado.",
+   "ex_en": "I want an ice cream."
+  },
+  {
+   "w": "sapere",
+   "pron": "sapére",
+   "es": "saber",
+   "en": "to know",
+   "ex": "Non lo so.",
+   "ex_es": "No lo sé.",
+   "ex_en": "I don't know."
+  },
+  {
+   "w": "stare",
+   "pron": "stáre",
+   "es": "estar / quedarse",
+   "en": "to be / to stay",
+   "ex": "Come stai?",
+   "ex_es": "¿Cómo estás?",
+   "ex_en": "How are you?"
+  },
+  {
+   "w": "dovere",
+   "pron": "dovére",
+   "es": "deber / tener que",
+   "en": "must / to have to",
+   "ex": "Devo andare.",
+   "ex_es": "Tengo que irme.",
+   "ex_en": "I have to go."
+  },
+  {
+   "w": "vedere",
+   "pron": "vedére",
+   "es": "ver",
+   "en": "to see",
+   "ex": "Ci vediamo domani.",
+   "ex_es": "Nos vemos mañana.",
+   "ex_en": "See you tomorrow."
+  },
+  {
+   "w": "andare",
+   "pron": "andáre",
+   "es": "ir",
+   "en": "to go",
+   "ex": "Andiamo al mare.",
+   "ex_es": "Vamos al mar.",
+   "ex_en": "Let's go to the sea."
+  },
+  {
+   "w": "venire",
+   "pron": "veníre",
+   "es": "venir",
+   "en": "to come",
+   "ex": "Vieni con me?",
+   "ex_es": "¿Vienes conmigo?",
+   "ex_en": "Are you coming with me?"
+  },
+  {
+   "w": "dare",
+   "pron": "dáre",
+   "es": "dar",
+   "en": "to give",
+   "ex": "Mi dai il sale?",
+   "ex_es": "¿Me das la sal?",
+   "ex_en": "Can you pass me the salt?"
+  },
+  {
+   "w": "parlare",
+   "pron": "parláre",
+   "es": "hablar",
+   "en": "to speak",
+   "ex": "Parli spagnolo?",
+   "ex_es": "¿Hablas español?",
+   "ex_en": "Do you speak Spanish?"
+  },
+  {
+   "w": "prendere",
+   "pron": "préndere",
+   "es": "tomar / coger",
+   "en": "to take",
+   "ex": "Prendo un caffè.",
+   "ex_es": "Tomo un café.",
+   "ex_en": "I'll have a coffee."
+  }
+ ],
+ "phrases": [
+  {
+   "w": "Ciao",
+   "pron": "chao",
+   "es": "Hola / Adiós (informal)",
+   "en": "Hi / Bye"
+  },
+  {
+   "w": "Buongiorno",
+   "pron": "buonyórno",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
+  {
+   "w": "Buonasera",
+   "pron": "buonaséra",
+   "es": "Buenas tardes / Buenas noches",
+   "en": "Good evening"
+  },
+  {
+   "w": "Arrivederci",
+   "pron": "arrivedérchi",
+   "es": "Adiós",
+   "en": "Goodbye"
+  },
+  {
+   "w": "A dopo",
+   "pron": "a dópo",
+   "es": "Hasta luego",
+   "en": "See you later"
+  },
+  {
+   "w": "Per favore",
+   "pron": "per favóre",
+   "es": "Por favor",
+   "en": "Please"
+  },
+  {
+   "w": "Grazie",
+   "pron": "grátsie",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  {
+   "w": "Prego",
+   "pron": "prégo",
+   "es": "De nada",
+   "en": "You're welcome"
+  },
+  {
+   "w": "Scusi",
+   "pron": "skúsi",
+   "es": "Disculpe",
+   "en": "Excuse me"
+  },
+  {
+   "w": "Mi dispiace",
+   "pron": "mi dispiáche",
+   "es": "Lo siento",
+   "en": "I'm sorry"
+  },
+  {
+   "w": "Sì / No",
+   "pron": "si / no",
+   "es": "Sí / No",
+   "en": "Yes / No"
+  },
+  {
+   "w": "Come stai?",
+   "pron": "cóme stái",
+   "es": "¿Cómo estás?",
+   "en": "How are you?"
+  },
+  {
+   "w": "Mi chiamo...",
+   "pron": "mi kiámo",
+   "es": "Me llamo...",
+   "en": "My name is..."
+  },
+  {
+   "w": "Piacere",
+   "pron": "piachére",
+   "es": "Encantado",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "Parli spagnolo?",
+   "pron": "párli spañólo",
+   "es": "¿Hablas español?",
+   "en": "Do you speak Spanish?"
+  },
+  {
+   "w": "Non capisco",
+   "pron": "non capísco",
+   "es": "No entiendo",
+   "en": "I don't understand"
+  },
+  {
+   "w": "Può parlare più lentamente?",
+   "pron": "puó parláre piú lentaménte",
+   "es": "¿Puede hablar más despacio?",
+   "en": "Can you speak more slowly?"
+  },
+  {
+   "w": "Quanto costa?",
+   "pron": "cuánto cósta",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "Dov'è il bagno?",
+   "pron": "dové il baño",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the bathroom?"
+  },
+  {
+   "w": "Il conto, per favore",
+   "pron": "il cónto, per favóre",
+   "es": "La cuenta, por favor",
+   "en": "The bill, please"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "Vorrei + nome / infinito",
+   "es": "Forma educada de pedir algo (\"quisiera\").",
+   "en": "Polite way to ask for something (\"I would like\").",
+   "ex": "Vorrei un caffè, per favore."
+  },
+  {
+   "pattern": "C'è / Ci sono",
+   "es": "Equivale a \"hay\": \"c'è\" en singular y \"ci sono\" en plural.",
+   "en": "Means \"there is / there are\": \"c'è\" singular, \"ci sono\" plural.",
+   "ex": "C'è una farmacia qui vicino?"
+  },
+  {
+   "pattern": "Posso + infinito?",
+   "es": "Para pedir permiso (\"¿puedo...?\").",
+   "en": "To ask for permission (\"Can I...?\").",
+   "ex": "Posso pagare con la carta?"
+  },
+  {
+   "pattern": "Devo + infinito",
+   "es": "Para expresar obligación (\"tengo que\").",
+   "en": "To express obligation (\"I have to\").",
+   "ex": "Devo partire domani."
+  },
+  {
+   "pattern": "Mi piace / Mi piacciono",
+   "es": "Igual que \"me gusta / me gustan\".",
+   "en": "\"I like\": \"piace\" with one thing, \"piacciono\" with several.",
+   "ex": "Mi piace la pizza."
+  },
+  {
+   "pattern": "Sto + gerundio",
+   "es": "Acción en curso, igual que \"estoy\" + gerundio.",
+   "en": "Action in progress, like \"I am\" + -ing.",
+   "ex": "Sto mangiando."
+  }
+ ],
+ "numbers": [
+  "uno",
+  "due",
+  "tre",
+  "quattro",
+  "cinque",
+  "sei",
+  "sette",
+  "otto",
+  "nove",
+  "dieci"
+ ],
+ "exams": [
+  {
+   "name": "CILS (Certificazione di Italiano come Lingua Straniera)",
+   "body": "Università per Stranieri di Siena",
+   "levels": "A1, A2, B1, B2, C1, C2",
+   "url": "https://www.unistrasi.it",
+   "es": "Certificado oficial de italiano de la Universidad para Extranjeros de Siena.",
+   "en": "Official Italian certificate from the University for Foreigners of Siena.",
+   "region": "INT"
+  },
+  {
+   "name": "CELI (Certificati di Conoscenza della Lingua Italiana)",
+   "body": "Università per Stranieri di Perugia",
+   "levels": "A1, A2, B1, B2, C1, C2",
+   "url": "https://www.unistrapg.it",
+   "es": "Certificado oficial de italiano de la Universidad para Extranjeros de Perugia.",
+   "en": "Official Italian certificate from the University for Foreigners of Perugia.",
+   "region": "INT"
+  },
+  {
+   "name": "PLIDA (Progetto Lingua Italiana Dante Alighieri)",
+   "body": "Società Dante Alighieri",
+   "levels": "A1, A2, B1, B2, C1, C2",
+   "url": "https://www.ladante.it",
+   "es": "Certificado oficial de italiano de la Società Dante Alighieri, con centros en todo el mundo.",
+   "en": "Official Italian certificate from the Società Dante Alighieri, with centres worldwide.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de la Escuela Oficial de Idiomas (EOI) - Italiano",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación, Formación Profesional y Deportes y comunidades autónomas)",
+   "levels": "A2, B1, B2, C1, C2",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial y público de italiano en España, regulado por el Real Decreto 1041/2017 y alineado con el Marco Común Europeo de Referencia.",
+   "en": "Official public Italian certificate in Spain, regulated by Royal Decree 1041/2017 and aligned with the Common European Framework of Reference.",
+   "region": "ES"
+  },
+  {
+   "name": "AP Italian Language and Culture",
+   "body": "College Board",
+   "levels": "Puntuación 1-5 / Score 1-5",
+   "url": "https://www.collegeboard.org",
+   "es": "Examen de nivel universitario para estudiantes de secundaria en EE. UU.; una buena nota puede dar créditos universitarios en italiano.",
+   "en": "College-level exam for US high school students; a good score can earn college credit in Italian.",
+   "region": "US"
+  },
+  {
+   "name": "ACTFL OPI (Oral Proficiency Interview) - Italian",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior, Distinguished",
+   "url": "https://www.actfl.org",
+   "es": "Entrevista oral que mide la capacidad real de hablar italiano; muy usada en EE. UU. por universidades, empresas y la administración.",
+   "en": "Oral interview that measures real speaking ability in Italian; widely used in the US by universities, employers and government.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "Las consonantes dobles se pronuncian más largas y cambian el significado: \"sete\" (sed) y \"sette\" (siete).",
+   "en": "Double consonants are pronounced longer and change the meaning: \"sete\" (thirst) and \"sette\" (seven)."
+  },
+  {
+   "es": "Ojo con la c y la g: delante de e/i suenan \"ch\" y \"y\" suave (ciao, gelato); \"ch\" suena \"k\" (chiesa), \"gn\" suena \"ñ\" y \"gli\" suena parecido a \"lli\".",
+   "en": "Watch c and g: before e/i they sound \"ch\" and soft \"j\" (ciao, gelato); \"ch\" sounds \"k\" (chiesa), \"gn\" like \"ny\" and \"gli\" like \"lli\"."
+  },
+  {
+   "es": "Los plurales no llevan -s: libro → libri, casa → case.",
+   "en": "Plurals don't use -s: libro → libri, casa → case."
+  },
+  {
+   "es": "El pasado más usado es el passato prossimo con avere o essere: \"ho mangiato\", \"sono andato\".",
+   "en": "The most common past tense is the passato prossimo with avere or essere: \"ho mangiato\", \"sono andato\"."
+  },
+  {
+   "es": "Se parece tanto al español que es fácil \"españolizar\": repasa a menudo los falsos amigos y escucha mucho italiano real.",
+   "en": "It is so similar to Spanish that it's easy to mix them up: review false friends often and listen to plenty of real Italian."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente de essere, avere y los verbos en -are/-ere/-ire; semana 3: passato prossimo y plurales y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en italiano y repaso con tarjetas.",
+   "en": "Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: present tense of essere, avere and -are/-ere/-ire verbs; week 3: the passato prossimo and plurals and survival phrases; week 4: 15-20 minutes of daily conversation in Italian and flashcard review."
+  },
+  "medio": {
+   "es": "Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y presente de essere, avere y los verbos en -are/-ere/-ire); mes 2: passato prossimo y plurales, podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en italiano.",
+   "en": "90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and present tense of essere, avere and -are/-ere/-ire verbs); month 2: the passato prossimo and plurals, podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with Italian subtitles."
+  },
+  "lento": {
+   "es": "Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en italiano; en los meses 5 y 6, hablar al menos una vez por semana.",
+   "en": "Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in Italian; in months 5 and 6, speak at least once a week."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "il burro",
+   "looks_like_es": "el burro",
+   "real_es": "la mantequilla",
+   "real_en": "butter"
+  },
+  {
+   "w": "salire",
+   "looks_like_es": "salir",
+   "real_es": "subir",
+   "real_en": "to go up"
+  },
+  {
+   "w": "caldo",
+   "looks_like_es": "caldo",
+   "real_es": "caliente / calor",
+   "real_en": "hot / heat"
+  },
+  {
+   "w": "guardare",
+   "looks_like_es": "guardar",
+   "real_es": "mirar",
+   "real_en": "to look at"
+  },
+  {
+   "w": "imbarazzata",
+   "looks_like_es": "embarazada",
+   "real_es": "avergonzada",
+   "real_en": "embarrassed"
+  },
+  {
+   "w": "l'aceto",
+   "looks_like_es": "el aceite",
+   "real_es": "el vinagre",
+   "real_en": "vinegar"
+  }
+ ]
+}

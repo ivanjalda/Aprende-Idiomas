@@ -1,0 +1,449 @@
+{
+ "code": "ja",
+ "flag": "🇯🇵",
+ "name": {
+  "es": "Japonés",
+  "en": "Japanese"
+ },
+ "native": "日本語",
+ "speakers_millions": 125,
+ "countries": {
+  "es": [
+   "Japón"
+  ],
+  "en": [
+   "Japan"
+  ]
+ },
+ "script": {
+  "es": "Tres sistemas combinados: hiragana y katakana (silabarios) y kanji (caracteres de origen chino). Se romaniza con el rōmaji.",
+  "en": "Three combined systems: hiragana and katakana (syllabaries) and kanji (characters of Chinese origin). Romanized as rōmaji."
+ },
+ "difficulty": 5,
+ "fsi_hours": 2200,
+ "intro": {
+  "es": "El japonés es la lengua de Japón y la puerta al anime, el manga, la tecnología y una cultura milenaria. Su pronunciación es muy fácil para hispanohablantes, porque tiene las mismas cinco vocales. El reto está en la escritura y en el orden de la frase, con el verbo al final.",
+  "en": "Japanese is the language of Japan and the gateway to anime, manga, technology and an ancient culture. Its pronunciation is easy for Spanish speakers, since it has the same five vowels. The challenge lies in the writing system and in word order, with the verb at the end."
+ },
+ "verbs": [
+  {
+   "w": "する",
+   "pron": "suru",
+   "es": "hacer",
+   "en": "to do",
+   "ex": "毎日勉強します。(Mainichi benkyō shimasu.)",
+   "ex_es": "Estudio todos los días.",
+   "ex_en": "I study every day."
+  },
+  {
+   "w": "ある",
+   "pron": "aru",
+   "es": "haber, existir (cosas)",
+   "en": "to exist, there is (things)",
+   "ex": "近くに駅があります。(Chikaku ni eki ga arimasu.)",
+   "ex_es": "Hay una estación cerca.",
+   "ex_en": "There is a station nearby."
+  },
+  {
+   "w": "いる",
+   "pron": "iru",
+   "es": "haber, estar (personas y animales)",
+   "en": "to exist, to be (people and animals)",
+   "ex": "公園に子どもがいます。(Kōen ni kodomo ga imasu.)",
+   "ex_es": "Hay niños en el parque.",
+   "ex_en": "There are children in the park."
+  },
+  {
+   "w": "なる",
+   "pron": "naru",
+   "es": "convertirse en, llegar a ser",
+   "en": "to become",
+   "ex": "医者になりたいです。(Isha ni naritai desu.)",
+   "ex_es": "Quiero ser médico.",
+   "ex_en": "I want to become a doctor."
+  },
+  {
+   "w": "行く",
+   "pron": "iku",
+   "es": "ir",
+   "en": "to go",
+   "ex": "明日東京に行きます。(Ashita Tōkyō ni ikimasu.)",
+   "ex_es": "Mañana voy a Tokio.",
+   "ex_en": "I'm going to Tokyo tomorrow."
+  },
+  {
+   "w": "来る",
+   "pron": "kuru",
+   "es": "venir",
+   "en": "to come",
+   "ex": "友だちが来ます。(Tomodachi ga kimasu.)",
+   "ex_es": "Viene un amigo.",
+   "ex_en": "A friend is coming."
+  },
+  {
+   "w": "言う",
+   "pron": "iu",
+   "es": "decir",
+   "en": "to say",
+   "ex": "もう一度言ってください。(Mō ichido itte kudasai.)",
+   "ex_es": "Dígalo otra vez, por favor.",
+   "ex_en": "Please say it again."
+  },
+  {
+   "w": "見る",
+   "pron": "miru",
+   "es": "ver, mirar",
+   "en": "to see, to watch",
+   "ex": "テレビを見ます。(Terebi o mimasu.)",
+   "ex_es": "Veo la televisión.",
+   "ex_en": "I watch TV."
+  },
+  {
+   "w": "食べる",
+   "pron": "taberu",
+   "es": "comer",
+   "en": "to eat",
+   "ex": "すしを食べます。(Sushi o tabemasu.)",
+   "ex_es": "Como sushi.",
+   "ex_en": "I eat sushi."
+  },
+  {
+   "w": "飲む",
+   "pron": "nomu",
+   "es": "beber",
+   "en": "to drink",
+   "ex": "水を飲みます。(Mizu o nomimasu.)",
+   "ex_es": "Bebo agua.",
+   "ex_en": "I drink water."
+  },
+  {
+   "w": "分かる",
+   "pron": "wakaru",
+   "es": "entender",
+   "en": "to understand",
+   "ex": "分かりません。(Wakarimasen.)",
+   "ex_es": "No entiendo.",
+   "ex_en": "I don't understand."
+  },
+  {
+   "w": "思う",
+   "pron": "omou",
+   "es": "pensar, creer",
+   "en": "to think",
+   "ex": "いいと思います。(Ii to omoimasu.)",
+   "ex_es": "Creo que está bien.",
+   "ex_en": "I think it's good."
+  },
+  {
+   "w": "知る",
+   "pron": "shiru",
+   "es": "saber, conocer",
+   "en": "to know",
+   "ex": "彼を知っています。(Kare o shitte imasu.)",
+   "ex_es": "Lo conozco.",
+   "ex_en": "I know him."
+  },
+  {
+   "w": "できる",
+   "pron": "dekiru",
+   "es": "poder, saber hacer",
+   "en": "can, to be able to",
+   "ex": "日本語ができます。(Nihongo ga dekimasu.)",
+   "ex_es": "Sé japonés.",
+   "ex_en": "I can speak Japanese."
+  },
+  {
+   "w": "話す",
+   "pron": "hanasu",
+   "es": "hablar",
+   "en": "to speak",
+   "ex": "少し日本語を話します。(Sukoshi Nihongo o hanashimasu.)",
+   "ex_es": "Hablo un poco de japonés.",
+   "ex_en": "I speak a little Japanese."
+  }
+ ],
+ "phrases": [
+  {
+   "w": "こんにちは",
+   "pron": "konnichiwa",
+   "es": "Hola / Buenas tardes",
+   "en": "Hello / Good afternoon"
+  },
+  {
+   "w": "おはようございます",
+   "pron": "ohayō gozaimasu",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
+  {
+   "w": "こんばんは",
+   "pron": "konbanwa",
+   "es": "Buenas noches (saludo)",
+   "en": "Good evening"
+  },
+  {
+   "w": "ありがとうございます",
+   "pron": "arigatō gozaimasu",
+   "es": "Muchas gracias",
+   "en": "Thank you very much"
+  },
+  {
+   "w": "すみません",
+   "pron": "sumimasen",
+   "es": "Perdone / Disculpe",
+   "en": "Excuse me / Sorry"
+  },
+  {
+   "w": "ごめんなさい",
+   "pron": "gomen nasai",
+   "es": "Lo siento",
+   "en": "I'm sorry"
+  },
+  {
+   "w": "はい / いいえ",
+   "pron": "hai / iie",
+   "es": "Sí / No",
+   "en": "Yes / No"
+  },
+  {
+   "w": "お願いします",
+   "pron": "onegai shimasu",
+   "es": "Por favor",
+   "en": "Please"
+  },
+  {
+   "w": "はじめまして",
+   "pron": "hajimemashite",
+   "es": "Encantado (al conocer a alguien)",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "よろしくお願いします",
+   "pron": "yoroshiku onegai shimasu",
+   "es": "Un placer / Cuento con usted",
+   "en": "Pleased to meet you / I appreciate your help"
+  },
+  {
+   "w": "私は…です",
+   "pron": "watashi wa … desu",
+   "es": "Yo soy...",
+   "en": "I am..."
+  },
+  {
+   "w": "分かりません",
+   "pron": "wakarimasen",
+   "es": "No entiendo",
+   "en": "I don't understand"
+  },
+  {
+   "w": "もう一度お願いします",
+   "pron": "mō ichido onegai shimasu",
+   "es": "Otra vez, por favor",
+   "en": "Once more, please"
+  },
+  {
+   "w": "英語を話せますか",
+   "pron": "eigo o hanasemasu ka",
+   "es": "¿Habla inglés?",
+   "en": "Do you speak English?"
+  },
+  {
+   "w": "いくらですか",
+   "pron": "ikura desu ka",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "これをください",
+   "pron": "kore o kudasai",
+   "es": "Deme esto, por favor",
+   "en": "This one, please"
+  },
+  {
+   "w": "トイレはどこですか",
+   "pron": "toire wa doko desu ka",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the restroom?"
+  },
+  {
+   "w": "お会計お願いします",
+   "pron": "okaikei onegai shimasu",
+   "es": "La cuenta, por favor",
+   "en": "The check, please"
+  },
+  {
+   "w": "いただきます",
+   "pron": "itadakimasu",
+   "es": "Se dice antes de comer (≈ ¡que aproveche!)",
+   "en": "Said before eating"
+  },
+  {
+   "w": "さようなら",
+   "pron": "sayōnara",
+   "es": "Adiós",
+   "en": "Goodbye"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "A は B です",
+   "es": "A es B",
+   "en": "A is B",
+   "ex": "私は学生です。(Watashi wa gakusei desu.)"
+  },
+  {
+   "pattern": "… ですか？",
+   "es": "Pregunta: se añade か (ka) al final",
+   "en": "Question: add か (ka) at the end",
+   "ex": "これは何ですか。(Kore wa nan desu ka?)"
+  },
+  {
+   "pattern": "[sustantivo] をください",
+   "es": "Deme [algo], por favor",
+   "en": "[Noun], please",
+   "ex": "水をください。(Mizu o kudasai.)"
+  },
+  {
+   "pattern": "[verbo en forma -te] ください",
+   "es": "Por favor, haga [algo]",
+   "en": "Please do [something]",
+   "ex": "ゆっくり話してください。(Yukkuri hanashite kudasai.)"
+  },
+  {
+   "pattern": "[lugar] はどこですか",
+   "es": "¿Dónde está [lugar]?",
+   "en": "Where is [place]?",
+   "ex": "駅はどこですか。(Eki wa doko desu ka?)"
+  },
+  {
+   "pattern": "[verbo -masu sin masu] たいです",
+   "es": "Quiero + [verbo]",
+   "en": "I want to + [verb]",
+   "ex": "日本に行きたいです。(Nihon ni ikitai desu.)"
+  }
+ ],
+ "numbers": [
+  "一 (ichi)",
+  "二 (ni)",
+  "三 (san)",
+  "四 (yon / shi)",
+  "五 (go)",
+  "六 (roku)",
+  "七 (nana / shichi)",
+  "八 (hachi)",
+  "九 (kyū / ku)",
+  "十 (jū)"
+ ],
+ "exams": [
+  {
+   "name": "JLPT (Japanese-Language Proficiency Test / 日本語能力試験)",
+   "body": "The Japan Foundation y Japan Educational Exchanges and Services (JEES)",
+   "levels": "N5–N1 (N1 es el más alto)",
+   "url": "https://www.jlpt.jp",
+   "es": "El certificado oficial de japonés más reconocido del mundo; se convoca en muchos países, incluida España.",
+   "en": "The most widely recognized official Japanese certificate; held in many countries, including Spain and the US.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de la Escuela Oficial de Idiomas (EOI)",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación y comunidades autónomas de España)",
+   "levels": "A2, B1, B2, C1, C2 (según idioma y escuela)",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial público en España, alineado con el Marco Común Europeo. El japonés se ofrece en varias EOI de España.",
+   "en": "Official public certificate in Spain, aligned with the CEFR. Japanese is offered at several EOIs in Spain.",
+   "region": "ES"
+  },
+  {
+   "name": "AP Japanese Language and Culture",
+   "body": "College Board",
+   "levels": "1–5",
+   "url": "https://www.collegeboard.org",
+   "es": "Examen de secundaria en EE. UU. que puede dar créditos universitarios.",
+   "en": "US high school exam that can earn college credit.",
+   "region": "US"
+  },
+  {
+   "name": "ACTFL OPI / OPIc / WPT",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior",
+   "url": "https://www.actfl.org",
+   "es": "Pruebas de competencia oral y escrita muy usadas en EE. UU. por universidades, empresas y la administración.",
+   "en": "Oral and written proficiency tests widely used in the US by universities, employers and government.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "Aprovecha tu ventaja: el japonés tiene las mismas cinco vocales que el español (a, i, u, e, o), así que la pronunciación te resultará natural.",
+   "en": "Use your advantage: Japanese has the same five vowels as Spanish (a, i, u, e, o), so pronunciation will feel natural."
+  },
+  {
+   "es": "Aprende primero hiragana y luego katakana (unas dos semanas cada uno) antes de empezar con los kanji.",
+   "en": "Learn hiragana first and then katakana (about two weeks each) before starting kanji."
+  },
+  {
+   "es": "Acostúmbrate al orden sujeto–objeto–verbo y a las partículas は, が, を y に: son la clave de la gramática.",
+   "en": "Get used to subject–object–verb order and the particles は, が, を and に: they are the key to the grammar."
+  },
+  {
+   "es": "Busca palabras prestadas en katakana: muchas vienen del inglés y algunas del portugués, como パン (pan).",
+   "en": "Look for loanwords in katakana: many come from English and some from Portuguese, like パン (pan, bread)."
+  },
+  {
+   "es": "Estudia los kanji dentro de palabras reales y con tarjetas de repetición espaciada, no sueltos.",
+   "en": "Study kanji inside real words and with spaced-repetition flashcards, not in isolation."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "30 días intensivos: 1–2 horas diarias. Semana 1, hiragana; semana 2, katakana; semanas 3–4, las 20 frases clave, los 15 verbos en forma -masu y diálogos de viaje.",
+   "en": "30 intensive days: 1–2 hours daily. Week 1, hiragana; week 2, katakana; weeks 3–4, the 20 key phrases, the 15 verbs in -masu form and travel dialogues."
+  },
+  "medio": {
+   "es": "90 días: 45 minutos al día. Primer mes, los dos silabarios y frases; segundo mes, partículas, verbos y los primeros 100 kanji; tercer mes, lectura sencilla y preparación del JLPT N5.",
+   "en": "90 days: 45 minutes a day. Month one, both syllabaries and phrases; month two, particles, verbs and the first 100 kanji; month three, simple reading and JLPT N5 preparation."
+  },
+  "lento": {
+   "es": "6 meses: 20–30 minutos al día. Avanza un punto de gramática por semana, aprende unos 3 kanji al día con repaso espaciado y escucha audio a diario; al final podrás preparar el JLPT N4.",
+   "en": "6 months: 20–30 minutes a day. Cover one grammar point per week, learn about 3 kanji a day with spaced review and listen to audio daily; by the end you can prepare for JLPT N4."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "は (partícula)",
+   "looks_like_es": "Se lee 'ja' o 'ha'",
+   "real_es": "Cuando es partícula se lee 'wa': 私は (watashi wa)",
+   "real_en": "When used as a particle it is read 'wa': 私は (watashi wa)"
+  },
+  {
+   "w": "ら・り・る・れ・ろ",
+   "looks_like_es": "Una 'r' fuerte como en 'perro'",
+   "real_es": "Es una 'r' suave, entre 'r' y 'l', como en 'pero'; nunca 'rr'",
+   "real_en": "A soft tap between 'r' and 'l', like Spanish 'pero'; never a rolled 'rr'"
+  },
+  {
+   "w": "おばさん / おばあさん",
+   "looks_like_es": "Alargar la vocal no cambia nada",
+   "real_es": "La vocal larga cambia el significado: obasan (tía, señora) / obāsan (abuela)",
+   "real_en": "Vowel length changes the meaning: obasan (aunt, lady) / obāsan (grandmother)"
+  },
+  {
+   "w": "はい (hai)",
+   "looks_like_es": "Siempre significa 'sí, estoy de acuerdo'",
+   "real_es": "A menudo solo significa 'le escucho' o 'entiendo', no que acepte",
+   "real_en": "Often it just means 'I'm listening' or 'I see', not agreement"
+  },
+  {
+   "w": "あなた (anata)",
+   "looks_like_es": "Se usa para decir 'tú' como en español",
+   "real_es": "Se evita con frecuencia; lo normal es usar el nombre + さん (-san)",
+   "real_en": "It is often avoided; the norm is the person's name + さん (-san)"
+  },
+  {
+   "w": "です / ます",
+   "looks_like_es": "Hay una sola forma de hablar con todo el mundo",
+   "real_es": "Existe la forma cortés (です/ます) y la informal; usa la cortés con desconocidos",
+   "real_en": "There is a polite form (です/ます) and a casual one; use the polite form with strangers"
+  }
+ ]
+}

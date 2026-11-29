@@ -1,0 +1,454 @@
+{
+ "code": "tr",
+ "flag": "🇹🇷",
+ "name": {
+  "es": "Turco",
+  "en": "Turkish"
+ },
+ "native": "Türkçe",
+ "speakers_millions": 90,
+ "countries": {
+  "es": [
+   "Turquía",
+   "Chipre",
+   "Alemania",
+   "Bulgaria",
+   "Macedonia del Norte",
+   "Grecia",
+   "Países Bajos",
+   "Austria"
+  ],
+  "en": [
+   "Turkey",
+   "Cyprus",
+   "Germany",
+   "Bulgaria",
+   "North Macedonia",
+   "Greece",
+   "Netherlands",
+   "Austria"
+  ]
+ },
+ "script": {
+  "es": "Alfabeto latino (29 letras, con ç, ğ, ı, ö, ş, ü)",
+  "en": "Latin alphabet (29 letters, including ç, ğ, ı, ö, ş, ü)"
+ },
+ "difficulty": 4,
+ "fsi_hours": 1100,
+ "intro": {
+  "es": "El turco es la lengua oficial de Turquía y de Chipre, y lo hablan grandes comunidades en Alemania y el resto de Europa. Usa el alfabeto latino y se lee tal como se escribe, sin excepciones. Su gramática es muy regular: las palabras se forman añadiendo sufijos como piezas de construcción.",
+  "en": "Turkish is the official language of Turkey and Cyprus, and large communities speak it in Germany and the rest of Europe. It uses the Latin alphabet and is read exactly as it is written, with no exceptions. Its grammar is very regular: words are built by adding suffixes like building blocks."
+ },
+ "verbs": [
+  {
+   "w": "olmak",
+   "pron": "olmák",
+   "es": "ser / estar / llegar a ser",
+   "en": "to be / to become",
+   "ex": "Doktor olmak istiyorum.",
+   "ex_es": "Quiero ser médico.",
+   "ex_en": "I want to become a doctor."
+  },
+  {
+   "w": "yapmak",
+   "pron": "yapmák",
+   "es": "hacer",
+   "en": "to do / to make",
+   "ex": "Ne yapıyorsun?",
+   "ex_es": "¿Qué haces?",
+   "ex_en": "What are you doing?"
+  },
+  {
+   "w": "etmek",
+   "pron": "etmék",
+   "es": "hacer (verbo auxiliar)",
+   "en": "to do (auxiliary verb)",
+   "ex": "Teşekkür ederim.",
+   "ex_es": "Gracias.",
+   "ex_en": "Thank you."
+  },
+  {
+   "w": "gitmek",
+   "pron": "guitmék",
+   "es": "ir",
+   "en": "to go",
+   "ex": "Eve gidiyorum.",
+   "ex_es": "Voy a casa.",
+   "ex_en": "I'm going home."
+  },
+  {
+   "w": "gelmek",
+   "pron": "guelmék",
+   "es": "venir",
+   "en": "to come",
+   "ex": "Yarın geliyorum.",
+   "ex_es": "Vengo mañana.",
+   "ex_en": "I'm coming tomorrow."
+  },
+  {
+   "w": "demek",
+   "pron": "demék",
+   "es": "decir / significar",
+   "en": "to say / to mean",
+   "ex": "Bu ne demek?",
+   "ex_es": "¿Qué significa esto?",
+   "ex_en": "What does this mean?"
+  },
+  {
+   "w": "almak",
+   "pron": "almák",
+   "es": "tomar / comprar",
+   "en": "to take / to buy",
+   "ex": "Ekmek aldım.",
+   "ex_es": "He comprado pan.",
+   "ex_en": "I bought bread."
+  },
+  {
+   "w": "vermek",
+   "pron": "vermék",
+   "es": "dar",
+   "en": "to give",
+   "ex": "Bana su verir misiniz?",
+   "ex_es": "¿Me da agua, por favor?",
+   "ex_en": "Could you give me some water?"
+  },
+  {
+   "w": "bilmek",
+   "pron": "bilmék",
+   "es": "saber",
+   "en": "to know",
+   "ex": "Bilmiyorum.",
+   "ex_es": "No lo sé.",
+   "ex_en": "I don't know."
+  },
+  {
+   "w": "istemek",
+   "pron": "istemék",
+   "es": "querer",
+   "en": "to want",
+   "ex": "Kahve istiyorum.",
+   "ex_es": "Quiero café.",
+   "ex_en": "I want coffee."
+  },
+  {
+   "w": "görmek",
+   "pron": "görmék (ö como «eu» francesa)",
+   "es": "ver",
+   "en": "to see",
+   "ex": "Seni görüyorum.",
+   "ex_es": "Te veo.",
+   "ex_en": "I see you."
+  },
+  {
+   "w": "konuşmak",
+   "pron": "konushmák",
+   "es": "hablar",
+   "en": "to speak",
+   "ex": "Türkçe konuşuyorum.",
+   "ex_es": "Hablo turco.",
+   "ex_en": "I speak Turkish."
+  },
+  {
+   "w": "anlamak",
+   "pron": "anlamák",
+   "es": "entender",
+   "en": "to understand",
+   "ex": "Anlamıyorum.",
+   "ex_es": "No entiendo.",
+   "ex_en": "I don't understand."
+  },
+  {
+   "w": "yemek",
+   "pron": "yemék",
+   "es": "comer",
+   "en": "to eat",
+   "ex": "Balık yiyorum.",
+   "ex_es": "Como pescado.",
+   "ex_en": "I'm eating fish."
+  },
+  {
+   "w": "sevmek",
+   "pron": "sevmék",
+   "es": "amar / gustar",
+   "en": "to love / to like",
+   "ex": "Seni seviyorum.",
+   "ex_es": "Te quiero.",
+   "ex_en": "I love you."
+  }
+ ],
+ "phrases": [
+  {
+   "w": "Merhaba",
+   "pron": "mérhaba",
+   "es": "Hola",
+   "en": "Hello"
+  },
+  {
+   "w": "Günaydın",
+   "pron": "giunaidín",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
+  {
+   "w": "Teşekkür ederim",
+   "pron": "teshekkiúr ederím",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  {
+   "w": "Lütfen",
+   "pron": "liútfen",
+   "es": "Por favor",
+   "en": "Please"
+  },
+  {
+   "w": "Evet",
+   "pron": "evét",
+   "es": "Sí",
+   "en": "Yes"
+  },
+  {
+   "w": "Hayır",
+   "pron": "háyer (h suave)",
+   "es": "No",
+   "en": "No"
+  },
+  {
+   "w": "Affedersiniz",
+   "pron": "afedersinís",
+   "es": "Disculpe",
+   "en": "Excuse me"
+  },
+  {
+   "w": "Özür dilerim",
+   "pron": "ösiur dilerím",
+   "es": "Lo siento / Perdón",
+   "en": "I'm sorry"
+  },
+  {
+   "w": "Nasılsınız?",
+   "pron": "náselsenes",
+   "es": "¿Cómo está usted?",
+   "en": "How are you?"
+  },
+  {
+   "w": "İyiyim, teşekkürler",
+   "pron": "iyiyím, teshekkiurlér",
+   "es": "Bien, gracias",
+   "en": "I'm fine, thanks"
+  },
+  {
+   "w": "Adım …",
+   "pron": "adém",
+   "es": "Me llamo…",
+   "en": "My name is…"
+  },
+  {
+   "w": "Tekrar eder misiniz?",
+   "pron": "tekrár edér misinís",
+   "es": "¿Puede repetirlo?",
+   "en": "Could you repeat that?"
+  },
+  {
+   "w": "Ne kadar?",
+   "pron": "ne kadár",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "Tuvalet nerede?",
+   "pron": "tualét neredé",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the toilet?"
+  },
+  {
+   "w": "İngilizce biliyor musunuz?",
+   "pron": "inguilízye biliyór musunús",
+   "es": "¿Sabe inglés?",
+   "en": "Do you know English?"
+  },
+  {
+   "w": "Yardım edin!",
+   "pron": "yardém edín",
+   "es": "¡Ayuda!",
+   "en": "Help!"
+  },
+  {
+   "w": "Hesap, lütfen",
+   "pron": "hesáp, liútfen",
+   "es": "La cuenta, por favor",
+   "en": "The bill, please"
+  },
+  {
+   "w": "Memnun oldum",
+   "pron": "memnún oldúm",
+   "es": "Encantado / Encantada",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "Hoşça kalın",
+   "pron": "hoshchá kalén",
+   "es": "Adiós (lo dice quien se va)",
+   "en": "Goodbye (said by the one leaving)"
+  },
+  {
+   "w": "Tamam",
+   "pron": "tamám",
+   "es": "Vale / De acuerdo",
+   "en": "OK"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "… var / … yok",
+   "es": "«Hay / no hay…»; con posesivo sirve para «tengo / no tengo».",
+   "en": "«There is / there isn't…»; with a possessive it means «I have / I don't have».",
+   "ex": "Arabam var."
+  },
+  {
+   "pattern": "… istiyorum",
+   "es": "«Quiero…».",
+   "en": "«I want…».",
+   "ex": "Bir çay istiyorum."
+  },
+  {
+   "pattern": "… nerede?",
+   "es": "«¿Dónde está…?»",
+   "en": "«Where is…?»",
+   "ex": "Otel nerede?"
+  },
+  {
+   "pattern": "… -ı/-i seviyorum",
+   "es": "«Me encanta / quiero…» (el objeto lleva sufijo).",
+   "en": "«I love / like…» (the object takes a suffix).",
+   "ex": "Çayı çok seviyorum."
+  },
+  {
+   "pattern": "verbo + -abilir miyim?",
+   "es": "«¿Puedo + verbo?» para pedir permiso.",
+   "en": "«Can I + verb?» to ask permission.",
+   "ex": "Fotoğraf çekebilir miyim?"
+  },
+  {
+   "pattern": "… mı / mi / mu / mü?",
+   "es": "La partícula «mi» (que cambia de vocal) convierte la frase en pregunta de sí/no.",
+   "en": "The particle «mi» (whose vowel changes) turns a sentence into a yes/no question.",
+   "ex": "Bu otobüs Taksim'e gidiyor mu?"
+  }
+ ],
+ "numbers": [
+  "bir",
+  "iki",
+  "üç",
+  "dört",
+  "beş",
+  "altı",
+  "yedi",
+  "sekiz",
+  "dokuz",
+  "on"
+ ],
+ "exams": [
+  {
+   "name": "TYS (Türkçe Yeterlik Sınavı)",
+   "body": "Instituto Yunus Emre (Yunus Emre Enstitüsü)",
+   "levels": "Niveles del MCER",
+   "url": "https://www.yee.org.tr",
+   "es": "Examen oficial de competencia en turco del Instituto Yunus Emre, organismo cultural del Estado turco.",
+   "en": "Official Turkish proficiency exam of the Yunus Emre Institute, the Turkish state's cultural body.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de turco de la Escuela Oficial de Idiomas (EOI)",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación, Formación Profesional y Deportes y comunidades autónomas)",
+   "levels": "A2, B1, B2, C1 y C2 (según la escuela)",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial español de turco, disponible en algunas EOI de España.",
+   "en": "Official Spanish certificate in Turkish, available at some EOIs in Spain.",
+   "region": "ES"
+  },
+  {
+   "name": "ACTFL OPI / OPIc (turco)",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior, Distinguished",
+   "url": "https://www.actfl.org",
+   "es": "Prueba oral de referencia en EE. UU., usada por universidades, gobierno y empresas.",
+   "en": "Benchmark oral proficiency test in the US, used by universities, government and employers.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "El turco se lee tal como se escribe. Aprende las letras nuevas: ç = ch, ş = sh, c = «y» fuerte (como «dj»), ı = una «i» con los labios relajados, ğ alarga la vocal anterior.",
+   "en": "Turkish is read exactly as written. Learn the new letters: ç = ch, ş = sh, c = j as in «jam», ı = an «i» with relaxed lips, ğ lengthens the previous vowel."
+  },
+  {
+   "es": "Armonía vocálica: los sufijos cambian de vocal para «sonar igual» que la palabra (evler, kitaplar). Escúchalo mucho y saldrá solo.",
+   "en": "Vowel harmony: suffixes change their vowel to match the word (evler, kitaplar). Listen a lot and it becomes automatic."
+  },
+  {
+   "es": "Las palabras se construyen con sufijos en orden fijo: ev (casa) → evlerimde (en mis casas). Aprende los sufijos como piezas de Lego.",
+   "en": "Words are built with suffixes in a fixed order: ev (house) → evlerimde (in my houses). Learn suffixes like Lego pieces."
+  },
+  {
+   "es": "El verbo va al final de la frase: «Yo Estambul a voy» (Ben İstanbul'a gidiyorum).",
+   "en": "The verb goes at the end: «I Istanbul to go» (Ben İstanbul'a gidiyorum)."
+  },
+  {
+   "es": "Buenas noticias: no hay géneros ni artículos. «O» significa él, ella y eso.",
+   "en": "Good news: there is no grammatical gender and no articles. «O» means he, she and it."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "30 días: semana 1, alfabeto y pronunciación; semanas 2-4, una hora diaria con las 15 palabras clave, las 20 frases y los sufijos básicos de presente. Al final podrás presentarte, pedir comida y moverte por la ciudad.",
+   "en": "30 days: week 1, alphabet and pronunciation; weeks 2-4, one hour a day with the 15 key verbs, the 20 phrases and basic present-tense suffixes. By the end you will introduce yourself, order food and get around town."
+  },
+  "medio": {
+   "es": "90 días: 30-45 minutos al día con armonía vocálica, casos (-de, -den, -e, -i), pasado y futuro, más 600 palabras frecuentes. Añade una conversación semanal con un nativo para llegar a un A2.",
+   "en": "90 days: 30-45 minutes a day with vowel harmony, cases (-de, -den, -e, -i), past and future, plus 600 frequent words. Add a weekly conversation with a native speaker to reach A2."
+  },
+  "lento": {
+   "es": "6 meses: 20-30 minutos al día, construyendo 1.500 palabras y frases subordinadas. Mira series turcas con subtítulos y prepárate para un nivel B1 (TYS o EOI).",
+   "en": "6 months: 20-30 minutes a day, building 1,500 words and subordinate clauses. Watch Turkish series with subtitles and prepare for a B1 level (TYS or EOI)."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "para",
+   "looks_like_es": "para (preposición)",
+   "real_es": "dinero",
+   "real_en": "money"
+  },
+  {
+   "w": "masa",
+   "looks_like_es": "masa (de pan)",
+   "real_es": "mesa",
+   "real_en": "table"
+  },
+  {
+   "w": "pasta",
+   "looks_like_es": "pasta (espaguetis)",
+   "real_es": "pastel, tarta",
+   "real_en": "cake"
+  },
+  {
+   "w": "kasa",
+   "looks_like_es": "casa",
+   "real_es": "caja registradora, caja fuerte",
+   "real_en": "cash register, safe"
+  },
+  {
+   "w": "boya",
+   "looks_like_es": "boya (en el mar)",
+   "real_es": "pintura",
+   "real_en": "paint"
+  },
+  {
+   "w": "ama",
+   "looks_like_es": "ama (de casa) / ama (de amar)",
+   "real_es": "pero",
+   "real_en": "but"
+  }
+ ]
+}

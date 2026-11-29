@@ -1,0 +1,454 @@
+{
+ "code": "ru",
+ "flag": "🇷🇺",
+ "name": {
+  "es": "Ruso",
+  "en": "Russian"
+ },
+ "native": "Русский",
+ "speakers_millions": 255,
+ "countries": {
+  "es": [
+   "Rusia",
+   "Bielorrusia",
+   "Kazajistán",
+   "Kirguistán",
+   "Ucrania",
+   "Letonia",
+   "Estonia",
+   "Moldavia"
+  ],
+  "en": [
+   "Russia",
+   "Belarus",
+   "Kazakhstan",
+   "Kyrgyzstan",
+   "Ukraine",
+   "Latvia",
+   "Estonia",
+   "Moldova"
+  ]
+ },
+ "script": {
+  "es": "Alfabeto cirílico (33 letras)",
+  "en": "Cyrillic alphabet (33 letters)"
+ },
+ "difficulty": 4,
+ "fsi_hours": 1100,
+ "intro": {
+  "es": "El ruso es la lengua eslava más hablada del mundo y una de las seis lenguas oficiales de la ONU. Se escribe en alfabeto cirílico, que se aprende en pocos días, y su pronunciación tiene una r vibrante muy parecida a la española. Abre las puertas a una gran literatura, a la ciencia y a negocios en toda Europa del Este y Asia Central.",
+  "en": "Russian is the most widely spoken Slavic language and one of the six official languages of the UN. It uses the Cyrillic alphabet, which can be learned in a few days, and its rolled r is very similar to the Spanish one. It opens the door to great literature, science and business across Eastern Europe and Central Asia."
+ },
+ "verbs": [
+  {
+   "w": "быть",
+   "pron": "bit",
+   "es": "ser / estar",
+   "en": "to be",
+   "ex": "Я буду дома вечером.",
+   "ex_es": "Estaré en casa por la tarde.",
+   "ex_en": "I will be at home in the evening."
+  },
+  {
+   "w": "говорить",
+   "pron": "gavarít",
+   "es": "hablar / decir",
+   "en": "to speak / to say",
+   "ex": "Я говорю по-испански.",
+   "ex_es": "Hablo español.",
+   "ex_en": "I speak Spanish."
+  },
+  {
+   "w": "знать",
+   "pron": "znat",
+   "es": "saber / conocer",
+   "en": "to know",
+   "ex": "Я не знаю.",
+   "ex_es": "No lo sé.",
+   "ex_en": "I don't know."
+  },
+  {
+   "w": "мочь",
+   "pron": "moch",
+   "es": "poder",
+   "en": "can / to be able to",
+   "ex": "Я могу помочь.",
+   "ex_es": "Puedo ayudar.",
+   "ex_en": "I can help."
+  },
+  {
+   "w": "хотеть",
+   "pron": "jatiét",
+   "es": "querer",
+   "en": "to want",
+   "ex": "Я хочу кофе.",
+   "ex_es": "Quiero café.",
+   "ex_en": "I want coffee."
+  },
+  {
+   "w": "делать",
+   "pron": "diélat",
+   "es": "hacer",
+   "en": "to do / to make",
+   "ex": "Что ты делаешь?",
+   "ex_es": "¿Qué haces?",
+   "ex_en": "What are you doing?"
+  },
+  {
+   "w": "идти",
+   "pron": "ití",
+   "es": "ir (a pie)",
+   "en": "to go (on foot)",
+   "ex": "Я иду домой.",
+   "ex_es": "Voy a casa.",
+   "ex_en": "I'm going home."
+  },
+  {
+   "w": "видеть",
+   "pron": "vídiet",
+   "es": "ver",
+   "en": "to see",
+   "ex": "Я тебя вижу.",
+   "ex_es": "Te veo.",
+   "ex_en": "I see you."
+  },
+  {
+   "w": "жить",
+   "pron": "zhit",
+   "es": "vivir",
+   "en": "to live",
+   "ex": "Я живу в Москве.",
+   "ex_es": "Vivo en Moscú.",
+   "ex_en": "I live in Moscow."
+  },
+  {
+   "w": "работать",
+   "pron": "rabótat",
+   "es": "trabajar",
+   "en": "to work",
+   "ex": "Она работает в банке.",
+   "ex_es": "Ella trabaja en un banco.",
+   "ex_en": "She works at a bank."
+  },
+  {
+   "w": "понимать",
+   "pron": "panimát",
+   "es": "entender",
+   "en": "to understand",
+   "ex": "Я не понимаю.",
+   "ex_es": "No entiendo.",
+   "ex_en": "I don't understand."
+  },
+  {
+   "w": "любить",
+   "pron": "liubít",
+   "es": "amar / encantar",
+   "en": "to love / to like",
+   "ex": "Я люблю музыку.",
+   "ex_es": "Me encanta la música.",
+   "ex_en": "I love music."
+  },
+  {
+   "w": "давать",
+   "pron": "davát",
+   "es": "dar",
+   "en": "to give",
+   "ex": "Он даёт мне книгу.",
+   "ex_es": "Él me da un libro.",
+   "ex_en": "He gives me a book."
+  },
+  {
+   "w": "есть",
+   "pron": "iest",
+   "es": "comer",
+   "en": "to eat",
+   "ex": "Мы едим в семь.",
+   "ex_es": "Comemos a las siete.",
+   "ex_en": "We eat at seven."
+  },
+  {
+   "w": "думать",
+   "pron": "dúmat",
+   "es": "pensar / creer",
+   "en": "to think",
+   "ex": "Я думаю, что это хорошо.",
+   "ex_es": "Creo que está bien.",
+   "ex_en": "I think it's good."
+  }
+ ],
+ "phrases": [
+  {
+   "w": "Здравствуйте",
+   "pron": "zdrástvuitie",
+   "es": "Hola (formal)",
+   "en": "Hello (formal)"
+  },
+  {
+   "w": "Привет",
+   "pron": "priviét",
+   "es": "Hola (informal)",
+   "en": "Hi"
+  },
+  {
+   "w": "Доброе утро",
+   "pron": "dóbraie útra",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
+  {
+   "w": "Спасибо",
+   "pron": "spasíba",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  {
+   "w": "Пожалуйста",
+   "pron": "pazhálsta",
+   "es": "Por favor / De nada",
+   "en": "Please / You're welcome"
+  },
+  {
+   "w": "Да",
+   "pron": "da",
+   "es": "Sí",
+   "en": "Yes"
+  },
+  {
+   "w": "Нет",
+   "pron": "niet",
+   "es": "No",
+   "en": "No"
+  },
+  {
+   "w": "Извините",
+   "pron": "izviníte",
+   "es": "Perdón / Disculpe",
+   "en": "Excuse me / Sorry"
+  },
+  {
+   "w": "До свидания",
+   "pron": "da svidánia",
+   "es": "Adiós",
+   "en": "Goodbye"
+  },
+  {
+   "w": "Как дела?",
+   "pron": "kak dielá",
+   "es": "¿Qué tal?",
+   "en": "How are you?"
+  },
+  {
+   "w": "Хорошо",
+   "pron": "jarashó",
+   "es": "Bien / Vale",
+   "en": "Good / OK"
+  },
+  {
+   "w": "Меня зовут…",
+   "pron": "miniá zavút",
+   "es": "Me llamo…",
+   "en": "My name is…"
+  },
+  {
+   "w": "Я не понимаю",
+   "pron": "ia nie panimáiu",
+   "es": "No entiendo",
+   "en": "I don't understand"
+  },
+  {
+   "w": "Вы говорите по-английски?",
+   "pron": "vi gavaríte pa-anglíiski",
+   "es": "¿Habla inglés?",
+   "en": "Do you speak English?"
+  },
+  {
+   "w": "Сколько это стоит?",
+   "pron": "skólka eta stóit",
+   "es": "¿Cuánto cuesta esto?",
+   "en": "How much does this cost?"
+  },
+  {
+   "w": "Где туалет?",
+   "pron": "gdie tualiét",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the toilet?"
+  },
+  {
+   "w": "Помогите!",
+   "pron": "pamaguíte",
+   "es": "¡Ayuda!",
+   "en": "Help!"
+  },
+  {
+   "w": "Счёт, пожалуйста",
+   "pron": "shchot, pazhálsta",
+   "es": "La cuenta, por favor",
+   "en": "The bill, please"
+  },
+  {
+   "w": "Очень приятно",
+   "pron": "óchin priiátna",
+   "es": "Encantado / Encantada",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "Можно?",
+   "pron": "mózhna",
+   "es": "¿Se puede? / ¿Puedo?",
+   "en": "May I?"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "У меня есть …",
+   "es": "«Tengo…» (literalmente: «junto a mí hay…»).",
+   "en": "«I have…» (literally: «by me there is…»).",
+   "ex": "У меня есть брат."
+  },
+  {
+   "pattern": "Я хочу + infinitivo",
+   "es": "«Quiero + verbo».",
+   "en": "«I want to + verb».",
+   "ex": "Я хочу пить."
+  },
+  {
+   "pattern": "Где …?",
+   "es": "«¿Dónde está…?» Sin verbo «estar».",
+   "en": "«Where is…?» No verb «to be» needed.",
+   "ex": "Где метро?"
+  },
+  {
+   "pattern": "Мне нравится …",
+   "es": "«Me gusta…», igual que en español: la cosa es el sujeto.",
+   "en": "«I like…»; as in Spanish, the thing liked is the subject.",
+   "ex": "Мне нравится Москва."
+  },
+  {
+   "pattern": "Можно + infinitivo?",
+   "es": "«¿Se puede…? / ¿Puedo…?» para pedir permiso.",
+   "en": "«May I…? / Is it allowed to…?» to ask permission.",
+   "ex": "Можно войти?"
+  },
+  {
+   "pattern": "Это …",
+   "es": "«Esto es… / Este es…». En presente el verbo «ser» se omite.",
+   "en": "«This is…». In the present tense the verb «to be» is dropped.",
+   "ex": "Это мой друг."
+  }
+ ],
+ "numbers": [
+  "один (adín)",
+  "два (dva)",
+  "три (tri)",
+  "четыре (chitírie)",
+  "пять (piat)",
+  "шесть (shest)",
+  "семь (siem)",
+  "восемь (vósiem)",
+  "девять (diéviat)",
+  "десять (diésiat)"
+ ],
+ "exams": [
+  {
+   "name": "TORFL / ТРКИ (Test of Russian as a Foreign Language)",
+   "body": "Sistema estatal de certificación de ruso de la Federación de Rusia, aplicado por universidades autorizadas como el Instituto Estatal Pushkin de la Lengua Rusa",
+   "levels": "TEU (A1), TBU (A2), TORFL-1 (B1), TORFL-2 (B2), TORFL-3 (C1), TORFL-4 (C2)",
+   "url": "https://www.pushkin.institute",
+   "es": "Certificado oficial de ruso como lengua extranjera reconocido por el Estado ruso; se usa para estudiar, trabajar u obtener la ciudadanía en Rusia.",
+   "en": "Official Russian-as-a-foreign-language certificate recognised by the Russian state; used for study, work or citizenship in Russia.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de ruso de la Escuela Oficial de Idiomas (EOI)",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación, Formación Profesional y Deportes y comunidades autónomas)",
+   "levels": "A2, B1, B2, C1 y C2 (según la escuela)",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial español de ruso, disponible en numerosas EOI de España, alineado con el MCER.",
+   "en": "Official Spanish certificate in Russian, available at many EOIs in Spain, aligned with the CEFR.",
+   "region": "ES"
+  },
+  {
+   "name": "ACTFL OPI / OPIc (ruso)",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior, Distinguished",
+   "url": "https://www.actfl.org",
+   "es": "Prueba oral de referencia en EE. UU., usada por universidades, gobierno y empresas.",
+   "en": "Benchmark oral proficiency test in the US, used by universities, government and employers.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "Aprende el cirílico el primer día: varias letras son iguales (А, К, М, О, Т) y otras engañan: Р = r, Н = n, В = v, С = s, Х = j.",
+   "en": "Learn Cyrillic on day one: several letters match (А, К, М, О, Т) and others are tricky: Р = r, Н = n, В = v, С = s, Х = kh."
+  },
+  {
+   "es": "Tu r española es perfecta para el ruso. Y la «o» sin acento suena casi como «a»: молоко se dice «malakó».",
+   "en": "Your rolled r is perfect for Russian. Unstressed «o» sounds almost like «a»: молоко is said «malakó»."
+  },
+  {
+   "es": "El ruso tiene 6 casos: en vez de memorizar tablas, aprende frases hechas para cada uno (в Москве, из Москвы, в Москву).",
+   "en": "Russian has 6 cases: instead of memorising tables, learn set phrases for each one (в Москве, из Москвы, в Москву)."
+  },
+  {
+   "es": "Casi todos los verbos van en pareja (imperfectivo/perfectivo): aprende siempre las dos formas juntas, como делать / сделать.",
+   "en": "Most verbs come in pairs (imperfective/perfective): always learn both forms together, like делать / сделать."
+  },
+  {
+   "es": "El acento puede caer en cualquier sílaba y cambia el sonido de las vocales: estudia con materiales que marquen la sílaba tónica.",
+   "en": "Stress can fall on any syllable and changes how vowels sound: study with materials that mark the stressed syllable."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "30 días: semana 1, alfabeto cirílico y sonidos; semanas 2-4, una hora diaria con las 15 palabras clave, las 20 frases de supervivencia y audios cortos. Al final podrás leer carteles, presentarte y resolver situaciones básicas de viaje.",
+   "en": "30 days: week 1, Cyrillic alphabet and sounds; weeks 2-4, one hour a day with the 15 key verbs, the 20 survival phrases and short audio. By the end you will read signs, introduce yourself and handle basic travel situations."
+  },
+  "medio": {
+   "es": "90 días: tras el alfabeto, estudia 30-45 minutos al día los casos más usados (nominativo, acusativo, preposicional) y los pares de verbos. Añade una conversación semanal con un nativo para alcanzar un nivel A2.",
+   "en": "90 days: after the alphabet, study 30-45 minutes a day the most common cases (nominative, accusative, prepositional) and verb pairs. Add one weekly conversation with a native speaker to reach A2 level."
+  },
+  "lento": {
+   "es": "6 meses: 20-30 minutos al día, cubriendo poco a poco los 6 casos, el aspecto verbal y 1.500 palabras frecuentes. Mira series rusas con subtítulos y prepárate para el TORFL-1 (B1) o el nivel B1 de la EOI.",
+   "en": "6 months: 20-30 minutes a day, gradually covering the 6 cases, verbal aspect and 1,500 frequent words. Watch Russian series with subtitles and prepare for TORFL-1 (B1) or the EOI B1 level."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "фамилия (famíliia)",
+   "looks_like_es": "familia",
+   "real_es": "apellido",
+   "real_en": "surname"
+  },
+  {
+   "w": "магазин (magazín)",
+   "looks_like_es": "magacín (revista)",
+   "real_es": "tienda",
+   "real_en": "shop / store"
+  },
+  {
+   "w": "декада (diekáda)",
+   "looks_like_es": "década (diez años)",
+   "real_es": "periodo de diez días",
+   "real_en": "ten-day period"
+  },
+  {
+   "w": "аккуратный (akkurátni)",
+   "looks_like_es": "acurado / exacto",
+   "real_es": "ordenado, pulcro, cuidadoso",
+   "real_en": "neat, tidy, careful"
+  },
+  {
+   "w": "ангина (anguína)",
+   "looks_like_es": "angina de pecho",
+   "real_es": "amigdalitis",
+   "real_en": "tonsillitis"
+  },
+  {
+   "w": "артист (artíst)",
+   "looks_like_es": "artista (pintor, escultor)",
+   "real_es": "actor, intérprete de escena",
+   "real_en": "performer, actor"
+  }
+ ]
+}

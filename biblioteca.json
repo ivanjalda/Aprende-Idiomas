@@ -1,0 +1,168 @@
+[
+ {
+  "nombre": "Anki",
+  "url": "https://apps.ankiweb.net",
+  "tipo": "app",
+  "idiomas": [
+   "todos"
+  ],
+  "es": "Tarjetas con repetición espaciada. Gratis en ordenador y Android.",
+  "en": "Spaced-repetition flashcards. Free on desktop and Android."
+ },
+ {
+  "nombre": "Forvo",
+  "url": "https://forvo.com",
+  "tipo": "pronunciacion",
+  "idiomas": [
+   "todos"
+  ],
+  "es": "Escucha cómo pronuncian las palabras personas nativas.",
+  "en": "Hear words pronounced by native speakers."
+ },
+ {
+  "nombre": "Tatoeba",
+  "url": "https://tatoeba.org",
+  "tipo": "frases",
+  "idiomas": [
+   "todos"
+  ],
+  "es": "Millones de frases traducidas entre muchos idiomas.",
+  "en": "Millions of sentences translated between many languages."
+ },
+ {
+  "nombre": "Wikcionario / Wiktionary",
+  "url": "https://www.wiktionary.org",
+  "tipo": "diccionario",
+  "idiomas": [
+   "todos"
+  ],
+  "es": "Diccionario libre con pronunciación y conjugaciones.",
+  "en": "Free dictionary with pronunciation and conjugations."
+ },
+ {
+  "nombre": "Project Gutenberg",
+  "url": "https://www.gutenberg.org",
+  "tipo": "libros",
+  "idiomas": [
+   "todos"
+  ],
+  "es": "Más de 70.000 libros gratis de dominio público.",
+  "en": "Over 70,000 free public-domain books."
+ },
+ {
+  "nombre": "LibriVox",
+  "url": "https://librivox.org",
+  "tipo": "audiolibros",
+  "idiomas": [
+   "todos"
+  ],
+  "es": "Audiolibros gratis leídos por voluntarios.",
+  "en": "Free audiobooks read by volunteers."
+ },
+ {
+  "nombre": "Language Transfer",
+  "url": "https://www.languagetransfer.org",
+  "tipo": "curso",
+  "idiomas": [
+   "es",
+   "fr",
+   "de",
+   "it",
+   "el",
+   "tr",
+   "ar"
+  ],
+  "es": "Cursos de audio gratis centrados en entender cómo funciona el idioma.",
+  "en": "Free audio courses focused on understanding how the language works."
+ },
+ {
+  "nombre": "BBC Learning English",
+  "url": "https://www.bbc.co.uk/learningenglish",
+  "tipo": "curso",
+  "idiomas": [
+   "en"
+  ],
+  "es": "Cursos, vídeos y noticias para aprender inglés, gratis.",
+  "en": "Free courses, videos and news to learn English."
+ },
+ {
+  "nombre": "Cambridge English – recursos gratis",
+  "url": "https://www.cambridgeenglish.org/learning-english/",
+  "tipo": "examenes",
+  "idiomas": [
+   "en"
+  ],
+  "es": "Actividades y ejemplos oficiales para preparar los exámenes Cambridge.",
+  "en": "Official activities and samples to prepare Cambridge exams."
+ },
+ {
+  "nombre": "DW – Learn German",
+  "url": "https://learngerman.dw.com",
+  "tipo": "curso",
+  "idiomas": [
+   "de"
+  ],
+  "es": "Curso completo de alemán gratis de Deutsche Welle, de A1 a C1.",
+  "en": "Free complete German course from Deutsche Welle, A1 to C1."
+ },
+ {
+  "nombre": "TV5MONDE – Apprendre le français",
+  "url": "https://apprendre.tv5monde.com",
+  "tipo": "curso",
+  "idiomas": [
+   "fr"
+  ],
+  "es": "Ejercicios con vídeos reales para aprender francés.",
+  "en": "Exercises with real videos to learn French."
+ },
+ {
+  "nombre": "Centro Virtual Cervantes",
+  "url": "https://cvc.cervantes.es",
+  "tipo": "curso",
+  "idiomas": [
+   "es"
+  ],
+  "es": "Recursos del Instituto Cervantes para aprender y enseñar español.",
+  "en": "Instituto Cervantes resources to learn and teach Spanish."
+ },
+ {
+  "nombre": "RAE – Diccionario",
+  "url": "https://dle.rae.es",
+  "tipo": "diccionario",
+  "idiomas": [
+   "es"
+  ],
+  "es": "El diccionario oficial de la lengua española.",
+  "en": "The official dictionary of the Spanish language."
+ },
+ {
+  "nombre": "Duolingo",
+  "url": "https://www.duolingo.com",
+  "tipo": "app",
+  "idiomas": [
+   "todos"
+  ],
+  "es": "App gratis para practicar un poco cada día.",
+  "en": "Free app to practise a little every day."
+ },
+ {
+  "nombre": "Open Culture – idiomas gratis",
+  "url": "https://www.openculture.com/freelanguagelessons",
+  "tipo": "curso",
+  "idiomas": [
+   "todos"
+  ],
+  "es": "Lista de cursos de idiomas gratis en audio y vídeo.",
+  "en": "List of free audio and video language courses."
+ },
+ {
+  "nombre": "Simple English Wikipedia",
+  "url": "https://simple.wikipedia.org",
+  "tipo": "lectura",
+  "idiomas": [
+   "en"
+  ],
+  "es": "Artículos escritos en inglés sencillo, ideales para practicar lectura.",
+  "en": "Articles written in simple English, great for reading practice."
+ }
+]

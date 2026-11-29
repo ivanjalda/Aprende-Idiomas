@@ -1,0 +1,481 @@
+{
+ "code": "fr",
+ "flag": "🇫🇷",
+ "name": {
+  "es": "Francés",
+  "en": "French"
+ },
+ "native": "Français",
+ "speakers_millions": 320,
+ "countries": {
+  "es": [
+   "Francia",
+   "Bélgica",
+   "Suiza",
+   "Canadá",
+   "Luxemburgo",
+   "Mónaco",
+   "Senegal",
+   "Costa de Marfil"
+  ],
+  "en": [
+   "France",
+   "Belgium",
+   "Switzerland",
+   "Canada",
+   "Luxembourg",
+   "Monaco",
+   "Senegal",
+   "Ivory Coast"
+  ]
+ },
+ "script": {
+  "es": "Alfabeto latino (con acentos y cedilla)",
+  "en": "Latin alphabet (with accents and cedilla)"
+ },
+ "difficulty": 2,
+ "fsi_hours": 750,
+ "intro": {
+  "es": "El francés se habla en Europa, América y gran parte de África, y es lengua oficial de la ONU y de la Unión Europea. Lo hablan aproximadamente 320 millones de personas (cifra aproximada). Comparte mucho vocabulario con el español, aunque su pronunciación y ortografía requieren atención.",
+  "en": "French is spoken in Europe, the Americas and much of Africa, and is an official language of the UN and the European Union. It is spoken by approximately 320 million people (approximate figure). It shares a lot of vocabulary with Spanish, although its pronunciation and spelling need attention."
+ },
+ "verbs": [
+  {
+   "w": "être",
+   "pron": "etr",
+   "es": "ser / estar",
+   "en": "to be",
+   "ex": "Je suis fatigué.",
+   "ex_es": "Estoy cansado.",
+   "ex_en": "I am tired."
+  },
+  {
+   "w": "avoir",
+   "pron": "avuár",
+   "es": "tener / haber",
+   "en": "to have",
+   "ex": "J'ai vingt ans.",
+   "ex_es": "Tengo veinte años.",
+   "ex_en": "I am twenty years old."
+  },
+  {
+   "w": "faire",
+   "pron": "fer",
+   "es": "hacer",
+   "en": "to do / to make",
+   "ex": "Il fait beau aujourd'hui.",
+   "ex_es": "Hoy hace buen tiempo.",
+   "ex_en": "The weather is nice today."
+  },
+  {
+   "w": "dire",
+   "pron": "dir",
+   "es": "decir",
+   "en": "to say",
+   "ex": "Qu'est-ce que tu dis ?",
+   "ex_es": "¿Qué dices?",
+   "ex_en": "What are you saying?"
+  },
+  {
+   "w": "aller",
+   "pron": "alé",
+   "es": "ir",
+   "en": "to go",
+   "ex": "Je vais à Paris.",
+   "ex_es": "Voy a París.",
+   "ex_en": "I'm going to Paris."
+  },
+  {
+   "w": "pouvoir",
+   "pron": "puvuár",
+   "es": "poder",
+   "en": "can / to be able to",
+   "ex": "Je peux entrer ?",
+   "ex_es": "¿Puedo entrar?",
+   "ex_en": "May I come in?"
+  },
+  {
+   "w": "vouloir",
+   "pron": "vuluár",
+   "es": "querer",
+   "en": "to want",
+   "ex": "Je voudrais un café.",
+   "ex_es": "Quisiera un café.",
+   "ex_en": "I would like a coffee."
+  },
+  {
+   "w": "savoir",
+   "pron": "savuár",
+   "es": "saber",
+   "en": "to know",
+   "ex": "Je ne sais pas.",
+   "ex_es": "No sé.",
+   "ex_en": "I don't know."
+  },
+  {
+   "w": "voir",
+   "pron": "vuár",
+   "es": "ver",
+   "en": "to see",
+   "ex": "On se voit demain.",
+   "ex_es": "Nos vemos mañana.",
+   "ex_en": "See you tomorrow."
+  },
+  {
+   "w": "venir",
+   "pron": "venír",
+   "es": "venir",
+   "en": "to come",
+   "ex": "Tu viens avec nous ?",
+   "ex_es": "¿Vienes con nosotros?",
+   "ex_en": "Are you coming with us?"
+  },
+  {
+   "w": "devoir",
+   "pron": "devuár",
+   "es": "deber / tener que",
+   "en": "must / to have to",
+   "ex": "Je dois partir.",
+   "ex_es": "Tengo que irme.",
+   "ex_en": "I have to leave."
+  },
+  {
+   "w": "prendre",
+   "pron": "prandr",
+   "es": "tomar / coger",
+   "en": "to take",
+   "ex": "Je prends le métro.",
+   "ex_es": "Tomo el metro.",
+   "ex_en": "I take the metro."
+  },
+  {
+   "w": "donner",
+   "pron": "doné",
+   "es": "dar",
+   "en": "to give",
+   "ex": "Donne-moi la main.",
+   "ex_es": "Dame la mano.",
+   "ex_en": "Give me your hand."
+  },
+  {
+   "w": "parler",
+   "pron": "parlé",
+   "es": "hablar",
+   "en": "to speak",
+   "ex": "Vous parlez espagnol ?",
+   "ex_es": "¿Habla usted español?",
+   "ex_en": "Do you speak Spanish?"
+  },
+  {
+   "w": "mettre",
+   "pron": "metr",
+   "es": "poner",
+   "en": "to put",
+   "ex": "Je mets la table.",
+   "ex_es": "Pongo la mesa.",
+   "ex_en": "I set the table."
+  }
+ ],
+ "phrases": [
+  {
+   "w": "Bonjour",
+   "pron": "bonyúr",
+   "es": "Buenos días / Hola",
+   "en": "Hello / Good morning"
+  },
+  {
+   "w": "Bonsoir",
+   "pron": "bonsuár",
+   "es": "Buenas tardes / Buenas noches",
+   "en": "Good evening"
+  },
+  {
+   "w": "Salut",
+   "pron": "salú",
+   "es": "Hola (informal)",
+   "en": "Hi"
+  },
+  {
+   "w": "Au revoir",
+   "pron": "o revuár",
+   "es": "Adiós",
+   "en": "Goodbye"
+  },
+  {
+   "w": "À bientôt",
+   "pron": "a bientó",
+   "es": "Hasta pronto",
+   "en": "See you soon"
+  },
+  {
+   "w": "S'il vous plaît",
+   "pron": "sil vu plé",
+   "es": "Por favor",
+   "en": "Please"
+  },
+  {
+   "w": "Merci",
+   "pron": "mersí",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  {
+   "w": "De rien",
+   "pron": "de rián",
+   "es": "De nada",
+   "en": "You're welcome"
+  },
+  {
+   "w": "Excusez-moi",
+   "pron": "ekskusé muá",
+   "es": "Disculpe",
+   "en": "Excuse me"
+  },
+  {
+   "w": "Oui / Non",
+   "pron": "uí / non",
+   "es": "Sí / No",
+   "en": "Yes / No"
+  },
+  {
+   "w": "Comment ça va ?",
+   "pron": "comán sa va",
+   "es": "¿Qué tal?",
+   "en": "How are you?"
+  },
+  {
+   "w": "Je m'appelle...",
+   "pron": "ye mapél",
+   "es": "Me llamo...",
+   "en": "My name is..."
+  },
+  {
+   "w": "Enchanté",
+   "pron": "anshanté",
+   "es": "Encantado",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "Vous parlez espagnol ?",
+   "pron": "vu parlé españól",
+   "es": "¿Habla usted español?",
+   "en": "Do you speak Spanish?"
+  },
+  {
+   "w": "Je ne comprends pas",
+   "pron": "ye ne comprán pa",
+   "es": "No entiendo",
+   "en": "I don't understand"
+  },
+  {
+   "w": "Pouvez-vous parler plus lentement ?",
+   "pron": "puvé vu parlé plü lantmán",
+   "es": "¿Puede hablar más despacio?",
+   "en": "Can you speak more slowly?"
+  },
+  {
+   "w": "C'est combien ?",
+   "pron": "se combián",
+   "es": "¿Cuánto es?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "Où sont les toilettes ?",
+   "pron": "u son le tualét",
+   "es": "¿Dónde están los servicios?",
+   "en": "Where is the toilet?"
+  },
+  {
+   "w": "L'addition, s'il vous plaît",
+   "pron": "ladisión, sil vu plé",
+   "es": "La cuenta, por favor",
+   "en": "The bill, please"
+  },
+  {
+   "w": "J'ai besoin d'aide",
+   "pron": "yé besuán ded",
+   "es": "Necesito ayuda",
+   "en": "I need help"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "Je voudrais + nom / infinitif",
+   "es": "Forma educada de pedir algo o decir lo que quieres hacer (\"quisiera\").",
+   "en": "Polite way to ask for something or say what you'd like to do.",
+   "ex": "Je voudrais réserver une table."
+  },
+  {
+   "pattern": "Je vais + infinitif",
+   "es": "Futuro próximo, igual que \"voy a\" + infinitivo.",
+   "en": "Near future, like \"I'm going to\" + verb.",
+   "ex": "Je vais manger au restaurant."
+  },
+  {
+   "pattern": "Il y a + nom",
+   "es": "Equivale a \"hay\".",
+   "en": "Means \"there is / there are\".",
+   "ex": "Il y a une pharmacie près d'ici ?"
+  },
+  {
+   "pattern": "Est-ce que + frase ?",
+   "es": "Convierte cualquier frase en pregunta sin cambiar el orden.",
+   "en": "Turns any sentence into a question without changing word order.",
+   "ex": "Est-ce que vous avez une chambre ?"
+  },
+  {
+   "pattern": "Ne + verbe + pas",
+   "es": "Negación: el verbo va entre \"ne\" y \"pas\".",
+   "en": "Negation: the verb goes between \"ne\" and \"pas\".",
+   "ex": "Je ne parle pas allemand."
+  },
+  {
+   "pattern": "Je peux + infinitif ?",
+   "es": "Para pedir permiso (\"¿puedo...?\").",
+   "en": "To ask for permission (\"Can I...?\").",
+   "ex": "Je peux payer par carte ?"
+  }
+ ],
+ "numbers": [
+  "un",
+  "deux",
+  "trois",
+  "quatre",
+  "cinq",
+  "six",
+  "sept",
+  "huit",
+  "neuf",
+  "dix"
+ ],
+ "exams": [
+  {
+   "name": "DELF (Diplôme d'études en langue française)",
+   "body": "France Éducation international (Ministerio de Educación de Francia)",
+   "levels": "A1, A2, B1, B2",
+   "url": "https://www.france-education-international.fr",
+   "es": "Diplomas oficiales de francés del Ministerio de Educación francés, válidos de por vida.",
+   "en": "Official French diplomas from the French Ministry of Education, valid for life.",
+   "region": "INT"
+  },
+  {
+   "name": "DALF (Diplôme approfondi de langue française)",
+   "body": "France Éducation international (Ministerio de Educación de Francia)",
+   "levels": "C1, C2",
+   "url": "https://www.france-education-international.fr",
+   "es": "Diplomas oficiales de francés de nivel avanzado, válidos de por vida.",
+   "en": "Official advanced-level French diplomas, valid for life.",
+   "region": "INT"
+  },
+  {
+   "name": "TCF (Test de connaissance du français)",
+   "body": "France Éducation international",
+   "levels": "A1-C2",
+   "url": "https://www.france-education-international.fr",
+   "es": "Test oficial que sitúa tu nivel de francés; se usa para estudios, trámites y nacionalidad en Francia.",
+   "en": "Official test placing your French level; used for studies, administrative procedures and French citizenship.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de la Escuela Oficial de Idiomas (EOI) - Francés",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación, Formación Profesional y Deportes y comunidades autónomas)",
+   "levels": "A2, B1, B2, C1, C2",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial y público de francés en España, regulado por el Real Decreto 1041/2017 y alineado con el Marco Común Europeo de Referencia.",
+   "en": "Official public French certificate in Spain, regulated by Royal Decree 1041/2017 and aligned with the Common European Framework of Reference.",
+   "region": "ES"
+  },
+  {
+   "name": "AP French Language and Culture",
+   "body": "College Board",
+   "levels": "Puntuación 1-5 / Score 1-5",
+   "url": "https://www.collegeboard.org",
+   "es": "Examen de nivel universitario para estudiantes de secundaria en EE. UU.; una buena nota puede dar créditos universitarios en francés.",
+   "en": "College-level exam for US high school students; a good score can earn college credit in French.",
+   "region": "US"
+  },
+  {
+   "name": "ACTFL OPI (Oral Proficiency Interview) - French",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior, Distinguished",
+   "url": "https://www.actfl.org",
+   "es": "Entrevista oral que mide la capacidad real de hablar francés; muy usada en EE. UU. por universidades, empresas y la administración.",
+   "en": "Oral interview that measures real speaking ability in French; widely used in the US by universities, employers and government.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "Muchas letras finales no se pronuncian: \"Paris\" suena \"parí\" y \"ils parlent\" suena \"il parl\".",
+   "en": "Many final letters are silent: \"Paris\" sounds like \"pa-ree\" and \"ils parlent\" like \"eel parl\"."
+  },
+  {
+   "es": "Practica las vocales nasales (on, an, in) y la \"u\" francesa: di \"i\" poniendo los labios como para decir \"u\".",
+   "en": "Practise nasal vowels (on, an, in) and the French \"u\": say \"ee\" with your lips rounded as for \"oo\"."
+  },
+  {
+   "es": "Pon siempre el sujeto (je, tu, il...): muchas formas del verbo suenan igual y el sujeto indica quién habla.",
+   "en": "Always use the subject (je, tu, il...): many verb forms sound the same and the subject shows who is speaking."
+  },
+  {
+   "es": "La negación tiene dos partes, \"ne... pas\"; en el habla informal se suele omitir el \"ne\": \"je sais pas\".",
+   "en": "Negation has two parts, \"ne... pas\"; in casual speech the \"ne\" is often dropped: \"je sais pas\"."
+  },
+  {
+   "es": "Aprovecha los cognados: -ción → -tion (nación → nation) y -dad → -té (libertad → liberté, ciudad → cité).",
+   "en": "Use cognates with Spanish: -ción → -tion (nation) and -dad → -té (liberté, cité)."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente de être, avoir y los verbos en -er; semana 3: passé composé y futuro con \"aller\" y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en francés y repaso con tarjetas.",
+   "en": "Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: present tense of être, avoir and -er verbs; week 3: the passé composé and the future with \"aller\" and survival phrases; week 4: 15-20 minutes of daily conversation in French and flashcard review."
+  },
+  "medio": {
+   "es": "Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y presente de être, avoir y los verbos en -er); mes 2: passé composé y futuro con \"aller\", podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en francés.",
+   "en": "90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and present tense of être, avoir and -er verbs); month 2: the passé composé and the future with \"aller\", podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with French subtitles."
+  },
+  "lento": {
+   "es": "Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en francés; en los meses 5 y 6, hablar al menos una vez por semana.",
+   "en": "Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in French; in months 5 and 6, speak at least once a week."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "embrasser",
+   "looks_like_es": "abrazar",
+   "real_es": "besar",
+   "real_en": "to kiss"
+  },
+  {
+   "w": "salir",
+   "looks_like_es": "salir",
+   "real_es": "ensuciar",
+   "real_en": "to make dirty"
+  },
+  {
+   "w": "la carte",
+   "looks_like_es": "la carta",
+   "real_es": "la tarjeta / el mapa / la carta del restaurante",
+   "real_en": "card / map / menu"
+  },
+  {
+   "w": "rester",
+   "looks_like_es": "restar",
+   "real_es": "quedarse",
+   "real_en": "to stay"
+  },
+  {
+   "w": "le sol",
+   "looks_like_es": "el sol",
+   "real_es": "el suelo",
+   "real_en": "the floor / the ground"
+  },
+  {
+   "w": "attendre",
+   "looks_like_es": "atender",
+   "real_es": "esperar",
+   "real_en": "to wait"
+  }
+ ]
+}

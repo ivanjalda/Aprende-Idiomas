@@ -1,0 +1,486 @@
+{
+ "code": "de",
+ "flag": "🇩🇪",
+ "name": {
+  "es": "Alemán",
+  "en": "German"
+ },
+ "native": "Deutsch",
+ "speakers_millions": 130,
+ "countries": {
+  "es": [
+   "Alemania",
+   "Austria",
+   "Suiza",
+   "Liechtenstein",
+   "Luxemburgo",
+   "Bélgica"
+  ],
+  "en": [
+   "Germany",
+   "Austria",
+   "Switzerland",
+   "Liechtenstein",
+   "Luxembourg",
+   "Belgium"
+  ]
+ },
+ "script": {
+  "es": "Alfabeto latino (con ä, ö, ü y ß)",
+  "en": "Latin alphabet (with ä, ö, ü and ß)"
+ },
+ "difficulty": 4,
+ "fsi_hours": 900,
+ "intro": {
+  "es": "El alemán es la lengua materna más hablada de la Unión Europea y un idioma clave en industria, ingeniería y ciencia. Lo hablan aproximadamente 130 millones de personas (cifra aproximada). Su pronunciación es bastante regular, y lo más exigente para un hispanohablante son los casos y el orden de las palabras.",
+  "en": "German is the most widely spoken native language in the European Union and a key language in industry, engineering and science. It is spoken by approximately 130 million people (approximate figure). Its pronunciation is fairly regular; the hardest parts for Spanish speakers are cases and word order."
+ },
+ "verbs": [
+  {
+   "w": "sein",
+   "pron": "sain",
+   "es": "ser / estar",
+   "en": "to be",
+   "ex": "Ich bin müde.",
+   "ex_es": "Estoy cansado.",
+   "ex_en": "I am tired."
+  },
+  {
+   "w": "haben",
+   "pron": "jáben",
+   "es": "tener / haber",
+   "en": "to have",
+   "ex": "Ich habe Hunger.",
+   "ex_es": "Tengo hambre.",
+   "ex_en": "I am hungry."
+  },
+  {
+   "w": "werden",
+   "pron": "vérden",
+   "es": "volverse / llegar a ser (y auxiliar del futuro)",
+   "en": "to become (and future auxiliary)",
+   "ex": "Es wird kalt.",
+   "ex_es": "Se está poniendo frío.",
+   "ex_en": "It's getting cold."
+  },
+  {
+   "w": "können",
+   "pron": "kœnen (o con labios redondeados)",
+   "es": "poder / saber hacer",
+   "en": "can / to be able to",
+   "ex": "Kannst du mir helfen?",
+   "ex_es": "¿Puedes ayudarme?",
+   "ex_en": "Can you help me?"
+  },
+  {
+   "w": "müssen",
+   "pron": "müsen (ü: di \"i\" con labios de \"u\")",
+   "es": "tener que / deber",
+   "en": "must / to have to",
+   "ex": "Ich muss arbeiten.",
+   "ex_es": "Tengo que trabajar.",
+   "ex_en": "I have to work."
+  },
+  {
+   "w": "sagen",
+   "pron": "ságuen",
+   "es": "decir",
+   "en": "to say",
+   "ex": "Was sagst du?",
+   "ex_es": "¿Qué dices?",
+   "ex_en": "What are you saying?"
+  },
+  {
+   "w": "machen",
+   "pron": "májen",
+   "es": "hacer",
+   "en": "to do / to make",
+   "ex": "Was machst du?",
+   "ex_es": "¿Qué haces?",
+   "ex_en": "What are you doing?"
+  },
+  {
+   "w": "geben",
+   "pron": "guében",
+   "es": "dar",
+   "en": "to give",
+   "ex": "Gib mir das Buch.",
+   "ex_es": "Dame el libro.",
+   "ex_en": "Give me the book."
+  },
+  {
+   "w": "kommen",
+   "pron": "kómen",
+   "es": "venir",
+   "en": "to come",
+   "ex": "Woher kommst du?",
+   "ex_es": "¿De dónde eres?",
+   "ex_en": "Where are you from?"
+  },
+  {
+   "w": "gehen",
+   "pron": "guéen",
+   "es": "ir (a pie)",
+   "en": "to go",
+   "ex": "Wir gehen nach Hause.",
+   "ex_es": "Nos vamos a casa.",
+   "ex_en": "We're going home."
+  },
+  {
+   "w": "wissen",
+   "pron": "vísen",
+   "es": "saber",
+   "en": "to know (facts)",
+   "ex": "Ich weiß es nicht.",
+   "ex_es": "No lo sé.",
+   "ex_en": "I don't know."
+  },
+  {
+   "w": "sehen",
+   "pron": "séen",
+   "es": "ver",
+   "en": "to see",
+   "ex": "Siehst du das Haus?",
+   "ex_es": "¿Ves la casa?",
+   "ex_en": "Do you see the house?"
+  },
+  {
+   "w": "wollen",
+   "pron": "vólen",
+   "es": "querer",
+   "en": "to want",
+   "ex": "Ich will Deutsch lernen.",
+   "ex_es": "Quiero aprender alemán.",
+   "ex_en": "I want to learn German."
+  },
+  {
+   "w": "finden",
+   "pron": "fínden",
+   "es": "encontrar / opinar",
+   "en": "to find",
+   "ex": "Ich finde meinen Schlüssel nicht.",
+   "ex_es": "No encuentro mi llave.",
+   "ex_en": "I can't find my key."
+  },
+  {
+   "w": "sprechen",
+   "pron": "shpréjen",
+   "es": "hablar",
+   "en": "to speak",
+   "ex": "Sprechen Sie Spanisch?",
+   "ex_es": "¿Habla usted español?",
+   "ex_en": "Do you speak Spanish?"
+  }
+ ],
+ "phrases": [
+  {
+   "w": "Hallo",
+   "pron": "jálo",
+   "es": "Hola",
+   "en": "Hello"
+  },
+  {
+   "w": "Guten Morgen",
+   "pron": "gúten mórguen",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
+  {
+   "w": "Guten Tag",
+   "pron": "gúten tak",
+   "es": "Buenos días / Buenas tardes",
+   "en": "Good day / Hello"
+  },
+  {
+   "w": "Tschüss",
+   "pron": "chüs",
+   "es": "Adiós (informal)",
+   "en": "Bye"
+  },
+  {
+   "w": "Auf Wiedersehen",
+   "pron": "auf víderseen",
+   "es": "Adiós (formal)",
+   "en": "Goodbye"
+  },
+  {
+   "w": "Bis später",
+   "pron": "bis shpéter",
+   "es": "Hasta luego",
+   "en": "See you later"
+  },
+  {
+   "w": "Bitte",
+   "pron": "bíte",
+   "es": "Por favor / De nada",
+   "en": "Please / You're welcome"
+  },
+  {
+   "w": "Danke",
+   "pron": "dánke",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  {
+   "w": "Entschuldigung",
+   "pron": "entshúldigung",
+   "es": "Perdón / Disculpe",
+   "en": "Excuse me / Sorry"
+  },
+  {
+   "w": "Ja / Nein",
+   "pron": "ya / nain",
+   "es": "Sí / No",
+   "en": "Yes / No"
+  },
+  {
+   "w": "Wie geht's?",
+   "pron": "vi guets",
+   "es": "¿Qué tal?",
+   "en": "How are you?"
+  },
+  {
+   "w": "Ich heiße...",
+   "pron": "ij jáise",
+   "es": "Me llamo...",
+   "en": "My name is..."
+  },
+  {
+   "w": "Freut mich",
+   "pron": "froit mij",
+   "es": "Encantado",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "Sprechen Sie Spanisch?",
+   "pron": "shpréjen si shpánish",
+   "es": "¿Habla usted español?",
+   "en": "Do you speak Spanish?"
+  },
+  {
+   "w": "Ich verstehe nicht",
+   "pron": "ij fershtée nijt",
+   "es": "No entiendo",
+   "en": "I don't understand"
+  },
+  {
+   "w": "Können Sie bitte langsamer sprechen?",
+   "pron": "kœnen si bíte lángsamer shpréjen",
+   "es": "¿Puede hablar más despacio, por favor?",
+   "en": "Could you speak more slowly, please?"
+  },
+  {
+   "w": "Was kostet das?",
+   "pron": "vas kóstet das",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "Wo ist die Toilette?",
+   "pron": "vo ist di toaléte",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the toilet?"
+  },
+  {
+   "w": "Die Rechnung, bitte",
+   "pron": "di réjnung, bíte",
+   "es": "La cuenta, por favor",
+   "en": "The bill, please"
+  },
+  {
+   "w": "Ich brauche Hilfe",
+   "pron": "ij bráuje jílfe",
+   "es": "Necesito ayuda",
+   "en": "I need help"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "Ich möchte + Akkusativ / Infinitiv",
+   "es": "Forma educada de pedir algo (\"quisiera\"); si hay otro verbo, va al final.",
+   "en": "Polite way to ask for something (\"I would like\"); any other verb goes to the end.",
+   "ex": "Ich möchte einen Kaffee, bitte."
+  },
+  {
+   "pattern": "Modalverb + ... + Infinitiv (al final)",
+   "es": "Con können, müssen, wollen... el segundo verbo va al final de la frase.",
+   "en": "With können, müssen, wollen... the second verb goes to the end of the sentence.",
+   "ex": "Ich muss heute arbeiten."
+  },
+  {
+   "pattern": "Es gibt + Akkusativ",
+   "es": "Equivale a \"hay\".",
+   "en": "Means \"there is / there are\".",
+   "ex": "Gibt es hier ein Restaurant?"
+  },
+  {
+   "pattern": "Verbo en segunda posición",
+   "es": "En las frases principales, el verbo conjugado siempre ocupa el segundo lugar.",
+   "en": "In main clauses, the conjugated verb always comes second.",
+   "ex": "Heute gehe ich ins Kino."
+  },
+  {
+   "pattern": "haben / sein + Partizip (Perfekt)",
+   "es": "El pasado hablado más común: auxiliar en segunda posición y participio al final.",
+   "en": "The most common spoken past: auxiliary in second position and participle at the end.",
+   "ex": "Ich habe Pizza gegessen."
+  },
+  {
+   "pattern": "W-Frage + Verb + Subjekt?",
+   "es": "Preguntas con wo, was, wer, wie...: el verbo va justo después.",
+   "en": "Questions with wo, was, wer, wie...: the verb comes right after.",
+   "ex": "Wo ist der Bahnhof?"
+  }
+ ],
+ "numbers": [
+  "eins",
+  "zwei",
+  "drei",
+  "vier",
+  "fünf",
+  "sechs",
+  "sieben",
+  "acht",
+  "neun",
+  "zehn"
+ ],
+ "exams": [
+  {
+   "name": "Goethe-Zertifikat",
+   "body": "Goethe-Institut",
+   "levels": "A1, A2, B1, B2, C1, C2",
+   "url": "https://www.goethe.de",
+   "es": "Certificados oficiales de alemán del Goethe-Institut, reconocidos en todo el mundo.",
+   "en": "Official German certificates from the Goethe-Institut, recognised worldwide.",
+   "region": "INT"
+  },
+  {
+   "name": "TestDaF",
+   "body": "TestDaF-Institut (g.a.s.t.)",
+   "levels": "TDN 3, TDN 4, TDN 5 (aprox. / approx. B2-C1)",
+   "url": "https://www.testdaf.de",
+   "es": "Examen de alemán pensado para acceder a universidades de Alemania.",
+   "en": "German test designed for admission to universities in Germany.",
+   "region": "INT"
+  },
+  {
+   "name": "telc Deutsch",
+   "body": "telc gGmbH",
+   "levels": "A1, A2, B1, B2, C1, C2",
+   "url": "https://www.telc.net",
+   "es": "Certificados de alemán muy usados en Alemania para trabajo, estudios y trámites de residencia.",
+   "en": "German certificates widely used in Germany for work, study and residence procedures.",
+   "region": "INT"
+  },
+  {
+   "name": "ÖSD (Österreichisches Sprachdiplom Deutsch)",
+   "body": "ÖSD",
+   "levels": "A1, A2, B1, B2, C1, C2",
+   "url": "https://www.osd.at",
+   "es": "Diploma oficial austriaco de alemán, reconocido internacionalmente.",
+   "en": "Official Austrian German diploma, recognised internationally.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de la Escuela Oficial de Idiomas (EOI) - Alemán",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación, Formación Profesional y Deportes y comunidades autónomas)",
+   "levels": "A2, B1, B2, C1, C2",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial y público de alemán en España, regulado por el Real Decreto 1041/2017 y alineado con el Marco Común Europeo de Referencia.",
+   "en": "Official public German certificate in Spain, regulated by Royal Decree 1041/2017 and aligned with the Common European Framework of Reference.",
+   "region": "ES"
+  },
+  {
+   "name": "AP German Language and Culture",
+   "body": "College Board",
+   "levels": "Puntuación 1-5 / Score 1-5",
+   "url": "https://www.collegeboard.org",
+   "es": "Examen de nivel universitario para estudiantes de secundaria en EE. UU.; una buena nota puede dar créditos universitarios en alemán.",
+   "en": "College-level exam for US high school students; a good score can earn college credit in German.",
+   "region": "US"
+  },
+  {
+   "name": "ACTFL OPI (Oral Proficiency Interview) - German",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior, Distinguished",
+   "url": "https://www.actfl.org",
+   "es": "Entrevista oral que mide la capacidad real de hablar alemán; muy usada en EE. UU. por universidades, empresas y la administración.",
+   "en": "Oral interview that measures real speaking ability in German; widely used in the US by universities, employers and government.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "Aprende cada sustantivo con su artículo (der, die, das) desde el primer día; además, todos los sustantivos se escriben con mayúscula.",
+   "en": "Learn every noun with its article (der, die, das) from day one; also, all nouns are capitalised."
+  },
+  {
+   "es": "El verbo conjugado va en segunda posición; en las frases subordinadas (con weil, dass...) se va al final.",
+   "en": "The conjugated verb goes in second position; in subordinate clauses (with weil, dass...) it moves to the end."
+  },
+  {
+   "es": "La pronunciación es regular: w suena \"v\", v suena \"f\", z suena \"ts\", ei suena \"ai\", ie suena \"i\" y sch suena \"sh\".",
+   "en": "Pronunciation is regular: w sounds like \"v\", v like \"f\", z like \"ts\", ei like \"eye\", ie like \"ee\" and sch like \"sh\"."
+  },
+  {
+   "es": "Divide las palabras largas en sus partes: \"Handschuh\" (guante) = Hand (mano) + Schuh (zapato).",
+   "en": "Break long compound words into parts: \"Handschuh\" (glove) = Hand (hand) + Schuh (shoe)."
+  },
+  {
+   "es": "Para los casos, empieza por el acusativo y el dativo con frases hechas (\"mit dem Bus\", \"für dich\") en vez de memorizar tablas.",
+   "en": "For cases, start with accusative and dative through set phrases (\"mit dem Bus\", \"für dich\") instead of memorising tables."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: artículos der/die/das y el verbo en segunda posición; semana 3: el Perfekt (pasado hablado) y los verbos modales y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en alemán y repaso con tarjetas.",
+   "en": "Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: der/die/das articles and verb-second word order; week 3: the Perfekt (spoken past) and modal verbs and survival phrases; week 4: 15-20 minutes of daily conversation in German and flashcard review."
+  },
+  "medio": {
+   "es": "Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y artículos der/die/das y el verbo en segunda posición); mes 2: el Perfekt (pasado hablado) y los verbos modales, podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en alemán.",
+   "en": "90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and der/die/das articles and verb-second word order); month 2: the Perfekt (spoken past) and modal verbs, podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with German subtitles."
+  },
+  "lento": {
+   "es": "Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en alemán; en los meses 5 y 6, hablar al menos una vez por semana.",
+   "en": "Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in German; in months 5 and 6, speak at least once a week."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "der Mantel",
+   "looks_like_es": "el mantel",
+   "real_es": "el abrigo",
+   "real_en": "coat"
+  },
+  {
+   "w": "die Rente",
+   "looks_like_es": "la renta",
+   "real_es": "la pensión de jubilación",
+   "real_en": "pension"
+  },
+  {
+   "w": "der Rat",
+   "looks_like_es": "la rata",
+   "real_es": "el consejo",
+   "real_en": "advice / council"
+  },
+  {
+   "w": "der Konkurs",
+   "looks_like_es": "el concurso",
+   "real_es": "la quiebra",
+   "real_en": "bankruptcy"
+  },
+  {
+   "w": "die Mappe",
+   "looks_like_es": "el mapa",
+   "real_es": "la carpeta",
+   "real_en": "folder"
+  },
+  {
+   "w": "die Dose",
+   "looks_like_es": "la dosis",
+   "real_es": "la lata",
+   "real_en": "can / tin"
+  }
+ ]
+}

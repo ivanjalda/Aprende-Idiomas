@@ -1,0 +1,464 @@
+{
+ "code": "zh",
+ "flag": "🇨🇳",
+ "name": {
+  "es": "Chino mandarín",
+  "en": "Mandarin Chinese"
+ },
+ "native": "中文（普通话）",
+ "speakers_millions": 1100,
+ "countries": {
+  "es": [
+   "China",
+   "Taiwán",
+   "Singapur",
+   "Malasia"
+  ],
+  "en": [
+   "China",
+   "Taiwan",
+   "Singapore",
+   "Malaysia"
+  ]
+ },
+ "script": {
+  "es": "Caracteres chinos (hanzi): simplificados en China continental y Singapur, tradicionales en Taiwán. Se romaniza con el sistema pinyin.",
+  "en": "Chinese characters (hanzi): simplified in mainland China and Singapore, traditional in Taiwan. Romanized with the pinyin system."
+ },
+ "difficulty": 5,
+ "fsi_hours": 2200,
+ "intro": {
+  "es": "El chino mandarín es la lengua con más hablantes nativos del mundo. Es tonal: el tono de cada sílaba cambia su significado. A cambio, los verbos no se conjugan y la gramática básica es muy directa.",
+  "en": "Mandarin Chinese is the language with the most native speakers in the world. It is tonal: the tone of each syllable changes its meaning. In return, verbs are not conjugated and basic grammar is very straightforward."
+ },
+ "verbs": [
+  {
+   "w": "是",
+   "pron": "shì",
+   "es": "ser",
+   "en": "to be (identity)",
+   "ex": "我是老师。(Wǒ shì lǎoshī.)",
+   "ex_es": "Soy profesor.",
+   "ex_en": "I am a teacher."
+  },
+  {
+   "w": "有",
+   "pron": "yǒu",
+   "es": "tener; haber",
+   "en": "to have; there is",
+   "ex": "我有两个哥哥。(Wǒ yǒu liǎng ge gēge.)",
+   "ex_es": "Tengo dos hermanos mayores.",
+   "ex_en": "I have two older brothers."
+  },
+  {
+   "w": "在",
+   "pron": "zài",
+   "es": "estar en (un lugar)",
+   "en": "to be at/in",
+   "ex": "我在家。(Wǒ zài jiā.)",
+   "ex_es": "Estoy en casa.",
+   "ex_en": "I'm at home."
+  },
+  {
+   "w": "去",
+   "pron": "qù",
+   "es": "ir",
+   "en": "to go",
+   "ex": "我去北京。(Wǒ qù Běijīng.)",
+   "ex_es": "Voy a Pekín.",
+   "ex_en": "I'm going to Beijing."
+  },
+  {
+   "w": "来",
+   "pron": "lái",
+   "es": "venir",
+   "en": "to come",
+   "ex": "他明天来。(Tā míngtiān lái.)",
+   "ex_es": "Él viene mañana.",
+   "ex_en": "He's coming tomorrow."
+  },
+  {
+   "w": "说",
+   "pron": "shuō",
+   "es": "hablar; decir",
+   "en": "to speak; to say",
+   "ex": "我说一点儿中文。(Wǒ shuō yìdiǎnr Zhōngwén.)",
+   "ex_es": "Hablo un poco de chino.",
+   "ex_en": "I speak a little Chinese."
+  },
+  {
+   "w": "要",
+   "pron": "yào",
+   "es": "querer; necesitar",
+   "en": "to want; to need",
+   "ex": "我要一杯咖啡。(Wǒ yào yì bēi kāfēi.)",
+   "ex_es": "Quiero un café.",
+   "ex_en": "I want a coffee."
+  },
+  {
+   "w": "想",
+   "pron": "xiǎng",
+   "es": "querer (hacer); pensar; echar de menos",
+   "en": "would like to; to think; to miss",
+   "ex": "我想去中国。(Wǒ xiǎng qù Zhōngguó.)",
+   "ex_es": "Me gustaría ir a China.",
+   "ex_en": "I'd like to go to China."
+  },
+  {
+   "w": "看",
+   "pron": "kàn",
+   "es": "mirar; ver; leer",
+   "en": "to look; to watch; to read",
+   "ex": "我们看电影吧。(Wǒmen kàn diànyǐng ba.)",
+   "ex_es": "Veamos una película.",
+   "ex_en": "Let's watch a movie."
+  },
+  {
+   "w": "做",
+   "pron": "zuò",
+   "es": "hacer",
+   "en": "to do, to make",
+   "ex": "你做什么工作？(Nǐ zuò shénme gōngzuò?)",
+   "ex_es": "¿En qué trabajas?",
+   "ex_en": "What do you do for work?"
+  },
+  {
+   "w": "吃",
+   "pron": "chī",
+   "es": "comer",
+   "en": "to eat",
+   "ex": "我们吃饭吧。(Wǒmen chī fàn ba.)",
+   "ex_es": "Vamos a comer.",
+   "ex_en": "Let's eat."
+  },
+  {
+   "w": "知道",
+   "pron": "zhīdào",
+   "es": "saber",
+   "en": "to know (a fact)",
+   "ex": "我不知道。(Wǒ bù zhīdào.)",
+   "ex_es": "No lo sé.",
+   "ex_en": "I don't know."
+  },
+  {
+   "w": "会",
+   "pron": "huì",
+   "es": "saber (hacer algo aprendido); ir a (futuro)",
+   "en": "can (learned skill); will",
+   "ex": "你会说英语吗？(Nǐ huì shuō Yīngyǔ ma?)",
+   "ex_es": "¿Sabes hablar inglés?",
+   "ex_en": "Can you speak English?"
+  },
+  {
+   "w": "能",
+   "pron": "néng",
+   "es": "poder",
+   "en": "can, to be able to",
+   "ex": "我能进来吗？(Wǒ néng jìnlái ma?)",
+   "ex_es": "¿Puedo entrar?",
+   "ex_en": "May I come in?"
+  },
+  {
+   "w": "喜欢",
+   "pron": "xǐhuan",
+   "es": "gustar",
+   "en": "to like",
+   "ex": "我喜欢中国菜。(Wǒ xǐhuan Zhōngguó cài.)",
+   "ex_es": "Me gusta la comida china.",
+   "ex_en": "I like Chinese food."
+  }
+ ],
+ "phrases": [
+  {
+   "w": "你好",
+   "pron": "nǐ hǎo",
+   "es": "Hola",
+   "en": "Hello"
+  },
+  {
+   "w": "早上好",
+   "pron": "zǎoshang hǎo",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
+  {
+   "w": "谢谢",
+   "pron": "xièxie",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  {
+   "w": "不客气",
+   "pron": "bú kèqi",
+   "es": "De nada",
+   "en": "You're welcome"
+  },
+  {
+   "w": "对不起",
+   "pron": "duìbuqǐ",
+   "es": "Lo siento / Perdón",
+   "en": "I'm sorry"
+  },
+  {
+   "w": "没关系",
+   "pron": "méi guānxi",
+   "es": "No pasa nada",
+   "en": "It's okay / No problem"
+  },
+  {
+   "w": "请",
+   "pron": "qǐng",
+   "es": "Por favor (invitando a hacer algo)",
+   "en": "Please (inviting someone to do something)"
+  },
+  {
+   "w": "是 / 不是",
+   "pron": "shì / bú shì",
+   "es": "Sí (es así) / No (no es así)",
+   "en": "Yes (it is) / No (it isn't)"
+  },
+  {
+   "w": "你叫什么名字？",
+   "pron": "nǐ jiào shénme míngzi?",
+   "es": "¿Cómo te llamas?",
+   "en": "What's your name?"
+  },
+  {
+   "w": "我叫…",
+   "pron": "wǒ jiào…",
+   "es": "Me llamo...",
+   "en": "My name is..."
+  },
+  {
+   "w": "很高兴认识你",
+   "pron": "hěn gāoxìng rènshi nǐ",
+   "es": "Encantado de conocerte",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "我是西班牙人",
+   "pron": "wǒ shì Xībānyá rén",
+   "es": "Soy español / española",
+   "en": "I'm Spanish"
+  },
+  {
+   "w": "我听不懂",
+   "pron": "wǒ tīng bu dǒng",
+   "es": "No entiendo (lo que oigo)",
+   "en": "I don't understand (what I hear)"
+  },
+  {
+   "w": "请再说一遍",
+   "pron": "qǐng zài shuō yí biàn",
+   "es": "Repita, por favor",
+   "en": "Please say it again"
+  },
+  {
+   "w": "你会说西班牙语吗？",
+   "pron": "nǐ huì shuō Xībānyáyǔ ma?",
+   "es": "¿Hablas español?",
+   "en": "Do you speak Spanish?"
+  },
+  {
+   "w": "多少钱？",
+   "pron": "duōshao qián?",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "太贵了",
+   "pron": "tài guì le",
+   "es": "Es demasiado caro",
+   "en": "It's too expensive"
+  },
+  {
+   "w": "洗手间在哪儿？",
+   "pron": "xǐshǒujiān zài nǎr?",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the restroom?"
+  },
+  {
+   "w": "买单",
+   "pron": "mǎidān",
+   "es": "La cuenta, por favor",
+   "en": "The check, please"
+  },
+  {
+   "w": "再见",
+   "pron": "zàijiàn",
+   "es": "Adiós",
+   "en": "Goodbye"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "A 是 B",
+   "es": "A es B",
+   "en": "A is B",
+   "ex": "我是学生。(Wǒ shì xuésheng.)"
+  },
+  {
+   "pattern": "… 吗？",
+   "es": "Pregunta de sí/no: se añade 吗 (ma) al final",
+   "en": "Yes/no question: add 吗 (ma) at the end",
+   "ex": "你忙吗？(Nǐ máng ma?)"
+  },
+  {
+   "pattern": "Sujeto + 在 + lugar + verbo",
+   "es": "Hacer algo en un lugar (el lugar va antes del verbo)",
+   "en": "Do something at a place (place comes before the verb)",
+   "ex": "我在银行工作。(Wǒ zài yínháng gōngzuò.)"
+  },
+  {
+   "pattern": "我想 + verbo",
+   "es": "Me gustaría + verbo",
+   "en": "I'd like to + verb",
+   "ex": "我想喝茶。(Wǒ xiǎng hē chá.)"
+  },
+  {
+   "pattern": "Verbo + 了",
+   "es": "Acción terminada",
+   "en": "Completed action",
+   "ex": "我买了一本书。(Wǒ mǎile yì běn shū.)"
+  },
+  {
+   "pattern": "Número + clasificador + sustantivo",
+   "es": "Contar cosas: siempre con clasificador (个 es el más común)",
+   "en": "Counting things: always with a measure word (个 is the most common)",
+   "ex": "三个人 (sān ge rén) · 一杯水 (yì bēi shuǐ)"
+  }
+ ],
+ "numbers": [
+  "一 (yī)",
+  "二 (èr)",
+  "三 (sān)",
+  "四 (sì)",
+  "五 (wǔ)",
+  "六 (liù)",
+  "七 (qī)",
+  "八 (bā)",
+  "九 (jiǔ)",
+  "十 (shí)"
+ ],
+ "exams": [
+  {
+   "name": "HSK (Hanyu Shuiping Kaoshi)",
+   "body": "Center for Language Education and Cooperation (CLEC) / Chinese Testing International",
+   "levels": "HSK 1–6 (nuevo formato HSK 3.0: niveles 1–9)",
+   "url": "https://www.chinesetest.cn",
+   "es": "Examen oficial de chino como lengua extranjera de China; es el más reconocido para estudiar y trabajar.",
+   "en": "China's official test of Chinese as a foreign language; the most recognized for study and work.",
+   "region": "INT"
+  },
+  {
+   "name": "HSKK (examen oral)",
+   "body": "Center for Language Education and Cooperation (CLEC) / Chinese Testing International",
+   "levels": "Elementary, Intermediate, Advanced",
+   "url": "https://www.chinesetest.cn",
+   "es": "Examen oficial de expresión oral que complementa al HSK.",
+   "en": "Official speaking test that complements the HSK.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de la Escuela Oficial de Idiomas (EOI)",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación y comunidades autónomas de España)",
+   "levels": "A2, B1, B2, C1, C2 (según idioma y escuela)",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial público en España, alineado con el Marco Común Europeo. El chino se ofrece en varias EOI de España.",
+   "en": "Official public certificate in Spain, aligned with the CEFR. Chinese is offered at several EOIs in Spain.",
+   "region": "ES"
+  },
+  {
+   "name": "AP Chinese Language and Culture",
+   "body": "College Board",
+   "levels": "1–5",
+   "url": "https://www.collegeboard.org",
+   "es": "Examen de secundaria en EE. UU. que puede dar créditos universitarios.",
+   "en": "US high school exam that can earn college credit.",
+   "region": "US"
+  },
+  {
+   "name": "ACTFL OPI / OPIc / WPT",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior",
+   "url": "https://www.actfl.org",
+   "es": "Pruebas de competencia oral y escrita muy usadas en EE. UU. por universidades, empresas y la administración.",
+   "en": "Oral and written proficiency tests widely used in the US by universities, employers and government.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "Aprende cada palabra con su tono desde el primer día (hay 4 tonos y uno neutro): mā 妈 'madre' y mǎ 马 'caballo' son palabras distintas.",
+   "en": "Learn every word with its tone from day one (there are 4 tones plus a neutral one): mā 妈 'mother' and mǎ 马 'horse' are different words."
+  },
+  {
+   "es": "Buena noticia: los verbos no se conjugan. El tiempo se indica con palabras como 昨天 (ayer) o 明天 (mañana).",
+   "en": "Good news: verbs are not conjugated. Time is shown with words like 昨天 (yesterday) or 明天 (tomorrow)."
+  },
+  {
+   "es": "Estudia los radicales (las partes que forman los caracteres): te ayudan a recordar el significado y a buscar en el diccionario.",
+   "en": "Study radicals (the parts that build characters): they help you remember meanings and look words up."
+  },
+  {
+   "es": "Cuidado con el pinyin: no se lee como el español. 'x' suena parecida a una 's' suave, 'q' a una 'ch' con aire y 'h' a la 'j' española.",
+   "en": "Careful with pinyin: it isn't read like Spanish. 'x' sounds close to a soft 's', 'q' like an aspirated 'ch', and 'h' like the Spanish 'j'."
+  },
+  {
+   "es": "Usa tarjetas con repetición espaciada para los caracteres y escucha audio a diario para entrenar el oído con los tonos.",
+   "en": "Use spaced-repetition flashcards for characters and listen to audio daily to train your ear for tones."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "30 días intensivos: 1–2 horas diarias. Semana 1, pinyin y tonos; semanas 2–3, las 20 frases y los 15 verbos clave con sus caracteres; semana 4, diálogos de viaje y nivel HSK 1.",
+   "en": "30 intensive days: 1–2 hours daily. Week 1, pinyin and tones; weeks 2–3, the 20 key phrases and 15 verbs with their characters; week 4, travel dialogues and HSK 1 level."
+  },
+  "medio": {
+   "es": "90 días: 45 minutos al día. Primer mes, pinyin, tonos y frases; segundo mes, clasificadores y unos 150 caracteres; tercer mes, conversaciones sencillas y preparación del HSK 2.",
+   "en": "90 days: 45 minutes a day. Month one, pinyin, tones and phrases; month two, measure words and about 150 characters; month three, simple conversations and HSK 2 preparation."
+  },
+  "lento": {
+   "es": "6 meses: 20–30 minutos al día. Aprende unos 5 caracteres nuevos al día con repaso espaciado y añade audio diario; al final podrás preparar el HSK 3.",
+   "en": "6 months: 20–30 minutes a day. Learn about 5 new characters a day with spaced review and add daily audio; by the end you can prepare for HSK 3."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "妈 mā / 马 mǎ / 骂 mà",
+   "looks_like_es": "Son la misma palabra 'ma' dicha con distinta emoción",
+   "real_es": "El tono cambia el significado: madre / caballo / regañar",
+   "real_en": "Tone changes the meaning: mother / horse / to scold"
+  },
+  {
+   "w": "谢谢 (xièxie)",
+   "looks_like_es": "La 'x' suena como en 'taxi' (ks)",
+   "real_es": "La 'x' del pinyin suena parecida a una 's' suave: 'sié-sie'",
+   "real_en": "Pinyin 'x' sounds close to a soft 's': 'syeh-syeh'"
+  },
+  {
+   "w": "好 (hǎo)",
+   "looks_like_es": "La 'h' es muda, como en español",
+   "real_es": "La 'h' del pinyin suena como la 'j' española: 'jáo'",
+   "real_en": "Pinyin 'h' sounds like the Spanish 'j' (a throaty h): 'how'"
+  },
+  {
+   "w": "是 (shì)",
+   "looks_like_es": "Sirve para 'ser/estar' también con adjetivos",
+   "real_es": "Con adjetivos no se usa 是: se dice 我很忙 (Estoy ocupado), no 我是忙",
+   "real_en": "It is not used with adjectives: say 我很忙 (I'm busy), not 我是忙"
+  },
+  {
+   "w": "二 (èr) / 两 (liǎng)",
+   "looks_like_es": "'Dos' siempre se dice 二",
+   "real_es": "Delante de un clasificador se usa 两: 两个人 (dos personas)",
+   "real_en": "Before a measure word use 两: 两个人 (two people)"
+  },
+  {
+   "w": "了 (le)",
+   "looks_like_es": "Es simplemente el pasado",
+   "real_es": "Marca una acción terminada o un cambio de situación, no equivale al pasado español",
+   "real_en": "It marks a completed action or a change of state; it is not a past tense"
+  }
+ ]
+}

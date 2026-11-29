@@ -1,0 +1,508 @@
+{
+ "code": "en",
+ "flag": "🇬🇧",
+ "name": {
+  "es": "Inglés",
+  "en": "English"
+ },
+ "native": "English",
+ "speakers_millions": 1500,
+ "countries": {
+  "es": [
+   "Reino Unido",
+   "Estados Unidos",
+   "Canadá",
+   "Australia",
+   "Irlanda",
+   "Nueva Zelanda",
+   "India",
+   "Sudáfrica"
+  ],
+  "en": [
+   "United Kingdom",
+   "United States",
+   "Canada",
+   "Australia",
+   "Ireland",
+   "New Zealand",
+   "India",
+   "South Africa"
+  ]
+ },
+ "script": {
+  "es": "Alfabeto latino",
+  "en": "Latin alphabet"
+ },
+ "difficulty": 3,
+ "fsi_hours": null,
+ "intro": {
+  "es": "El inglés es el idioma más usado del mundo en negocios, ciencia, internet y turismo. Lo hablan aproximadamente 1.500 millones de personas entre nativos y quienes lo usan como segunda lengua (cifra aproximada). Su gramática es sencilla para un hispanohablante, pero la pronunciación y la ortografía requieren práctica.",
+  "en": "English is the world's most used language for business, science, the internet and tourism. It is spoken by approximately 1.5 billion people counting native and second-language speakers (approximate figure). Its grammar is simple for Spanish speakers, but pronunciation and spelling take practice."
+ },
+ "verbs": [
+  {
+   "w": "be",
+   "pron": "bi",
+   "es": "ser / estar",
+   "en": "to be",
+   "ex": "I am a teacher.",
+   "ex_es": "Soy profesor.",
+   "ex_en": "I am a teacher."
+  },
+  {
+   "w": "have",
+   "pron": "jav",
+   "es": "tener / haber",
+   "en": "to have",
+   "ex": "I have two brothers.",
+   "ex_es": "Tengo dos hermanos.",
+   "ex_en": "I have two brothers."
+  },
+  {
+   "w": "do",
+   "pron": "du",
+   "es": "hacer (y auxiliar de preguntas)",
+   "en": "to do",
+   "ex": "What do you do?",
+   "ex_es": "¿A qué te dedicas?",
+   "ex_en": "What do you do?"
+  },
+  {
+   "w": "say",
+   "pron": "séi",
+   "es": "decir",
+   "en": "to say",
+   "ex": "She says hello.",
+   "ex_es": "Ella dice hola.",
+   "ex_en": "She says hello."
+  },
+  {
+   "w": "go",
+   "pron": "góu",
+   "es": "ir",
+   "en": "to go",
+   "ex": "We go to work by bus.",
+   "ex_es": "Vamos al trabajo en autobús.",
+   "ex_en": "We go to work by bus."
+  },
+  {
+   "w": "get",
+   "pron": "guet",
+   "es": "conseguir / obtener / llegar",
+   "en": "to get",
+   "ex": "I get home at six.",
+   "ex_es": "Llego a casa a las seis.",
+   "ex_en": "I get home at six."
+  },
+  {
+   "w": "make",
+   "pron": "méik",
+   "es": "hacer / fabricar / preparar",
+   "en": "to make",
+   "ex": "I make breakfast every day.",
+   "ex_es": "Preparo el desayuno todos los días.",
+   "ex_en": "I make breakfast every day."
+  },
+  {
+   "w": "know",
+   "pron": "nóu",
+   "es": "saber / conocer",
+   "en": "to know",
+   "ex": "I don't know the answer.",
+   "ex_es": "No sé la respuesta.",
+   "ex_en": "I don't know the answer."
+  },
+  {
+   "w": "think",
+   "pron": "zink",
+   "es": "pensar / creer",
+   "en": "to think",
+   "ex": "I think it's a good idea.",
+   "ex_es": "Creo que es una buena idea.",
+   "ex_en": "I think it's a good idea."
+  },
+  {
+   "w": "take",
+   "pron": "téik",
+   "es": "tomar / coger / llevar",
+   "en": "to take",
+   "ex": "Take the first street on the left.",
+   "ex_es": "Toma la primera calle a la izquierda.",
+   "ex_en": "Take the first street on the left."
+  },
+  {
+   "w": "see",
+   "pron": "sii",
+   "es": "ver",
+   "en": "to see",
+   "ex": "I can see the sea.",
+   "ex_es": "Puedo ver el mar.",
+   "ex_en": "I can see the sea."
+  },
+  {
+   "w": "come",
+   "pron": "cam",
+   "es": "venir",
+   "en": "to come",
+   "ex": "Come with me.",
+   "ex_es": "Ven conmigo.",
+   "ex_en": "Come with me."
+  },
+  {
+   "w": "want",
+   "pron": "uont",
+   "es": "querer",
+   "en": "to want",
+   "ex": "I want a coffee, please.",
+   "ex_es": "Quiero un café, por favor.",
+   "ex_en": "I want a coffee, please."
+  },
+  {
+   "w": "look",
+   "pron": "luk",
+   "es": "mirar / parecer",
+   "en": "to look",
+   "ex": "Look at this photo.",
+   "ex_es": "Mira esta foto.",
+   "ex_en": "Look at this photo."
+  },
+  {
+   "w": "use",
+   "pron": "iús",
+   "es": "usar",
+   "en": "to use",
+   "ex": "Can I use your phone?",
+   "ex_es": "¿Puedo usar tu teléfono?",
+   "ex_en": "Can I use your phone?"
+  }
+ ],
+ "phrases": [
+  {
+   "w": "Hello",
+   "pron": "jelóu",
+   "es": "Hola",
+   "en": "Hello"
+  },
+  {
+   "w": "Good morning",
+   "pron": "gud mórnin",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
+  {
+   "w": "Goodbye",
+   "pron": "gudbái",
+   "es": "Adiós",
+   "en": "Goodbye"
+  },
+  {
+   "w": "See you later",
+   "pron": "si iu léiter",
+   "es": "Hasta luego",
+   "en": "See you later"
+  },
+  {
+   "w": "Please",
+   "pron": "plíis",
+   "es": "Por favor",
+   "en": "Please"
+  },
+  {
+   "w": "Thank you",
+   "pron": "zénk iu",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  {
+   "w": "You're welcome",
+   "pron": "iur uélcam",
+   "es": "De nada",
+   "en": "You're welcome"
+  },
+  {
+   "w": "Excuse me",
+   "pron": "ekskiús mi",
+   "es": "Disculpe / Perdone",
+   "en": "Excuse me"
+  },
+  {
+   "w": "I'm sorry",
+   "pron": "aim sóri",
+   "es": "Lo siento",
+   "en": "I'm sorry"
+  },
+  {
+   "w": "How are you?",
+   "pron": "jáu ar iu",
+   "es": "¿Cómo estás?",
+   "en": "How are you?"
+  },
+  {
+   "w": "What's your name?",
+   "pron": "uóts iur néim",
+   "es": "¿Cómo te llamas?",
+   "en": "What's your name?"
+  },
+  {
+   "w": "My name is...",
+   "pron": "mai néim is",
+   "es": "Me llamo...",
+   "en": "My name is..."
+  },
+  {
+   "w": "Nice to meet you",
+   "pron": "náis tu mít iu",
+   "es": "Encantado de conocerte",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "Do you speak Spanish?",
+   "pron": "du iu spík spánish",
+   "es": "¿Hablas español?",
+   "en": "Do you speak Spanish?"
+  },
+  {
+   "w": "I don't understand",
+   "pron": "ai dóunt anderstánd",
+   "es": "No entiendo",
+   "en": "I don't understand"
+  },
+  {
+   "w": "Could you speak more slowly, please?",
+   "pron": "kud iu spík mor slóuli, plíis",
+   "es": "¿Podría hablar más despacio, por favor?",
+   "en": "Could you speak more slowly, please?"
+  },
+  {
+   "w": "How much is it?",
+   "pron": "jáu mach is it",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "Where is the bathroom?",
+   "pron": "uér is de bázrum",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the bathroom?"
+  },
+  {
+   "w": "Can I have the bill, please?",
+   "pron": "kan ai jav de bil, plíis",
+   "es": "¿Me trae la cuenta, por favor? (en EE. UU. se dice \"check\")",
+   "en": "Can I have the bill, please? (\"check\" in the US)"
+  },
+  {
+   "w": "I need help",
+   "pron": "ai níid jelp",
+   "es": "Necesito ayuda",
+   "en": "I need help"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "I want to + verb",
+   "es": "Para decir lo que quieres hacer: \"I want to\" + verbo en forma base.",
+   "en": "To say what you want to do: \"I want to\" + base verb.",
+   "ex": "I want to learn English."
+  },
+  {
+   "pattern": "Can I + verb...?",
+   "es": "Para pedir permiso o algo con educación: \"Can I\" + verbo.",
+   "en": "To ask for permission or something politely: \"Can I\" + verb.",
+   "ex": "Can I pay by card?"
+  },
+  {
+   "pattern": "I'm going to + verb",
+   "es": "Futuro de planes: \"I'm going to\" + verbo (equivale a \"voy a\").",
+   "en": "Future plans: \"I'm going to\" + verb.",
+   "ex": "I'm going to travel tomorrow."
+  },
+  {
+   "pattern": "There is / There are",
+   "es": "Equivale a \"hay\": \"there is\" para singular y \"there are\" para plural.",
+   "en": "Means something exists: \"there is\" for singular, \"there are\" for plural.",
+   "ex": "There is a bank near here."
+  },
+  {
+   "pattern": "Do you + verb...?",
+   "es": "Las preguntas en presente necesitan el auxiliar \"do\" (o \"does\" con he/she/it).",
+   "en": "Present-tense questions need the auxiliary \"do\" (or \"does\" with he/she/it).",
+   "ex": "Do you like coffee?"
+  },
+  {
+   "pattern": "I have to + verb",
+   "es": "Para obligaciones: \"I have to\" + verbo (equivale a \"tengo que\").",
+   "en": "For obligations: \"I have to\" + verb.",
+   "ex": "I have to work today."
+  }
+ ],
+ "numbers": [
+  "one",
+  "two",
+  "three",
+  "four",
+  "five",
+  "six",
+  "seven",
+  "eight",
+  "nine",
+  "ten"
+ ],
+ "exams": [
+  {
+   "name": "B1 Preliminary (PET)",
+   "body": "Cambridge University Press & Assessment",
+   "levels": "B1",
+   "url": "https://www.cambridgeenglish.org",
+   "es": "Certificado de Cambridge que acredita un nivel intermedio de inglés para el día a día.",
+   "en": "Cambridge certificate showing intermediate English for everyday use.",
+   "region": "INT"
+  },
+  {
+   "name": "B2 First (FCE)",
+   "body": "Cambridge University Press & Assessment",
+   "levels": "B2",
+   "url": "https://www.cambridgeenglish.org",
+   "es": "Certificado de Cambridge de nivel intermedio alto, muy pedido para estudiar y trabajar.",
+   "en": "Cambridge upper-intermediate certificate, widely requested for study and work.",
+   "region": "INT"
+  },
+  {
+   "name": "C1 Advanced (CAE)",
+   "body": "Cambridge University Press & Assessment",
+   "levels": "C1",
+   "url": "https://www.cambridgeenglish.org",
+   "es": "Certificado de Cambridge de nivel avanzado, aceptado por muchas universidades y empresas.",
+   "en": "Cambridge advanced certificate, accepted by many universities and employers.",
+   "region": "INT"
+  },
+  {
+   "name": "C2 Proficiency (CPE)",
+   "body": "Cambridge University Press & Assessment",
+   "levels": "C2",
+   "url": "https://www.cambridgeenglish.org",
+   "es": "El certificado de Cambridge de máximo nivel, que demuestra un dominio del inglés.",
+   "en": "Cambridge's highest-level certificate, showing mastery of English.",
+   "region": "INT"
+  },
+  {
+   "name": "IELTS",
+   "body": "British Council, IDP IELTS y Cambridge University Press & Assessment",
+   "levels": "Bandas 1-9 / Bands 1-9",
+   "url": "https://www.ielts.org",
+   "es": "Examen internacional muy usado para estudiar, trabajar o emigrar a países de habla inglesa.",
+   "en": "International test widely used to study, work or migrate to English-speaking countries.",
+   "region": "INT"
+  },
+  {
+   "name": "TOEFL iBT",
+   "body": "ETS (Educational Testing Service)",
+   "levels": "0-120 puntos / points",
+   "url": "https://www.ets.org",
+   "es": "Examen por ordenador muy aceptado por universidades de Estados Unidos y de todo el mundo.",
+   "en": "Computer-based test widely accepted by universities in the US and worldwide.",
+   "region": "US"
+  },
+  {
+   "name": "Trinity ISE (Integrated Skills in English)",
+   "body": "Trinity College London",
+   "levels": "ISE Foundation (A2), ISE I (B1), ISE II (B2), ISE III (C1), ISE IV (C2)",
+   "url": "https://www.trinitycollege.com",
+   "es": "Examen que evalúa de forma integrada lectura, escritura, comprensión oral y expresión oral.",
+   "en": "Exam that assesses reading, writing, listening and speaking in an integrated way.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de la Escuela Oficial de Idiomas (EOI) - Inglés",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación, Formación Profesional y Deportes y comunidades autónomas)",
+   "levels": "A2, B1, B2, C1, C2",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial y público de inglés en España, regulado por el Real Decreto 1041/2017 y alineado con el Marco Común Europeo de Referencia.",
+   "en": "Official public English certificate in Spain, regulated by Royal Decree 1041/2017 and aligned with the Common European Framework of Reference.",
+   "region": "ES"
+  },
+  {
+   "name": "Aptis",
+   "body": "British Council",
+   "levels": "A1-C",
+   "url": "https://www.britishcouncil.org",
+   "es": "Examen flexible por ordenador del British Council, muy usado por empresas y administraciones.",
+   "en": "Flexible computer-based British Council test, widely used by companies and public bodies.",
+   "region": "INT"
+  }
+ ],
+ "tips": [
+  {
+   "es": "El inglés no se lee como se escribe: aprende cada palabra nueva escuchando su audio, no solo leyéndola.",
+   "en": "English is not read as it is written: learn every new word by listening to its audio, not just reading it."
+  },
+  {
+   "es": "Las preguntas y negaciones en presente y pasado usan los auxiliares do/does/did: \"Do you work?\", \"I didn't go\".",
+   "en": "Present and past questions and negatives use the auxiliaries do/does/did: \"Do you work?\", \"I didn't go\"."
+  },
+  {
+   "es": "El adjetivo va antes del sustantivo y no cambia en plural: \"a red car\", \"two red cars\".",
+   "en": "Adjectives go before the noun and don't change in the plural: \"a red car\", \"two red cars\"."
+  },
+  {
+   "es": "Aprende los phrasal verbs como bloques con su significado: \"get up\" (levantarse), \"look for\" (buscar).",
+   "en": "Learn phrasal verbs as whole chunks with their meaning: \"get up\", \"look for\"."
+  },
+  {
+   "es": "Usa los cognados: muchas palabras en -ción terminan en -tion (nación → nation) y en -dad en -ty (ciudad → city), pero se pronuncian distinto.",
+   "en": "Use cognates: many Spanish words in -ción end in -tion in English (nation) and -dad becomes -ty (city), but pronunciation differs."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente simple y preguntas con do/does; semana 3: pasado simple y futuro con \"going to\" y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en inglés y repaso con tarjetas.",
+   "en": "Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: present simple and questions with do/does; week 3: past simple and the future with \"going to\" and survival phrases; week 4: 15-20 minutes of daily conversation in English and flashcard review."
+  },
+  "medio": {
+   "es": "Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y presente simple y preguntas con do/does); mes 2: pasado simple y futuro con \"going to\", podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en inglés.",
+   "en": "90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and present simple and questions with do/does); month 2: past simple and the future with \"going to\", podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with English subtitles."
+  },
+  "lento": {
+   "es": "Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en inglés; en los meses 5 y 6, hablar al menos una vez por semana.",
+   "en": "Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in English; in months 5 and 6, speak at least once a week."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "actually",
+   "looks_like_es": "actualmente",
+   "real_es": "en realidad",
+   "real_en": "in fact, really"
+  },
+  {
+   "w": "embarrassed",
+   "looks_like_es": "embarazada",
+   "real_es": "avergonzado",
+   "real_en": "ashamed, self-conscious"
+  },
+  {
+   "w": "library",
+   "looks_like_es": "librería",
+   "real_es": "biblioteca",
+   "real_en": "a place to borrow books"
+  },
+  {
+   "w": "carpet",
+   "looks_like_es": "carpeta",
+   "real_es": "alfombra / moqueta",
+   "real_en": "a floor covering"
+  },
+  {
+   "w": "sensible",
+   "looks_like_es": "sensible",
+   "real_es": "sensato",
+   "real_en": "reasonable, practical"
+  },
+  {
+   "w": "exit",
+   "looks_like_es": "éxito",
+   "real_es": "salida",
+   "real_en": "a way out"
+  }
+ ]
+}

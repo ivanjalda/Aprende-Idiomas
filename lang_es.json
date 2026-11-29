@@ -1,0 +1,472 @@
+{
+ "code": "es",
+ "flag": "🇪🇸",
+ "name": {
+  "es": "Español",
+  "en": "Spanish"
+ },
+ "native": "Español",
+ "speakers_millions": 600,
+ "countries": {
+  "es": [
+   "España",
+   "México",
+   "Colombia",
+   "Argentina",
+   "Perú",
+   "Venezuela",
+   "Chile",
+   "Ecuador"
+  ],
+  "en": [
+   "Spain",
+   "Mexico",
+   "Colombia",
+   "Argentina",
+   "Peru",
+   "Venezuela",
+   "Chile",
+   "Ecuador"
+  ]
+ },
+ "script": {
+  "es": "Alfabeto latino (con la letra ñ)",
+  "en": "Latin alphabet (with the letter ñ)"
+ },
+ "difficulty": 2,
+ "fsi_hours": 600,
+ "intro": {
+  "es": "El español es una de las lenguas con más hablantes nativos del mundo y es lengua oficial en una veintena de países. Lo hablan aproximadamente 600 millones de personas (cifra aproximada). Se lee casi siempre como se escribe, lo que lo hace muy accesible para empezar a hablar pronto.",
+  "en": "Spanish is one of the languages with the most native speakers in the world and is official in around twenty countries. It is spoken by approximately 600 million people (approximate figure). It is almost always read as it is written, which makes it very accessible for speaking early."
+ },
+ "verbs": [
+  {
+   "w": "ser",
+   "pron": "sehr",
+   "es": "ser (identidad, origen)",
+   "en": "to be (identity, origin)",
+   "ex": "Soy de Madrid.",
+   "ex_es": "Soy de Madrid.",
+   "ex_en": "I'm from Madrid."
+  },
+  {
+   "w": "estar",
+   "pron": "ehs-TAR",
+   "es": "estar (estado, lugar)",
+   "en": "to be (state, location)",
+   "ex": "Estoy en casa.",
+   "ex_es": "Estoy en casa.",
+   "ex_en": "I'm at home."
+  },
+  {
+   "w": "tener",
+   "pron": "teh-NEHR",
+   "es": "tener",
+   "en": "to have",
+   "ex": "Tengo dos hijos.",
+   "ex_es": "Tengo dos hijos.",
+   "ex_en": "I have two children."
+  },
+  {
+   "w": "hacer",
+   "pron": "ah-SEHR",
+   "es": "hacer",
+   "en": "to do / to make",
+   "ex": "Hoy hace calor.",
+   "ex_es": "Hoy hace calor.",
+   "ex_en": "It's hot today."
+  },
+  {
+   "w": "poder",
+   "pron": "poh-DEHR",
+   "es": "poder",
+   "en": "can / to be able to",
+   "ex": "¿Puedo pagar con tarjeta?",
+   "ex_es": "¿Puedo pagar con tarjeta?",
+   "ex_en": "Can I pay by card?"
+  },
+  {
+   "w": "decir",
+   "pron": "deh-SEER",
+   "es": "decir",
+   "en": "to say / to tell",
+   "ex": "¿Cómo se dice \"apple\" en español?",
+   "ex_es": "¿Cómo se dice \"apple\" en español?",
+   "ex_en": "How do you say \"apple\" in Spanish?"
+  },
+  {
+   "w": "ir",
+   "pron": "eer",
+   "es": "ir",
+   "en": "to go",
+   "ex": "Voy al supermercado.",
+   "ex_es": "Voy al supermercado.",
+   "ex_en": "I'm going to the supermarket."
+  },
+  {
+   "w": "ver",
+   "pron": "behr",
+   "es": "ver",
+   "en": "to see / to watch",
+   "ex": "Vemos una película esta noche.",
+   "ex_es": "Vemos una película esta noche.",
+   "ex_en": "We're watching a movie tonight."
+  },
+  {
+   "w": "dar",
+   "pron": "dahr",
+   "es": "dar",
+   "en": "to give",
+   "ex": "Dame un minuto.",
+   "ex_es": "Dame un minuto.",
+   "ex_en": "Give me a minute."
+  },
+  {
+   "w": "saber",
+   "pron": "sah-BEHR",
+   "es": "saber",
+   "en": "to know (facts, how to)",
+   "ex": "No sé nadar.",
+   "ex_es": "No sé nadar.",
+   "ex_en": "I don't know how to swim."
+  },
+  {
+   "w": "querer",
+   "pron": "keh-REHR",
+   "es": "querer",
+   "en": "to want / to love",
+   "ex": "Quiero un café, por favor.",
+   "ex_es": "Quiero un café, por favor.",
+   "ex_en": "I want a coffee, please."
+  },
+  {
+   "w": "llegar",
+   "pron": "yeh-GAR",
+   "es": "llegar",
+   "en": "to arrive",
+   "ex": "El tren llega a las ocho.",
+   "ex_es": "El tren llega a las ocho.",
+   "ex_en": "The train arrives at eight."
+  },
+  {
+   "w": "pasar",
+   "pron": "pah-SAR",
+   "es": "pasar",
+   "en": "to happen / to pass / to spend (time)",
+   "ex": "¿Qué pasa?",
+   "ex_es": "¿Qué pasa?",
+   "ex_en": "What's happening?"
+  },
+  {
+   "w": "deber",
+   "pron": "deh-BEHR",
+   "es": "deber",
+   "en": "must / should / to owe",
+   "ex": "Debes descansar.",
+   "ex_es": "Debes descansar.",
+   "ex_en": "You should rest."
+  },
+  {
+   "w": "poner",
+   "pron": "poh-NEHR",
+   "es": "poner",
+   "en": "to put",
+   "ex": "Pon la mesa, por favor.",
+   "ex_es": "Pon la mesa, por favor.",
+   "ex_en": "Set the table, please."
+  }
+ ],
+ "phrases": [
+  {
+   "w": "Hola",
+   "pron": "OH-lah",
+   "es": "Hola",
+   "en": "Hello"
+  },
+  {
+   "w": "Buenos días",
+   "pron": "BWEH-nohs DEE-ahs",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
+  {
+   "w": "Buenas tardes",
+   "pron": "BWEH-nahs TAR-dehs",
+   "es": "Buenas tardes",
+   "en": "Good afternoon"
+  },
+  {
+   "w": "Adiós",
+   "pron": "ah-DYOHS",
+   "es": "Adiós",
+   "en": "Goodbye"
+  },
+  {
+   "w": "Hasta luego",
+   "pron": "AHS-tah LWEH-goh",
+   "es": "Hasta luego",
+   "en": "See you later"
+  },
+  {
+   "w": "Por favor",
+   "pron": "por fah-BOR",
+   "es": "Por favor",
+   "en": "Please"
+  },
+  {
+   "w": "Gracias",
+   "pron": "GRAH-syahs",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  {
+   "w": "De nada",
+   "pron": "deh NAH-dah",
+   "es": "De nada",
+   "en": "You're welcome"
+  },
+  {
+   "w": "Perdón",
+   "pron": "pehr-DOHN",
+   "es": "Perdón / Disculpe",
+   "en": "Excuse me / Sorry"
+  },
+  {
+   "w": "Lo siento",
+   "pron": "loh SYEHN-toh",
+   "es": "Lo siento",
+   "en": "I'm sorry"
+  },
+  {
+   "w": "Sí / No",
+   "pron": "see / noh",
+   "es": "Sí / No",
+   "en": "Yes / No"
+  },
+  {
+   "w": "¿Qué tal?",
+   "pron": "keh TAHL",
+   "es": "¿Qué tal? / ¿Cómo estás?",
+   "en": "How are you?"
+  },
+  {
+   "w": "¿Cómo te llamas?",
+   "pron": "KOH-moh teh YAH-mahs",
+   "es": "¿Cómo te llamas?",
+   "en": "What's your name?"
+  },
+  {
+   "w": "Me llamo...",
+   "pron": "meh YAH-moh",
+   "es": "Me llamo...",
+   "en": "My name is..."
+  },
+  {
+   "w": "Mucho gusto",
+   "pron": "MOO-choh GOOS-toh",
+   "es": "Mucho gusto / Encantado",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "¿Hablas inglés?",
+   "pron": "AH-blahs een-GLEHS",
+   "es": "¿Hablas inglés?",
+   "en": "Do you speak English?"
+  },
+  {
+   "w": "No entiendo",
+   "pron": "noh ehn-TYEHN-doh",
+   "es": "No entiendo",
+   "en": "I don't understand"
+  },
+  {
+   "w": "¿Puede hablar más despacio?",
+   "pron": "PWEH-deh ah-BLAR mahs dehs-PAH-syoh",
+   "es": "¿Puede hablar más despacio?",
+   "en": "Can you speak more slowly?"
+  },
+  {
+   "w": "¿Cuánto cuesta?",
+   "pron": "KWAHN-toh KWEHS-tah",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "¿Dónde está el baño?",
+   "pron": "DOHN-deh ehs-TAH ehl BAH-nyoh",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the bathroom?"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "Quiero + infinitivo",
+   "es": "Para expresar lo que quieres hacer.",
+   "en": "To say what you want to do: \"quiero\" + infinitive.",
+   "ex": "Quiero aprender español."
+  },
+  {
+   "pattern": "Voy a + infinitivo",
+   "es": "Futuro próximo o planes.",
+   "en": "Near future or plans (\"I'm going to\").",
+   "ex": "Voy a viajar mañana."
+  },
+  {
+   "pattern": "Hay + sustantivo",
+   "es": "Indica que algo existe; no cambia en plural.",
+   "en": "Means \"there is / there are\"; it doesn't change in the plural.",
+   "ex": "¿Hay un banco cerca?"
+  },
+  {
+   "pattern": "Me gusta / Me gustan",
+   "es": "\"Gusta\" con una cosa o un verbo; \"gustan\" con varias cosas.",
+   "en": "\"I like\": \"gusta\" with one thing or a verb, \"gustan\" with several things.",
+   "ex": "Me gustan los perros."
+  },
+  {
+   "pattern": "Tengo que + infinitivo",
+   "es": "Para expresar obligación.",
+   "en": "To express obligation (\"I have to\").",
+   "ex": "Tengo que trabajar hoy."
+  },
+  {
+   "pattern": "¿Puedo + infinitivo?",
+   "es": "Para pedir permiso o algo con educación.",
+   "en": "To ask for permission politely (\"Can I...?\").",
+   "ex": "¿Puedo pagar con tarjeta?"
+  }
+ ],
+ "numbers": [
+  "uno",
+  "dos",
+  "tres",
+  "cuatro",
+  "cinco",
+  "seis",
+  "siete",
+  "ocho",
+  "nueve",
+  "diez"
+ ],
+ "exams": [
+  {
+   "name": "DELE (Diplomas de Español como Lengua Extranjera)",
+   "body": "Instituto Cervantes (en nombre del Ministerio de Educación, Formación Profesional y Deportes de España)",
+   "levels": "A1, A2, B1, B2, C1, C2",
+   "url": "https://www.cervantes.es",
+   "es": "Diplomas oficiales de español con validez indefinida, otorgados por el Instituto Cervantes.",
+   "en": "Official Spanish diplomas with no expiry date, awarded by Instituto Cervantes.",
+   "region": "INT"
+  },
+  {
+   "name": "SIELE (Servicio Internacional de Evaluación de la Lengua Española)",
+   "body": "Instituto Cervantes, UNAM, Universidad de Salamanca y Universidad de Buenos Aires",
+   "levels": "A1-C1 (0-1000 puntos / points)",
+   "url": "https://siele.org",
+   "es": "Certificado de español por ordenador con resultados rápidos y referencia al Marco Común Europeo.",
+   "en": "Computer-based Spanish certificate with fast results, referenced to the CEFR.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de la Escuela Oficial de Idiomas (EOI) - Español para extranjeros",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación, Formación Profesional y Deportes y comunidades autónomas)",
+   "levels": "A2, B1, B2, C1, C2",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial y público de español para extranjeros en España, regulado por el Real Decreto 1041/2017 y alineado con el Marco Común Europeo de Referencia.",
+   "en": "Official public Spanish as a foreign language certificate in Spain, regulated by Royal Decree 1041/2017 and aligned with the Common European Framework of Reference.",
+   "region": "ES"
+  },
+  {
+   "name": "AP Spanish Language and Culture",
+   "body": "College Board",
+   "levels": "Puntuación 1-5 / Score 1-5",
+   "url": "https://www.collegeboard.org",
+   "es": "Examen de nivel universitario para estudiantes de secundaria en EE. UU.; una buena nota puede dar créditos universitarios en español.",
+   "en": "College-level exam for US high school students; a good score can earn college credit in Spanish.",
+   "region": "US"
+  },
+  {
+   "name": "ACTFL OPI (Oral Proficiency Interview) - Spanish",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior, Distinguished",
+   "url": "https://www.actfl.org",
+   "es": "Entrevista oral que mide la capacidad real de hablar español; muy usada en EE. UU. por universidades, empresas y la administración.",
+   "en": "Oral interview that measures real speaking ability in Spanish; widely used in the US by universities, employers and government.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "El español se lee como se escribe y solo tiene cinco vocales puras: aprende bien a, e, i, o, u y podrás leer cualquier palabra.",
+   "en": "Spanish is read as it is written and has only five pure vowels: master a, e, i, o, u and you can read any word."
+  },
+  {
+   "es": "Distingue \"ser\" (identidad, origen, profesión) de \"estar\" (estado, ubicación): \"soy de Madrid\", \"estoy cansado\".",
+   "en": "Tell \"ser\" (identity, origin, profession) apart from \"estar\" (state, location): \"soy de Madrid\", \"estoy cansado\"."
+  },
+  {
+   "es": "Aprovecha los cognados con el inglés: -tion → -ción (nation → nación), -ty → -dad (city → ciudad), -ly → -mente (rapidly → rápidamente).",
+   "en": "Use cognates with English: -tion → -ción (nación), -ty → -dad (ciudad), -ly → -mente (rápidamente)."
+  },
+  {
+   "es": "Aprende cada sustantivo con su artículo (el/la): casi todos los terminados en -o son masculinos y en -a femeninos, con excepciones como \"el día\".",
+   "en": "Learn every noun with its article (el/la): most nouns ending in -o are masculine and in -a feminine, with exceptions like \"el día\"."
+  },
+  {
+   "es": "El sujeto casi siempre se omite porque la terminación del verbo ya indica quién es: \"hablo\" ya significa \"yo hablo\".",
+   "en": "The subject is usually dropped because the verb ending already shows who it is: \"hablo\" already means \"I speak\"."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente de los verbos regulares y ser/estar; semana 3: pretérito indefinido y futuro con \"ir a\" y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en español y repaso con tarjetas.",
+   "en": "Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: regular present tense and ser/estar; week 3: the preterite and the future with \"ir a\" and survival phrases; week 4: 15-20 minutes of daily conversation in Spanish and flashcard review."
+  },
+  "medio": {
+   "es": "Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y presente de los verbos regulares y ser/estar); mes 2: pretérito indefinido y futuro con \"ir a\", podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en español.",
+   "en": "90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and regular present tense and ser/estar); month 2: the preterite and the future with \"ir a\", podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with Spanish subtitles."
+  },
+  "lento": {
+   "es": "Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en español; en los meses 5 y 6, hablar al menos una vez por semana.",
+   "en": "Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in Spanish; in months 5 and 6, speak at least once a week."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "embarazada",
+   "looks_like_es": "embarrassed",
+   "real_es": "que espera un bebé",
+   "real_en": "pregnant"
+  },
+  {
+   "w": "librería",
+   "looks_like_es": "library",
+   "real_es": "tienda donde se venden libros",
+   "real_en": "bookshop"
+  },
+  {
+   "w": "carpeta",
+   "looks_like_es": "carpet",
+   "real_es": "funda para guardar papeles",
+   "real_en": "folder"
+  },
+  {
+   "w": "éxito",
+   "looks_like_es": "exit",
+   "real_es": "resultado bueno, triunfo",
+   "real_en": "success"
+  },
+  {
+   "w": "constipado",
+   "looks_like_es": "constipated",
+   "real_es": "resfriado",
+   "real_en": "having a cold"
+  },
+  {
+   "w": "actual",
+   "looks_like_es": "actual",
+   "real_es": "del momento presente",
+   "real_en": "current"
+  }
+ ]
+}

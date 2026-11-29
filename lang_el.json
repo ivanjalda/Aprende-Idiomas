@@ -1,0 +1,452 @@
+{
+ "code": "el",
+ "flag": "🇬🇷",
+ "name": {
+  "es": "Griego",
+  "en": "Greek"
+ },
+ "native": "Ελληνικά",
+ "speakers_millions": 13,
+ "countries": {
+  "es": [
+   "Grecia",
+   "Chipre",
+   "Estados Unidos",
+   "Australia",
+   "Alemania",
+   "Reino Unido",
+   "Albania"
+  ],
+  "en": [
+   "Greece",
+   "Cyprus",
+   "United States",
+   "Australia",
+   "Germany",
+   "United Kingdom",
+   "Albania"
+  ]
+ },
+ "script": {
+  "es": "Alfabeto griego (24 letras)",
+  "en": "Greek alphabet (24 letters)"
+ },
+ "difficulty": 3,
+ "fsi_hours": 1100,
+ "intro": {
+  "es": "El griego moderno es la lengua oficial de Grecia y Chipre, y una de las lenguas oficiales de la Unión Europea. Para un hispanohablante su pronunciación es muy fácil: tiene las mismas cinco vocales y sonidos como la «z» y la «j» españolas. Además, miles de palabras del español vienen del griego, como teléfono, democracia o música.",
+  "en": "Modern Greek is the official language of Greece and Cyprus and one of the official languages of the European Union. For Spanish speakers its pronunciation is very easy: it has the same five vowels and sounds like the Spanish «z» and «j». Thousands of Spanish and English words come from Greek, such as telephone, democracy or music."
+ },
+ "verbs": [
+  {
+   "w": "είμαι",
+   "pron": "íme",
+   "es": "ser / estar",
+   "en": "to be",
+   "ex": "Είμαι από την Ισπανία.",
+   "ex_es": "Soy de España.",
+   "ex_en": "I'm from Spain."
+  },
+  {
+   "w": "έχω",
+   "pron": "éjo",
+   "es": "tener",
+   "en": "to have",
+   "ex": "Έχω έναν αδερφό.",
+   "ex_es": "Tengo un hermano.",
+   "ex_en": "I have a brother."
+  },
+  {
+   "w": "κάνω",
+   "pron": "káno",
+   "es": "hacer",
+   "en": "to do / to make",
+   "ex": "Τι κάνεις;",
+   "ex_es": "¿Qué tal? / ¿Qué haces?",
+   "ex_en": "How are you? / What are you doing?"
+  },
+  {
+   "w": "θέλω",
+   "pron": "zélo (z española)",
+   "es": "querer",
+   "en": "to want",
+   "ex": "Θέλω έναν καφέ.",
+   "ex_es": "Quiero un café.",
+   "ex_en": "I want a coffee."
+  },
+  {
+   "w": "μπορώ",
+   "pron": "boró",
+   "es": "poder",
+   "en": "can / to be able to",
+   "ex": "Μπορώ να σας βοηθήσω;",
+   "ex_es": "¿Puedo ayudarle?",
+   "ex_en": "Can I help you?"
+  },
+  {
+   "w": "πάω",
+   "pron": "páo",
+   "es": "ir",
+   "en": "to go",
+   "ex": "Πάω σπίτι.",
+   "ex_es": "Voy a casa.",
+   "ex_en": "I'm going home."
+  },
+  {
+   "w": "λέω",
+   "pron": "léo",
+   "es": "decir",
+   "en": "to say",
+   "ex": "Τι λες;",
+   "ex_es": "¿Qué dices?",
+   "ex_en": "What are you saying?"
+  },
+  {
+   "w": "ξέρω",
+   "pron": "kséro",
+   "es": "saber",
+   "en": "to know",
+   "ex": "Δεν ξέρω.",
+   "ex_es": "No lo sé.",
+   "ex_en": "I don't know."
+  },
+  {
+   "w": "βλέπω",
+   "pron": "vlépo",
+   "es": "ver",
+   "en": "to see",
+   "ex": "Σε βλέπω αύριο.",
+   "ex_es": "Te veo mañana.",
+   "ex_en": "See you tomorrow."
+  },
+  {
+   "w": "μιλάω",
+   "pron": "miláo",
+   "es": "hablar",
+   "en": "to speak",
+   "ex": "Μιλάω λίγα ελληνικά.",
+   "ex_es": "Hablo un poco de griego.",
+   "ex_en": "I speak a little Greek."
+  },
+  {
+   "w": "καταλαβαίνω",
+   "pron": "katalavéno",
+   "es": "entender",
+   "en": "to understand",
+   "ex": "Δεν καταλαβαίνω.",
+   "ex_es": "No entiendo.",
+   "ex_en": "I don't understand."
+  },
+  {
+   "w": "τρώω",
+   "pron": "tróo",
+   "es": "comer",
+   "en": "to eat",
+   "ex": "Τρώμε στις οκτώ.",
+   "ex_es": "Comemos a las ocho.",
+   "ex_en": "We eat at eight."
+  },
+  {
+   "w": "πίνω",
+   "pron": "píno",
+   "es": "beber",
+   "en": "to drink",
+   "ex": "Πίνω νερό.",
+   "ex_es": "Bebo agua.",
+   "ex_en": "I drink water."
+  },
+  {
+   "w": "έρχομαι",
+   "pron": "érjome",
+   "es": "venir",
+   "en": "to come",
+   "ex": "Έρχομαι αμέσως.",
+   "ex_es": "Vengo enseguida.",
+   "ex_en": "I'm coming right away."
+  },
+  {
+   "w": "αγαπώ",
+   "pron": "agapó",
+   "es": "amar / querer",
+   "en": "to love",
+   "ex": "Σ' αγαπώ.",
+   "ex_es": "Te quiero.",
+   "ex_en": "I love you."
+  }
+ ],
+ "phrases": [
+  {
+   "w": "Γεια σας",
+   "pron": "ia sas",
+   "es": "Hola / Adiós (formal o a varios)",
+   "en": "Hello / Goodbye (formal or plural)"
+  },
+  {
+   "w": "Γεια σου",
+   "pron": "ia su",
+   "es": "Hola / Adiós (informal)",
+   "en": "Hi / Bye (informal)"
+  },
+  {
+   "w": "Καλημέρα",
+   "pron": "kaliméra",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
+  {
+   "w": "Καλησπέρα",
+   "pron": "kalispéra",
+   "es": "Buenas tardes",
+   "en": "Good evening"
+  },
+  {
+   "w": "Καληνύχτα",
+   "pron": "kaliníjta",
+   "es": "Buenas noches (al despedirse)",
+   "en": "Good night"
+  },
+  {
+   "w": "Ευχαριστώ",
+   "pron": "efjaristó",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  {
+   "w": "Παρακαλώ",
+   "pron": "parakaló",
+   "es": "Por favor / De nada",
+   "en": "Please / You're welcome"
+  },
+  {
+   "w": "Ναι",
+   "pron": "ne",
+   "es": "Sí",
+   "en": "Yes"
+  },
+  {
+   "w": "Όχι",
+   "pron": "óji",
+   "es": "No",
+   "en": "No"
+  },
+  {
+   "w": "Συγγνώμη",
+   "pron": "signómi",
+   "es": "Perdón / Disculpe",
+   "en": "Sorry / Excuse me"
+  },
+  {
+   "w": "Τι κάνετε;",
+   "pron": "ti kánete",
+   "es": "¿Cómo está usted?",
+   "en": "How are you? (formal)"
+  },
+  {
+   "w": "Καλά, ευχαριστώ",
+   "pron": "kalá, efjaristó",
+   "es": "Bien, gracias",
+   "en": "Fine, thanks"
+  },
+  {
+   "w": "Με λένε …",
+   "pron": "me léne",
+   "es": "Me llamo…",
+   "en": "My name is…"
+  },
+  {
+   "w": "Πόσο κάνει;",
+   "pron": "póso káni",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "Πού είναι η τουαλέτα;",
+   "pron": "pu íne i tualéta",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the toilet?"
+  },
+  {
+   "w": "Μιλάτε αγγλικά;",
+   "pron": "miláte angliká",
+   "es": "¿Habla inglés?",
+   "en": "Do you speak English?"
+  },
+  {
+   "w": "Βοήθεια!",
+   "pron": "voízia",
+   "es": "¡Ayuda!",
+   "en": "Help!"
+  },
+  {
+   "w": "Τον λογαριασμό, παρακαλώ",
+   "pron": "ton logariazmó, parakaló",
+   "es": "La cuenta, por favor",
+   "en": "The bill, please"
+  },
+  {
+   "w": "Χάρηκα",
+   "pron": "járika",
+   "es": "Encantado / Encantada",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "Εντάξει",
+   "pron": "endáksi",
+   "es": "Vale / De acuerdo",
+   "en": "OK"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "Θέλω να + verbo",
+   "es": "«Quiero + verbo». En griego no hay infinitivo: se usa «να» + verbo conjugado.",
+   "en": "«I want to + verb». Greek has no infinitive: it uses «να» + a conjugated verb.",
+   "ex": "Θέλω να πάω στην Αθήνα."
+  },
+  {
+   "pattern": "Πού είναι …;",
+   "es": "«¿Dónde está…?». Ojo: en griego el signo de interrogación es «;».",
+   "en": "«Where is…?». Note: the Greek question mark is «;».",
+   "ex": "Πού είναι το μετρό;"
+  },
+  {
+   "pattern": "Μου αρέσει …",
+   "es": "«Me gusta…», igual que en español (en plural: μου αρέσουν).",
+   "en": "«I like…», built like Spanish «me gusta» (plural: μου αρέσουν).",
+   "ex": "Μου αρέσει η Ελλάδα."
+  },
+  {
+   "pattern": "Μπορώ να …;",
+   "es": "«¿Puedo…?» para pedir permiso.",
+   "en": "«Can I…?» to ask permission.",
+   "ex": "Μπορώ να πληρώσω με κάρτα;"
+  },
+  {
+   "pattern": "Υπάρχει … ;",
+   "es": "«¿Hay…?» para preguntar si existe algo cerca.",
+   "en": "«Is there…?» to ask whether something is nearby.",
+   "ex": "Υπάρχει φαρμακείο εδώ κοντά;"
+  },
+  {
+   "pattern": "Δεν + verbo",
+   "es": "Negación: «δεν» delante del verbo, como «no» en español.",
+   "en": "Negation: «δεν» before the verb, like «not».",
+   "ex": "Δεν καταλαβαίνω."
+  }
+ ],
+ "numbers": [
+  "ένα (éna)",
+  "δύο (dío)",
+  "τρία (tría)",
+  "τέσσερα (tésera)",
+  "πέντε (pénde)",
+  "έξι (éksi)",
+  "επτά (eptá)",
+  "οκτώ (októ)",
+  "εννέα (enéa)",
+  "δέκα (déka)"
+ ],
+ "exams": [
+  {
+   "name": "Certificado de Griego (Πιστοποιητικό Ελληνομάθειας / Certificate of Attainment in Greek)",
+   "body": "Centro de la Lengua Griega (Κέντρο Ελληνικής Γλώσσας), Ministerio de Educación de Grecia",
+   "levels": "A1–C2 (MCER)",
+   "url": "https://www.greek-language.gr",
+   "es": "Certificado oficial del Estado griego para el griego moderno como lengua extranjera; se convoca en Grecia y en centros de todo el mundo.",
+   "en": "Official Greek state certificate for Modern Greek as a foreign language; held in Greece and at centres worldwide.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de griego moderno de la Escuela Oficial de Idiomas (EOI)",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación, Formación Profesional y Deportes y comunidades autónomas)",
+   "levels": "A2, B1, B2, C1 y C2 (según la escuela)",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial español de griego moderno, disponible en varias EOI de España.",
+   "en": "Official Spanish certificate in Modern Greek, available at several EOIs in Spain.",
+   "region": "ES"
+  },
+  {
+   "name": "ACTFL OPI / OPIc (griego moderno)",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior, Distinguished",
+   "url": "https://www.actfl.org",
+   "es": "Prueba oral de referencia en EE. UU., usada por universidades, gobierno y empresas.",
+   "en": "Benchmark oral proficiency test in the US, used by universities, government and employers.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "El griego tiene tus mismas cinco vocales. Además, θ suena como la «z» de España, χ como la «j» y δ como la «d» suave de «nada».",
+   "en": "Greek has the same five vowels as Spanish. θ sounds like «th» in «think», χ like Spanish «j» and δ like «th» in «this»."
+  },
+  {
+   "es": "Ya conoces muchas letras por las matemáticas (α, β, π, Σ). Cuidado con las que engañan: ρ = r, η = i, υ = i, ν = n.",
+   "en": "You already know many letters from maths (α, β, π, Σ). Watch out for tricky ones: ρ = r, η = i, υ = i, ν = n."
+  },
+  {
+   "es": "Combinaciones clave: ου = u, αι = e, ει y οι = i, μπ = b, ντ = d, γκ = g.",
+   "en": "Key combinations: ου = u, αι = e, ει and οι = i, μπ = b, ντ = d, γκ = g."
+  },
+  {
+   "es": "Miles de palabras del español vienen del griego (teléfono, biología, democracia): úsalas para recordar vocabulario.",
+   "en": "Thousands of Spanish and English words come from Greek (telephone, biology, democracy): use them to remember vocabulary."
+  },
+  {
+   "es": "Aprende cada sustantivo con su artículo (ο, η, το) para saber su género, y fíjate en la tilde: siempre marca la sílaba tónica.",
+   "en": "Learn every noun with its article (ο, η, το) to know its gender, and watch the accent mark: it always shows the stressed syllable."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "30 días: semana 1, alfabeto y combinaciones de letras; semanas 2-4, una hora diaria con las 15 palabras clave, las 20 frases y el presente de los verbos. Al final podrás leer carteles, saludar, pedir en una taberna y preguntar direcciones.",
+   "en": "30 days: week 1, alphabet and letter combinations; weeks 2-4, one hour a day with the 15 key verbs, the 20 phrases and present-tense verbs. By the end you will read signs, greet people, order in a taverna and ask for directions."
+  },
+  "medio": {
+   "es": "90 días: 30-45 minutos al día con artículos y géneros, casos básicos, pasado y futuro, más 700 palabras frecuentes. Añade música griega y una conversación semanal para llegar a un A2.",
+   "en": "90 days: 30-45 minutes a day with articles and genders, basic cases, past and future, plus 700 frequent words. Add Greek music and a weekly conversation to reach A2."
+  },
+  "lento": {
+   "es": "6 meses: 20-30 minutos al día, consolidando el aspecto verbal y 1.500 palabras. Lee textos sencillos, mira series griegas con subtítulos y prepárate para el Certificado de Griego (B1) o el B1 de la EOI.",
+   "en": "6 months: 20-30 minutes a day, consolidating verbal aspect and 1,500 words. Read simple texts, watch Greek series with subtitles and prepare for the Certificate of Attainment in Greek (B1) or the EOI B1."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "ναι (ne)",
+   "looks_like_es": "«no»",
+   "real_es": "sí",
+   "real_en": "yes"
+  },
+  {
+   "w": "πλατεία (platía)",
+   "looks_like_es": "platea (del teatro)",
+   "real_es": "plaza",
+   "real_en": "square (in a town)"
+  },
+  {
+   "w": "μαγαζί (magazí)",
+   "looks_like_es": "magacín (revista)",
+   "real_es": "tienda",
+   "real_en": "shop"
+  },
+  {
+   "w": "πολύ (polí)",
+   "looks_like_es": "poli (policía)",
+   "real_es": "mucho, muy",
+   "real_en": "much, very"
+  },
+  {
+   "w": "κόμμα (kóma)",
+   "looks_like_es": "coma (estado médico)",
+   "real_es": "partido político; también coma (puntuación)",
+   "real_en": "political party; also comma"
+  },
+  {
+   "w": "σόμπα (sómba)",
+   "looks_like_es": "sopa",
+   "real_es": "estufa (la sopa es «σούπα»)",
+   "real_en": "stove, heater (soup is «σούπα»)"
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+# -*- coding: utf-8 -*-
+"""Aprende Idiomas - Motor diario (solo libreria estandar de Python).
+
+Cada dia, en GitHub Actions:
+  1. Lee los 15 idiomas (lang_XX.json), las tecnicas y la biblioteca.
+  2. Revisa que todo este bien (revisor). Si un idioma tiene un fallo, NO se rompe la web:
+     se sigue usando la ultima version buena de ese idioma (autocorreccion) y se avisa.
+  3. Genera el contenido del dia: pildora, palabra del dia de cada idioma, tecnica del dia,
+     articulo del dia y las publicaciones para redes (Instagram, Facebook, TikTok, Pinterest, X, Telegram).
+  4. Envia la pildora a Telegram si estan puestas las llaves (secretos de GitHub):
+       TELEGRAM_TOKEN, TELEGRAM_CHAT_ES, TELEGRAM_CHAT_EN y (opcional) TELEGRAM_CHAT_PREMIUM.
+  5. Guarda el estado del motor (estado.json) para el panel del administrador.
+Si encuentra un ERROR grave, termina en rojo y GitHub avisa por correo al dueno.
+"""
+import json
+import os
+import sys
+import hashlib
+import urllib.request
+import urllib.parse
+from datetime import datetime, timezone, timedelta
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+WEB = os.environ.get("WEB_URL", "https://ivanjalda.github.io/Aprende-Idiomas/")
+CODIGOS = ["en", "es", "fr", "de", "it", "pt", "zh", "ja", "ko", "ar", "ru", "hi", "tr", "nl", "el"]
+OBLIGATORIO = ["code", "flag", "name", "native", "intro", "verbs", "phrases", "patterns",
+               "numbers", "exams", "tips", "plans", "false_friends"]
+MINIMOS = {"verbs": 10, "phrases": 12, "patterns": 4, "numbers": 10, "exams": 1, "tips": 3}
+
+
+def ruta(n):
+    return os.path.join(AQUI, n)
+
+
+def leer(n, defecto=None):
+    try:
+        with open(ruta(n), encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return defecto
+
+
+def guardar(n, datos):
+    tmp = ruta(n) + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, ruta(n))
+
+
+def elegir(lista, semilla):
+    if not lista:
+        return None
+    h = int(hashlib.sha256(semilla.encode("utf-8")).hexdigest(), 16)
+    return lista[h % len(lista)]
+
+
+# ------------------------------------------------------------------ revisor
+def revisar_idioma(code, d):
+    errores = []
+    if not isinstance(d, dict):
+        return ["no se puede leer el archivo"]
+    for k in OBLIGATORIO:
+        if k not in d:
+            errores.append("falta '%s'" % k)
+    for k, m in MINIMOS.items():
+        if isinstance(d.get(k), list) and len(d[k]) < m:
+            errores.append("'%s' tiene %d (minimo %d)" % (k, len(d[k]), m))
+    for v in d.get("verbs", []) or []:
+        if not v.get("w") or not v.get("es") or not v.get("en"):
+            errores.append("hay un verbo incompleto")
+            break
+    for e in d.get("exams", []) or []:
+        if not str(e.get("url", "")).startswith("https://"):
+            errores.append("examen sin web segura: %s" % e.get("name"))
+    return errores
+
+
+def cargar_idiomas(estado):
+    buenos = leer("ultima_version_buena.json", {}) or {}
+    idiomas, avisos = {}, []
+    for c in CODIGOS:
+        d = leer("lang_%s.json" % c)
+        err = revisar_idioma(c, d)
+        if err:
+            avisos.append({"nivel": "error", "idioma": c, "texto": "; ".join(err)})
+            if c in buenos:
+                idiomas[c] = buenos[c]
+                avisos.append({"nivel": "arreglado", "idioma": c,
+                               "texto": "se usa la ultima version buena (la web sigue funcionando)"})
+        else:
+            idiomas[c] = d
+            buenos[c] = d
+    guardar("ultima_version_buena.json", buenos)
+    return idiomas, avisos
+
+
+# ------------------------------------------------------------------ contenido del dia
+def contenido_del_dia(idiomas, tecnicas, hoy):
+    codes = [c for c in CODIGOS if c in idiomas]
+    dia_n = (hoy - datetime(2026, 1, 1).date()).days
+    c = codes[dia_n % len(codes)] if codes else None
+    L = idiomas.get(c, {})
+    verbo = elegir(L.get("verbs", []), "v" + str(hoy))
+    frase = elegir(L.get("phrases", []), "f" + str(hoy))
+    truco = elegir(L.get("tips", []), "t" + str(hoy))
+    tec = elegir(tecnicas, "tec" + str(hoy))
+    palabras = {}
+    for cc in codes:
+        p = elegir(idiomas[cc].get("phrases", []) + idiomas[cc].get("verbs", []), cc + str(hoy))
+        if p:
+            palabras[cc] = {"w": p.get("w"), "pron": p.get("pron", ""), "es": p.get("es"), "en": p.get("en")}
+    pildora = {
+        "idioma": c, "flag": L.get("flag"), "nombre": L.get("name"),
+        "verbo": verbo, "frase": frase, "truco": truco,
+        "tecnica": {"id": tec.get("id"), "titulo": tec.get("titulo"), "resumen": tec.get("resumen")} if tec else None,
+    }
+    return pildora, palabras
+
+
+def articulo_del_dia(idiomas, pildora, hoy):
+    L = idiomas.get(pildora["idioma"], {})
+    n = L.get("name", {})
+    plan = L.get("plans", {})
+    ex = [e.get("name") for e in L.get("exams", [])][:4]
+    verbos = ", ".join(v.get("w", "") for v in L.get("verbs", [])[:5])
+    es = ("%s en 3 velocidades: tu plan para empezar hoy" % n.get("es", ""),
+          "%s Hoy toca %s. %s\n\nEmpieza por los verbos que más se usan: %s. Con ellos ya puedes construir cientos de frases.\n\n"
+          "Plan rápido (30 días): %s\n\nPlan medio (90 días): %s\n\nPlan tranquilo (6 meses): %s\n\nExámenes oficiales: %s."
+          % (L.get("flag", ""), n.get("es", ""), (L.get("intro") or {}).get("es", ""), verbos,
+             (plan.get("rapido") or {}).get("es", ""), (plan.get("medio") or {}).get("es", ""),
+             (plan.get("lento") or {}).get("es", ""), ", ".join(ex)))
+    en = ("%s at 3 speeds: your plan to start today" % n.get("en", ""),
+          "%s Today's language is %s. %s\n\nStart with the most used verbs: %s. With them you can already build hundreds of sentences.\n\n"
+          "Fast plan (30 days): %s\n\nMedium plan (90 days): %s\n\nRelaxed plan (6 months): %s\n\nOfficial exams: %s."
+          % (L.get("flag", ""), n.get("en", ""), (L.get("intro") or {}).get("en", ""), verbos,
+             (plan.get("rapido") or {}).get("en", ""), (plan.get("medio") or {}).get("en", ""),
+             (plan.get("lento") or {}).get("en", ""), ", ".join(ex)))
+    return {"fecha": str(hoy), "idioma": pildora["idioma"], "flag": L.get("flag"),
+            "titulo": {"es": es[0], "en": en[0]}, "texto": {"es": es[1], "en": en[1]}}
+
+
+def publicaciones(pildora, hoy):
+    """Textos listos para cada red social (el robot de publicacion los usa tal cual)."""
+    v, f = pildora.get("verbo") or {}, pildora.get("frase") or {}
+    n = pildora.get("nombre") or {}
+    fl = pildora.get("flag") or ""
+    tags_es = "#AprendeIdiomas #idiomas #aprenderidiomas #%s #estudiar" % (n.get("es", "").replace(" ", ""))
+    tags_en = "#LearnLanguages #languagelearning #%s #studytips" % (n.get("en", "").replace(" ", ""))
+    base_es = ("%s Píldora de %s\n\n🔑 Verbo: %s (%s) = %s\n💬 Frase: %s (%s) = %s\n\nAprende más gratis en %s"
+               % (fl, n.get("es", ""), v.get("w", ""), v.get("pron", ""), v.get("es", ""),
+                  f.get("w", ""), f.get("pron", ""), f.get("es", ""), WEB))
+    base_en = ("%s %s daily pill\n\n🔑 Verb: %s (%s) = %s\n💬 Phrase: %s (%s) = %s\n\nLearn more for free at %s"
+               % (fl, n.get("en", ""), v.get("w", ""), v.get("pron", ""), v.get("en", ""),
+                  f.get("w", ""), f.get("pron", ""), f.get("en", ""), WEB))
+    return {
+        "fecha": str(hoy),
+        "instagram": {"es": base_es + "\n\n" + tags_es, "en": base_en + "\n\n" + tags_en},
+        "facebook": {"es": base_es, "en": base_en},
+        "tiktok": {"es": base_es[:2000] + "\n" + tags_es, "en": base_en[:2000] + "\n" + tags_en},
+        "pinterest": {"titulo_es": "%s %s: verbo y frase del día" % (fl, n.get("es", "")),
+                      "titulo_en": "%s %s: verb and phrase of the day" % (fl, n.get("en", "")),
+                      "es": base_es, "en": base_en, "enlace": WEB},
+        "x": {"es": base_es[:240], "en": base_en[:240]},
+        "telegram": {"es": base_es, "en": base_en},
+    }
+
+
+# ------------------------------------------------------------------ telegram
+def telegram(chat, texto):
+    token = os.environ.get("TELEGRAM_TOKEN", "").strip()
+    if not token or not chat:
+        return None
+    datos = urllib.parse.urlencode({"chat_id": chat, "text": texto, "disable_web_page_preview": "false"}).encode()
+    try:
+        with urllib.request.urlopen("https://api.telegram.org/bot%s/sendMessage" % token, data=datos, timeout=30) as r:
+            return json.loads(r.read().decode()).get("ok", False)
+    except Exception as ex:
+        print("Telegram: no se pudo enviar (%s)" % ex.__class__.__name__)
+        return False
+
+
+# ------------------------------------------------------------------ principal
+def main():
+    ahora = datetime.now(timezone.utc)
+    hoy = (ahora + timedelta(hours=1)).date()   # hora de Madrid (aprox.)
+    estado = leer("estado.json", {}) or {}
+    idiomas, avisos = cargar_idiomas(estado)
+    tecnicas = leer("tecnicas.json", []) or []
+    biblioteca = leer("biblioteca.json", []) or []
+    if not tecnicas:
+        avisos.append({"nivel": "error", "idioma": "-", "texto": "no se pudo leer tecnicas.json"})
+    if not biblioteca:
+        avisos.append({"nivel": "error", "idioma": "-", "texto": "no se pudo leer biblioteca.json"})
+
+    # indice de idiomas para la portada
+    indice = []
+    tot = {"verbos": 0, "frases": 0, "estructuras": 0, "examenes": 0, "trucos": 0}
+    for c in CODIGOS:
+        d = idiomas.get(c)
+        if not d:
+            continue
+        tot["verbos"] += len(d.get("verbs", []))
+        tot["frases"] += len(d.get("phrases", []))
+        tot["estructuras"] += len(d.get("patterns", []))
+        tot["examenes"] += len(d.get("exams", []))
+        tot["trucos"] += len(d.get("tips", []))
+        indice.append({"code": c, "flag": d.get("flag"), "name": d.get("name"), "native": d.get("native"),
+                       "speakers_millions": d.get("speakers_millions"), "difficulty": d.get("difficulty"),
+                       "fsi_hours": d.get("fsi_hours"), "script": d.get("script"),
+                       "exams": [e.get("name") for e in d.get("exams", [])]})
+    guardar("idiomas.json", {"actualizado": ahora.strftime("%Y-%m-%d %H:%M UTC"), "idiomas": indice, "totales": tot})
+
+    # contenido del dia (solo una vez al dia)
+    hoy_prev = leer("hoy.json", {}) or {}
+    nuevo_dia = hoy_prev.get("fecha") != str(hoy)
+    pildora, palabras = contenido_del_dia(idiomas, tecnicas, hoy)
+    art = articulo_del_dia(idiomas, pildora, hoy)
+    guardar("hoy.json", {"fecha": str(hoy), "pildora": pildora, "palabras": palabras, "articulo": art})
+
+    arts = leer("articulos.json", []) or []
+    arts = [a for a in arts if a.get("fecha") != str(hoy)]
+    arts.insert(0, art)
+    guardar("articulos.json", arts[:60])
+
+    pub = publicaciones(pildora, hoy)
+    hist = leer("publicaciones.json", {}) or {}
+    pasadas = [p for p in hist.get("historial", []) if p.get("fecha") != str(hoy)]
+    guardar("publicaciones.json", {"hoy": pub, "historial": ([pub] + pasadas)[:30]})
+
+    # telegram (una vez al dia)
+    tg = estado.get("telegram", {})
+    if nuevo_dia or tg.get("fecha") != str(hoy):
+        r_es = telegram(os.environ.get("TELEGRAM_CHAT_ES", "").strip(), pub["telegram"]["es"])
+        r_en = telegram(os.environ.get("TELEGRAM_CHAT_EN", "").strip(), pub["telegram"]["en"])
+        premium = os.environ.get("TELEGRAM_CHAT_PREMIUM", "").strip()
+        r_pr = None
+        if premium:
+            L = idiomas.get(pildora["idioma"], {})
+            extra = "\n\n⭐ PREMIUM\n" + "\n".join("• %s (%s) = %s" % (p.get("w"), p.get("pron", ""), p.get("es"))
+                                                  for p in L.get("phrases", [])[:10])
+            r_pr = telegram(premium, pub["telegram"]["es"] + extra)
+        tg = {"fecha": str(hoy), "es": r_es, "en": r_en, "premium": r_pr}
+        if r_es is None and r_en is None:
+            avisos.append({"nivel": "pendiente", "idioma": "-",
+                           "texto": "Telegram aun sin conectar (faltan las llaves del bot)"})
+        elif r_es is False or r_en is False:
+            avisos.append({"nivel": "error", "idioma": "-", "texto": "Telegram no acepto el envio"})
+
+    # sitemap para Google y Bing
+    urls = ["", "#idiomas", "#examenes", "#metodos", "#cerebro", "#entrenador", "#biblioteca", "#blog",
+            "#planes", "#como", "privacidad.html", "legal.html"] + ["#idioma/" + c for c in idiomas]
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u in ["", "privacidad.html", "legal.html"]:
+        sm.append("<url><loc>%s%s</loc><lastmod>%s</lastmod></url>" % (WEB, u, hoy))
+    sm.append("</urlset>")
+    with open(ruta("sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write("\n".join(sm) + "\n")
+
+    # estado para el panel del administrador
+    errores = [a for a in avisos if a["nivel"] == "error"]
+    ejec = estado.get("ejecuciones", [])
+    ejec.insert(0, {"cuando": ahora.strftime("%Y-%m-%d %H:%M UTC"), "ok": not errores, "avisos": len(avisos)})
+    estado = {
+        "ultima_ejecucion": ahora.strftime("%Y-%m-%d %H:%M UTC"),
+        "web": WEB,
+        "motores": [
+            {"id": "contenido", "es": "Motor de contenido (15 idiomas)", "en": "Content engine (15 languages)",
+             "ok": len(idiomas) == len(CODIGOS), "dato": "%d/%d idiomas" % (len(idiomas), len(CODIGOS))},
+            {"id": "revisor", "es": "Revisor y autocorrección", "en": "Checker and self-repair",
+             "ok": not errores, "dato": "%d avisos" % len(avisos)},
+            {"id": "pildora", "es": "Píldora y artículo del día", "en": "Daily pill and article",
+             "ok": True, "dato": str(hoy)},
+            {"id": "redes", "es": "Publicaciones para redes", "en": "Social media posts",
+             "ok": True, "dato": "Instagram, Facebook, TikTok, Pinterest, X"},
+            {"id": "telegram", "es": "Envío a Telegram", "en": "Telegram sending",
+             "ok": bool(tg.get("es") or tg.get("en")), "dato": "conectado" if (tg.get("es") or tg.get("en")) else "pendiente de llaves"},
+            {"id": "seo", "es": "Google y Bing (mapa del sitio)", "en": "Google and Bing (sitemap)",
+             "ok": True, "dato": "sitemap.xml"},
+        ],
+        "totales": dict(tot, idiomas=len(idiomas), tecnicas=len(tecnicas), recursos=len(biblioteca), articulos=len(arts[:60])),
+        "telegram": tg,
+        "avisos": avisos,
+        "ejecuciones": ejec[:30],
+    }
+    guardar("estado.json", estado)
+    print("Motor terminado: %d idiomas, %d avisos (%d errores)." % (len(idiomas), len(avisos), len(errores)))
+    for a in avisos:
+        print(" - [%s] %s: %s" % (a["nivel"], a["idioma"], a["texto"]))
+    if errores:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

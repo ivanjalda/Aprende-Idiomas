@@ -1,0 +1,450 @@
+{
+ "code": "nl",
+ "flag": "🇳🇱",
+ "name": {
+  "es": "Neerlandés",
+  "en": "Dutch"
+ },
+ "native": "Nederlands",
+ "speakers_millions": 30,
+ "countries": {
+  "es": [
+   "Países Bajos",
+   "Bélgica",
+   "Surinam",
+   "Aruba",
+   "Curazao",
+   "San Martín (Sint Maarten)"
+  ],
+  "en": [
+   "Netherlands",
+   "Belgium",
+   "Suriname",
+   "Aruba",
+   "Curaçao",
+   "Sint Maarten"
+  ]
+ },
+ "script": {
+  "es": "Alfabeto latino",
+  "en": "Latin alphabet"
+ },
+ "difficulty": 3,
+ "fsi_hours": 600,
+ "intro": {
+  "es": "El neerlandés (u holandés) es la lengua oficial de los Países Bajos, de Flandes en Bélgica y de Surinam. Está muy emparentado con el inglés y el alemán, así que si sabes algo de inglés reconocerás muchas palabras. Es una lengua clave para trabajar en el norte de Europa, en logística, tecnología y comercio internacional.",
+  "en": "Dutch is the official language of the Netherlands, Flanders in Belgium and Suriname. It is closely related to English and German, so if you know some English you will recognise many words. It is a key language for working in northern Europe, in logistics, technology and international trade."
+ },
+ "verbs": [
+  {
+   "w": "zijn",
+   "pron": "zéin",
+   "es": "ser / estar",
+   "en": "to be",
+   "ex": "Ik ben moe.",
+   "ex_es": "Estoy cansado.",
+   "ex_en": "I'm tired."
+  },
+  {
+   "w": "hebben",
+   "pron": "hében (h aspirada)",
+   "es": "tener / haber",
+   "en": "to have",
+   "ex": "Ik heb een vraag.",
+   "ex_es": "Tengo una pregunta.",
+   "ex_en": "I have a question."
+  },
+  {
+   "w": "worden",
+   "pron": "wórden",
+   "es": "llegar a ser / volverse",
+   "en": "to become",
+   "ex": "Het wordt koud.",
+   "ex_es": "Empieza a hacer frío.",
+   "ex_en": "It's getting cold."
+  },
+  {
+   "w": "kunnen",
+   "pron": "kúnen",
+   "es": "poder",
+   "en": "can / to be able to",
+   "ex": "Kun je me helpen?",
+   "ex_es": "¿Puedes ayudarme?",
+   "ex_en": "Can you help me?"
+  },
+  {
+   "w": "zullen",
+   "pron": "zúlen",
+   "es": "futuro (auxiliar)",
+   "en": "shall / will",
+   "ex": "Ik zal het doen.",
+   "ex_es": "Lo haré.",
+   "ex_en": "I will do it."
+  },
+  {
+   "w": "moeten",
+   "pron": "múten",
+   "es": "tener que / deber",
+   "en": "must / to have to",
+   "ex": "Ik moet werken.",
+   "ex_es": "Tengo que trabajar.",
+   "ex_en": "I have to work."
+  },
+  {
+   "w": "willen",
+   "pron": "wílen",
+   "es": "querer",
+   "en": "to want",
+   "ex": "Ik wil koffie.",
+   "ex_es": "Quiero café.",
+   "ex_en": "I want coffee."
+  },
+  {
+   "w": "gaan",
+   "pron": "jáan",
+   "es": "ir",
+   "en": "to go",
+   "ex": "Ik ga naar huis.",
+   "ex_es": "Me voy a casa.",
+   "ex_en": "I'm going home."
+  },
+  {
+   "w": "komen",
+   "pron": "kómen",
+   "es": "venir",
+   "en": "to come",
+   "ex": "Ik kom uit Spanje.",
+   "ex_es": "Soy de España.",
+   "ex_en": "I'm from Spain."
+  },
+  {
+   "w": "doen",
+   "pron": "dun",
+   "es": "hacer",
+   "en": "to do",
+   "ex": "Wat doe je?",
+   "ex_es": "¿Qué haces?",
+   "ex_en": "What are you doing?"
+  },
+  {
+   "w": "zeggen",
+   "pron": "zéjen",
+   "es": "decir",
+   "en": "to say",
+   "ex": "Wat zeg je?",
+   "ex_es": "¿Qué dices?",
+   "ex_en": "What are you saying?"
+  },
+  {
+   "w": "weten",
+   "pron": "wéten",
+   "es": "saber",
+   "en": "to know",
+   "ex": "Ik weet het niet.",
+   "ex_es": "No lo sé.",
+   "ex_en": "I don't know."
+  },
+  {
+   "w": "zien",
+   "pron": "zin",
+   "es": "ver",
+   "en": "to see",
+   "ex": "Ik zie je morgen.",
+   "ex_es": "Te veo mañana.",
+   "ex_en": "See you tomorrow."
+  },
+  {
+   "w": "maken",
+   "pron": "máken",
+   "es": "hacer / fabricar",
+   "en": "to make",
+   "ex": "Ik maak het eten.",
+   "ex_es": "Preparo la comida.",
+   "ex_en": "I'm making dinner."
+  },
+  {
+   "w": "spreken",
+   "pron": "spréken",
+   "es": "hablar",
+   "en": "to speak",
+   "ex": "Spreekt u Engels?",
+   "ex_es": "¿Habla usted inglés?",
+   "ex_en": "Do you speak English?"
+  }
+ ],
+ "phrases": [
+  {
+   "w": "Hallo",
+   "pron": "hálo",
+   "es": "Hola",
+   "en": "Hello"
+  },
+  {
+   "w": "Goedemorgen",
+   "pron": "judemórjen",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
+  {
+   "w": "Dank u wel",
+   "pron": "dank ü wel",
+   "es": "Muchas gracias",
+   "en": "Thank you very much"
+  },
+  {
+   "w": "Alsjeblieft",
+   "pron": "álsheblift",
+   "es": "Por favor / Aquí tienes",
+   "en": "Please / Here you are"
+  },
+  {
+   "w": "Ja",
+   "pron": "ia",
+   "es": "Sí",
+   "en": "Yes"
+  },
+  {
+   "w": "Nee",
+   "pron": "ne",
+   "es": "No",
+   "en": "No"
+  },
+  {
+   "w": "Pardon",
+   "pron": "pardón",
+   "es": "Perdón / Disculpe",
+   "en": "Excuse me / Sorry"
+  },
+  {
+   "w": "Hoe gaat het?",
+   "pron": "hu jaat et",
+   "es": "¿Qué tal?",
+   "en": "How are you?"
+  },
+  {
+   "w": "Goed, dank je",
+   "pron": "jut, dank ye",
+   "es": "Bien, gracias",
+   "en": "Fine, thanks"
+  },
+  {
+   "w": "Ik heet …",
+   "pron": "ik heet",
+   "es": "Me llamo…",
+   "en": "My name is…"
+  },
+  {
+   "w": "Ik begrijp het niet",
+   "pron": "ik bejréip et nit",
+   "es": "No lo entiendo",
+   "en": "I don't understand"
+  },
+  {
+   "w": "Kunt u dat herhalen?",
+   "pron": "kunt ü dat herhálen",
+   "es": "¿Puede repetirlo?",
+   "en": "Could you repeat that?"
+  },
+  {
+   "w": "Hoeveel kost het?",
+   "pron": "huvél kost et",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "Waar is het toilet?",
+   "pron": "waar is et tualét",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the toilet?"
+  },
+  {
+   "w": "Help!",
+   "pron": "help",
+   "es": "¡Ayuda!",
+   "en": "Help!"
+  },
+  {
+   "w": "De rekening, alstublieft",
+   "pron": "de rékening, álstüblift",
+   "es": "La cuenta, por favor",
+   "en": "The bill, please"
+  },
+  {
+   "w": "Aangenaam",
+   "pron": "áanjenaam",
+   "es": "Encantado / Encantada",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "Tot ziens",
+   "pron": "tot zins",
+   "es": "Adiós",
+   "en": "Goodbye"
+  },
+  {
+   "w": "Doei",
+   "pron": "dui",
+   "es": "Chao (informal)",
+   "en": "Bye (informal)"
+  },
+  {
+   "w": "Eet smakelijk",
+   "pron": "eet smákelek",
+   "es": "¡Que aproveche!",
+   "en": "Enjoy your meal"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "Verbo en segunda posición",
+   "es": "En las frases principales el verbo conjugado va siempre en el segundo lugar, aunque empieces con el tiempo o el lugar.",
+   "en": "In main clauses the conjugated verb always comes second, even if you start with time or place.",
+   "ex": "Morgen ga ik naar Amsterdam."
+  },
+  {
+   "pattern": "Ik wil + … + infinitivo",
+   "es": "«Quiero + verbo»: el infinitivo se va al final de la frase.",
+   "en": "«I want to + verb»: the infinitive moves to the end of the sentence.",
+   "ex": "Ik wil een fiets huren."
+  },
+  {
+   "pattern": "Waar is …?",
+   "es": "«¿Dónde está…?»",
+   "en": "«Where is…?»",
+   "ex": "Waar is het station?"
+  },
+  {
+   "pattern": "Ik heb … nodig",
+   "es": "«Necesito…» (literalmente: «tengo … necesario»).",
+   "en": "«I need…» (literally: «I have … necessary»).",
+   "ex": "Ik heb hulp nodig."
+  },
+  {
+   "pattern": "Mag ik …?",
+   "es": "«¿Puedo…? / ¿Me da…?» para pedir algo con educación.",
+   "en": "«May I…? / Can I have…?» to ask politely.",
+   "ex": "Mag ik de rekening?"
+  },
+  {
+   "pattern": "Verbo + sujeto …?",
+   "es": "Para preguntar sí/no, el verbo va primero.",
+   "en": "For yes/no questions, the verb goes first.",
+   "ex": "Heb je tijd?"
+  }
+ ],
+ "numbers": [
+  "een",
+  "twee",
+  "drie",
+  "vier",
+  "vijf",
+  "zes",
+  "zeven",
+  "acht",
+  "negen",
+  "tien"
+ ],
+ "exams": [
+  {
+   "name": "CNaVT (Certificaat Nederlands als Vreemde Taal)",
+   "body": "CNaVT (KU Leuven), por encargo de la Unión de la Lengua Neerlandesa (Nederlandse Taalunie)",
+   "levels": "A2–C1 (MCER)",
+   "url": "https://www.cnavt.org",
+   "es": "Certificado internacional de neerlandés como lengua extranjera; se puede hacer fuera de los Países Bajos y Bélgica.",
+   "en": "International certificate of Dutch as a foreign language; it can be taken outside the Netherlands and Belgium.",
+   "region": "INT"
+  },
+  {
+   "name": "Staatsexamen NT2 (Nederlands als tweede taal)",
+   "body": "Gobierno de los Países Bajos (DUO y College voor Toetsen en Examens)",
+   "levels": "Programa I (B1) y Programa II (B2)",
+   "url": "https://www.staatsexamensnt2.nl",
+   "es": "Examen estatal de neerlandés como segunda lengua, exigido para estudiar o trabajar en neerlandés en los Países Bajos.",
+   "en": "State exam in Dutch as a second language, required to study or work in Dutch in the Netherlands.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de neerlandés de la Escuela Oficial de Idiomas (EOI)",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación, Formación Profesional y Deportes y comunidades autónomas)",
+   "levels": "A2, B1, B2, C1 y C2 (según la escuela)",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial español de neerlandés, disponible en algunas EOI de España.",
+   "en": "Official Spanish certificate in Dutch, available at some EOIs in Spain.",
+   "region": "ES"
+  }
+ ],
+ "tips": [
+  {
+   "es": "Ventaja para ti: la «g» y la «ch» neerlandesas suenan como la «j» española (gaan = «jáan»). La «h», en cambio, es aspirada y suave.",
+   "en": "Your advantage as a Spanish speaker: Dutch «g» and «ch» sound like the Spanish «j» (gaan = «khaan»). The «h», however, is a soft breathy h."
+  },
+  {
+   "es": "Si sabes inglés, aprovéchalo: water, boek (book), huis (house), drinken (drink).",
+   "en": "If you know English, use it: water, boek (book), huis (house), drinken (drink)."
+  },
+  {
+   "es": "Aprende cada sustantivo con su artículo (de o het). Los diminutivos en -je siempre llevan het: het huisje.",
+   "en": "Learn every noun with its article (de or het). Diminutives in -je always take het: het huisje."
+  },
+  {
+   "es": "En las frases subordinadas el verbo se va al final: …omdat ik moe ben (…porque estoy cansado).",
+   "en": "In subordinate clauses the verb moves to the end: …omdat ik moe ben (…because I am tired)."
+  },
+  {
+   "es": "Muchos neerlandeses cambian al inglés al oír tu acento: pide con amabilidad «Kunnen we Nederlands spreken?» para practicar.",
+   "en": "Many Dutch speakers switch to English when they hear your accent: kindly ask «Kunnen we Nederlands spreken?» to keep practising."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "30 días: una hora diaria con pronunciación (g, ui, ij, oe), las 15 palabras clave, las 20 frases y el orden de la frase con el verbo en segunda posición. Al final podrás presentarte, comprar y orientarte en la ciudad.",
+   "en": "30 days: one hour a day on pronunciation (g, ui, ij, oe), the 15 key verbs, the 20 phrases and verb-second word order. By the end you will introduce yourself, shop and find your way around town."
+  },
+  "medio": {
+   "es": "90 días: 30-45 minutos al día con presente, pasado compuesto, artículos de/het y 800 palabras frecuentes. Añade podcasts y una conversación semanal para alcanzar un nivel A2.",
+   "en": "90 days: 30-45 minutes a day with present tense, present perfect, de/het articles and 800 frequent words. Add podcasts and a weekly conversation to reach A2 level."
+  },
+  "lento": {
+   "es": "6 meses: 20-30 minutos al día, practicando frases subordinadas, verbos separables y 2.000 palabras. Lee noticias sencillas y prepárate para el CNaVT o el Staatsexamen NT2 (B1).",
+   "en": "6 months: 20-30 minutes a day, practising subordinate clauses, separable verbs and 2,000 words. Read simple news and prepare for CNaVT or the Staatsexamen NT2 (B1)."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "mes",
+   "looks_like_es": "mes",
+   "real_es": "cuchillo",
+   "real_en": "knife"
+  },
+  {
+   "w": "pan",
+   "looks_like_es": "pan",
+   "real_es": "sartén (el pan es «brood»)",
+   "real_en": "frying pan (bread is «brood»)"
+  },
+  {
+   "w": "kaas",
+   "looks_like_es": "casa",
+   "real_es": "queso",
+   "real_en": "cheese"
+  },
+  {
+   "w": "boot",
+   "looks_like_es": "bota",
+   "real_es": "barco",
+   "real_en": "boat"
+  },
+  {
+   "w": "slim",
+   "looks_like_es": "slim (en inglés: delgado)",
+   "real_es": "listo, inteligente",
+   "real_en": "clever, smart"
+  },
+  {
+   "w": "bank",
+   "looks_like_es": "banco (de dinero)",
+   "real_es": "sofá; también banco (de dinero)",
+   "real_en": "sofa; also bank"
+  }
+ ]
+}

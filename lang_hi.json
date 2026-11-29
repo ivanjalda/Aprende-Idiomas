@@ -1,0 +1,434 @@
+{
+ "code": "hi",
+ "flag": "🇮🇳",
+ "name": {
+  "es": "Hindi",
+  "en": "Hindi"
+ },
+ "native": "हिन्दी",
+ "speakers_millions": 600,
+ "countries": {
+  "es": [
+   "India",
+   "Fiyi",
+   "Nepal",
+   "Mauricio",
+   "Surinam",
+   "Trinidad y Tobago",
+   "Guyana"
+  ],
+  "en": [
+   "India",
+   "Fiji",
+   "Nepal",
+   "Mauritius",
+   "Suriname",
+   "Trinidad and Tobago",
+   "Guyana"
+  ]
+ },
+ "script": {
+  "es": "Devanagari (देवनागरी), escritura silábica de izquierda a derecha con una línea horizontal superior",
+  "en": "Devanagari (देवनागरी), an abugida written left to right with a horizontal top line"
+ },
+ "difficulty": 4,
+ "fsi_hours": 1100,
+ "intro": {
+  "es": "El hindi es una de las lenguas más habladas del mundo y la lengua oficial del Gobierno de la India junto al inglés. Se escribe en devanagari, una escritura muy fonética: cada signo tiene un sonido fijo. Es la puerta de entrada a la cultura de Bollywood y a uno de los mercados que más crecen del planeta.",
+  "en": "Hindi is one of the most widely spoken languages in the world and, together with English, the official language of the Government of India. It is written in Devanagari, a very phonetic script where each sign has a fixed sound. It is the gateway to Bollywood culture and to one of the fastest-growing markets on the planet."
+ },
+ "verbs": [
+  {
+   "w": "होना",
+   "pron": "hónaa",
+   "es": "ser / estar",
+   "en": "to be",
+   "ex": "मैं ठीक हूँ।",
+   "ex_es": "Estoy bien.",
+   "ex_en": "I am fine."
+  },
+  {
+   "w": "करना",
+   "pron": "karnaa",
+   "es": "hacer",
+   "en": "to do",
+   "ex": "आप क्या करते हैं?",
+   "ex_es": "¿A qué se dedica usted?",
+   "ex_en": "What do you do?"
+  },
+  {
+   "w": "जाना",
+   "pron": "jaanaa",
+   "es": "ir",
+   "en": "to go",
+   "ex": "मैं घर जा रहा हूँ।",
+   "ex_es": "Voy a casa.",
+   "ex_en": "I'm going home."
+  },
+  {
+   "w": "आना",
+   "pron": "aanaa",
+   "es": "venir",
+   "en": "to come",
+   "ex": "वह कल आएगा।",
+   "ex_es": "Él vendrá mañana.",
+   "ex_en": "He will come tomorrow."
+  },
+  {
+   "w": "देना",
+   "pron": "denaa",
+   "es": "dar",
+   "en": "to give",
+   "ex": "मुझे पानी दीजिए।",
+   "ex_es": "Deme agua, por favor.",
+   "ex_en": "Please give me water."
+  },
+  {
+   "w": "लेना",
+   "pron": "lenaa",
+   "es": "tomar / coger",
+   "en": "to take",
+   "ex": "मैं चाय लूँगा।",
+   "ex_es": "Tomaré té.",
+   "ex_en": "I'll have tea."
+  },
+  {
+   "w": "कहना",
+   "pron": "kahnaa",
+   "es": "decir",
+   "en": "to say",
+   "ex": "उसने क्या कहा?",
+   "ex_es": "¿Qué dijo?",
+   "ex_en": "What did he/she say?"
+  },
+  {
+   "w": "देखना",
+   "pron": "dekhnaa",
+   "es": "ver / mirar",
+   "en": "to see / to watch",
+   "ex": "मैं फ़िल्म देख रहा हूँ।",
+   "ex_es": "Estoy viendo una película.",
+   "ex_en": "I'm watching a film."
+  },
+  {
+   "w": "खाना",
+   "pron": "khaanaa",
+   "es": "comer",
+   "en": "to eat",
+   "ex": "हम खाना खा रहे हैं।",
+   "ex_es": "Estamos comiendo.",
+   "ex_en": "We are eating."
+  },
+  {
+   "w": "पीना",
+   "pron": "piinaa",
+   "es": "beber",
+   "en": "to drink",
+   "ex": "मैं पानी पीता हूँ।",
+   "ex_es": "Bebo agua.",
+   "ex_en": "I drink water."
+  },
+  {
+   "w": "बोलना",
+   "pron": "bolnaa",
+   "es": "hablar",
+   "en": "to speak",
+   "ex": "क्या आप अंग्रेज़ी बोलते हैं?",
+   "ex_es": "¿Habla usted inglés?",
+   "ex_en": "Do you speak English?"
+  },
+  {
+   "w": "समझना",
+   "pron": "samajhnaa",
+   "es": "entender",
+   "en": "to understand",
+   "ex": "मैं समझता हूँ।",
+   "ex_es": "Entiendo.",
+   "ex_en": "I understand."
+  },
+  {
+   "w": "चाहना",
+   "pron": "chaahnaa",
+   "es": "querer / desear",
+   "en": "to want / to wish",
+   "ex": "मैं चाय चाहता हूँ।",
+   "ex_es": "Quiero té.",
+   "ex_en": "I want tea."
+  },
+  {
+   "w": "सकना",
+   "pron": "saknaa",
+   "es": "poder (auxiliar)",
+   "en": "can / to be able to",
+   "ex": "मैं हिंदी बोल सकता हूँ।",
+   "ex_es": "Puedo hablar hindi.",
+   "ex_en": "I can speak Hindi."
+  },
+  {
+   "w": "रहना",
+   "pron": "rahnaa",
+   "es": "vivir / quedarse",
+   "en": "to live / to stay",
+   "ex": "मैं दिल्ली में रहता हूँ।",
+   "ex_es": "Vivo en Delhi.",
+   "ex_en": "I live in Delhi."
+  }
+ ],
+ "phrases": [
+  {
+   "w": "नमस्ते",
+   "pron": "namasté",
+   "es": "Hola / Adiós",
+   "en": "Hello / Goodbye"
+  },
+  {
+   "w": "धन्यवाद",
+   "pron": "dhanyavaad",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  {
+   "w": "शुक्रिया",
+   "pron": "shukriyaa",
+   "es": "Gracias (coloquial)",
+   "en": "Thanks"
+  },
+  {
+   "w": "हाँ",
+   "pron": "haan (nasal)",
+   "es": "Sí",
+   "en": "Yes"
+  },
+  {
+   "w": "नहीं",
+   "pron": "nahíin",
+   "es": "No",
+   "en": "No"
+  },
+  {
+   "w": "माफ़ कीजिए",
+   "pron": "maaf kíijie",
+   "es": "Perdone / Disculpe",
+   "en": "Excuse me / Sorry"
+  },
+  {
+   "w": "आप कैसे हैं?",
+   "pron": "aap kéise hain",
+   "es": "¿Cómo está usted? (a un hombre; a una mujer: कैसी, kéisii)",
+   "en": "How are you? (to a man; to a woman: कैसी, kaisī)"
+  },
+  {
+   "w": "मैं ठीक हूँ",
+   "pron": "main thiik huun",
+   "es": "Estoy bien",
+   "en": "I'm fine"
+  },
+  {
+   "w": "मेरा नाम … है",
+   "pron": "meraa naam … hai",
+   "es": "Me llamo…",
+   "en": "My name is…"
+  },
+  {
+   "w": "आपका नाम क्या है?",
+   "pron": "aapkaa naam kyaa hai",
+   "es": "¿Cómo se llama usted?",
+   "en": "What is your name?"
+  },
+  {
+   "w": "मुझे समझ नहीं आया",
+   "pron": "mujhe samajh nahíin aayaa",
+   "es": "No lo he entendido",
+   "en": "I didn't understand"
+  },
+  {
+   "w": "यह कितने का है?",
+   "pron": "yah kitne kaa hai",
+   "es": "¿Cuánto cuesta esto?",
+   "en": "How much is this?"
+  },
+  {
+   "w": "टॉयलेट कहाँ है?",
+   "pron": "toilet kahaan hai",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the toilet?"
+  },
+  {
+   "w": "मदद कीजिए!",
+   "pron": "madad kíijie",
+   "es": "¡Ayuda!",
+   "en": "Help!"
+  },
+  {
+   "w": "मुझे पानी चाहिए",
+   "pron": "mujhe paanii chaahie",
+   "es": "Necesito agua",
+   "en": "I need water"
+  },
+  {
+   "w": "ठीक है",
+   "pron": "thiik hai",
+   "es": "Vale / De acuerdo",
+   "en": "OK"
+  },
+  {
+   "w": "फिर मिलेंगे",
+   "pron": "phir milenge",
+   "es": "Hasta luego / Nos vemos",
+   "en": "See you again"
+  },
+  {
+   "w": "बहुत अच्छा",
+   "pron": "bahut achchhaa",
+   "es": "Muy bien",
+   "en": "Very good"
+  },
+  {
+   "w": "कोई बात नहीं",
+   "pron": "koii baat nahíin",
+   "es": "No pasa nada / De nada",
+   "en": "No problem / Never mind"
+  },
+  {
+   "w": "मुझे थोड़ी हिंदी आती है",
+   "pron": "mujhe thorii hindii aatii hai",
+   "es": "Sé un poco de hindi",
+   "en": "I know a little Hindi"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "Sujeto + objeto + verbo",
+   "es": "El verbo va siempre al final de la frase.",
+   "en": "The verb always goes at the end of the sentence.",
+   "ex": "मैं चाय पीता हूँ।"
+  },
+  {
+   "pattern": "मुझे … चाहिए",
+   "es": "«Necesito / quiero…» (literalmente: «a mí me hace falta…»).",
+   "en": "«I need / want…» (literally: «to me … is needed»).",
+   "ex": "मुझे पानी चाहिए।"
+  },
+  {
+   "pattern": "… कहाँ है?",
+   "es": "«¿Dónde está…?»",
+   "en": "«Where is…?»",
+   "ex": "स्टेशन कहाँ है?"
+  },
+  {
+   "pattern": "मुझे … पसंद है",
+   "es": "«Me gusta…», con la misma lógica que en español.",
+   "en": "«I like…», with the same logic as Spanish «me gusta».",
+   "ex": "मुझे भारतीय खाना पसंद है।"
+  },
+  {
+   "pattern": "क्या … ?",
+   "es": "«क्या» al principio convierte una frase en pregunta de sí/no.",
+   "en": "«क्या» at the start turns a sentence into a yes/no question.",
+   "ex": "क्या आप भारत से हैं?"
+  },
+  {
+   "pattern": "Nombre + posposición (में, से, को)",
+   "es": "Las «preposiciones» van detrás: में = en, से = de/desde, को = a.",
+   "en": "«Prepositions» go after the noun: में = in, से = from, को = to.",
+   "ex": "मैं दिल्ली में हूँ।"
+  }
+ ],
+ "numbers": [
+  "एक (ek)",
+  "दो (do)",
+  "तीन (tiin)",
+  "चार (chaar)",
+  "पाँच (paanch)",
+  "छह (chhah)",
+  "सात (saat)",
+  "आठ (aath)",
+  "नौ (nau)",
+  "दस (das)"
+ ],
+ "exams": [
+  {
+   "name": "ACTFL OPI / OPIc (hindi)",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior, Distinguished",
+   "url": "https://www.actfl.org",
+   "es": "Prueba oral de referencia en EE. UU. para medir el nivel de hindi, usada por universidades, gobierno y empresas.",
+   "en": "Benchmark US oral proficiency test for Hindi, used by universities, government and employers.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "El devanagari es muy fonético: cada signo es un sonido fijo. Con 20 minutos al día puedes leerlo en 2-3 semanas.",
+   "en": "Devanagari is very phonetic: each sign is one fixed sound. With 20 minutes a day you can read it in 2-3 weeks."
+  },
+  {
+   "es": "Guía de pronunciación: «h» es una h aspirada suave (como en inglés) y «j» suena como una «y» fuerte (como «jeans» en inglés).",
+   "en": "Pronunciation guide: «h» is a soft English-style h and «j» sounds like the English «j» in «jeans»."
+  },
+  {
+   "es": "Distingue sonidos con aire (kh, th, ph, bh) y sin aire (k, t, p, b): pon la mano delante de la boca y nota la diferencia.",
+   "en": "Tell aspirated sounds (kh, th, ph, bh) from unaspirated ones (k, t, p, b): hold your hand in front of your mouth to feel the difference."
+  },
+  {
+   "es": "Como en español, los sustantivos son masculinos o femeninos, y el verbo cambia según quién habla: un hombre dice «समझता हूँ» y una mujer «समझती हूँ».",
+   "en": "As in Spanish, nouns are masculine or feminine, and the verb changes with the speaker: a man says «समझता हूँ» and a woman «समझती हूँ»."
+  },
+  {
+   "es": "Mira películas de Bollywood con subtítulos y repite las canciones: el hindi coloquial se aprende muy rápido así.",
+   "en": "Watch Bollywood films with subtitles and sing along: colloquial Hindi is picked up very quickly this way."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "30 días: semanas 1-2, escritura devanagari y sonidos; semanas 3-4, las 15 palabras clave, las 20 frases y el orden de la frase (verbo al final). Al final podrás saludar, presentarte, pedir comida y preguntar precios.",
+   "en": "30 days: weeks 1-2, Devanagari script and sounds; weeks 3-4, the 15 key verbs, the 20 phrases and sentence order (verb last). By the end you will greet, introduce yourself, order food and ask prices."
+  },
+  "medio": {
+   "es": "90 días: 30-45 minutos al día con presente, pasado y futuro, posposiciones y 600 palabras frecuentes. Añade una conversación semanal con un nativo y series o películas con subtítulos.",
+   "en": "90 days: 30-45 minutes a day covering present, past and future, postpositions and 600 frequent words. Add a weekly conversation with a native speaker and series or films with subtitles."
+  },
+  "lento": {
+   "es": "6 meses: 20-30 minutos al día, leyendo textos sencillos en devanagari y construyendo 1.500 palabras. Al final podrás mantener conversaciones cotidianas y entender buena parte de las películas.",
+   "en": "6 months: 20-30 minutes a day, reading simple Devanagari texts and building 1,500 words. By the end you will hold everyday conversations and follow much of a film."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "कल (kal)",
+   "looks_like_es": "cal",
+   "real_es": "ayer o mañana (según el contexto)",
+   "real_en": "yesterday or tomorrow (depending on context)"
+  },
+  {
+   "w": "पता (pataa)",
+   "looks_like_es": "pata",
+   "real_es": "dirección; «saber» en मुझे पता है (lo sé)",
+   "real_en": "address; «to know» in मुझे पता है (I know)"
+  },
+  {
+   "w": "कमरा (kamraa)",
+   "looks_like_es": "cámara",
+   "real_es": "habitación",
+   "real_en": "room"
+  },
+  {
+   "w": "चाय (chaay)",
+   "looks_like_es": "chai (té especiado)",
+   "real_es": "té en general",
+   "real_en": "tea in general"
+  },
+  {
+   "w": "बस (bas)",
+   "looks_like_es": "bus",
+   "real_es": "¡basta! / solo (también autobús)",
+   "real_en": "enough! / only (also bus)"
+  },
+  {
+   "w": "आप (aap)",
+   "looks_like_es": "«tú» (trato cercano)",
+   "real_es": "usted, forma respetuosa habitual",
+   "real_en": "you (polite form, the usual one)"
+  }
+ ]
+}

@@ -1,0 +1,463 @@
+{
+ "code": "pt",
+ "flag": "🇵🇹",
+ "name": {
+  "es": "Portugués",
+  "en": "Portuguese"
+ },
+ "native": "Português",
+ "speakers_millions": 260,
+ "countries": {
+  "es": [
+   "Brasil",
+   "Portugal",
+   "Angola",
+   "Mozambique",
+   "Cabo Verde",
+   "Guinea-Bisáu",
+   "Santo Tomé y Príncipe",
+   "Timor Oriental"
+  ],
+  "en": [
+   "Brazil",
+   "Portugal",
+   "Angola",
+   "Mozambique",
+   "Cape Verde",
+   "Guinea-Bissau",
+   "São Tomé and Príncipe",
+   "East Timor"
+  ]
+ },
+ "script": {
+  "es": "Alfabeto latino con tildes y signos propios (ã, õ, ç, â, ê, ô, à).",
+  "en": "Latin alphabet with its own accents and marks (ã, õ, ç, â, ê, ô, à)."
+ },
+ "difficulty": 1,
+ "fsi_hours": 600,
+ "intro": {
+  "es": "El portugués es la lengua más cercana al español: comparte gran parte del vocabulario y casi toda la gramática. Se habla en cuatro continentes y Brasil es su país con más hablantes. El reto principal para un hispanohablante es la pronunciación, con vocales nasales y sonidos más suaves.",
+  "en": "Portuguese is the language closest to Spanish: it shares much of the vocabulary and almost all of the grammar. It is spoken on four continents, and Brazil has the most speakers. The main challenge for Spanish speakers is pronunciation, with nasal vowels and softer sounds."
+ },
+ "verbs": [
+  {
+   "w": "ser",
+   "pron": "ser",
+   "es": "ser",
+   "en": "to be (permanent)",
+   "ex": "Eu sou professor.",
+   "ex_es": "Yo soy profesor.",
+   "ex_en": "I am a teacher."
+  },
+  {
+   "w": "estar",
+   "pron": "estár",
+   "es": "estar",
+   "en": "to be (temporary)",
+   "ex": "Estou cansado.",
+   "ex_es": "Estoy cansado.",
+   "ex_en": "I am tired."
+  },
+  {
+   "w": "ter",
+   "pron": "ter",
+   "es": "tener",
+   "en": "to have",
+   "ex": "Tenho dois irmãos.",
+   "ex_es": "Tengo dos hermanos.",
+   "ex_en": "I have two brothers."
+  },
+  {
+   "w": "haver",
+   "pron": "avér",
+   "es": "haber",
+   "en": "there to be",
+   "ex": "Há um problema.",
+   "ex_es": "Hay un problema.",
+   "ex_en": "There is a problem."
+  },
+  {
+   "w": "fazer",
+   "pron": "fasér (s suave, como zumbido)",
+   "es": "hacer",
+   "en": "to do, to make",
+   "ex": "O que você faz?",
+   "ex_es": "¿Qué haces?",
+   "ex_en": "What do you do?"
+  },
+  {
+   "w": "ir",
+   "pron": "ir",
+   "es": "ir",
+   "en": "to go",
+   "ex": "Vou ao mercado.",
+   "ex_es": "Voy al mercado.",
+   "ex_en": "I'm going to the market."
+  },
+  {
+   "w": "poder",
+   "pron": "podér",
+   "es": "poder",
+   "en": "can, to be able to",
+   "ex": "Posso entrar?",
+   "ex_es": "¿Puedo entrar?",
+   "ex_en": "May I come in?"
+  },
+  {
+   "w": "dizer",
+   "pron": "disér (s suave)",
+   "es": "decir",
+   "en": "to say, to tell",
+   "ex": "Ele diz a verdade.",
+   "ex_es": "Él dice la verdad.",
+   "ex_en": "He tells the truth."
+  },
+  {
+   "w": "dar",
+   "pron": "dar",
+   "es": "dar",
+   "en": "to give",
+   "ex": "Ela dá um livro ao filho.",
+   "ex_es": "Ella le da un libro a su hijo.",
+   "ex_en": "She gives her son a book."
+  },
+  {
+   "w": "ver",
+   "pron": "ver",
+   "es": "ver",
+   "en": "to see",
+   "ex": "Vejo o mar daqui.",
+   "ex_es": "Veo el mar desde aquí.",
+   "ex_en": "I can see the sea from here."
+  },
+  {
+   "w": "saber",
+   "pron": "sabér",
+   "es": "saber",
+   "en": "to know",
+   "ex": "Não sei.",
+   "ex_es": "No sé.",
+   "ex_en": "I don't know."
+  },
+  {
+   "w": "querer",
+   "pron": "kerér",
+   "es": "querer",
+   "en": "to want",
+   "ex": "Quero um café.",
+   "ex_es": "Quiero un café.",
+   "ex_en": "I want a coffee."
+  },
+  {
+   "w": "ficar",
+   "pron": "fikár",
+   "es": "quedarse; estar situado; ponerse",
+   "en": "to stay; to be located; to become",
+   "ex": "Fico em casa hoje.",
+   "ex_es": "Hoy me quedo en casa.",
+   "ex_en": "I'm staying home today."
+  },
+  {
+   "w": "vir",
+   "pron": "vir",
+   "es": "venir",
+   "en": "to come",
+   "ex": "Você vem amanhã?",
+   "ex_es": "¿Vienes mañana?",
+   "ex_en": "Are you coming tomorrow?"
+  },
+  {
+   "w": "falar",
+   "pron": "falár",
+   "es": "hablar",
+   "en": "to speak, to talk",
+   "ex": "Falo um pouco de português.",
+   "ex_es": "Hablo un poco de portugués.",
+   "ex_en": "I speak a little Portuguese."
+  }
+ ],
+ "phrases": [
+  {
+   "w": "Olá",
+   "pron": "olá",
+   "es": "Hola",
+   "en": "Hello"
+  },
+  {
+   "w": "Bom dia",
+   "pron": "bon día (nasal)",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
+  {
+   "w": "Boa tarde",
+   "pron": "bóa tárde",
+   "es": "Buenas tardes",
+   "en": "Good afternoon"
+  },
+  {
+   "w": "Boa noite",
+   "pron": "bóa nóite",
+   "es": "Buenas noches",
+   "en": "Good evening / Good night"
+  },
+  {
+   "w": "Obrigado / Obrigada",
+   "pron": "obrigádu / obrigáda",
+   "es": "Gracias (lo dice un hombre / una mujer)",
+   "en": "Thank you (said by a man / a woman)"
+  },
+  {
+   "w": "De nada",
+   "pron": "de náda",
+   "es": "De nada",
+   "en": "You're welcome"
+  },
+  {
+   "w": "Por favor",
+   "pron": "por favór",
+   "es": "Por favor",
+   "en": "Please"
+  },
+  {
+   "w": "Desculpe",
+   "pron": "deskúlpe",
+   "es": "Perdón / Disculpe",
+   "en": "Sorry / Excuse me"
+  },
+  {
+   "w": "Com licença",
+   "pron": "kon lisénsa",
+   "es": "Con permiso",
+   "en": "Excuse me (to pass)"
+  },
+  {
+   "w": "Tudo bem?",
+   "pron": "túdu bein",
+   "es": "¿Qué tal? / ¿Todo bien?",
+   "en": "How are you? / All good?"
+  },
+  {
+   "w": "Como você se chama?",
+   "pron": "kómu vosê se cháma",
+   "es": "¿Cómo te llamas?",
+   "en": "What's your name?"
+  },
+  {
+   "w": "Meu nome é...",
+   "pron": "méu nóme é",
+   "es": "Me llamo...",
+   "en": "My name is..."
+  },
+  {
+   "w": "Muito prazer",
+   "pron": "múintu prasér",
+   "es": "Mucho gusto",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "Não entendo",
+   "pron": "nãu entêndu (nasal)",
+   "es": "No entiendo",
+   "en": "I don't understand"
+  },
+  {
+   "w": "Pode repetir, por favor?",
+   "pron": "póde repetír, por favór",
+   "es": "¿Puede repetir, por favor?",
+   "en": "Could you repeat, please?"
+  },
+  {
+   "w": "Fala espanhol?",
+   "pron": "fála españól",
+   "es": "¿Habla español?",
+   "en": "Do you speak Spanish?"
+  },
+  {
+   "w": "Quanto custa?",
+   "pron": "kuántu kústa",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "Onde fica o banheiro?",
+   "pron": "ónde fíka u bañéiru",
+   "es": "¿Dónde está el baño? (en Portugal: a casa de banho)",
+   "en": "Where is the bathroom? (in Portugal: a casa de banho)"
+  },
+  {
+   "w": "A conta, por favor",
+   "pron": "a kónta, por favór",
+   "es": "La cuenta, por favor",
+   "en": "The check, please"
+  },
+  {
+   "w": "Tchau / Até logo",
+   "pron": "cháu / até lógu",
+   "es": "Adiós / Hasta luego",
+   "en": "Bye / See you later"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "Eu sou + [origen/profesión]",
+   "es": "Yo soy + [origen/profesión]",
+   "en": "I am + [origin/profession]",
+   "ex": "Eu sou da Espanha."
+  },
+  {
+   "pattern": "Eu quero + [infinitivo/sustantivo]",
+   "es": "Quiero + [infinitivo/sustantivo]",
+   "en": "I want + [infinitive/noun]",
+   "ex": "Eu quero comprar um bilhete."
+  },
+  {
+   "pattern": "Você pode + [infinitivo]?",
+   "es": "¿Puede(s) + [infinitivo]?",
+   "en": "Can you + [verb]?",
+   "ex": "Você pode me ajudar?"
+  },
+  {
+   "pattern": "Onde fica...?",
+   "es": "¿Dónde está...?",
+   "en": "Where is...?",
+   "ex": "Onde fica a estação?"
+  },
+  {
+   "pattern": "Eu vou + [infinitivo]",
+   "es": "Voy a + [infinitivo] (futuro próximo, sin 'a')",
+   "en": "I'm going to + [verb]",
+   "ex": "Eu vou viajar amanhã."
+  },
+  {
+   "pattern": "Estou + [gerundio] (Brasil) / Estou a + [infinitivo] (Portugal)",
+   "es": "Estoy + [gerundio]",
+   "en": "I am + [verb-ing]",
+   "ex": "Estou trabalhando. / Estou a trabalhar."
+  }
+ ],
+ "numbers": [
+  "um",
+  "dois",
+  "três",
+  "quatro",
+  "cinco",
+  "seis",
+  "sete",
+  "oito",
+  "nove",
+  "dez"
+ ],
+ "exams": [
+  {
+   "name": "CAPLE (ACESSO, CIPLE, DEPLE, DIPLE, DAPLE, DUPLE)",
+   "body": "CAPLE – Faculdade de Letras da Universidade de Lisboa (con Camões, I.P.)",
+   "levels": "A1 (ACESSO), A2 (CIPLE), B1 (DEPLE), B2 (DIPLE), C1 (DAPLE), C2 (DUPLE)",
+   "url": "https://caple.letras.ulisboa.pt",
+   "es": "Certificados oficiales de portugués europeo como lengua extranjera, reconocidos por Portugal.",
+   "en": "Official certificates of European Portuguese as a foreign language, recognized by Portugal.",
+   "region": "INT"
+  },
+  {
+   "name": "Celpe-Bras",
+   "body": "INEP – Ministério da Educação do Brasil",
+   "levels": "Intermediário, Intermediário Superior, Avançado, Avançado Superior",
+   "url": "https://www.gov.br/inep",
+   "es": "Único certificado oficial de portugués de Brasil como lengua extranjera; se exige para estudiar o ejercer ciertas profesiones en Brasil.",
+   "en": "The only official certificate of Brazilian Portuguese as a foreign language; required to study or practice certain professions in Brazil.",
+   "region": "INT"
+  },
+  {
+   "name": "Certificado de la Escuela Oficial de Idiomas (EOI)",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación y comunidades autónomas de España)",
+   "levels": "A2, B1, B2, C1, C2 (según idioma y escuela)",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial público en España, alineado con el Marco Común Europeo. El portugués se ofrece en muchas EOI, sobre todo en Galicia, Extremadura y Andalucía.",
+   "en": "Official public certificate in Spain, aligned with the CEFR. Portuguese is offered at many EOIs, especially in Galicia, Extremadura and Andalusia.",
+   "region": "ES"
+  },
+  {
+   "name": "ACTFL OPI / OPIc / WPT",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior",
+   "url": "https://www.actfl.org",
+   "es": "Pruebas de competencia oral y escrita muy usadas en EE. UU. por universidades, empresas y la administración.",
+   "en": "Oral and written proficiency tests widely used in the US by universities, employers and government.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "Domina las vocales nasales (ã, õ, -m final): 'pão', 'não', 'bom'. Suenan como si hablaras un poco por la nariz.",
+   "en": "Master nasal vowels (ã, õ, final -m): 'pão', 'não', 'bom'. They sound as if you speak slightly through your nose."
+  },
+  {
+   "es": "Aprende las equivalencias de letras: 'lh' suena como 'll' (filho), 'nh' como 'ñ' (vinho) y 'ç' como 's' (coração).",
+   "en": "Learn the letter equivalents: 'lh' sounds like Spanish 'll' (filho), 'nh' like 'ñ' (vinho), and 'ç' like 's' (coração)."
+  },
+  {
+   "es": "Elige una variante (Brasil o Portugal) para empezar y escucha música, pódcast y series de esa variante.",
+   "en": "Pick one variety (Brazil or Portugal) to start and listen to music, podcasts and shows in that variety."
+  },
+  {
+   "es": "No traduzcas palabra por palabra: repasa una lista de falsos amigos desde el primer día.",
+   "en": "Don't translate word for word: review a list of false friends from day one."
+  },
+  {
+   "es": "Aprovecha que la gramática es casi igual a la española y dedica la mayor parte del tiempo a escuchar y hablar.",
+   "en": "Since the grammar is almost the same as Spanish, spend most of your time listening and speaking."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "30 días intensivos: 1–2 horas diarias. Semana 1, pronunciación y falsos amigos; semanas 2–3, verbos frecuentes y frases de viaje; semana 4, conversación diaria con nativos o un tutor.",
+   "en": "30 intensive days: 1–2 hours daily. Week 1, pronunciation and false friends; weeks 2–3, frequent verbs and travel phrases; week 4, daily conversation with natives or a tutor."
+  },
+  "medio": {
+   "es": "90 días: 45 minutos al día. Primer mes, base de pronunciación y vocabulario; segundo mes, tiempos verbales y lectura sencilla; tercer mes, series y conversación para llegar a un nivel B1.",
+   "en": "90 days: 45 minutes a day. Month one, pronunciation and core vocabulary; month two, verb tenses and simple reading; month three, TV shows and conversation to reach a B1 level."
+  },
+  "lento": {
+   "es": "6 meses: 20–30 minutos al día. Avanza un tema por semana, repasa con tarjetas y añade una conversación semanal; al final podrás preparar el CAPLE o el Celpe-Bras.",
+   "en": "6 months: 20–30 minutes a day. Cover one topic per week, review with flashcards and add one weekly conversation; by the end you can prepare for CAPLE or Celpe-Bras."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "esquisito",
+   "looks_like_es": "exquisito",
+   "real_es": "extraño, raro",
+   "real_en": "strange, weird"
+  },
+  {
+   "w": "polvo",
+   "looks_like_es": "polvo (suciedad fina)",
+   "real_es": "pulpo",
+   "real_en": "octopus"
+  },
+  {
+   "w": "borracha",
+   "looks_like_es": "borracha (ebria)",
+   "real_es": "goma de borrar; caucho",
+   "real_en": "eraser; rubber"
+  },
+  {
+   "w": "rato",
+   "looks_like_es": "rato (un momento)",
+   "real_es": "ratón",
+   "real_en": "mouse"
+  },
+  {
+   "w": "embaraçada",
+   "looks_like_es": "embarazada",
+   "real_es": "avergonzada (embarazada se dice 'grávida')",
+   "real_en": "embarrassed (pregnant is 'grávida')"
+  },
+  {
+   "w": "oficina",
+   "looks_like_es": "oficina (despacho)",
+   "real_es": "taller (mecánico)",
+   "real_en": "workshop, garage"
+  }
+ ]
+}

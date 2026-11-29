@@ -1,0 +1,445 @@
+{
+ "code": "ar",
+ "flag": "🇸🇦",
+ "name": {
+  "es": "Árabe (estándar moderno)",
+  "en": "Arabic (Modern Standard)"
+ },
+ "native": "العربية الفصحى",
+ "speakers_millions": 400,
+ "countries": {
+  "es": [
+   "Egipto",
+   "Arabia Saudí",
+   "Argelia",
+   "Marruecos",
+   "Irak",
+   "Sudán",
+   "Siria",
+   "Emiratos Árabes Unidos"
+  ],
+  "en": [
+   "Egypt",
+   "Saudi Arabia",
+   "Algeria",
+   "Morocco",
+   "Iraq",
+   "Sudan",
+   "Syria",
+   "United Arab Emirates"
+  ]
+ },
+ "script": {
+  "es": "Alfabeto árabe de 28 letras que se escribe de derecha a izquierda; las letras se unen entre sí y las vocales cortas normalmente no se escriben.",
+  "en": "Arabic alphabet of 28 letters written right to left; letters join together and short vowels are usually not written."
+ },
+ "difficulty": 5,
+ "fsi_hours": 2200,
+ "intro": {
+  "es": "El árabe es lengua oficial en más de 20 países y una de las seis lenguas oficiales de la ONU. El árabe estándar moderno se usa en prensa, libros y discursos, mientras que en la calle se habla cada dialecto local. El español tiene miles de palabras de origen árabe, como 'aceite', 'azúcar' u 'ojalá'.",
+  "en": "Arabic is an official language in more than 20 countries and one of the six official UN languages. Modern Standard Arabic is used in news, books and speeches, while each local dialect is spoken on the street. Spanish has thousands of words of Arabic origin, such as 'aceite' (oil), 'azúcar' (sugar) and 'ojalá' (hopefully)."
+ },
+ "verbs": [
+  {
+   "w": "كَانَ",
+   "pron": "kaana",
+   "es": "ser, estar (en pasado: era, estaba)",
+   "en": "to be (past: was)",
+   "ex": "كان الجو جميلًا. (kaana al-jawwu jamiilan.)",
+   "ex_es": "Hacía buen tiempo.",
+   "ex_en": "The weather was nice."
+  },
+  {
+   "w": "قَالَ",
+   "pron": "qaala",
+   "es": "decir",
+   "en": "to say",
+   "ex": "قال إنه مشغول. (qaala innahu mashghuul.)",
+   "ex_es": "Dijo que está ocupado.",
+   "ex_en": "He said he is busy."
+  },
+  {
+   "w": "ذَهَبَ",
+   "pron": "dhahaba",
+   "es": "ir",
+   "en": "to go",
+   "ex": "ذهبتُ إلى السوق. (dhahabtu ilaa as-suuq.)",
+   "ex_es": "Fui al mercado.",
+   "ex_en": "I went to the market."
+  },
+  {
+   "w": "جَاءَ",
+   "pron": "jaa'a",
+   "es": "venir",
+   "en": "to come",
+   "ex": "جاء صديقي أمس. (jaa'a sadiiqii ams.)",
+   "ex_es": "Mi amigo vino ayer.",
+   "ex_en": "My friend came yesterday."
+  },
+  {
+   "w": "أَرَادَ",
+   "pron": "araada",
+   "es": "querer",
+   "en": "to want",
+   "ex": "أريد قهوة من فضلك. (uriidu qahwa min fadlak.)",
+   "ex_es": "Quiero un café, por favor.",
+   "ex_en": "I'd like a coffee, please."
+  },
+  {
+   "w": "عَرَفَ",
+   "pron": "'arafa",
+   "es": "saber, conocer",
+   "en": "to know",
+   "ex": "لا أعرف. (laa a'rif.)",
+   "ex_es": "No sé.",
+   "ex_en": "I don't know."
+  },
+  {
+   "w": "رَأَى",
+   "pron": "ra'aa",
+   "es": "ver",
+   "en": "to see",
+   "ex": "رأيتُ البحر. (ra'aytu al-bahr.)",
+   "ex_es": "Vi el mar.",
+   "ex_en": "I saw the sea."
+  },
+  {
+   "w": "أَكَلَ",
+   "pron": "akala",
+   "es": "comer",
+   "en": "to eat",
+   "ex": "نأكل الخبز. (na'kulu al-khubz.)",
+   "ex_es": "Comemos pan.",
+   "ex_en": "We eat bread."
+  },
+  {
+   "w": "شَرِبَ",
+   "pron": "shariba",
+   "es": "beber",
+   "en": "to drink",
+   "ex": "أشرب الماء. (ashrabu al-maa'.)",
+   "ex_es": "Bebo agua.",
+   "ex_en": "I drink water."
+  },
+  {
+   "w": "كَتَبَ",
+   "pron": "kataba",
+   "es": "escribir",
+   "en": "to write",
+   "ex": "أكتب رسالة. (aktubu risaala.)",
+   "ex_es": "Escribo una carta.",
+   "ex_en": "I'm writing a letter."
+  },
+  {
+   "w": "قَرَأَ",
+   "pron": "qara'a",
+   "es": "leer",
+   "en": "to read",
+   "ex": "أقرأ كتابًا. (aqra'u kitaaban.)",
+   "ex_es": "Leo un libro.",
+   "ex_en": "I'm reading a book."
+  },
+  {
+   "w": "فَعَلَ",
+   "pron": "fa'ala",
+   "es": "hacer",
+   "en": "to do",
+   "ex": "ماذا تفعل؟ (maadhaa taf'al?)",
+   "ex_es": "¿Qué haces?",
+   "ex_en": "What are you doing?"
+  },
+  {
+   "w": "عَمِلَ",
+   "pron": "'amila",
+   "es": "trabajar",
+   "en": "to work",
+   "ex": "أعمل في مستشفى. (a'malu fii mustashfaa.)",
+   "ex_es": "Trabajo en un hospital.",
+   "ex_en": "I work in a hospital."
+  },
+  {
+   "w": "تَكَلَّمَ",
+   "pron": "takallama",
+   "es": "hablar",
+   "en": "to speak",
+   "ex": "هل تتكلم الإسبانية؟ (hal tatakallam al-isbaaniyya?)",
+   "ex_es": "¿Hablas español?",
+   "ex_en": "Do you speak Spanish?"
+  },
+  {
+   "w": "أَحَبَّ",
+   "pron": "ahabba",
+   "es": "amar, gustar",
+   "en": "to love, to like",
+   "ex": "أحب القراءة. (uhibbu al-qiraa'a.)",
+   "ex_es": "Me gusta leer.",
+   "ex_en": "I love reading."
+  }
+ ],
+ "phrases": [
+  {
+   "w": "السلام عليكم",
+   "pron": "as-salaamu 'alaykum",
+   "es": "Hola (la paz sea con vosotros)",
+   "en": "Hello (peace be upon you)"
+  },
+  {
+   "w": "وعليكم السلام",
+   "pron": "wa 'alaykum as-salaam",
+   "es": "Respuesta al saludo",
+   "en": "Reply to the greeting"
+  },
+  {
+   "w": "مرحبًا",
+   "pron": "marhaban",
+   "es": "Hola",
+   "en": "Hi"
+  },
+  {
+   "w": "صباح الخير",
+   "pron": "sabaah al-khayr",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
+  {
+   "w": "مساء الخير",
+   "pron": "masaa' al-khayr",
+   "es": "Buenas tardes / noches",
+   "en": "Good evening"
+  },
+  {
+   "w": "شكرًا",
+   "pron": "shukran",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  {
+   "w": "عفوًا",
+   "pron": "'afwan",
+   "es": "De nada / Perdón",
+   "en": "You're welcome / Excuse me"
+  },
+  {
+   "w": "من فضلك",
+   "pron": "min fadlak (a un hombre) / min fadlik (a una mujer)",
+   "es": "Por favor",
+   "en": "Please"
+  },
+  {
+   "w": "نعم / لا",
+   "pron": "na'am / laa",
+   "es": "Sí / No",
+   "en": "Yes / No"
+  },
+  {
+   "w": "آسف / آسفة",
+   "pron": "aasif / aasifa",
+   "es": "Lo siento (dicho por hombre / mujer)",
+   "en": "I'm sorry (said by a man / a woman)"
+  },
+  {
+   "w": "ما اسمك؟",
+   "pron": "maa ismuk?",
+   "es": "¿Cómo te llamas?",
+   "en": "What's your name?"
+  },
+  {
+   "w": "اسمي...",
+   "pron": "ismii...",
+   "es": "Me llamo...",
+   "en": "My name is..."
+  },
+  {
+   "w": "تشرفنا",
+   "pron": "tasharrafnaa",
+   "es": "Encantado",
+   "en": "Nice to meet you"
+  },
+  {
+   "w": "لا أفهم",
+   "pron": "laa afham",
+   "es": "No entiendo",
+   "en": "I don't understand"
+  },
+  {
+   "w": "هل تتكلم الإنجليزية؟",
+   "pron": "hal tatakallam al-injliiziyya?",
+   "es": "¿Habla inglés?",
+   "en": "Do you speak English?"
+  },
+  {
+   "w": "كم الثمن؟",
+   "pron": "kam ath-thaman?",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  {
+   "w": "أين الحمام؟",
+   "pron": "ayna al-hammaam?",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the bathroom?"
+  },
+  {
+   "w": "الحساب من فضلك",
+   "pron": "al-hisaab min fadlak",
+   "es": "La cuenta, por favor",
+   "en": "The check, please"
+  },
+  {
+   "w": "إن شاء الله",
+   "pron": "in shaa' allaah",
+   "es": "Si Dios quiere / Ojalá",
+   "en": "God willing / Hopefully"
+  },
+  {
+   "w": "مع السلامة",
+   "pron": "ma'a as-salaama",
+   "es": "Adiós",
+   "en": "Goodbye"
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "[pronombre] + [sustantivo/adjetivo]",
+   "es": "En presente no se usa el verbo 'ser/estar'",
+   "en": "In the present, no verb 'to be' is used",
+   "ex": "أنا طالب. (anaa taalib.) = Soy estudiante."
+  },
+  {
+   "pattern": "هل ...؟",
+   "es": "Pregunta de sí/no: se empieza con هل (hal)",
+   "en": "Yes/no question: start with هل (hal)",
+   "ex": "هل أنت مصري؟ (hal anta misrii?)"
+  },
+  {
+   "pattern": "أريد أن + [verbo]",
+   "es": "Quiero + [verbo]",
+   "en": "I want to + [verb]",
+   "ex": "أريد أن أسافر. (uriidu an usaafir.)"
+  },
+  {
+   "pattern": "أين ...؟",
+   "es": "¿Dónde está...?",
+   "en": "Where is...?",
+   "ex": "أين المحطة؟ (ayna al-mahatta?)"
+  },
+  {
+   "pattern": "عندي + [sustantivo]",
+   "es": "Tengo + [sustantivo] (literalmente 'junto a mí')",
+   "en": "I have + [noun] (literally 'with me')",
+   "ex": "عندي سؤال. ('indii su'aal.)"
+  },
+  {
+   "pattern": "هناك + [sustantivo]",
+   "es": "Hay + [sustantivo]",
+   "en": "There is + [noun]",
+   "ex": "هناك مطعم قريب. (hunaaka mat'am qariib.)"
+  }
+ ],
+ "numbers": [
+  "١ واحد (waahid)",
+  "٢ اثنان (ithnaan)",
+  "٣ ثلاثة (thalaatha)",
+  "٤ أربعة (arba'a)",
+  "٥ خمسة (khamsa)",
+  "٦ ستة (sitta)",
+  "٧ سبعة (sab'a)",
+  "٨ ثمانية (thamaaniya)",
+  "٩ تسعة (tis'a)",
+  "١٠ عشرة ('ashara)"
+ ],
+ "exams": [
+  {
+   "name": "Certificado de la Escuela Oficial de Idiomas (EOI)",
+   "body": "Escuelas Oficiales de Idiomas (Ministerio de Educación y comunidades autónomas de España)",
+   "levels": "A2, B1, B2, C1, C2 (según idioma y escuela)",
+   "url": "https://www.educacionfpydeportes.gob.es",
+   "es": "Certificado oficial público en España, alineado con el Marco Común Europeo. El árabe se ofrece en numerosas EOI de España.",
+   "en": "Official public certificate in Spain, aligned with the CEFR. Arabic is offered at many EOIs in Spain.",
+   "region": "ES"
+  },
+  {
+   "name": "ACTFL OPI / OPIc / WPT",
+   "body": "ACTFL (American Council on the Teaching of Foreign Languages)",
+   "levels": "Novice, Intermediate, Advanced, Superior",
+   "url": "https://www.actfl.org",
+   "es": "Pruebas de competencia oral y escrita muy usadas en EE. UU. por universidades, empresas y la administración.",
+   "en": "Oral and written proficiency tests widely used in the US by universities, employers and government.",
+   "region": "US"
+  }
+ ],
+ "tips": [
+  {
+   "es": "Aprovecha las palabras que el español tomó del árabe: aceite (az-zayt), azúcar (as-sukkar), almohada, ojalá. Te darán confianza desde el principio.",
+   "en": "Use the words Spanish borrowed from Arabic: aceite (az-zayt, oil), azúcar (as-sukkar, sugar), almohada (pillow), ojalá (hopefully). They build confidence from the start."
+  },
+  {
+   "es": "Aprende el alfabeto con sus formas: cada letra cambia un poco según vaya al principio, en medio o al final de la palabra.",
+   "en": "Learn the alphabet with its forms: each letter changes slightly depending on whether it is at the start, middle or end of a word."
+  },
+  {
+   "es": "Entiende el sistema de raíces de tres consonantes: k-t-b da kataba (escribió), kitaab (libro), maktab (oficina) y maktaba (biblioteca).",
+   "en": "Understand the three-consonant root system: k-t-b gives kataba (he wrote), kitaab (book), maktab (office) and maktaba (library)."
+  },
+  {
+   "es": "Combina el árabe estándar (lectura, noticias) con un dialecto (por ejemplo egipcio o levantino) para poder conversar en la calle.",
+   "en": "Combine Standard Arabic (reading, news) with a dialect (for example Egyptian or Levantine) so you can chat on the street."
+  },
+  {
+   "es": "Practica los sonidos nuevos: ع ('ayn), ح (h fuerte) y ق (q profunda). Buena noticia: خ suena como la 'j' española.",
+   "en": "Practice the new sounds: ع ('ayn), ح (strong h) and ق (deep q). Good news: خ sounds like the Spanish 'j'."
+  }
+ ],
+ "plans": {
+  "rapido": {
+   "es": "30 días intensivos: 1–2 horas diarias. Semanas 1–2, el alfabeto y sus formas; semana 3, las 20 frases y los números; semana 4, los 15 verbos clave y frases básicas en presente.",
+   "en": "30 intensive days: 1–2 hours daily. Weeks 1–2, the alphabet and its forms; week 3, the 20 phrases and numbers; week 4, the 15 key verbs and basic present-tense sentences."
+  },
+  "medio": {
+   "es": "90 días: 45 minutos al día. Primer mes, alfabeto y lectura con vocales; segundo mes, raíces, pronombres y presente; tercer mes, pasado, diálogos cotidianos y escucha de noticias sencillas.",
+   "en": "90 days: 45 minutes a day. Month one, alphabet and reading with vowel marks; month two, roots, pronouns and present tense; month three, past tense, everyday dialogues and simple news listening."
+  },
+  "lento": {
+   "es": "6 meses: 20–30 minutos al día. Un tema por semana, vocabulario por raíces con repaso espaciado y una conversación semanal; al final podrás leer textos sencillos y preparar el nivel A2 de la EOI.",
+   "en": "6 months: 20–30 minutes a day. One topic per week, root-based vocabulary with spaced review and one weekly conversation; by the end you can read simple texts and prepare for the EOI A2 level."
+  }
+ },
+ "false_friends": [
+  {
+   "w": "خ (kh)",
+   "looks_like_es": "Un sonido difícil y extraño",
+   "real_es": "Suena como la 'j' española de 'jamón'",
+   "real_en": "It sounds like the Spanish 'j' in 'jamón' (like Scottish 'loch')"
+  },
+  {
+   "w": "ح / ه",
+   "looks_like_es": "Las dos son como la 'j' o la 'h' española",
+   "real_es": "ه es una 'h' suave aspirada y ح una 'h' fuerte de garganta; ninguna es la 'j' (esa es خ)",
+   "real_en": "ه is a soft breathy 'h' and ح a strong throaty 'h'; neither is the Spanish 'j' (that is خ)"
+  },
+  {
+   "w": "كتب",
+   "looks_like_es": "Solo se puede leer de una manera",
+   "real_es": "Sin vocales escritas puede ser kataba (escribió) o kutub (libros); el contexto decide",
+   "real_en": "Without written vowels it can be kataba (he wrote) or kutub (books); context decides"
+  },
+  {
+   "w": "الشمس (ash-shams)",
+   "looks_like_es": "El artículo 'al-' siempre suena 'al'",
+   "real_es": "Ante las 'letras solares' la 'l' se asimila: ash-shams (el sol), no al-shams",
+   "real_en": "Before 'sun letters' the 'l' assimilates: ash-shams (the sun), not al-shams"
+  },
+  {
+   "w": "أنتَ / أنتِ",
+   "looks_like_es": "'Tú' es igual para hombre y mujer",
+   "real_es": "anta es 'tú' a un hombre y anti a una mujer; los verbos también cambian",
+   "real_en": "anta is 'you' to a man and anti to a woman; verbs change too"
+  },
+  {
+   "w": "أنا متعب (anaa muta'ab)",
+   "looks_like_es": "Falta el verbo 'estoy'",
+   "real_es": "En presente no se usa 'ser/estar': la frase completa es 'Estoy cansado'",
+   "real_en": "In the present tense 'to be' is omitted: the full sentence means 'I am tired'"
+  }
+ ]
+}

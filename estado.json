@@ -1,0 +1,79 @@
+{
+ "ultima_ejecucion": "2026-11-29 01:26 UTC",
+ "web": "https://ivanjalda.github.io/Aprende-Idiomas/",
+ "motores": [
+  {
+   "id": "contenido",
+   "es": "Motor de contenido (15 idiomas)",
+   "en": "Content engine (15 languages)",
+   "ok": true,
+   "dato": "15/15 idiomas"
+  },
+  {
+   "id": "revisor",
+   "es": "Revisor y autocorrección",
+   "en": "Checker and self-repair",
+   "ok": true,
+   "dato": "1 avisos"
+  },
+  {
+   "id": "pildora",
+   "es": "Píldora y artículo del día",
+   "en": "Daily pill and article",
+   "ok": true,
+   "dato": "2026-11-29"
+  },
+  {
+   "id": "redes",
+   "es": "Publicaciones para redes",
+   "en": "Social media posts",
+   "ok": true,
+   "dato": "Instagram, Facebook, TikTok, Pinterest, X"
+  },
+  {
+   "id": "telegram",
+   "es": "Envío a Telegram",
+   "en": "Telegram sending",
+   "ok": false,
+   "dato": "pendiente de llaves"
+  },
+  {
+   "id": "seo",
+   "es": "Google y Bing (mapa del sitio)",
+   "en": "Google and Bing (sitemap)",
+   "ok": true,
+   "dato": "sitemap.xml"
+  }
+ ],
+ "totales": {
+  "verbos": 225,
+  "frases": 300,
+  "estructuras": 90,
+  "examenes": 64,
+  "trucos": 75,
+  "idiomas": 15,
+  "tecnicas": 12,
+  "recursos": 16,
+  "articulos": 1
+ },
+ "telegram": {
+  "fecha": "2026-11-29",
+  "es": null,
+  "en": null,
+  "premium": null
+ },
+ "avisos": [
+  {
+   "nivel": "pendiente",
+   "idioma": "-",
+   "texto": "Telegram aun sin conectar (faltan las llaves del bot)"
+  }
+ ],
+ "ejecuciones": [
+  {
+   "cuando": "2026-11-29 01:26 UTC",
+   "ok": true,
+   "avisos": 1
+  }
+ ]
+}

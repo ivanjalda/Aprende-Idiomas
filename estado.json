@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-11-29 01:26 UTC",
+ "ultima_ejecucion": "2026-11-29 01:29 UTC",
  "web": "https://ivanjalda.github.io/Aprende-Idiomas/",
  "motores": [
   {
@@ -14,7 +14,7 @@
    "es": "Revisor y autocorrección",
    "en": "Checker and self-repair",
    "ok": true,
-   "dato": "1 avisos"
+   "dato": "0 avisos"
   },
   {
    "id": "pildora",
@@ -62,14 +62,13 @@
   "en": null,
   "premium": null
  },
- "avisos": [
-  {
-   "nivel": "pendiente",
-   "idioma": "-",
-   "texto": "Telegram aun sin conectar (faltan las llaves del bot)"
-  }
- ],
+ "avisos": [],
  "ejecuciones": [
+  {
+   "cuando": "2026-11-29 01:29 UTC",
+   "ok": true,
+   "avisos": 0
+  },
   {
    "cuando": "2026-11-29 01:26 UTC",
    "ok": true,

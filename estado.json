@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-11-29 01:29 UTC",
+ "ultima_ejecucion": "2026-11-29 01:51 UTC",
  "web": "https://ivanjalda.github.io/Aprende-Idiomas/",
  "motores": [
   {
@@ -42,7 +42,7 @@
    "es": "Google y Bing (mapa del sitio)",
    "en": "Google and Bing (sitemap)",
    "ok": true,
-   "dato": "sitemap.xml"
+   "dato": "sitemap.xml + 15 paginas de idiomas"
   }
  ],
  "totales": {
@@ -64,6 +64,11 @@
  },
  "avisos": [],
  "ejecuciones": [
+  {
+   "cuando": "2026-11-29 01:51 UTC",
+   "ok": true,
+   "avisos": 0
+  },
   {
    "cuando": "2026-11-29 01:29 UTC",
    "ok": true,

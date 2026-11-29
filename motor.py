@@ -179,6 +179,62 @@ def telegram(chat, texto):
         return False
 
 
+# ------------------------------------------------------------------ paginas para Google (una por idioma)
+SLUG = {"en": "ingles", "es": "espanol", "fr": "frances", "de": "aleman", "it": "italiano", "pt": "portugues",
+        "zh": "chino", "ja": "japones", "ko": "coreano", "ar": "arabe", "ru": "ruso", "hi": "hindi",
+        "tr": "turco", "nl": "neerlandes", "el": "griego"}
+
+
+def h(s):
+    return (str(s or "")).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+def pagina_idioma(c, d):
+    n = d.get("name", {}).get("es", c)
+    titulo = "Aprende %s gratis: verbos clave, frases, exámenes oficiales y plan de estudio" % n
+    desc = "%s desde cero: los %d verbos que más se usan, %d frases útiles con pronunciación, plan rápido, medio y lento y exámenes oficiales (%s)." % (
+        n, len(d.get("verbs", [])), len(d.get("phrases", [])), ", ".join(e.get("name", "").split(" (")[0] for e in d.get("exams", [])[:4]))
+    filas = lambda lista: "".join("<tr><td><b>%s</b></td><td>%s</td><td>%s</td></tr>" % (h(x.get("w")), h(x.get("pron")), h(x.get("es"))) for x in lista)
+    pl = d.get("plans", {})
+    ex = "".join("<li><b>%s</b> (%s) · %s · <a href=\"%s\" rel=\"noopener\">web oficial</a></li>" % (h(e.get("name")), h(e.get("body")), h(e.get("levels")), h(e.get("url"))) for e in d.get("exams", []))
+    trucos = "".join("<li>%s</li>" % h((t or {}).get("es")) for t in d.get("tips", []))
+    url = WEB + SLUG[c] + ".html"
+    ld = json.dumps({"@context": "https://schema.org", "@type": "Course", "name": "Aprende %s" % n, "description": desc, "inLanguage": "es",
+                     "provider": {"@type": "Organization", "name": "Aprende Idiomas", "url": WEB, "logo": WEB + "logo.png"},
+                     "isAccessibleForFree": True}, ensure_ascii=False)
+    return """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s">
+<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:image" content="%sog.png"><meta property="og:url" content="%s">
+<link rel="icon" type="image/svg+xml" href="logo.svg"><link rel="stylesheet" href="style.css?v=3"><script type="application/ld+json">%s</script></head>
+<body><header class="top"><div class="wrap top-in"><a class="brand" href="./"><img src="logo.svg" alt="Aprende Idiomas"><span>Aprende Idiomas<small>Aprende rápido, directo y sencillo</small></span></a>
+<nav class="menu"><a href="./">Inicio</a><a href="./#idioma/%s">Curso interactivo</a><a href="./#examenes">Exámenes</a><a href="./#entrenador/%s">Entrenador</a></nav></div></header>
+<main><div class="wrap"><div class="hero"><h1>%s Aprende %s gratis</h1><p>%s</p><a class="btn acc" href="./#idioma/%s">🎧 Abrir el curso con audio</a> <a class="btn" href="./#entrenador/%s">🧠 Entrenar ahora</a></div>
+<div class="grid2"><div>
+<div class="card"><h2>Por qué aprender %s</h2><p>%s</p></div>
+<div class="card"><h2>Los verbos clave de %s</h2><table class="t"><tr><th>Verbo</th><th>Pronunciación</th><th>Significado</th></tr>%s</table></div>
+<div class="card"><h2>Frases útiles en %s</h2><table class="t"><tr><th>Frase</th><th>Pronunciación</th><th>Significado</th></tr>%s</table></div>
+<div class="card"><h2>Plan de estudio</h2><p><b>⚡ Rápido (30 días):</b> %s</p><p><b>⚖️ Medio (90 días):</b> %s</p><p><b>🌱 Tranquilo (6 meses):</b> %s</p></div>
+</div><aside><div class="card"><h2>Exámenes oficiales</h2><ul>%s</ul></div><div class="card"><h2>Trucos</h2><ul>%s</ul></div>
+<div class="card"><h2>Más idiomas</h2>%s</div></aside></div></div></main>
+<footer><div class="wrap"><div class="copy">© Community16 LLC · <a href="privacidad.html">Privacidad</a> · <a href="legal.html">Aviso legal</a></div></div></footer></body></html>""" % (
+        h(titulo), h(desc), url, h(titulo), h(desc), WEB, url, ld, c, c, d.get("flag", ""), h(n), h(desc), c, c,
+        h(n), h((d.get("intro") or {}).get("es")), h(n), filas(d.get("verbs", [])), h(n), filas(d.get("phrases", [])),
+        h((pl.get("rapido") or {}).get("es")), h((pl.get("medio") or {}).get("es")), h((pl.get("lento") or {}).get("es")), ex, trucos,
+        " ".join('<a class="tag" href="%s.html">%s</a>' % (SLUG[k], h(v.get("name", {}).get("es"))) for k, v in sorted(IDIOMAS_ACT.items()) if k != c))
+
+
+IDIOMAS_ACT = {}
+
+
+def generar_paginas(idiomas):
+    IDIOMAS_ACT.clear()
+    IDIOMAS_ACT.update(idiomas)
+    for c, d in idiomas.items():
+        with open(ruta(SLUG[c] + ".html"), "w", encoding="utf-8") as f:
+            f.write(pagina_idioma(c, d))
+    return [SLUG[c] + ".html" for c in idiomas]
+
+
 # ------------------------------------------------------------------ principal
 def main():
     ahora = datetime.now(timezone.utc)
@@ -247,10 +303,9 @@ def main():
             avisos.append({"nivel": "error", "idioma": "-", "texto": "Telegram no acepto el envio"})
 
     # sitemap para Google y Bing
-    urls = ["", "#idiomas", "#examenes", "#metodos", "#cerebro", "#entrenador", "#biblioteca", "#blog",
-            "#planes", "#como", "privacidad.html", "legal.html"] + ["#idioma/" + c for c in idiomas]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for u in ["", "privacidad.html", "legal.html"]:
+    paginas = generar_paginas(idiomas)
+    for u in ["", "privacidad.html", "legal.html"] + paginas:
         sm.append("<url><loc>%s%s</loc><lastmod>%s</lastmod></url>" % (WEB, u, hoy))
     sm.append("</urlset>")
     with open(ruta("sitemap.xml"), "w", encoding="utf-8") as f:
@@ -275,7 +330,7 @@ def main():
             {"id": "telegram", "es": "Envío a Telegram", "en": "Telegram sending",
              "ok": bool(tg.get("es") or tg.get("en")), "dato": "conectado" if (tg.get("es") or tg.get("en")) else "pendiente de llaves"},
             {"id": "seo", "es": "Google y Bing (mapa del sitio)", "en": "Google and Bing (sitemap)",
-             "ok": True, "dato": "sitemap.xml"},
+             "ok": True, "dato": "sitemap.xml + 15 paginas de idiomas"},
         ],
         "totales": dict(tot, idiomas=len(idiomas), tecnicas=len(tecnicas), recursos=len(biblioteca), articulos=len(arts[:60])),
         "telegram": tg,

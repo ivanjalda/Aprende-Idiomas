@@ -165,3 +165,6 @@ footer ul{list-style:none;padding:0;margin:0}footer li{padding:3px 0;font-size:1
 @media (max-width:900px){.grid3,.grid2{grid-template-columns:1fr}.grid3>aside.left{display:block}.fgrid{grid-template-columns:1fr 1fr}.plans{grid-template-columns:1fr}
  .burger{display:inline-flex}nav.menu{display:none;width:100%;flex-direction:column;align-items:stretch}nav.menu.open{display:flex}.dd-box{position:static;min-width:0;grid-template-columns:repeat(2,1fr);box-shadow:none}}
 @media (max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}.speeds{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}.brand small{display:none}}
+
+img.flag{height:.85em;width:auto;vertical-align:-.08em;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12);display:inline-block}
+.lang .fl img.flag,.lhead .fl img.flag{height:.8em;border-radius:5px}

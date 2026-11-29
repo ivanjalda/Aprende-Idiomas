@@ -450,7 +450,7 @@ async function bot(q) {
 }
 function botMsg(txt, quien) {
   const e = document.createElement("div"); e.className = "m " + quien;
-  e.innerHTML = esc(txt).replace(/→ (#[\w/]+)/g, '→ <a href="$1">$1</a>'); $("#bot-msgs").appendChild(e); $("#bot-msgs").scrollTop = 1e6;
+  e.innerHTML = esc(txt).replace(/→ (#[\w/]+)/g, '→ <a href="$1">$1</a>'); $("#bot-msgs").appendChild(e); banderas(e); $("#bot-msgs").scrollTop = 1e6;
 }
 function botInit() {
   $("#bot-btn").onclick = () => { const b = $("#bot"); b.classList.toggle("open"); if (!b._ini) { b._ini = 1; botMsg(t("botHola"), "b"); } $("#bot-chips").innerHTML = t("chips").map(c => `<button>${esc(c)}</button>`).join(""); $("#bot-chips").querySelectorAll("button").forEach(x => x.onclick = () => preguntar(x.textContent)); $("#bot-q").focus(); };
@@ -459,10 +459,28 @@ function botInit() {
 }
 async function preguntar(q) { botMsg(q, "u"); botMsg(await bot(q), "b"); }
 
+
+/* ====== BANDERAS (Windows no dibuja los emojis de bandera: se cambian por imagenes) ====== */
+const RE_FLAG = /([\u{1F1E6}-\u{1F1FF}]{2})/u;
+function banderas(root) {
+  const w = document.createTreeWalker(root || document.body, NodeFilter.SHOW_TEXT); const nodos = [];
+  while (w.nextNode()) if (RE_FLAG.test(w.currentNode.nodeValue) && !w.currentNode.parentNode.closest("textarea,input,script")) nodos.push(w.currentNode);
+  nodos.forEach(n => {
+    const f = document.createDocumentFragment();
+    n.nodeValue.split(RE_FLAG).forEach(p => {
+      if (RE_FLAG.test(p) && [...p].length === 2) {
+        const cc = [...p].map(c => String.fromCharCode(c.codePointAt(0) - 0x1F1E6 + 97)).join("");
+        const i = document.createElement("img"); i.src = "https://flagcdn.com/w80/" + cc + ".png"; i.alt = cc.toUpperCase(); i.className = "flag"; i.loading = "lazy"; f.appendChild(i);
+      } else if (p) f.appendChild(document.createTextNode(p));
+    });
+    n.parentNode.replaceChild(f, n);
+  });
+}
+
 /* ====== RUTAS ====== */
 async function ruta() {
   const p = (location.hash.slice(1) || "inicio").split("/"); const f = V[p[0]] || V.inicio;
-  const app = $("#app"); app.innerHTML = await f(p[1], p[2]); cabecera(); window.scrollTo(0, 0);
+  const app = $("#app"); app.innerHTML = await f(p[1], p[2]); cabecera(); banderas(document.body); window.scrollTo(0, 0);
   document.title = (p[0] === "inicio" ? "" : (t(p[0]) || "") + " · ") + "Aprende Idiomas";
 }
 async function arrancar() {
@@ -470,7 +488,7 @@ async function arrancar() {
   document.documentElement.dataset.theme = th;
   [DB.idx, DB.hoy, DB.arts, DB.tec, DB.bib] = await Promise.all([j("idiomas.json", { idiomas: [], totales: {} }), j("hoy.json", {}), j("articulos.json", []), j("tecnicas.json", []), j("biblioteca.json", [])]);
   $("#seg-lang").onclick = e => { const l = e.target.dataset.l; if (l) { L = l; localStorage.setItem("ai:ui", l); ruta(); } };
-  $("#theme").onclick = () => { const n = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = n; localStorage.setItem("ai:tema", n); cabecera(); };
+  $("#theme").onclick = () => { const n = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = n; localStorage.setItem("ai:tema", n); cabecera(); banderas(document.querySelector("header")); };
   $("#burger").onclick = () => $("#menu").classList.toggle("open");
   window.addEventListener("hashchange", () => { $("#menu").classList.remove("open"); ruta(); });
   botInit(); marcarDia(); await ruta();

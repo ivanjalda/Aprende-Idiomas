@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-11-29 01:51 UTC",
+ "ultima_ejecucion": "2026-11-29 01:57 UTC",
  "web": "https://ivanjalda.github.io/Aprende-Idiomas/",
  "motores": [
   {
@@ -38,6 +38,20 @@
    "dato": "pendiente de llaves"
   },
   {
+   "id": "mantenimiento",
+   "es": "Mantenimiento automático",
+   "en": "Automatic maintenance",
+   "ok": true,
+   "dato": "38 archivos revisados, 0 arreglados, web en línea"
+  },
+  {
+   "id": "mejora",
+   "es": "Mejora diaria",
+   "en": "Daily improvement",
+   "ok": true,
+   "dato": "Reto del día nuevo (5 preguntas)"
+  },
+  {
    "id": "seo",
    "es": "Google y Bing (mapa del sitio)",
    "en": "Google and Bing (sitemap)",
@@ -64,6 +78,11 @@
  },
  "avisos": [],
  "ejecuciones": [
+  {
+   "cuando": "2026-11-29 01:57 UTC",
+   "ok": true,
+   "avisos": 0
+  },
   {
    "cuando": "2026-11-29 01:51 UTC",
    "ok": true,

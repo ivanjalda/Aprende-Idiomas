@@ -1,138 +1,133 @@
 {
- "fecha": "2026-11-29",
- "idioma": "ar",
- "flag": "🇸🇦",
+ "fecha": "2026-11-30",
+ "idioma": "ru",
+ "flag": "🇷🇺",
  "nombre": {
-  "es": "Árabe (estándar moderno)",
-  "en": "Arabic (Modern Standard)"
+  "es": "Ruso",
+  "en": "Russian"
  },
  "preguntas": [
   {
-   "w": "اسمي...",
-   "pron": "ismii...",
+   "w": "любить",
+   "pron": "liubít",
    "opciones": [
     {
-     "es": "Me llamo...",
-     "en": "My name is...",
+     "es": "Hola (formal)",
+     "en": "Hello (formal)",
+     "ok": false
+    },
+    {
+     "es": "vivir",
+     "en": "to live",
+     "ok": false
+    },
+    {
+     "es": "amar / encantar",
+     "en": "to love / to like",
      "ok": true
     },
     {
-     "es": "Sí / No",
-     "en": "Yes / No",
-     "ok": false
-    },
-    {
-     "es": "La cuenta, por favor",
-     "en": "The check, please",
-     "ok": false
-    },
-    {
-     "es": "leer",
-     "en": "to read",
+     "es": "Bien / Vale",
+     "en": "Good / OK",
      "ok": false
     }
    ]
   },
   {
-   "w": "كَانَ",
-   "pron": "kaana",
+   "w": "Где туалет?",
+   "pron": "gdie tualiét",
    "opciones": [
     {
-     "es": "ser, estar (en pasado: era, estaba)",
-     "en": "to be (past: was)",
+     "es": "¿Dónde está el baño?",
+     "en": "Where is the toilet?",
      "ok": true
     },
     {
-     "es": "escribir",
-     "en": "to write",
+     "es": "Sí",
+     "en": "Yes",
      "ok": false
     },
     {
-     "es": "¿Habla inglés?",
-     "en": "Do you speak English?",
-     "ok": false
-    },
-    {
-     "es": "Buenos días",
-     "en": "Good morning",
+     "es": "¿Se puede? / ¿Puedo?",
+     "en": "May I?",
      "ok": false
     }
    ]
   },
   {
-   "w": "لا أفهم",
-   "pron": "laa afham",
+   "w": "Как дела?",
+   "pron": "kak dielá",
    "opciones": [
     {
-     "es": "Adiós",
-     "en": "Goodbye",
+     "es": "No",
+     "en": "No",
      "ok": false
     },
     {
-     "es": "¿Habla inglés?",
-     "en": "Do you speak English?",
+     "es": "¿Qué tal?",
+     "en": "How are you?",
+     "ok": true
+    },
+    {
+     "es": "Hola (informal)",
+     "en": "Hi",
      "ok": false
+    },
+    {
+     "es": "Hola (formal)",
+     "en": "Hello (formal)",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "Меня зовут…",
+   "pron": "miniá zavút",
+   "opciones": [
+    {
+     "es": "Hola (informal)",
+     "en": "Hi",
+     "ok": false
+    },
+    {
+     "es": "Me llamo…",
+     "en": "My name is…",
+     "ok": true
     },
     {
      "es": "No entiendo",
      "en": "I don't understand",
-     "ok": true
+     "ok": false
     },
     {
-     "es": "De nada / Perdón",
-     "en": "You're welcome / Excuse me",
+     "es": "amar / encantar",
+     "en": "to love / to like",
      "ok": false
     }
    ]
   },
   {
-   "w": "كم الثمن؟",
-   "pron": "kam ath-thaman?",
+   "w": "Меня зовут…",
+   "pron": "miniá zavút",
    "opciones": [
     {
-     "es": "Me llamo...",
-     "en": "My name is...",
+     "es": "Gracias",
+     "en": "Thank you",
      "ok": false
     },
     {
-     "es": "¿Cuánto cuesta?",
-     "en": "How much is it?",
-     "ok": true
-    },
-    {
-     "es": "hablar",
-     "en": "to speak",
-     "ok": false
-    },
-    {
-     "es": "La cuenta, por favor",
-     "en": "The check, please",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "مرحبًا",
-   "pron": "marhaban",
-   "opciones": [
-    {
-     "es": "Me llamo...",
-     "en": "My name is...",
-     "ok": false
-    },
-    {
-     "es": "Adiós",
-     "en": "Goodbye",
-     "ok": false
-    },
-    {
-     "es": "Hola",
+     "es": "Hola (informal)",
      "en": "Hi",
+     "ok": false
+    },
+    {
+     "es": "Me llamo…",
+     "en": "My name is…",
      "ok": true
     },
     {
-     "es": "leer",
-     "en": "to read",
+     "es": "¿Cuánto cuesta esto?",
+     "en": "How much does this cost?",
      "ok": false
     }
    ]

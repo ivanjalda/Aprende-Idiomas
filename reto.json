@@ -1,133 +1,133 @@
 {
- "fecha": "2026-11-30",
- "idioma": "ru",
- "flag": "🇷🇺",
+ "fecha": "2026-12-01",
+ "idioma": "hi",
+ "flag": "🇮🇳",
  "nombre": {
-  "es": "Ruso",
-  "en": "Russian"
+  "es": "Hindi",
+  "en": "Hindi"
  },
  "preguntas": [
   {
-   "w": "любить",
-   "pron": "liubít",
+   "w": "चाहना",
+   "pron": "chaahnaa",
    "opciones": [
     {
-     "es": "Hola (formal)",
-     "en": "Hello (formal)",
+     "es": "Hola / Adiós",
+     "en": "Hello / Goodbye",
      "ok": false
     },
     {
-     "es": "vivir",
-     "en": "to live",
+     "es": "ir",
+     "en": "to go",
      "ok": false
     },
     {
-     "es": "amar / encantar",
-     "en": "to love / to like",
+     "es": "querer / desear",
+     "en": "to want / to wish",
      "ok": true
     },
     {
-     "es": "Bien / Vale",
-     "en": "Good / OK",
+     "es": "Perdone / Disculpe",
+     "en": "Excuse me / Sorry",
      "ok": false
     }
    ]
   },
   {
-   "w": "Где туалет?",
-   "pron": "gdie tualiét",
+   "w": "होना",
+   "pron": "hónaa",
    "opciones": [
+    {
+     "es": "Hola / Adiós",
+     "en": "Hello / Goodbye",
+     "ok": false
+    },
+    {
+     "es": "ser / estar",
+     "en": "to be",
+     "ok": true
+    },
+    {
+     "es": "¿Cómo está usted? (a un hombre; a una mujer: कैसी, kéisii)",
+     "en": "How are you? (to a man; to a woman: कैसी, kaisī)",
+     "ok": false
+    },
+    {
+     "es": "vivir / quedarse",
+     "en": "to live / to stay",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "टॉयलेट कहाँ है?",
+   "pron": "toilet kahaan hai",
+   "opciones": [
+    {
+     "es": "Hola / Adiós",
+     "en": "Hello / Goodbye",
+     "ok": false
+    },
+    {
+     "es": "Estoy bien",
+     "en": "I'm fine",
+     "ok": false
+    },
+    {
+     "es": "entender",
+     "en": "to understand",
+     "ok": false
+    },
     {
      "es": "¿Dónde está el baño?",
      "en": "Where is the toilet?",
      "ok": true
-    },
-    {
-     "es": "Sí",
-     "en": "Yes",
-     "ok": false
-    },
-    {
-     "es": "¿Se puede? / ¿Puedo?",
-     "en": "May I?",
-     "ok": false
     }
    ]
   },
   {
-   "w": "Как дела?",
-   "pron": "kak dielá",
+   "w": "लेना",
+   "pron": "lenaa",
    "opciones": [
     {
-     "es": "No",
-     "en": "No",
+     "es": "Sé un poco de hindi",
+     "en": "I know a little Hindi",
      "ok": false
     },
     {
-     "es": "¿Qué tal?",
-     "en": "How are you?",
+     "es": "tomar / coger",
+     "en": "to take",
      "ok": true
     },
     {
-     "es": "Hola (informal)",
-     "en": "Hi",
+     "es": "beber",
+     "en": "to drink",
      "ok": false
     },
     {
-     "es": "Hola (formal)",
-     "en": "Hello (formal)",
+     "es": "ver / mirar",
+     "en": "to see / to watch",
      "ok": false
     }
    ]
   },
   {
-   "w": "Меня зовут…",
-   "pron": "miniá zavút",
-   "opciones": [
-    {
-     "es": "Hola (informal)",
-     "en": "Hi",
-     "ok": false
-    },
-    {
-     "es": "Me llamo…",
-     "en": "My name is…",
-     "ok": true
-    },
-    {
-     "es": "No entiendo",
-     "en": "I don't understand",
-     "ok": false
-    },
-    {
-     "es": "amar / encantar",
-     "en": "to love / to like",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "Меня зовут…",
-   "pron": "miniá zavút",
+   "w": "धन्यवाद",
+   "pron": "dhanyavaad",
    "opciones": [
     {
      "es": "Gracias",
      "en": "Thank you",
-     "ok": false
-    },
-    {
-     "es": "Hola (informal)",
-     "en": "Hi",
-     "ok": false
-    },
-    {
-     "es": "Me llamo…",
-     "en": "My name is…",
      "ok": true
     },
     {
-     "es": "¿Cuánto cuesta esto?",
-     "en": "How much does this cost?",
+     "es": "hacer",
+     "en": "to do",
+     "ok": false
+    },
+    {
+     "es": "vivir / quedarse",
+     "en": "to live / to stay",
      "ok": false
     }
    ]

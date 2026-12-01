@@ -1,30 +1,30 @@
 {
- "fecha": "2026-11-30",
+ "fecha": "2026-12-01",
  "pildora": {
-  "idioma": "de",
-  "flag": "🇩🇪",
+  "idioma": "it",
+  "flag": "🇮🇹",
   "nombre": {
-   "es": "Alemán",
-   "en": "German"
+   "es": "Italiano",
+   "en": "Italian"
   },
   "verbo": {
-   "w": "sagen",
-   "pron": "ságuen",
-   "es": "decir",
-   "en": "to say",
-   "ex": "Was sagst du?",
-   "ex_es": "¿Qué dices?",
-   "ex_en": "What are you saying?"
+   "w": "venire",
+   "pron": "veníre",
+   "es": "venir",
+   "en": "to come",
+   "ex": "Vieni con me?",
+   "ex_es": "¿Vienes conmigo?",
+   "ex_en": "Are you coming with me?"
   },
   "frase": {
-   "w": "Die Rechnung, bitte",
-   "pron": "di réjnung, bíte",
-   "es": "La cuenta, por favor",
-   "en": "The bill, please"
+   "w": "Prego",
+   "pron": "prégo",
+   "es": "De nada",
+   "en": "You're welcome"
   },
   "truco": {
-   "es": "El verbo conjugado va en segunda posición; en las frases subordinadas (con weil, dass...) se va al final.",
-   "en": "The conjugated verb goes in second position; in subordinate clauses (with weil, dass...) it moves to the end."
+   "es": "Los plurales no llevan -s: libro → libri, casa → case.",
+   "en": "Plurals don't use -s: libro → libri, casa → case."
   },
   "tecnica": {
    "id": "recuerdo-activo",
@@ -40,107 +40,107 @@
  },
  "palabras": {
   "en": {
-   "w": "Could you speak more slowly, please?",
-   "pron": "kud iu spík mor slóuli, plíis",
-   "es": "¿Podría hablar más despacio, por favor?",
-   "en": "Could you speak more slowly, please?"
+   "w": "How are you?",
+   "pron": "jáu ar iu",
+   "es": "¿Cómo estás?",
+   "en": "How are you?"
   },
   "es": {
-   "w": "Mucho gusto",
-   "pron": "MOO-choh GOOS-toh",
-   "es": "Mucho gusto / Encantado",
-   "en": "Nice to meet you"
+   "w": "ir",
+   "pron": "eer",
+   "es": "ir",
+   "en": "to go"
   },
   "fr": {
-   "w": "savoir",
-   "pron": "savuár",
-   "es": "saber",
-   "en": "to know"
+   "w": "vouloir",
+   "pron": "vuluár",
+   "es": "querer",
+   "en": "to want"
   },
   "de": {
-   "w": "sehen",
-   "pron": "séen",
-   "es": "ver",
-   "en": "to see"
+   "w": "wollen",
+   "pron": "vólen",
+   "es": "querer",
+   "en": "to want"
   },
   "it": {
-   "w": "dovere",
-   "pron": "dovére",
-   "es": "deber / tener que",
-   "en": "must / to have to"
+   "w": "stare",
+   "pron": "stáre",
+   "es": "estar / quedarse",
+   "en": "to be / to stay"
   },
   "pt": {
-   "w": "falar",
-   "pron": "falár",
-   "es": "hablar",
-   "en": "to speak, to talk"
+   "w": "Com licença",
+   "pron": "kon lisénsa",
+   "es": "Con permiso",
+   "en": "Excuse me (to pass)"
   },
   "zh": {
-   "w": "是",
-   "pron": "shì",
-   "es": "ser",
-   "en": "to be (identity)"
+   "w": "你好",
+   "pron": "nǐ hǎo",
+   "es": "Hola",
+   "en": "Hello"
   },
   "ja": {
-   "w": "する",
-   "pron": "suru",
-   "es": "hacer",
-   "en": "to do"
+   "w": "できる",
+   "pron": "dekiru",
+   "es": "poder, saber hacer",
+   "en": "can, to be able to"
   },
   "ko": {
-   "w": "얼마예요?",
-   "pron": "eolmayeyo?",
-   "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "w": "처음 뵙겠습니다",
+   "pron": "cheoeum boepgetseumnida",
+   "es": "Encantado (primera vez que nos vemos)",
+   "en": "Nice to meet you (first meeting)"
   },
   "ar": {
-   "w": "نعم / لا",
-   "pron": "na'am / laa",
-   "es": "Sí / No",
-   "en": "Yes / No"
+   "w": "وعليكم السلام",
+   "pron": "wa 'alaykum as-salaam",
+   "es": "Respuesta al saludo",
+   "en": "Reply to the greeting"
   },
   "ru": {
-   "w": "идти",
-   "pron": "ití",
-   "es": "ir (a pie)",
-   "en": "to go (on foot)"
+   "w": "Хорошо",
+   "pron": "jarashó",
+   "es": "Bien / Vale",
+   "en": "Good / OK"
   },
   "hi": {
-   "w": "यह कितने का है?",
-   "pron": "yah kitne kaa hai",
-   "es": "¿Cuánto cuesta esto?",
-   "en": "How much is this?"
+   "w": "नमस्ते",
+   "pron": "namasté",
+   "es": "Hola / Adiós",
+   "en": "Hello / Goodbye"
   },
   "tr": {
-   "w": "anlamak",
-   "pron": "anlamák",
-   "es": "entender",
-   "en": "to understand"
+   "w": "Affedersiniz",
+   "pron": "afedersinís",
+   "es": "Disculpe",
+   "en": "Excuse me"
   },
   "nl": {
-   "w": "Goedemorgen",
-   "pron": "judemórjen",
-   "es": "Buenos días",
-   "en": "Good morning"
+   "w": "Ik begrijp het niet",
+   "pron": "ik bejréip et nit",
+   "es": "No lo entiendo",
+   "en": "I don't understand"
   },
   "el": {
-   "w": "Τι κάνετε;",
-   "pron": "ti kánete",
-   "es": "¿Cómo está usted?",
-   "en": "How are you? (formal)"
+   "w": "μπορώ",
+   "pron": "boró",
+   "es": "poder",
+   "en": "can / to be able to"
   }
  },
  "articulo": {
-  "fecha": "2026-11-30",
-  "idioma": "de",
-  "flag": "🇩🇪",
+  "fecha": "2026-12-01",
+  "idioma": "it",
+  "flag": "🇮🇹",
   "titulo": {
-   "es": "Alemán en 3 velocidades: tu plan para empezar hoy",
-   "en": "German at 3 speeds: your plan to start today"
+   "es": "Italiano en 3 velocidades: tu plan para empezar hoy",
+   "en": "Italian at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇩🇪 Hoy toca Alemán. El alemán es la lengua materna más hablada de la Unión Europea y un idioma clave en industria, ingeniería y ciencia. Lo hablan aproximadamente 130 millones de personas (cifra aproximada). Su pronunciación es bastante regular, y lo más exigente para un hispanohablante son los casos y el orden de las palabras.\n\nEmpieza por los verbos que más se usan: sein, haben, werden, können, müssen. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: artículos der/die/das y el verbo en segunda posición; semana 3: el Perfekt (pasado hablado) y los verbos modales y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en alemán y repaso con tarjetas.\n\nPlan medio (90 días): Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y artículos der/die/das y el verbo en segunda posición); mes 2: el Perfekt (pasado hablado) y los verbos modales, podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en alemán.\n\nPlan tranquilo (6 meses): Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en alemán; en los meses 5 y 6, hablar al menos una vez por semana.\n\nExámenes oficiales: Goethe-Zertifikat, TestDaF, telc Deutsch, ÖSD (Österreichisches Sprachdiplom Deutsch).",
-   "en": "🇩🇪 Today's language is German. German is the most widely spoken native language in the European Union and a key language in industry, engineering and science. It is spoken by approximately 130 million people (approximate figure). Its pronunciation is fairly regular; the hardest parts for Spanish speakers are cases and word order.\n\nStart with the most used verbs: sein, haben, werden, können, müssen. With them you can already build hundreds of sentences.\n\nFast plan (30 days): Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: der/die/das articles and verb-second word order; week 3: the Perfekt (spoken past) and modal verbs and survival phrases; week 4: 15-20 minutes of daily conversation in German and flashcard review.\n\nMedium plan (90 days): 90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and der/die/das articles and verb-second word order); month 2: the Perfekt (spoken past) and modal verbs, podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with German subtitles.\n\nRelaxed plan (6 months): Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in German; in months 5 and 6, speak at least once a week.\n\nOfficial exams: Goethe-Zertifikat, TestDaF, telc Deutsch, ÖSD (Österreichisches Sprachdiplom Deutsch)."
+   "es": "🇮🇹 Hoy toca Italiano. El italiano es la lengua del arte, la música, la moda y la gastronomía, y es oficial en Italia, Suiza, San Marino y el Vaticano. Lo hablan aproximadamente 70 millones de personas (cifra aproximada). Es probablemente el idioma más fácil para un hispanohablante por su vocabulario y pronunciación tan parecidos.\n\nEmpieza por los verbos que más se usan: essere, avere, fare, dire, potere. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente de essere, avere y los verbos en -are/-ere/-ire; semana 3: passato prossimo y plurales y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en italiano y repaso con tarjetas.\n\nPlan medio (90 días): Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y presente de essere, avere y los verbos en -are/-ere/-ire); mes 2: passato prossimo y plurales, podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en italiano.\n\nPlan tranquilo (6 meses): Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en italiano; en los meses 5 y 6, hablar al menos una vez por semana.\n\nExámenes oficiales: CILS (Certificazione di Italiano come Lingua Straniera), CELI (Certificati di Conoscenza della Lingua Italiana), PLIDA (Progetto Lingua Italiana Dante Alighieri), Certificado de la Escuela Oficial de Idiomas (EOI) - Italiano.",
+   "en": "🇮🇹 Today's language is Italian. Italian is the language of art, music, fashion and food, and is official in Italy, Switzerland, San Marino and Vatican City. It is spoken by approximately 70 million people (approximate figure). It is probably the easiest language for Spanish speakers thanks to very similar vocabulary and pronunciation.\n\nStart with the most used verbs: essere, avere, fare, dire, potere. With them you can already build hundreds of sentences.\n\nFast plan (30 days): Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: present tense of essere, avere and -are/-ere/-ire verbs; week 3: the passato prossimo and plurals and survival phrases; week 4: 15-20 minutes of daily conversation in Italian and flashcard review.\n\nMedium plan (90 days): 90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and present tense of essere, avere and -are/-ere/-ire verbs); month 2: the passato prossimo and plurals, podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with Italian subtitles.\n\nRelaxed plan (6 months): Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in Italian; in months 5 and 6, speak at least once a week.\n\nOfficial exams: CILS (Certificazione di Italiano come Lingua Straniera), CELI (Certificati di Conoscenza della Lingua Italiana), PLIDA (Progetto Lingua Italiana Dante Alighieri), Certificado de la Escuela Oficial de Idiomas (EOI) - Italiano."
   }
  }
 }

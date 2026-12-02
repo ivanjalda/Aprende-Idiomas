@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-12-01 08:44 UTC",
+ "ultima_ejecucion": "2026-12-02 02:09 UTC",
  "web": "https://ivanjalda.github.io/Aprende-Idiomas/",
  "motores": [
   {
@@ -21,7 +21,7 @@
    "es": "Píldora y artículo del día",
    "en": "Daily pill and article",
    "ok": true,
-   "dato": "2026-12-01"
+   "dato": "2026-12-02"
   },
   {
    "id": "redes",
@@ -68,10 +68,10 @@
   "idiomas": 15,
   "tecnicas": 12,
   "recursos": 16,
-  "articulos": 3
+  "articulos": 4
  },
  "telegram": {
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "es": null,
   "en": null,
   "premium": null
@@ -109,6 +109,11 @@
   }
  ],
  "ejecuciones": [
+  {
+   "cuando": "2026-12-02 02:09 UTC",
+   "ok": true,
+   "avisos": 6
+  },
   {
    "cuando": "2026-12-01 08:44 UTC",
    "ok": true,

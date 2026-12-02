@@ -1,133 +1,138 @@
 {
- "fecha": "2026-12-01",
- "idioma": "hi",
- "flag": "🇮🇳",
+ "fecha": "2026-12-02",
+ "idioma": "tr",
+ "flag": "🇹🇷",
  "nombre": {
-  "es": "Hindi",
-  "en": "Hindi"
+  "es": "Turco",
+  "en": "Turkish"
  },
  "preguntas": [
   {
-   "w": "चाहना",
-   "pron": "chaahnaa",
+   "w": "sevmek",
+   "pron": "sevmék",
    "opciones": [
     {
-     "es": "Hola / Adiós",
-     "en": "Hello / Goodbye",
+     "es": "Por favor",
+     "en": "Please",
      "ok": false
+    },
+    {
+     "es": "Lo siento / Perdón",
+     "en": "I'm sorry",
+     "ok": false
+    },
+    {
+     "es": "amar / gustar",
+     "en": "to love / to like",
+     "ok": true
     },
     {
      "es": "ir",
      "en": "to go",
      "ok": false
-    },
+    }
+   ]
+  },
+  {
+   "w": "Merhaba",
+   "pron": "mérhaba",
+   "opciones": [
     {
-     "es": "querer / desear",
-     "en": "to want / to wish",
+     "es": "Hola",
+     "en": "Hello",
      "ok": true
     },
     {
-     "es": "Perdone / Disculpe",
-     "en": "Excuse me / Sorry",
+     "es": "Vale / De acuerdo",
+     "en": "OK",
+     "ok": false
+    },
+    {
+     "es": "dar",
+     "en": "to give",
+     "ok": false
+    },
+    {
+     "es": "tomar / comprar",
+     "en": "to take / to buy",
      "ok": false
     }
    ]
   },
   {
-   "w": "होना",
-   "pron": "hónaa",
+   "w": "Ne kadar?",
+   "pron": "ne kadár",
    "opciones": [
     {
-     "es": "Hola / Adiós",
-     "en": "Hello / Goodbye",
+     "es": "Encantado / Encantada",
+     "en": "Nice to meet you",
      "ok": false
     },
     {
-     "es": "ser / estar",
-     "en": "to be",
+     "es": "¿Cuánto cuesta?",
+     "en": "How much is it?",
      "ok": true
     },
     {
-     "es": "¿Cómo está usted? (a un hombre; a una mujer: कैसी, kéisii)",
-     "en": "How are you? (to a man; to a woman: कैसी, kaisī)",
+     "es": "querer",
+     "en": "to want",
      "ok": false
     },
     {
-     "es": "vivir / quedarse",
-     "en": "to live / to stay",
+     "es": "decir / significar",
+     "en": "to say / to mean",
      "ok": false
     }
    ]
   },
   {
-   "w": "टॉयलेट कहाँ है?",
-   "pron": "toilet kahaan hai",
+   "w": "anlamak",
+   "pron": "anlamák",
    "opciones": [
     {
-     "es": "Hola / Adiós",
-     "en": "Hello / Goodbye",
-     "ok": false
-    },
-    {
-     "es": "Estoy bien",
-     "en": "I'm fine",
+     "es": "Bien, gracias",
+     "en": "I'm fine, thanks",
      "ok": false
     },
     {
      "es": "entender",
      "en": "to understand",
+     "ok": true
+    },
+    {
+     "es": "tomar / comprar",
+     "en": "to take / to buy",
      "ok": false
     },
+    {
+     "es": "querer",
+     "en": "to want",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "Tuvalet nerede?",
+   "pron": "tualét neredé",
+   "opciones": [
     {
      "es": "¿Dónde está el baño?",
      "en": "Where is the toilet?",
      "ok": true
-    }
-   ]
-  },
-  {
-   "w": "लेना",
-   "pron": "lenaa",
-   "opciones": [
+    },
     {
-     "es": "Sé un poco de hindi",
-     "en": "I know a little Hindi",
+     "es": "querer",
+     "en": "to want",
      "ok": false
     },
     {
-     "es": "tomar / coger",
-     "en": "to take",
-     "ok": true
-    },
-    {
-     "es": "beber",
-     "en": "to drink",
+     "es": "No",
+     "en": "No",
      "ok": false
     },
     {
-     "es": "ver / mirar",
-     "en": "to see / to watch",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "धन्यवाद",
-   "pron": "dhanyavaad",
-   "opciones": [
-    {
-     "es": "Gracias",
-     "en": "Thank you",
-     "ok": true
-    },
-    {
-     "es": "hacer",
-     "en": "to do",
-     "ok": false
-    },
-    {
-     "es": "vivir / quedarse",
-     "en": "to live / to stay",
+     "es": "ir",
+     "en": "to go",
      "ok": false
     }
    ]

@@ -1,138 +1,133 @@
 {
- "fecha": "2026-12-02",
- "idioma": "tr",
- "flag": "🇹🇷",
+ "fecha": "2026-12-03",
+ "idioma": "nl",
+ "flag": "🇳🇱",
  "nombre": {
-  "es": "Turco",
-  "en": "Turkish"
+  "es": "Neerlandés",
+  "en": "Dutch"
  },
  "preguntas": [
   {
-   "w": "sevmek",
-   "pron": "sevmék",
+   "w": "Hallo",
+   "pron": "hálo",
    "opciones": [
     {
-     "es": "Por favor",
-     "en": "Please",
+     "es": "venir",
+     "en": "to come",
      "ok": false
     },
-    {
-     "es": "Lo siento / Perdón",
-     "en": "I'm sorry",
-     "ok": false
-    },
-    {
-     "es": "amar / gustar",
-     "en": "to love / to like",
-     "ok": true
-    },
-    {
-     "es": "ir",
-     "en": "to go",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "Merhaba",
-   "pron": "mérhaba",
-   "opciones": [
     {
      "es": "Hola",
      "en": "Hello",
      "ok": true
     },
     {
-     "es": "Vale / De acuerdo",
-     "en": "OK",
-     "ok": false
-    },
-    {
-     "es": "dar",
-     "en": "to give",
-     "ok": false
-    },
-    {
-     "es": "tomar / comprar",
-     "en": "to take / to buy",
+     "es": "tener / haber",
+     "en": "to have",
      "ok": false
     }
    ]
   },
   {
-   "w": "Ne kadar?",
-   "pron": "ne kadár",
+   "w": "zien",
+   "pron": "zin",
    "opciones": [
+    {
+     "es": "La cuenta, por favor",
+     "en": "The bill, please",
+     "ok": false
+    },
+    {
+     "es": "ver",
+     "en": "to see",
+     "ok": true
+    },
+    {
+     "es": "¿Puede repetirlo?",
+     "en": "Could you repeat that?",
+     "ok": false
+    },
+    {
+     "es": "querer",
+     "en": "to want",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "Ja",
+   "pron": "ia",
+   "opciones": [
+    {
+     "es": "Sí",
+     "en": "Yes",
+     "ok": true
+    },
+    {
+     "es": "Bien, gracias",
+     "en": "Fine, thanks",
+     "ok": false
+    },
+    {
+     "es": "Hola",
+     "en": "Hello",
+     "ok": false
+    },
+    {
+     "es": "Por favor / Aquí tienes",
+     "en": "Please / Here you are",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "De rekening, alstublieft",
+   "pron": "de rékening, álstüblift",
+   "opciones": [
+    {
+     "es": "La cuenta, por favor",
+     "en": "The bill, please",
+     "ok": true
+    },
+    {
+     "es": "ver",
+     "en": "to see",
+     "ok": false
+    },
+    {
+     "es": "poder",
+     "en": "can / to be able to",
+     "ok": false
+    },
+    {
+     "es": "hacer",
+     "en": "to do",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "hebben",
+   "pron": "hében (h aspirada)",
+   "opciones": [
+    {
+     "es": "saber",
+     "en": "to know",
+     "ok": false
+    },
+    {
+     "es": "tener / haber",
+     "en": "to have",
+     "ok": true
+    },
+    {
+     "es": "Chao (informal)",
+     "en": "Bye (informal)",
+     "ok": false
+    },
     {
      "es": "Encantado / Encantada",
      "en": "Nice to meet you",
-     "ok": false
-    },
-    {
-     "es": "¿Cuánto cuesta?",
-     "en": "How much is it?",
-     "ok": true
-    },
-    {
-     "es": "querer",
-     "en": "to want",
-     "ok": false
-    },
-    {
-     "es": "decir / significar",
-     "en": "to say / to mean",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "anlamak",
-   "pron": "anlamák",
-   "opciones": [
-    {
-     "es": "Bien, gracias",
-     "en": "I'm fine, thanks",
-     "ok": false
-    },
-    {
-     "es": "entender",
-     "en": "to understand",
-     "ok": true
-    },
-    {
-     "es": "tomar / comprar",
-     "en": "to take / to buy",
-     "ok": false
-    },
-    {
-     "es": "querer",
-     "en": "to want",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "Tuvalet nerede?",
-   "pron": "tualét neredé",
-   "opciones": [
-    {
-     "es": "¿Dónde está el baño?",
-     "en": "Where is the toilet?",
-     "ok": true
-    },
-    {
-     "es": "querer",
-     "en": "to want",
-     "ok": false
-    },
-    {
-     "es": "No",
-     "en": "No",
-     "ok": false
-    },
-    {
-     "es": "ir",
-     "en": "to go",
      "ok": false
     }
    ]

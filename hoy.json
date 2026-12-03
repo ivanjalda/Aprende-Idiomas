@@ -1,146 +1,146 @@
 {
- "fecha": "2026-12-02",
+ "fecha": "2026-12-03",
  "pildora": {
-  "idioma": "pt",
-  "flag": "🇵🇹",
+  "idioma": "zh",
+  "flag": "🇨🇳",
   "nombre": {
-   "es": "Portugués",
-   "en": "Portuguese"
+   "es": "Chino mandarín",
+   "en": "Mandarin Chinese"
   },
   "verbo": {
-   "w": "saber",
-   "pron": "sabér",
-   "es": "saber",
-   "en": "to know",
-   "ex": "Não sei.",
-   "ex_es": "No sé.",
-   "ex_en": "I don't know."
+   "w": "说",
+   "pron": "shuō",
+   "es": "hablar; decir",
+   "en": "to speak; to say",
+   "ex": "我说一点儿中文。(Wǒ shuō yìdiǎnr Zhōngwén.)",
+   "ex_es": "Hablo un poco de chino.",
+   "ex_en": "I speak a little Chinese."
   },
   "frase": {
-   "w": "Muito prazer",
-   "pron": "múintu prasér",
-   "es": "Mucho gusto",
-   "en": "Nice to meet you"
+   "w": "我叫…",
+   "pron": "wǒ jiào…",
+   "es": "Me llamo...",
+   "en": "My name is..."
   },
   "truco": {
-   "es": "Aprende las equivalencias de letras: 'lh' suena como 'll' (filho), 'nh' como 'ñ' (vinho) y 'ç' como 's' (coração).",
-   "en": "Learn the letter equivalents: 'lh' sounds like Spanish 'll' (filho), 'nh' like 'ñ' (vinho), and 'ç' like 's' (coração)."
+   "es": "Estudia los radicales (las partes que forman los caracteres): te ayudan a recordar el significado y a buscar en el diccionario.",
+   "en": "Study radicals (the parts that build characters): they help you remember meanings and look words up."
   },
   "tecnica": {
-   "id": "frecuencia",
+   "id": "hablar-dia-uno",
    "titulo": {
-    "es": "Lo más usado primero (80/20)",
-    "en": "Most frequent first (80/20)"
+    "es": "Habla desde el primer día",
+    "en": "Speak from day one"
    },
    "resumen": {
-    "es": "Unas pocas palabras forman la mayor parte de lo que se dice cada día. Apréndelas primero y entenderás mucho muy rápido.",
-    "en": "A few words make up most of what people say every day. Learn them first and you'll understand a lot very fast."
+    "es": "No esperes a 'saber suficiente'. Habla desde el primer día con frases hechas, aunque sea contigo mismo.",
+    "en": "Don't wait to 'know enough'. Speak from day one with set phrases, even to yourself."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "See you later",
-   "pron": "si iu léiter",
+   "w": "Nice to meet you",
+   "pron": "náis tu mít iu",
+   "es": "Encantado de conocerte",
+   "en": "Nice to meet you"
+  },
+  "es": {
+   "w": "Hasta luego",
+   "pron": "AHS-tah LWEH-goh",
    "es": "Hasta luego",
    "en": "See you later"
   },
-  "es": {
-   "w": "decir",
-   "pron": "deh-SEER",
-   "es": "decir",
-   "en": "to say / to tell"
-  },
   "fr": {
-   "w": "donner",
-   "pron": "doné",
-   "es": "dar",
-   "en": "to give"
+   "w": "Je ne comprends pas",
+   "pron": "ye ne comprán pa",
+   "es": "No entiendo",
+   "en": "I don't understand"
   },
   "de": {
-   "w": "können",
-   "pron": "kœnen (o con labios redondeados)",
-   "es": "poder / saber hacer",
-   "en": "can / to be able to"
+   "w": "haben",
+   "pron": "jáben",
+   "es": "tener / haber",
+   "en": "to have"
   },
   "it": {
-   "w": "Grazie",
-   "pron": "grátsie",
+   "w": "Può parlare più lentamente?",
+   "pron": "puó parláre piú lentaménte",
+   "es": "¿Puede hablar más despacio?",
+   "en": "Can you speak more slowly?"
+  },
+  "pt": {
+   "w": "ser",
+   "pron": "ser",
+   "es": "ser",
+   "en": "to be (permanent)"
+  },
+  "zh": {
+   "w": "你叫什么名字？",
+   "pron": "nǐ jiào shénme míngzi?",
+   "es": "¿Cómo te llamas?",
+   "en": "What's your name?"
+  },
+  "ja": {
+   "w": "お願いします",
+   "pron": "onegai shimasu",
+   "es": "Por favor",
+   "en": "Please"
+  },
+  "ko": {
+   "w": "얼마예요?",
+   "pron": "eolmayeyo?",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
+  },
+  "ar": {
+   "w": "ذَهَبَ",
+   "pron": "dhahaba",
+   "es": "ir",
+   "en": "to go"
+  },
+  "ru": {
+   "w": "Здравствуйте",
+   "pron": "zdrástvuitie",
+   "es": "Hola (formal)",
+   "en": "Hello (formal)"
+  },
+  "hi": {
+   "w": "धन्यवाद",
+   "pron": "dhanyavaad",
    "es": "Gracias",
    "en": "Thank you"
   },
-  "pt": {
-   "w": "saber",
-   "pron": "sabér",
-   "es": "saber",
-   "en": "to know"
-  },
-  "zh": {
-   "w": "有",
-   "pron": "yǒu",
-   "es": "tener; haber",
-   "en": "to have; there is"
-  },
-  "ja": {
-   "w": "知る",
-   "pron": "shiru",
-   "es": "saber, conocer",
-   "en": "to know"
-  },
-  "ko": {
-   "w": "주다",
-   "pron": "juda",
-   "es": "dar",
-   "en": "to give"
-  },
-  "ar": {
-   "w": "إن شاء الله",
-   "pron": "in shaa' allaah",
-   "es": "Si Dios quiere / Ojalá",
-   "en": "God willing / Hopefully"
-  },
-  "ru": {
-   "w": "мочь",
-   "pron": "moch",
-   "es": "poder",
-   "en": "can / to be able to"
-  },
-  "hi": {
-   "w": "खाना",
-   "pron": "khaanaa",
-   "es": "comer",
-   "en": "to eat"
-  },
   "tr": {
-   "w": "anlamak",
-   "pron": "anlamák",
-   "es": "entender",
-   "en": "to understand"
+   "w": "Teşekkür ederim",
+   "pron": "teshekkiúr ederím",
+   "es": "Gracias",
+   "en": "Thank you"
   },
   "nl": {
-   "w": "willen",
-   "pron": "wílen",
-   "es": "querer",
-   "en": "to want"
+   "w": "zien",
+   "pron": "zin",
+   "es": "ver",
+   "en": "to see"
   },
   "el": {
-   "w": "μπορώ",
-   "pron": "boró",
-   "es": "poder",
-   "en": "can / to be able to"
+   "w": "Καληνύχτα",
+   "pron": "kaliníjta",
+   "es": "Buenas noches (al despedirse)",
+   "en": "Good night"
   }
  },
  "articulo": {
-  "fecha": "2026-12-02",
-  "idioma": "pt",
-  "flag": "🇵🇹",
+  "fecha": "2026-12-03",
+  "idioma": "zh",
+  "flag": "🇨🇳",
   "titulo": {
-   "es": "Portugués en 3 velocidades: tu plan para empezar hoy",
-   "en": "Portuguese at 3 speeds: your plan to start today"
+   "es": "Chino mandarín en 3 velocidades: tu plan para empezar hoy",
+   "en": "Mandarin Chinese at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇵🇹 Hoy toca Portugués. El portugués es la lengua más cercana al español: comparte gran parte del vocabulario y casi toda la gramática. Se habla en cuatro continentes y Brasil es su país con más hablantes. El reto principal para un hispanohablante es la pronunciación, con vocales nasales y sonidos más suaves.\n\nEmpieza por los verbos que más se usan: ser, estar, ter, haver, fazer. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, pronunciación y falsos amigos; semanas 2–3, verbos frecuentes y frases de viaje; semana 4, conversación diaria con nativos o un tutor.\n\nPlan medio (90 días): 90 días: 45 minutos al día. Primer mes, base de pronunciación y vocabulario; segundo mes, tiempos verbales y lectura sencilla; tercer mes, series y conversación para llegar a un nivel B1.\n\nPlan tranquilo (6 meses): 6 meses: 20–30 minutos al día. Avanza un tema por semana, repasa con tarjetas y añade una conversación semanal; al final podrás preparar el CAPLE o el Celpe-Bras.\n\nExámenes oficiales: CAPLE (ACESSO, CIPLE, DEPLE, DIPLE, DAPLE, DUPLE), Celpe-Bras, Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT.",
-   "en": "🇵🇹 Today's language is Portuguese. Portuguese is the language closest to Spanish: it shares much of the vocabulary and almost all of the grammar. It is spoken on four continents, and Brazil has the most speakers. The main challenge for Spanish speakers is pronunciation, with nasal vowels and softer sounds.\n\nStart with the most used verbs: ser, estar, ter, haver, fazer. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 intensive days: 1–2 hours daily. Week 1, pronunciation and false friends; weeks 2–3, frequent verbs and travel phrases; week 4, daily conversation with natives or a tutor.\n\nMedium plan (90 days): 90 days: 45 minutes a day. Month one, pronunciation and core vocabulary; month two, verb tenses and simple reading; month three, TV shows and conversation to reach a B1 level.\n\nRelaxed plan (6 months): 6 months: 20–30 minutes a day. Cover one topic per week, review with flashcards and add one weekly conversation; by the end you can prepare for CAPLE or Celpe-Bras.\n\nOfficial exams: CAPLE (ACESSO, CIPLE, DEPLE, DIPLE, DAPLE, DUPLE), Celpe-Bras, Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT."
+   "es": "🇨🇳 Hoy toca Chino mandarín. El chino mandarín es la lengua con más hablantes nativos del mundo. Es tonal: el tono de cada sílaba cambia su significado. A cambio, los verbos no se conjugan y la gramática básica es muy directa.\n\nEmpieza por los verbos que más se usan: 是, 有, 在, 去, 来. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, pinyin y tonos; semanas 2–3, las 20 frases y los 15 verbos clave con sus caracteres; semana 4, diálogos de viaje y nivel HSK 1.\n\nPlan medio (90 días): 90 días: 45 minutos al día. Primer mes, pinyin, tonos y frases; segundo mes, clasificadores y unos 150 caracteres; tercer mes, conversaciones sencillas y preparación del HSK 2.\n\nPlan tranquilo (6 meses): 6 meses: 20–30 minutos al día. Aprende unos 5 caracteres nuevos al día con repaso espaciado y añade audio diario; al final podrás preparar el HSK 3.\n\nExámenes oficiales: HSK (Hanyu Shuiping Kaoshi), HSKK (examen oral), Certificado de la Escuela Oficial de Idiomas (EOI), AP Chinese Language and Culture.",
+   "en": "🇨🇳 Today's language is Mandarin Chinese. Mandarin Chinese is the language with the most native speakers in the world. It is tonal: the tone of each syllable changes its meaning. In return, verbs are not conjugated and basic grammar is very straightforward.\n\nStart with the most used verbs: 是, 有, 在, 去, 来. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 intensive days: 1–2 hours daily. Week 1, pinyin and tones; weeks 2–3, the 20 key phrases and 15 verbs with their characters; week 4, travel dialogues and HSK 1 level.\n\nMedium plan (90 days): 90 days: 45 minutes a day. Month one, pinyin, tones and phrases; month two, measure words and about 150 characters; month three, simple conversations and HSK 2 preparation.\n\nRelaxed plan (6 months): 6 months: 20–30 minutes a day. Learn about 5 new characters a day with spaced review and add daily audio; by the end you can prepare for HSK 3.\n\nOfficial exams: HSK (Hanyu Shuiping Kaoshi), HSKK (examen oral), Certificado de la Escuela Oficial de Idiomas (EOI), AP Chinese Language and Culture."
   }
  }
 }

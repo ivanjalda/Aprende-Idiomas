@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-12-03 07:03 UTC",
+ "ultima_ejecucion": "2026-12-03 19:58 UTC",
  "web": "https://ivanjalda.github.io/Aprende-Idiomas/",
  "motores": [
   {
@@ -14,7 +14,7 @@
    "es": "Revisor y autocorrección",
    "en": "Checker and self-repair",
    "ok": true,
-   "dato": "6 avisos"
+   "dato": "5 avisos"
   },
   {
    "id": "pildora",
@@ -101,14 +101,14 @@
    "nivel": "pendiente",
    "idioma": "-",
    "texto": "enlace que no responde: https://www.unistrapg.it"
-  },
-  {
-   "nivel": "pendiente",
-   "idioma": "-",
-   "texto": "Telegram aun sin conectar (faltan las llaves del bot)"
   }
  ],
  "ejecuciones": [
+  {
+   "cuando": "2026-12-03 19:58 UTC",
+   "ok": true,
+   "avisos": 5
+  },
   {
    "cuando": "2026-12-03 07:03 UTC",
    "ok": true,

@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-03",
+ "fecha": "2026-12-04",
  "ideas": [
   "Ampliar las frases de Inglés (ahora 20)",
   "Ampliar las frases de Español (ahora 20)",
@@ -15,6 +15,12 @@
   "Ampliar las frases de Hindi (ahora 20)"
  ],
  "hechas": [
+  {
+   "fecha": "2026-12-04",
+   "hecho": [
+    "Reto del día nuevo (5 preguntas)"
+   ]
+  },
   {
    "fecha": "2026-12-03",
    "hecho": [
@@ -136,6 +142,10 @@
   {
    "fecha": "2026-12-03",
    "articulos": 5
+  },
+  {
+   "fecha": "2026-12-04",
+   "articulos": 6
   }
  ]
 }

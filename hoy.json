@@ -1,146 +1,146 @@
 {
- "fecha": "2026-12-03",
+ "fecha": "2026-12-04",
  "pildora": {
-  "idioma": "zh",
-  "flag": "🇨🇳",
+  "idioma": "ja",
+  "flag": "🇯🇵",
   "nombre": {
-   "es": "Chino mandarín",
-   "en": "Mandarin Chinese"
+   "es": "Japonés",
+   "en": "Japanese"
   },
   "verbo": {
-   "w": "说",
-   "pron": "shuō",
-   "es": "hablar; decir",
-   "en": "to speak; to say",
-   "ex": "我说一点儿中文。(Wǒ shuō yìdiǎnr Zhōngwén.)",
-   "ex_es": "Hablo un poco de chino.",
-   "ex_en": "I speak a little Chinese."
+   "w": "言う",
+   "pron": "iu",
+   "es": "decir",
+   "en": "to say",
+   "ex": "もう一度言ってください。(Mō ichido itte kudasai.)",
+   "ex_es": "Dígalo otra vez, por favor.",
+   "ex_en": "Please say it again."
   },
   "frase": {
-   "w": "我叫…",
-   "pron": "wǒ jiào…",
-   "es": "Me llamo...",
-   "en": "My name is..."
+   "w": "はじめまして",
+   "pron": "hajimemashite",
+   "es": "Encantado (al conocer a alguien)",
+   "en": "Nice to meet you"
   },
   "truco": {
-   "es": "Estudia los radicales (las partes que forman los caracteres): te ayudan a recordar el significado y a buscar en el diccionario.",
-   "en": "Study radicals (the parts that build characters): they help you remember meanings and look words up."
+   "es": "Busca palabras prestadas en katakana: muchas vienen del inglés y algunas del portugués, como パン (pan).",
+   "en": "Look for loanwords in katakana: many come from English and some from Portuguese, like パン (pan, bread)."
   },
   "tecnica": {
-   "id": "hablar-dia-uno",
+   "id": "palacio-memoria",
    "titulo": {
-    "es": "Habla desde el primer día",
-    "en": "Speak from day one"
+    "es": "Palacio de la memoria",
+    "en": "Memory palace"
    },
    "resumen": {
-    "es": "No esperes a 'saber suficiente'. Habla desde el primer día con frases hechas, aunque sea contigo mismo.",
-    "en": "Don't wait to 'know enough'. Speak from day one with set phrases, even to yourself."
+    "es": "Coloca cada palabra nueva en un lugar de tu casa con una imagen exagerada. Luego recorre la casa con la mente y aparecen solas.",
+    "en": "Place each new word in a spot in your home with an exaggerated image. Then walk through the house in your mind and they pop up."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "Nice to meet you",
-   "pron": "náis tu mít iu",
-   "es": "Encantado de conocerte",
-   "en": "Nice to meet you"
+   "w": "You're welcome",
+   "pron": "iur uélcam",
+   "es": "De nada",
+   "en": "You're welcome"
   },
   "es": {
-   "w": "Hasta luego",
-   "pron": "AHS-tah LWEH-goh",
-   "es": "Hasta luego",
-   "en": "See you later"
+   "w": "deber",
+   "pron": "deh-BEHR",
+   "es": "deber",
+   "en": "must / should / to owe"
   },
   "fr": {
-   "w": "Je ne comprends pas",
-   "pron": "ye ne comprán pa",
-   "es": "No entiendo",
-   "en": "I don't understand"
-  },
-  "de": {
-   "w": "haben",
-   "pron": "jáben",
-   "es": "tener / haber",
-   "en": "to have"
-  },
-  "it": {
-   "w": "Può parlare più lentamente?",
-   "pron": "puó parláre piú lentaménte",
-   "es": "¿Puede hablar más despacio?",
-   "en": "Can you speak more slowly?"
-  },
-  "pt": {
-   "w": "ser",
-   "pron": "ser",
-   "es": "ser",
-   "en": "to be (permanent)"
-  },
-  "zh": {
-   "w": "你叫什么名字？",
-   "pron": "nǐ jiào shénme míngzi?",
-   "es": "¿Cómo te llamas?",
-   "en": "What's your name?"
-  },
-  "ja": {
-   "w": "お願いします",
-   "pron": "onegai shimasu",
-   "es": "Por favor",
-   "en": "Please"
-  },
-  "ko": {
-   "w": "얼마예요?",
-   "pron": "eolmayeyo?",
-   "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
-  },
-  "ar": {
-   "w": "ذَهَبَ",
-   "pron": "dhahaba",
-   "es": "ir",
-   "en": "to go"
-  },
-  "ru": {
-   "w": "Здравствуйте",
-   "pron": "zdrástvuitie",
-   "es": "Hola (formal)",
-   "en": "Hello (formal)"
-  },
-  "hi": {
-   "w": "धन्यवाद",
-   "pron": "dhanyavaad",
-   "es": "Gracias",
-   "en": "Thank you"
-  },
-  "tr": {
-   "w": "Teşekkür ederim",
-   "pron": "teshekkiúr ederím",
-   "es": "Gracias",
-   "en": "Thank you"
-  },
-  "nl": {
-   "w": "zien",
-   "pron": "zin",
+   "w": "voir",
+   "pron": "vuár",
    "es": "ver",
    "en": "to see"
   },
+  "de": {
+   "w": "sagen",
+   "pron": "ságuen",
+   "es": "decir",
+   "en": "to say"
+  },
+  "it": {
+   "w": "potere",
+   "pron": "potére",
+   "es": "poder",
+   "en": "can / to be able to"
+  },
+  "pt": {
+   "w": "poder",
+   "pron": "podér",
+   "es": "poder",
+   "en": "can, to be able to"
+  },
+  "zh": {
+   "w": "来",
+   "pron": "lái",
+   "es": "venir",
+   "en": "to come"
+  },
+  "ja": {
+   "w": "はじめまして",
+   "pron": "hajimemashite",
+   "es": "Encantado (al conocer a alguien)",
+   "en": "Nice to meet you"
+  },
+  "ko": {
+   "w": "처음 뵙겠습니다",
+   "pron": "cheoeum boepgetseumnida",
+   "es": "Encantado (primera vez que nos vemos)",
+   "en": "Nice to meet you (first meeting)"
+  },
+  "ar": {
+   "w": "كَتَبَ",
+   "pron": "kataba",
+   "es": "escribir",
+   "en": "to write"
+  },
+  "ru": {
+   "w": "Пожалуйста",
+   "pron": "pazhálsta",
+   "es": "Por favor / De nada",
+   "en": "Please / You're welcome"
+  },
+  "hi": {
+   "w": "मैं ठीक हूँ",
+   "pron": "main thiik huun",
+   "es": "Estoy bien",
+   "en": "I'm fine"
+  },
+  "tr": {
+   "w": "Özür dilerim",
+   "pron": "ösiur dilerím",
+   "es": "Lo siento / Perdón",
+   "en": "I'm sorry"
+  },
+  "nl": {
+   "w": "maken",
+   "pron": "máken",
+   "es": "hacer / fabricar",
+   "en": "to make"
+  },
   "el": {
-   "w": "Καληνύχτα",
-   "pron": "kaliníjta",
-   "es": "Buenas noches (al despedirse)",
-   "en": "Good night"
+   "w": "Όχι",
+   "pron": "óji",
+   "es": "No",
+   "en": "No"
   }
  },
  "articulo": {
-  "fecha": "2026-12-03",
-  "idioma": "zh",
-  "flag": "🇨🇳",
+  "fecha": "2026-12-04",
+  "idioma": "ja",
+  "flag": "🇯🇵",
   "titulo": {
-   "es": "Chino mandarín en 3 velocidades: tu plan para empezar hoy",
-   "en": "Mandarin Chinese at 3 speeds: your plan to start today"
+   "es": "Japonés en 3 velocidades: tu plan para empezar hoy",
+   "en": "Japanese at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇨🇳 Hoy toca Chino mandarín. El chino mandarín es la lengua con más hablantes nativos del mundo. Es tonal: el tono de cada sílaba cambia su significado. A cambio, los verbos no se conjugan y la gramática básica es muy directa.\n\nEmpieza por los verbos que más se usan: 是, 有, 在, 去, 来. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, pinyin y tonos; semanas 2–3, las 20 frases y los 15 verbos clave con sus caracteres; semana 4, diálogos de viaje y nivel HSK 1.\n\nPlan medio (90 días): 90 días: 45 minutos al día. Primer mes, pinyin, tonos y frases; segundo mes, clasificadores y unos 150 caracteres; tercer mes, conversaciones sencillas y preparación del HSK 2.\n\nPlan tranquilo (6 meses): 6 meses: 20–30 minutos al día. Aprende unos 5 caracteres nuevos al día con repaso espaciado y añade audio diario; al final podrás preparar el HSK 3.\n\nExámenes oficiales: HSK (Hanyu Shuiping Kaoshi), HSKK (examen oral), Certificado de la Escuela Oficial de Idiomas (EOI), AP Chinese Language and Culture.",
-   "en": "🇨🇳 Today's language is Mandarin Chinese. Mandarin Chinese is the language with the most native speakers in the world. It is tonal: the tone of each syllable changes its meaning. In return, verbs are not conjugated and basic grammar is very straightforward.\n\nStart with the most used verbs: 是, 有, 在, 去, 来. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 intensive days: 1–2 hours daily. Week 1, pinyin and tones; weeks 2–3, the 20 key phrases and 15 verbs with their characters; week 4, travel dialogues and HSK 1 level.\n\nMedium plan (90 days): 90 days: 45 minutes a day. Month one, pinyin, tones and phrases; month two, measure words and about 150 characters; month three, simple conversations and HSK 2 preparation.\n\nRelaxed plan (6 months): 6 months: 20–30 minutes a day. Learn about 5 new characters a day with spaced review and add daily audio; by the end you can prepare for HSK 3.\n\nOfficial exams: HSK (Hanyu Shuiping Kaoshi), HSKK (examen oral), Certificado de la Escuela Oficial de Idiomas (EOI), AP Chinese Language and Culture."
+   "es": "🇯🇵 Hoy toca Japonés. El japonés es la lengua de Japón y la puerta al anime, el manga, la tecnología y una cultura milenaria. Su pronunciación es muy fácil para hispanohablantes, porque tiene las mismas cinco vocales. El reto está en la escritura y en el orden de la frase, con el verbo al final.\n\nEmpieza por los verbos que más se usan: する, ある, いる, なる, 行く. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, hiragana; semana 2, katakana; semanas 3–4, las 20 frases clave, los 15 verbos en forma -masu y diálogos de viaje.\n\nPlan medio (90 días): 90 días: 45 minutos al día. Primer mes, los dos silabarios y frases; segundo mes, partículas, verbos y los primeros 100 kanji; tercer mes, lectura sencilla y preparación del JLPT N5.\n\nPlan tranquilo (6 meses): 6 meses: 20–30 minutos al día. Avanza un punto de gramática por semana, aprende unos 3 kanji al día con repaso espaciado y escucha audio a diario; al final podrás preparar el JLPT N4.\n\nExámenes oficiales: JLPT (Japanese-Language Proficiency Test / 日本語能力試験), Certificado de la Escuela Oficial de Idiomas (EOI), AP Japanese Language and Culture, ACTFL OPI / OPIc / WPT.",
+   "en": "🇯🇵 Today's language is Japanese. Japanese is the language of Japan and the gateway to anime, manga, technology and an ancient culture. Its pronunciation is easy for Spanish speakers, since it has the same five vowels. The challenge lies in the writing system and in word order, with the verb at the end.\n\nStart with the most used verbs: する, ある, いる, なる, 行く. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 intensive days: 1–2 hours daily. Week 1, hiragana; week 2, katakana; weeks 3–4, the 20 key phrases, the 15 verbs in -masu form and travel dialogues.\n\nMedium plan (90 days): 90 days: 45 minutes a day. Month one, both syllabaries and phrases; month two, particles, verbs and the first 100 kanji; month three, simple reading and JLPT N5 preparation.\n\nRelaxed plan (6 months): 6 months: 20–30 minutes a day. Cover one grammar point per week, learn about 3 kanji a day with spaced review and listen to audio daily; by the end you can prepare for JLPT N4.\n\nOfficial exams: JLPT (Japanese-Language Proficiency Test / 日本語能力試験), Certificado de la Escuela Oficial de Idiomas (EOI), AP Japanese Language and Culture, ACTFL OPI / OPIc / WPT."
   }
  }
 }

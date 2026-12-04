@@ -1,98 +1,72 @@
 {
- "fecha": "2026-12-03",
- "idioma": "nl",
- "flag": "🇳🇱",
+ "fecha": "2026-12-04",
+ "idioma": "el",
+ "flag": "🇬🇷",
  "nombre": {
-  "es": "Neerlandés",
-  "en": "Dutch"
+  "es": "Griego",
+  "en": "Greek"
  },
  "preguntas": [
   {
-   "w": "Hallo",
-   "pron": "hálo",
+   "w": "πίνω",
+   "pron": "píno",
    "opciones": [
+    {
+     "es": "entender",
+     "en": "to understand",
+     "ok": false
+    },
+    {
+     "es": "beber",
+     "en": "to drink",
+     "ok": true
+    },
+    {
+     "es": "querer",
+     "en": "to want",
+     "ok": false
+    },
+    {
+     "es": "Me llamo…",
+     "en": "My name is…",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "Καλημέρα",
+   "pron": "kaliméra",
+   "opciones": [
+    {
+     "es": "Buenos días",
+     "en": "Good morning",
+     "ok": true
+    },
     {
      "es": "venir",
      "en": "to come",
      "ok": false
     },
     {
-     "es": "Hola",
-     "en": "Hello",
-     "ok": true
-    },
-    {
-     "es": "tener / haber",
-     "en": "to have",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "zien",
-   "pron": "zin",
-   "opciones": [
-    {
      "es": "La cuenta, por favor",
      "en": "The bill, please",
      "ok": false
     },
     {
-     "es": "ver",
-     "en": "to see",
-     "ok": true
-    },
-    {
-     "es": "¿Puede repetirlo?",
-     "en": "Could you repeat that?",
-     "ok": false
-    },
-    {
-     "es": "querer",
-     "en": "to want",
+     "es": "Vale / De acuerdo",
+     "en": "OK",
      "ok": false
     }
    ]
   },
   {
-   "w": "Ja",
-   "pron": "ia",
+   "w": "Γεια σου",
+   "pron": "ia su",
    "opciones": [
     {
-     "es": "Sí",
-     "en": "Yes",
+     "es": "Hola / Adiós (informal)",
+     "en": "Hi / Bye (informal)",
      "ok": true
-    },
-    {
-     "es": "Bien, gracias",
-     "en": "Fine, thanks",
-     "ok": false
-    },
-    {
-     "es": "Hola",
-     "en": "Hello",
-     "ok": false
-    },
-    {
-     "es": "Por favor / Aquí tienes",
-     "en": "Please / Here you are",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "De rekening, alstublieft",
-   "pron": "de rékening, álstüblift",
-   "opciones": [
-    {
-     "es": "La cuenta, por favor",
-     "en": "The bill, please",
-     "ok": true
-    },
-    {
-     "es": "ver",
-     "en": "to see",
-     "ok": false
     },
     {
      "es": "poder",
@@ -100,35 +74,66 @@
      "ok": false
     },
     {
-     "es": "hacer",
-     "en": "to do",
+     "es": "ser / estar",
+     "en": "to be",
+     "ok": false
+    },
+    {
+     "es": "Me llamo…",
+     "en": "My name is…",
      "ok": false
     }
    ]
   },
   {
-   "w": "hebben",
-   "pron": "hében (h aspirada)",
+   "w": "λέω",
+   "pron": "léo",
    "opciones": [
     {
-     "es": "saber",
-     "en": "to know",
+     "es": "beber",
+     "en": "to drink",
      "ok": false
     },
     {
-     "es": "tener / haber",
-     "en": "to have",
+     "es": "querer",
+     "en": "to want",
+     "ok": false
+    },
+    {
+     "es": "decir",
+     "en": "to say",
      "ok": true
     },
     {
-     "es": "Chao (informal)",
-     "en": "Bye (informal)",
+     "es": "Perdón / Disculpe",
+     "en": "Sorry / Excuse me",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "Τον λογαριασμό, παρακαλώ",
+   "pron": "ton logariazmó, parakaló",
+   "opciones": [
+    {
+     "es": "Por favor / De nada",
+     "en": "Please / You're welcome",
      "ok": false
     },
     {
-     "es": "Encantado / Encantada",
-     "en": "Nice to meet you",
+     "es": "¡Ayuda!",
+     "en": "Help!",
      "ok": false
+    },
+    {
+     "es": "ir",
+     "en": "to go",
+     "ok": false
+    },
+    {
+     "es": "La cuenta, por favor",
+     "en": "The bill, please",
+     "ok": true
     }
    ]
   }

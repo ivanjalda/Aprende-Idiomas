@@ -1,139 +1,134 @@
 {
- "fecha": "2026-12-04",
- "idioma": "el",
- "flag": "🇬🇷",
+ "fecha": "2026-12-05",
+ "idioma": "en",
+ "flag": "🇬🇧",
  "nombre": {
-  "es": "Griego",
-  "en": "Greek"
+  "es": "Inglés",
+  "en": "English"
  },
  "preguntas": [
   {
-   "w": "πίνω",
-   "pron": "píno",
+   "w": "Goodbye",
+   "pron": "gudbái",
    "opciones": [
     {
-     "es": "entender",
-     "en": "to understand",
+     "es": "hacer (y auxiliar de preguntas)",
+     "en": "to do",
      "ok": false
     },
     {
-     "es": "beber",
-     "en": "to drink",
+     "es": "Adiós",
+     "en": "Goodbye",
      "ok": true
     },
     {
-     "es": "querer",
-     "en": "to want",
-     "ok": false
-    },
-    {
-     "es": "Me llamo…",
-     "en": "My name is…",
+     "es": "Por favor",
+     "en": "Please",
      "ok": false
     }
    ]
   },
   {
-   "w": "Καλημέρα",
-   "pron": "kaliméra",
+   "w": "Could you speak more slowly, please?",
+   "pron": "kud iu spík mor slóuli, plíis",
    "opciones": [
     {
-     "es": "Buenos días",
-     "en": "Good morning",
+     "es": "¿Cómo te llamas?",
+     "en": "What's your name?",
+     "ok": false
+    },
+    {
+     "es": "pensar / creer",
+     "en": "to think",
+     "ok": false
+    },
+    {
+     "es": "¿Podría hablar más despacio, por favor?",
+     "en": "Could you speak more slowly, please?",
      "ok": true
     },
     {
-     "es": "venir",
-     "en": "to come",
-     "ok": false
-    },
-    {
-     "es": "La cuenta, por favor",
-     "en": "The bill, please",
-     "ok": false
-    },
-    {
-     "es": "Vale / De acuerdo",
-     "en": "OK",
+     "es": "¿Cuánto cuesta?",
+     "en": "How much is it?",
      "ok": false
     }
    ]
   },
   {
-   "w": "Γεια σου",
-   "pron": "ia su",
+   "w": "be",
+   "pron": "bi",
    "opciones": [
     {
-     "es": "Hola / Adiós (informal)",
-     "en": "Hi / Bye (informal)",
-     "ok": true
+     "es": "decir",
+     "en": "to say",
+     "ok": false
     },
     {
-     "es": "poder",
-     "en": "can / to be able to",
+     "es": "Gracias",
+     "en": "Thank you",
+     "ok": false
+    },
+    {
+     "es": "No entiendo",
+     "en": "I don't understand",
      "ok": false
     },
     {
      "es": "ser / estar",
      "en": "to be",
-     "ok": false
-    },
-    {
-     "es": "Me llamo…",
-     "en": "My name is…",
-     "ok": false
+     "ok": true
     }
    ]
   },
   {
-   "w": "λέω",
-   "pron": "léo",
+   "w": "take",
+   "pron": "téik",
    "opciones": [
     {
-     "es": "beber",
-     "en": "to drink",
-     "ok": false
-    },
-    {
-     "es": "querer",
-     "en": "to want",
+     "es": "¿Me trae la cuenta, por favor? (en EE. UU. se dice \"check\")",
+     "en": "Can I have the bill, please? (\"check\" in the US)",
      "ok": false
     },
     {
      "es": "decir",
      "en": "to say",
-     "ok": true
+     "ok": false
     },
     {
-     "es": "Perdón / Disculpe",
-     "en": "Sorry / Excuse me",
+     "es": "Disculpe / Perdone",
+     "en": "Excuse me",
      "ok": false
+    },
+    {
+     "es": "tomar / coger / llevar",
+     "en": "to take",
+     "ok": true
     }
    ]
   },
   {
-   "w": "Τον λογαριασμό, παρακαλώ",
-   "pron": "ton logariazmó, parakaló",
+   "w": "I need help",
+   "pron": "ai níid jelp",
    "opciones": [
     {
-     "es": "Por favor / De nada",
-     "en": "Please / You're welcome",
-     "ok": false
-    },
-    {
-     "es": "¡Ayuda!",
-     "en": "Help!",
-     "ok": false
-    },
-    {
-     "es": "ir",
-     "en": "to go",
-     "ok": false
-    },
-    {
-     "es": "La cuenta, por favor",
-     "en": "The bill, please",
+     "es": "Necesito ayuda",
+     "en": "I need help",
      "ok": true
+    },
+    {
+     "es": "De nada",
+     "en": "You're welcome",
+     "ok": false
+    },
+    {
+     "es": "Hasta luego",
+     "en": "See you later",
+     "ok": false
+    },
+    {
+     "es": "¿Cómo estás?",
+     "en": "How are you?",
+     "ok": false
     }
    ]
   }

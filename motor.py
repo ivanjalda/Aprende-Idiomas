@@ -139,8 +139,8 @@ def articulo_del_dia(idiomas, pildora, hoy):
             "titulo": {"es": es[0], "en": en[0]}, "texto": {"es": es[1], "en": en[1]}}
 
 
-def publicaciones(pildora, hoy):
-    """Textos listos para cada red social (el robot de publicacion los usa tal cual)."""
+def publicaciones_base(pildora, hoy):
+    """Textos de la píldora del día (también para Telegram)."""
     v, f = pildora.get("verbo") or {}, pildora.get("frase") or {}
     n = pildora.get("nombre") or {}
     fl = pildora.get("flag") or ""
@@ -163,6 +163,74 @@ def publicaciones(pildora, hoy):
         "x": {"es": base_es[:240], "en": base_en[:240]},
         "telegram": {"es": base_es, "en": base_en},
     }
+
+
+TEMAS = ["palabras", "examen", "reto", "pensar", "falsos", "premium", "premium"]
+
+
+def tema_del_dia(hoy, pildora, palabras, idiomas):
+    """Cada día de la semana un tema distinto, con su página de destino en inglés y en español."""
+    tema = TEMAS[hoy.weekday()]
+    es = en = ""
+    enl_es, enl_en = WEB + "guias/", WEB + "guides/"
+    if tema == "palabras" and palabras:
+        filas = list(palabras.items())[:8]
+        es = "🌍 «Palabra del día» en %d idiomas:\n" % len(filas) + "\n".join("%s %s = %s" % ((idiomas.get(c) or {}).get("flag", ""), p.get("w"), p.get("es")) for c, p in filas)
+        en = "🌍 Word of the day in %d languages:\n" % len(filas) + "\n".join("%s %s = %s" % ((idiomas.get(c) or {}).get("flag", ""), p.get("w"), p.get("en")) for c, p in filas)
+    elif tema == "examen":
+        ex = (leer("examenes_resumen.json", {}) or {}).get("examenes", [])
+        if ex:
+            e = ex[(hoy.toordinal() // 7) % len(ex)]
+            partes_es = ", ".join("%s %s%%" % (p["nombre"]["es"], p["peso"]) for p in e.get("partes", []) if p.get("peso"))
+            partes_en = ", ".join("%s %s%%" % (p["nombre"]["en"], p["peso"]) for p in e.get("partes", []) if p.get("peso"))
+            es = "🎓 Así es el %s%s.%s\nGuía completa gratis 👇" % (e["nombre"], (" (%d min)" % e["duracion_min"]) if e.get("duracion_min") else "", (" Peso oficial: " + partes_es + ".") if partes_es else "")
+            en = "🎓 This is the %s%s.%s\nFree full guide 👇" % (e["nombre"], (" (%d min)" % e["duracion_min"]) if e.get("duracion_min") else "", (" Official weight: " + partes_en + ".") if partes_en else "")
+            enl_es, enl_en = WEB + "guias/%s.html" % e["id"], WEB + "guides/%s.html" % e["id"]
+    elif tema == "reto":
+        r = leer("reto.json", {}) or {}
+        q = (r.get("preguntas") or [None])[0]
+        if q:
+            es = "🏆 Reto del día %s: ¿qué significa «%s» (%s)? Responde en comentarios; mañana la solución." % (r.get("flag", ""), q.get("w"), q.get("pron", ""))
+            en = "🏆 Daily challenge %s: what does «%s» (%s) mean? Answer in the comments; solution tomorrow." % (r.get("flag", ""), q.get("w"), q.get("pron", ""))
+            enl_es, enl_en = WEB + "?lang=es", WEB + "?lang=en"
+    elif tema == "pensar":
+        m = (leer("metodo_cerebro.json", {}) or {}).get("pensar", [])
+        if m:
+            x = m[(hoy.toordinal() // 7) % len(m)]
+            es = "🧠 Piensa en el idioma: %s. %s" % (x["titulo"]["es"], x["resumen"]["es"])
+            en = "🧠 Think in the language: %s. %s" % (x["titulo"]["en"], x["resumen"]["en"])
+            enl_es, enl_en = WEB + "guias/pensar-en-otro-idioma.html", WEB + "guides/how-to-think-in-another-language.html"
+    elif tema == "falsos":
+        L = idiomas.get(pildora.get("idioma"), {})
+        ff = L.get("false_friends") or []
+        if ff:
+            x = ff[hoy.toordinal() % len(ff)]
+            es = "⚠️ Trampa en %s: «%s» parece «%s», pero significa %s." % (L["name"]["es"], x.get("w"), x.get("looks_like_es"), x.get("real_es"))
+            en = "⚠️ %s trap: «%s» looks like «%s», but it means %s." % (L["name"]["en"], x.get("w"), x.get("looks_like_es"), x.get("real_en"))
+    if tema == "premium" or not es:
+        tema = "premium"
+        es = "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos."
+        en = "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts."
+        enl_es, enl_en = WEB + "?lang=es#premium", WEB + "?lang=en#premium"
+    return {"tema": tema, "es": es, "en": en, "enlace_es": enl_es, "enlace_en": enl_en}
+
+
+def publicaciones(pildora, hoy, tema=None):
+    """Textos listos para cada red social (salen solos tras la revisión, con botón de veto en Telegram)."""
+    base = publicaciones_base(pildora, hoy)
+    if tema:
+        tags_es = "#AprendeIdiomas #idiomas #aprenderingles #LinguaTurbo"
+        tags_en = "#LearnLanguages #languagelearning #learnspanish #LinguaTurbo"
+        t_es = "%s\n\n%s" % (tema["es"], tema["enlace_es"])
+        t_en = "%s\n\n%s" % (tema["en"], tema["enlace_en"])
+        base["tema"] = tema["tema"]
+        base["veto"] = True
+        base["instagram"] = {"es": t_es + "\n\n" + tags_es, "en": t_en + "\n\n" + tags_en}
+        base["facebook"] = {"es": t_es, "en": t_en}
+        base["tiktok"] = {"es": t_es[:2000] + "\n" + tags_es, "en": t_en[:2000] + "\n" + tags_en}
+        base["pinterest"].update({"es": t_es, "en": t_en, "enlace": tema["enlace_en"], "enlace_es": tema["enlace_es"]})
+        base["x"] = {"es": t_es[:270], "en": t_en[:270]}
+    return base
 
 
 # ------------------------------------------------------------------ telegram
@@ -189,6 +257,16 @@ def h(s):
     return (str(s or "")).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
 
 
+def alternas(c, d, url):
+    """Enlaza la página en español con su guía en inglés (para Google y Bing)."""
+    try:
+        import guias_busqueda
+        en = WEB + "guides/%s.html" % guias_busqueda.slug_en(d)
+        return '<link rel="alternate" hreflang="es" href="%s"><link rel="alternate" hreflang="en" href="%s">' % (url, en)
+    except Exception:
+        return ""
+
+
 def pagina_idioma(c, d):
     n = d.get("name", {}).get("es", c)
     titulo = "Aprende %s gratis: verbos clave, frases, exámenes oficiales y plan de estudio" % n
@@ -203,7 +281,7 @@ def pagina_idioma(c, d):
                      "provider": {"@type": "Organization", "name": "LinguaTurbo", "url": WEB, "logo": WEB + "logo.png"},
                      "isAccessibleForFree": True}, ensure_ascii=False)
     return """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s">
+<title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s">%s
 <meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:image" content="%sog.png"><meta property="og:url" content="%s">
 <link rel="icon" type="image/svg+xml" href="logo.svg"><link rel="stylesheet" href="style.css?v=3"><script type="application/ld+json">%s</script></head>
 <body><header class="top"><div class="wrap top-in"><a class="brand" href="./"><img src="logo.svg" alt="LinguaTurbo"><span>LinguaTurbo<small>Aprende rápido, directo y sencillo</small></span></a>
@@ -217,7 +295,7 @@ def pagina_idioma(c, d):
 </div><aside><div class="card"><h2>Exámenes oficiales</h2><ul>%s</ul></div><div class="card"><h2>Trucos</h2><ul>%s</ul></div>
 <div class="card"><h2>Más idiomas</h2>%s</div></aside></div></div></main>
 <footer><div class="wrap"><div class="copy">© Community16 LLC · <a href="privacidad.html">Privacidad</a> · <a href="legal.html">Aviso legal</a></div></div></footer></body></html>""" % (
-        h(titulo), h(desc), url, h(titulo), h(desc), WEB, url, ld, c, c, d.get("flag", ""), h(n), h(desc), c, c,
+        h(titulo), h(desc), url, alternas(c, d, url), h(titulo), h(desc), WEB, url, ld, c, c, d.get("flag", ""), h(n), h(desc), c, c,
         h(n), h((d.get("intro") or {}).get("es")), h(n), filas(d.get("verbs", [])), h(n), filas(d.get("phrases", [])),
         h((pl.get("rapido") or {}).get("es")), h((pl.get("medio") or {}).get("es")), h((pl.get("lento") or {}).get("es")), ex, trucos,
         " ".join('<a class="tag" href="%s.html">%s</a>' % (SLUG[k], h(v.get("name", {}).get("es"))) for k, v in sorted(IDIOMAS_ACT.items()) if k != c))
@@ -527,7 +605,7 @@ def main():
     arts.insert(0, art)
     guardar("articulos.json", arts[:60])
 
-    pub = publicaciones(pildora, hoy)
+    pub = publicaciones(pildora, hoy, tema_del_dia(hoy, pildora, palabras, idiomas))
     hist = leer("publicaciones.json", {}) or {}
     pasadas = [p for p in hist.get("historial", []) if p.get("fecha") != str(hoy)]
     guardar("publicaciones.json", {"hoy": pub, "historial": ([pub] + pasadas)[:30]})
@@ -554,6 +632,14 @@ def main():
     # sitemap para Google y Bing
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     paginas = generar_paginas(idiomas)
+    try:
+        import guias_busqueda
+        guias_busqueda.main()
+    except Exception as ex:
+        print("Guías de búsqueda: no se pudieron regenerar (%s)" % ex)
+    for carpeta in ("guides", "guias"):
+        if os.path.isdir(ruta(carpeta)):
+            paginas += ["%s/%s" % (carpeta, n) if n != "index.html" else carpeta + "/" for n in sorted(os.listdir(ruta(carpeta))) if n.endswith(".html")]
     for u in ["", "privacidad.html", "legal.html"] + paginas:
         sm.append("<url><loc>%s%s</loc><lastmod>%s</lastmod></url>" % (WEB, u, hoy))
     sm.append("</urlset>")

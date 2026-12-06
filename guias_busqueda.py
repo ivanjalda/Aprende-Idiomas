@@ -1,0 +1,315 @@
+# -*- coding: utf-8 -*-
+"""LinguaTurbo · Páginas de búsqueda (SEO) en inglés y español para EE. UU. y España.
+
+Genera páginas estáticas que Google y Bing leen sin JavaScript, a partir SOLO de los datos reales
+de la web (lang_XX.json, examenes_resumen.json, metodo_cerebro.json). No inventa cifras.
+  guides/  -> inglés (EE. UU.)      guias/ -> español
+Cada página: título y descripción pensados para lo que busca la gente, enlace a su versión en el
+otro idioma (hreflang), datos estructurados (Course/Article + FAQPage + BreadcrumbList) y botones
+para empezar gratis. Uso: python3 guias_busqueda.py
+"""
+import json
+import os
+from html import escape as h
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+WEB = "https://linguaturbo.com/"
+CODIGOS = ["en", "es", "fr", "de", "it", "pt", "zh", "ja", "ko", "ar", "ru", "hi", "tr", "nl", "el"]
+SLUG_ES = {"en": "ingles", "es": "espanol", "fr": "frances", "de": "aleman", "it": "italiano", "pt": "portugues",
+           "zh": "chino", "ja": "japones", "ko": "coreano", "ar": "arabe", "ru": "ruso", "hi": "hindi",
+           "tr": "turco", "nl": "neerlandes", "el": "griego"}
+
+
+def leer(n, d=None):
+    try:
+        return json.load(open(os.path.join(AQUI, n), encoding="utf-8"))
+    except Exception:
+        return d
+
+
+def slug_en(d):
+    return "learn-" + d["name"]["en"].lower().replace(" ", "-").replace("(", "").replace(")", "")
+
+
+T = {
+    "en": {"home": "Home", "guides": "Guides", "start": "Start free — no card needed", "premium": "Get the daily pill",
+           "train": "Train now", "other": "Other guides", "faq": "Frequently asked questions",
+           "cta_t": "Learn faster with LinguaTurbo", "cta_p": "Daily challenges and streaks, key verbs and phrases with audio, a smart trainer and official exam summaries. Free to start.",
+           "langname": "Español", "lema": "Learn fast, direct and simple", "legal": "Legal notice", "priv": "Privacy",
+           "hub_t": "Free language and exam guides", "hub_d": "Free guides to learn 15 languages and pass official exams (TOEFL, IELTS, Duolingo English Test, DELE, DELF, Goethe, JLPT, HSK…). By LinguaTurbo.",
+           "hub_h1": "Free guides: languages and official exams", "langs": "Learn a language", "exams": "Official exam guides", "topics": "Study smarter"},
+    "es": {"home": "Inicio", "guides": "Guías", "start": "Empieza gratis, sin tarjeta", "premium": "Recibe la píldora diaria",
+           "train": "Entrenar ahora", "other": "Otras guías", "faq": "Preguntas frecuentes",
+           "cta_t": "Aprende más rápido con LinguaTurbo", "cta_p": "Retos diarios y rachas, verbos y frases clave con audio, entrenador inteligente y resúmenes de exámenes oficiales. Gratis para empezar.",
+           "langname": "English", "lema": "Aprende rápido, directo y sencillo", "legal": "Aviso legal", "priv": "Privacidad",
+           "hub_t": "Guías gratis de idiomas y exámenes oficiales", "hub_d": "Guías gratis para aprender 15 idiomas y aprobar exámenes oficiales (EOI, Cambridge, TOEFL, IELTS, DELE, DELF, Goethe, JLPT, HSK…). De LinguaTurbo.",
+           "hub_h1": "Guías gratis: idiomas y exámenes oficiales", "langs": "Aprende un idioma", "exams": "Guías de exámenes oficiales", "topics": "Estudia mejor"},
+}
+
+
+def pagina(ui, ruta, titulo, desc, h1, cuerpo, faqs, alterna=None, tipo="Article", migas=None):
+    """ruta: 'guides/x.html'. alterna: ruta de la versión en el otro idioma."""
+    t = T[ui]
+    url = WEB + ruta
+    ld = [{"@context": "https://schema.org", "@type": tipo, "name": h1, "headline": h1, "description": desc,
+           "inLanguage": ui, "url": url, "image": WEB + "og.png",
+           ("provider" if tipo == "Course" else "publisher"): {"@type": "Organization", "name": "LinguaTurbo", "url": WEB, "logo": WEB + "logo.png"}}]
+    if tipo == "Course":
+        ld[0]["isAccessibleForFree"] = True
+        ld[0]["hasCourseInstance"] = {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "PT15M"}
+        ld[0]["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "USD", "category": "Free"}
+    if faqs:
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]})
+    hub = "guides/" if ui == "en" else "guias/"
+    ld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "LinguaTurbo", "item": WEB},
+        {"@type": "ListItem", "position": 2, "name": t["guides"], "item": WEB + hub},
+        {"@type": "ListItem", "position": 3, "name": h1, "item": url}]})
+    alt = ""
+    if alterna:
+        alt = '<link rel="alternate" hreflang="%s" href="%s">\n<link rel="alternate" hreflang="%s" href="%s">\n' % (
+            ui, url, "es" if ui == "en" else "en", WEB + alterna)
+    raiz = "../"
+    faq_html = ""
+    if faqs:
+        faq_html = '<div class="card"><h2>%s</h2>%s</div>' % (t["faq"], "".join(
+            '<details class="faq"><summary>%s</summary><p>%s</p></details>' % (h(q), h(a)) for q, a in faqs))
+    otro = ('<a class="btn sm" href="%s%s" hreflang="%s">%s</a>' % (raiz, alterna, "es" if ui == "en" else "en", t["langname"])) if alterna else ""
+    app = raiz + ("?lang=en" if ui == "en" else "?lang=es")
+    return """<!DOCTYPE html>
+<html lang="%(ui)s">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>%(titulo)s</title>
+<meta name="description" content="%(desc)s">
+<link rel="canonical" href="%(url)s">
+%(alt)s<meta property="og:type" content="article"><meta property="og:site_name" content="LinguaTurbo">
+<meta property="og:title" content="%(titulo)s"><meta property="og:description" content="%(desc)s">
+<meta property="og:image" content="%(web)sog.png"><meta property="og:url" content="%(url)s">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="%(raiz)slogo.svg">
+<link rel="stylesheet" href="%(raiz)sstyle.css?v=8">
+<script type="application/ld+json">%(ld)s</script>
+</head>
+<body>
+<header class="top"><div class="wrap top-in">
+ <a class="brand" href="%(app)s"><img src="%(raiz)slogo.svg" alt="LinguaTurbo"><span>LinguaTurbo<small>%(lema)s</small></span></a>
+ <nav class="menu sub"><a href="%(app)s">%(home)s</a><a href="%(raiz)s%(hub)s">%(guides)s</a><a href="%(app)s#premium">⭐ Premium</a></nav>
+ <div class="tools">%(otro)s<a class="btn sm pri" href="%(app)s#cuenta">%(start)s</a></div>
+</div></header>
+<main><div class="wrap">
+<nav class="migas"><a href="%(app)s">LinguaTurbo</a> › <a href="%(raiz)s%(hub)s">%(guides)s</a> › %(h1)s</nav>
+<div class="hero"><h1>%(h1)s</h1><p>%(desc)s</p><a class="btn acc" href="%(app)s#cuenta">%(start)s</a> <a class="btn" href="%(app)s#premium">%(premium)s</a></div>
+<div class="grid2"><div>%(cuerpo)s%(faq)s</div>
+<aside><div class="card" style="border-color:var(--pri)"><h3>🚀 %(cta_t)s</h3><p class="muted">%(cta_p)s</p><a class="btn pri" href="%(app)s#cuenta">%(start)s</a></div>%(laterales)s</aside></div>
+</div></main>
+<footer><div class="wrap"><div class="copy">© 2026 Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="mailto:info@linguaturbo.com">info@linguaturbo.com</a> · <a href="%(raiz)slegal.html">%(legal)s</a> · <a href="%(raiz)sprivacidad.html">%(priv)s</a></div></div></footer>
+</body>
+</html>
+""" % {"ui": ui, "titulo": h(titulo), "desc": h(desc), "url": url, "alt": alt, "web": WEB, "raiz": raiz,
+       "ld": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "app": app, "lema": t["lema"], "home": t["home"],
+       "hub": hub, "guides": t["guides"], "otro": otro, "start": t["start"], "h1": h(h1), "premium": t["premium"],
+       "cuerpo": cuerpo, "faq": faq_html, "cta_t": t["cta_t"], "cta_p": t["cta_p"], "laterales": LATERAL.get(ui, ""),
+       "legal": t["legal"], "priv": t["priv"]}
+
+
+LATERAL = {}
+
+
+def tabla(filas, cab):
+    return '<table class="t"><tr>%s</tr>%s</table>' % ("".join("<th>%s</th>" % h(c) for c in cab),
+                                                       "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % h(str(x or "")) for x in f) for f in filas))
+
+
+# ---------------------------------------------------------------- páginas de idioma (inglés, para EE. UU.)
+def paginas_idioma(langs, salida):
+    for c, d in langs.items():
+        n = d["name"]["en"]
+        ruta = "guides/%s.html" % slug_en(d)
+        alt = "%s.html" % SLUG_ES[c]
+        fsi = d.get("fsi_hours")
+        titulo = "How to Learn %s Fast: Key Verbs, Phrases & a 30-Day Plan (Free)" % n
+        desc = "Learn %s starting with what people actually use: the %d most useful verbs, %d everyday phrases with pronunciation, a 30, 90 or 180-day plan and the official exams." % (
+            n, len(d.get("verbs", [])), len(d.get("phrases", [])))
+        pl = d.get("plans", {})
+        cuerpo = '<div class="card"><h2>Why learn %s</h2><p>%s</p>%s</div>' % (h(n), h(d["intro"]["en"]),
+            ('<p><b>How long does it take?</b> The US Foreign Service Institute (FSI) estimates about <b>%d class hours</b> for an English speaker to reach professional working proficiency.</p>' % fsi) if fsi else "")
+        cuerpo += '<div class="card"><h2>The %d %s verbs you need first</h2>%s</div>' % (len(d.get("verbs", [])), h(n),
+            tabla([(v.get("w"), v.get("pron"), v.get("en"), v.get("ex")) for v in d.get("verbs", [])], ["Verb", "Say it", "Meaning", "Example"]))
+        cuerpo += '<div class="card"><h2>Everyday %s phrases</h2>%s</div>' % (h(n),
+            tabla([(p.get("w"), p.get("pron"), p.get("en")) for p in d.get("phrases", [])], ["Phrase", "Say it", "Meaning"]))
+        cuerpo += '<div class="card"><h2>Your study plan</h2><p><b>⚡ Fast (30 days):</b> %s</p><p><b>⚖️ Medium (90 days):</b> %s</p><p><b>🌱 Relaxed (6 months):</b> %s</p></div>' % (
+            h((pl.get("rapido") or {}).get("en", "")), h((pl.get("medio") or {}).get("en", "")), h((pl.get("lento") or {}).get("en", "")))
+        tips = d.get("tips", [])
+        if tips:
+            cuerpo += '<div class="card"><h2>Tips to learn %s faster</h2><ul>%s</ul></div>' % (h(n), "".join("<li>%s</li>" % h(x.get("en", "")) for x in tips))
+        ex = d.get("exams", [])
+        if ex:
+            cuerpo += '<div class="card"><h2>Official %s exams</h2>%s</div>' % (h(n), tabla([(e.get("name"), e.get("body"), e.get("levels")) for e in ex], ["Exam", "Body", "Levels"]))
+        faqs = []
+        if fsi:
+            faqs.append(("How long does it take to learn %s?" % n, "The US Foreign Service Institute estimates about %d class hours for an English speaker to reach professional working proficiency. With 15 minutes a day of the most frequent words you can hold basic conversations much sooner." % fsi))
+        faqs.append(("What is the fastest way to learn %s?" % n, "Start with the most frequent verbs and phrases, review them with spaced repetition and speak from day one. Fast plan: %s" % (pl.get("rapido") or {}).get("en", "")))
+        if ex:
+            faqs.append(("Which official exams certify my %s?" % n, ", ".join(e.get("name", "") for e in ex) + "."))
+        faqs.append(("Is LinguaTurbo free?", "Yes. All 15 languages, daily challenges, the trainer and exam summaries are free. Premium (coming soon) adds downloadable PDF guides, our own audio and a personal Telegram."))
+        open(os.path.join(salida, ruta), "w", encoding="utf-8").write(
+            pagina("en", ruta, titulo, desc, "Learn %s fast" % n, cuerpo, faqs, alterna=alt, tipo="Course"))
+        yield ruta, "Learn %s" % n, d.get("flag", "")
+
+
+# ---------------------------------------------------------------- páginas de examen (inglés y español)
+def paginas_examen(examenes, salida):
+    out = {"en": [], "es": []}
+    for e in examenes:
+        for ui in ("en", "es"):
+            ruta = ("guides/%s.html" if ui == "en" else "guias/%s.html") % e["id"]
+            alt = ("guias/%s.html" if ui == "en" else "guides/%s.html") % e["id"]
+            nom = e["nombre"]
+            if ui == "en":
+                titulo = "%s: Format, Scoring, Tips & 4-Week Study Plan" % nom
+                desc = "Everything about the %s by %s: each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass." % (nom, e.get("organismo", ""))
+                h1 = "%s: complete guide" % nom
+            else:
+                titulo = "%s: estructura, puntuación, consejos y plan de 4 semanas" % nom
+                desc = "Todo sobre el %s de %s: cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 semanas para aprobar." % (nom, e.get("organismo", ""))
+                h1 = "%s: guía completa" % nom
+            P = lambda o: (o or {}).get(ui, "")
+            partes = e.get("partes", [])
+            cuerpo = '<div class="card"><p>%s</p><div class="facts">%s%s</div></div>' % (h(P(e.get("para_quien"))),
+                ('<span class="tag">⏱️ %s: %d min</span>' % ("Duration" if ui == "en" else "Duración", e["duracion_min"])) if e.get("duracion_min") else "",
+                ('<span class="tag">🎯 %s</span>' % h(P(e.get("puntuacion")))) if e.get("puntuacion") else "")
+            cuerpo += '<div class="card"><h2>%s</h2>%s</div>' % ("Exam parts and official weight" if ui == "en" else "Partes del examen y peso oficial",
+                tabla([(P(p.get("nombre")), ("%d%%" % p["peso"]) if p.get("peso") else "—", p.get("minutos") or "—", P(p.get("tareas"))) for p in partes],
+                      ["Part", "Weight", "Min", "Tasks"] if ui == "en" else ["Parte", "Peso", "Min", "Tareas"]))
+            for k, tit in (("consejos", ("Tips to pass", "Consejos para aprobar")), ("errores", ("Common mistakes", "Errores típicos"))):
+                lst = (e.get(k) or {}).get(ui, [])
+                if lst:
+                    cuerpo += '<div class="card"><h2>%s</h2><ul>%s</ul></div>' % (tit[0] if ui == "en" else tit[1], "".join("<li>%s</li>" % h(x) for x in lst))
+            plan = (e.get("plan_4_semanas") or {}).get(ui, [])
+            if plan:
+                cuerpo += '<div class="card"><h2>%s</h2><ol>%s</ol></div>' % ("4-week study plan" if ui == "en" else "Plan de estudio de 4 semanas", "".join("<li>%s</li>" % h(x) for x in plan))
+            cuerpo += '<p class="muted">%s <a href="%s" rel="noopener">%s</a>.</p>' % ("Source:" if ui == "en" else "Fuente:", h(e.get("url", "")), h(e.get("organismo", "")))
+            faqs = []
+            if e.get("duracion_min"):
+                faqs.append((("How long is the %s?" if ui == "en" else "¿Cuánto dura el %s?") % nom, ("About %d minutes of testing." if ui == "en" else "Unos %d minutos de examen.") % e["duracion_min"]))
+            if e.get("puntuacion"):
+                faqs.append((("How is the %s scored?" if ui == "en" else "¿Cómo se puntúa el %s?") % nom, P(e.get("puntuacion"))))
+            if partes:
+                faqs.append((("What are the parts of the %s?" if ui == "en" else "¿Qué partes tiene el %s?") % nom,
+                             "; ".join("%s%s" % (P(p.get("nombre")), (" (%d%%)" % p["peso"]) if p.get("peso") else "") for p in partes) + "."))
+            if (e.get("consejos") or {}).get(ui):
+                faqs.append((("How do I prepare for the %s?" if ui == "en" else "¿Cómo preparo el %s?") % nom, " ".join(e["consejos"][ui][:3])))
+            open(os.path.join(salida, ruta), "w", encoding="utf-8").write(pagina(ui, ruta, titulo, desc, h1, cuerpo, faqs, alterna=alt, tipo="Course"))
+            out[ui].append((ruta, nom))
+    return out
+
+
+# ---------------------------------------------------------------- páginas de temas
+def paginas_temas(langs, examenes, metodo, salida):
+    out = {"en": [], "es": []}
+    # Idiomas más fáciles
+    con_fsi = sorted([d for d in langs.values() if d.get("fsi_hours")], key=lambda d: d["fsi_hours"])
+    por_dif = sorted(langs.values(), key=lambda d: d.get("difficulty") or 9)
+    c_en = '<div class="card"><h2>Ranked by official FSI class hours (for English speakers)</h2><p class="muted">Source: US Foreign Service Institute estimates of class hours to reach professional working proficiency.</p>%s</div>' % tabla(
+        [(d["name"]["en"], d["fsi_hours"], "●" * (d.get("difficulty") or 0)) for d in con_fsi], ["Language", "FSI hours", "Difficulty for Spanish speakers"])
+    c_es = '<div class="card"><h2>Ordenados por dificultad para hispanohablantes</h2>%s<p class="muted">Horas FSI: estimación oficial del Foreign Service Institute de EE. UU. para anglohablantes.</p></div>' % tabla(
+        [(d["name"]["es"], "●" * (d.get("difficulty") or 0), d.get("fsi_hours") or "—") for d in por_dif], ["Idioma", "Dificultad", "Horas FSI"])
+    f_en = [("What is the easiest language to learn for English speakers?", "According to the US Foreign Service Institute, the fastest ones in our list are %s (about %d class hours)." % (
+        ", ".join(d["name"]["en"] for d in con_fsi if d["fsi_hours"] == con_fsi[0]["fsi_hours"]), con_fsi[0]["fsi_hours"])),
+            ("What is the hardest language to learn?", "Among our 15 languages, the FSI gives the most class hours to %s (about %d hours)." % (
+        ", ".join(d["name"]["en"] for d in con_fsi if d["fsi_hours"] == con_fsi[-1]["fsi_hours"]), con_fsi[-1]["fsi_hours"]))]
+    faciles_es = [d for d in por_dif if d.get("difficulty") == por_dif[0].get("difficulty")]
+    f_es = [("¿Cuál es el idioma más fácil para un hispanohablante?", "En nuestra lista, los más fáciles son %s, por su cercanía al español." % ", ".join(d["name"]["es"] for d in faciles_es))]
+    open(os.path.join(salida, "guides/easiest-languages-to-learn.html"), "w", encoding="utf-8").write(pagina("en", "guides/easiest-languages-to-learn.html",
+        "Easiest Languages to Learn for English Speakers (FSI Official Hours)", "The 15 most spoken languages ranked by the official FSI class hours, with a free plan to start each one today.",
+        "Easiest languages to learn", c_en, f_en, alterna="guias/idiomas-mas-faciles.html"))
+    open(os.path.join(salida, "guias/idiomas-mas-faciles.html"), "w", encoding="utf-8").write(pagina("es", "guias/idiomas-mas-faciles.html",
+        "Los idiomas más fáciles de aprender para hispanohablantes", "Los 15 idiomas más hablados ordenados por dificultad para hispanohablantes, con las horas oficiales del FSI y un plan gratis para empezar.",
+        "Idiomas más fáciles de aprender", c_es, f_es, alterna="guides/easiest-languages-to-learn.html"))
+    out["en"].append(("guides/easiest-languages-to-learn.html", "Easiest languages to learn"))
+    out["es"].append(("guias/idiomas-mas-faciles.html", "Idiomas más fáciles de aprender"))
+    # IELTS vs TOEFL
+    ex = {e["id"]: e for e in examenes}
+    a, b = ex.get("ielts-academic"), ex.get("toefl-ibt")
+    if a and b:
+        for ui in ("en", "es"):
+            P = lambda o: (o or {}).get(ui, "")
+            filas = [(("Body" if ui == "en" else "Organismo"), a.get("organismo"), b.get("organismo")),
+                     (("Duration" if ui == "en" else "Duración"), "%s min" % (a.get("duracion_min") or "—"), "%s min" % (b.get("duracion_min") or "—")),
+                     (("Scoring" if ui == "en" else "Puntuación"), P(a.get("puntuacion")), P(b.get("puntuacion"))),
+                     (("Parts" if ui == "en" else "Partes"), ", ".join(P(p.get("nombre")) for p in a.get("partes", [])), ", ".join(P(p.get("nombre")) for p in b.get("partes", []))),
+                     (("Who needs it" if ui == "en" else "Para quién"), P(a.get("para_quien")), P(b.get("para_quien")))]
+            cuerpo = '<div class="card"><h2>%s</h2>%s</div>' % ("Side by side" if ui == "en" else "Comparación", tabla(filas, ["", a["nombre"], b["nombre"]]))
+            r_en, r_es = "guides/ielts-vs-toefl.html", "guias/ielts-o-toefl.html"
+            ruta, alt = (r_en, r_es) if ui == "en" else (r_es, r_en)
+            cuerpo += '<p><a class="btn" href="../%s">%s</a> <a class="btn" href="../%s">%s</a></p>' % (
+                ("guides/" if ui == "en" else "guias/") + "ielts-academic.html", a["nombre"], ("guides/" if ui == "en" else "guias/") + "toefl-ibt.html", b["nombre"])
+            faqs = [(("Is IELTS or TOEFL easier?" if ui == "en" else "¿Qué es más fácil, IELTS o TOEFL?"),
+                     ("Neither is easier for everyone: compare the format above (TOEFL is shorter since its 2026 change; IELTS includes a face-to-face speaking test) and check which one your university or visa accepts." if ui == "en"
+                      else "Ninguno es más fácil para todos: compara el formato (el TOEFL es más corto desde su cambio de 2026; el IELTS tiene la prueba oral cara a cara) y mira cuál acepta tu universidad o tu visado."))]
+            open(os.path.join(salida, ruta), "w", encoding="utf-8").write(pagina(ui, ruta,
+                "IELTS vs TOEFL (2026): Which One Should You Take?" if ui == "en" else "IELTS o TOEFL (2026): ¿cuál te conviene?",
+                ("IELTS Academic vs the new TOEFL iBT: format, duration, scoring and who accepts each one, with official sources." if ui == "en"
+                 else "IELTS Academic frente al nuevo TOEFL iBT: formato, duración, puntuación y quién acepta cada uno, con fuentes oficiales."),
+                "IELTS vs TOEFL" if ui == "en" else "IELTS o TOEFL", cuerpo, faqs, alterna=alt))
+            out[ui].append((ruta, "IELTS vs TOEFL" if ui == "en" else "IELTS o TOEFL"))
+    # Pensar en otro idioma
+    if metodo.get("pensar"):
+        for ui in ("en", "es"):
+            P = lambda o: (o or {}).get(ui, "")
+            cuerpo = "".join('<div class="card"><h2>%s %s</h2><p>%s</p><ol>%s</ol><p class="muted">%s</p></div>' % (
+                x.get("icono", ""), h(P(x.get("titulo"))), h(P(x.get("resumen"))), "".join("<li>%s</li>" % h(s) for s in (x.get("pasos") or {}).get(ui, [])),
+                h(P(x.get("por_que")))) for x in metodo["pensar"])
+            r_en, r_es = "guides/how-to-think-in-another-language.html", "guias/pensar-en-otro-idioma.html"
+            ruta, alt = (r_en, r_es) if ui == "en" else (r_es, r_en)
+            faqs = [(("How do I start thinking in another language?" if ui == "en" else "¿Cómo empiezo a pensar en otro idioma?"),
+                     " ".join(P(x.get("resumen")) for x in metodo["pensar"][:2]))]
+            open(os.path.join(salida, ruta), "w", encoding="utf-8").write(pagina(ui, ruta,
+                "How to Think in Another Language: 8 Proven Techniques" if ui == "en" else "Cómo pensar en otro idioma: 8 técnicas que funcionan",
+                ("Stop translating in your head: 8 practical techniques, a few minutes a day, to start thinking in the language you are learning." if ui == "en"
+                 else "Deja de traducir en tu cabeza: 8 técnicas prácticas, unos minutos al día, para empezar a pensar en el idioma que aprendes."),
+                "How to think in another language" if ui == "en" else "Cómo pensar en otro idioma", cuerpo, faqs, alterna=alt))
+            out[ui].append((ruta, "How to think in another language" if ui == "en" else "Cómo pensar en otro idioma"))
+    return out
+
+
+def lista(items):
+    return "".join('<a class="item" style="color:inherit;display:block" href="../%s">%s</a>' % (r, h(n)) for r, n in items)
+
+
+def main():
+    langs = {c: leer("lang_%s.json" % c) for c in CODIGOS}
+    langs = {c: d for c, d in langs.items() if d}
+    examenes = (leer("examenes_resumen.json", {}) or {}).get("examenes", [])
+    metodo = leer("metodo_cerebro.json", {}) or {}
+    for carpeta in ("guides", "guias"):
+        os.makedirs(os.path.join(AQUI, carpeta), exist_ok=True)
+    LATERAL["en"] = '<div class="card"><h3>📑 Popular guides</h3><p><a href="../guides/toefl-ibt.html">TOEFL 2026</a><br><a href="../guides/ielts-vs-toefl.html">IELTS vs TOEFL</a><br><a href="../guides/learn-spanish.html">Learn Spanish fast</a><br><a href="../guides/easiest-languages-to-learn.html">Easiest languages</a></p></div>'
+    LATERAL["es"] = '<div class="card"><h3>📑 Guías más vistas</h3><p><a href="../guias/eoi-certificado.html">Certificado EOI</a><br><a href="../guias/cambridge-b2-first.html">Cambridge B2 First</a><br><a href="../guias/ielts-o-toefl.html">IELTS o TOEFL</a><br><a href="../guias/idiomas-mas-faciles.html">Idiomas más fáciles</a></p></div>'
+    idiomas_en = list(paginas_idioma(langs, AQUI))
+    exam = paginas_examen(examenes, AQUI)
+    temas = paginas_temas(langs, examenes, metodo, AQUI)
+    # portadas de las guías
+    for ui, carpeta in (("en", "guides"), ("es", "guias")):
+        t = T[ui]
+        cuerpo = ""
+        if ui == "en":
+            cuerpo += '<h2 class="sec">🌍 %s</h2><div class="items">%s</div>' % (t["langs"], lista([(r, "%s" % n) for r, n, f in idiomas_en]))
+        else:
+            cuerpo += '<h2 class="sec">🌍 %s</h2><div class="items">%s</div>' % (t["langs"], "".join(
+                '<a class="item" style="color:inherit;display:block" href="../%s.html">Aprender %s</a>' % (SLUG_ES[c], h(d["name"]["es"].lower())) for c, d in langs.items()))
+        cuerpo += '<h2 class="sec">🎓 %s</h2><div class="items">%s</div>' % (t["exams"], lista(exam[ui]))
+        cuerpo += '<h2 class="sec">🧠 %s</h2><div class="items">%s</div>' % (t["topics"], lista(temas[ui]))
+        ruta = carpeta + "/index.html"
+        open(os.path.join(AQUI, ruta), "w", encoding="utf-8").write(pagina(ui, ruta, t["hub_t"], t["hub_d"], t["hub_h1"], cuerpo, [],
+                                                                          alterna=("guias/index.html" if ui == "en" else "guides/index.html"), tipo="CollectionPage"))
+    total = len(idiomas_en) + len(exam["en"]) + len(exam["es"]) + len(temas["en"]) + len(temas["es"]) + 2
+    print("Páginas de búsqueda creadas: %d" % total)
+    return total
+
+
+if __name__ == "__main__":
+    main()

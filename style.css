@@ -196,3 +196,12 @@ img.flag{height:.85em;width:auto;vertical-align:-.08em;border-radius:2px;box-sha
 .suscribir input{flex:1;min-width:200px}
 .plan30{columns:2;column-gap:28px;padding-left:22px}.plan30 li{margin-bottom:6px;break-inside:avoid}
 @media (max-width:900px){.oferta{flex-direction:column;align-items:flex-start}.oferta-col{justify-content:flex-start}.plan30{columns:1}}
+/* ====== Guías de búsqueda ====== */
+.migas{font-size:14px;color:var(--muted);margin:0 0 12px}.migas a{color:var(--muted)}
+details.faq{border-bottom:1px solid var(--line);padding:10px 0}details.faq summary{cursor:pointer;font-weight:700}details.faq p{margin:8px 0 0}
+.card h2{font-size:20px;margin:0 0 10px}
+nav.menu.sub{display:flex;flex-wrap:nowrap}
+@media (max-width:900px){nav.menu.sub{display:flex!important;flex-direction:row;width:100%;justify-content:flex-start;gap:4px;order:3}nav.menu.sub a{padding:6px 8px;font-size:14px}.top-in .tools{margin-left:auto}}
+
+.confianza{margin:-8px 0 18px;font-size:13px;color:var(--muted);text-align:center}
+@media (min-width:901px) and (max-width:1700px){nav.menu{gap:0}nav.menu a{padding:7px 7px;font-size:14px}.brand small{display:none}}

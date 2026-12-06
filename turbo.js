@@ -18,6 +18,9 @@ Object.assign(CFG, {
 /* ====== TEXTOS ====== */
 Object.assign(T.es, {
   resumenes: "Resúmenes", premiumMenu: "Premium",
+  confianza: "✅ Sin tarjeta · ✅ Sin contraseñas · ✅ Sin publicidad ni cookies · Una web de Community16 LLC (Albuquerque, Nuevo México, EE. UU.)",
+  entrarRapido: "Tarda 10 segundos: solo tu nombre y tu correo. Sin tarjeta y sin contraseña.",
+  guiasT: "Guías gratis más buscadas",
   ofertaT: "Gratis para empezar hoy. Premium para llegar más lejos.",
   ofertaP: "LinguaTurbo te enseña cualquiera de 15 idiomas empezando por lo que más se usa, con retos diarios, audio, entrenador inteligente y la preparación de los exámenes oficiales (Cambridge, IELTS, TOEFL, EOI, DELE, DELF, Goethe, JLPT, HSK…).",
   queGratis: "Gratis", quePremium: "Premium", precioPronto: "Precio: próximamente",
@@ -57,6 +60,9 @@ Object.assign(T.es, {
 });
 Object.assign(T.en, {
   resumenes: "Summaries", premiumMenu: "Premium",
+  confianza: "✅ No card · ✅ No password · ✅ No ads or cookies · By Community16 LLC (Albuquerque, New Mexico, USA)",
+  entrarRapido: "Takes 10 seconds: just your name and email. No card, no password.",
+  guiasT: "Most searched free guides",
   ofertaT: "Free to start today. Premium to go further.",
   ofertaP: "LinguaTurbo teaches you any of 15 languages starting with what people use most, with daily challenges, audio, a smart trainer and preparation for official exams (Cambridge, IELTS, TOEFL, EOI, DELE, DELF, Goethe, JLPT, HSK…).",
   queGratis: "Free", quePremium: "Premium", precioPronto: "Price: coming soon",
@@ -125,7 +131,7 @@ function rachaHTML() {
   const r = rachaActual(), a = actividad(), hoyXP = a[HOY] || 0, m = metaDiaria();
   const pct = Math.min(100, Math.round(hoyXP / m * 100));
   const msg = r === 0 ? t("rachaCero") : hoyXP > 0 ? t("rachaHoyOk") : t("rachaPeligro");
-  const semana = [...Array(7)].map((_, i) => { const d = diaISO(i - 6); return `<i title="${d}" class="${a[d] ? "on" : ""}${d === HOY ? " hoy" : ""}">${["D","L","M","X","J","V","S"][new Date(d + "T12:00:00").getDay()]}</i>`; }).join("");
+  const semana = [...Array(7)].map((_, i) => { const d = diaISO(i - 6); return `<i title="${d}" class="${a[d] ? "on" : ""}${d === HOY ? " hoy" : ""}">${(L === "es" ? ["D","L","M","X","J","V","S"] : ["S","M","T","W","T","F","S"])[new Date(d + "T12:00:00").getDay()]}</i>`; }).join("");
   return `<div class="card racha" id="racha-card"><div class="racha-top"><div class="fuego ${r ? "vivo" : ""}">🔥<b>${r}</b></div>
    <div style="flex:1"><h3 style="margin:0">${t("rachaT")} · ${r} ${t("rachaDias")}</h3><p class="muted" style="margin:4px 0 8px;font-size:14px">${msg}</p>
    <div class="barra"><span style="width:${pct}%"></span></div><div class="muted" style="font-size:12px;margin-top:4px">${t("metaHoy")}: ${hoyXP}/${m} ${t("xp")} · ${t("nivel")} ${nivelDe(xpTotal())}</div></div></div>
@@ -146,9 +152,14 @@ const _inicio = V.inicio;
 V.inicio = () => {
   let h = _inicio();
   const oferta = `<div class="oferta card"><div><h2 style="margin:0 0 6px">${t("ofertaT")}</h2><p class="muted" style="margin:0">${t("ofertaP")}</p></div>
-   <div class="oferta-col"><span class="tag int">✅ ${t("queGratis")}: 0 €</span><span class="tag" style="background:#fef3c7;color:#92400e">⭐ ${t("quePremium")}: ${CFG.premiumPrecio ? esc(CFG.premiumPrecio) : t("precioPronto").split(": ")[1]}</span>
-   <a class="btn pri" href="#cuenta">${t("entrar")}</a> <a class="btn acc" href="#premium">⭐ ${t("premiumMenu")}</a></div></div>`;
+   <div class="oferta-col"><span class="tag int">✅ ${t("queGratis")}: ${L === "es" ? "0 €" : "$0"}</span><span class="tag" style="background:#fef3c7;color:#92400e">⭐ ${t("quePremium")}: ${CFG.premiumPrecio ? esc(CFG.premiumPrecio) : t("precioPronto").split(": ")[1]}</span>
+   <a class="btn pri" href="#cuenta">${t("entrar")}</a> <a class="btn acc" href="#premium">⭐ ${t("premiumMenu")}</a></div></div>
+   <p class="confianza">${t("confianza")}</p>`;
   h = h.replace("<section>", "<section>" + rachaHTML());
+  const G = L === "es"
+    ? [["guias/eoi-certificado.html", "🇪🇸 Certificado EOI"], ["guias/ielts-o-toefl.html", "IELTS o TOEFL"], ["guias/cambridge-b2-first.html", "Cambridge B2 First"], ["guias/idiomas-mas-faciles.html", "Idiomas más fáciles"], ["guias/pensar-en-otro-idioma.html", "Pensar en otro idioma"], ["guias/", "Todas las guías →"]]
+    : [["guides/learn-spanish.html", "Learn Spanish fast"], ["guides/toefl-ibt.html", "TOEFL 2026 guide"], ["guides/ielts-vs-toefl.html", "IELTS vs TOEFL"], ["guides/duolingo-english-test.html", "Duolingo English Test"], ["guides/easiest-languages-to-learn.html", "Easiest languages"], ["guides/", "All guides →"]];
+  h = h.replace("</section>", `<h2 class="sec">📑 ${t("guiasT")}</h2><div class="items">${G.map(g => `<a class="item" style="color:inherit" href="${g[0]}"><b>${g[1]}</b></a>`).join("")}</div></section>`);
   return oferta + h;
 };
 
@@ -216,7 +227,7 @@ V.premium = async () => {
   const hayMuestra = await fetch("muestras/linguaturbo-guia-ingles-muestra-es.pdf", { method: "HEAD" }).then(r => r.ok).catch(() => false);
   return `<div class="hero" style="text-align:center"><h1>⭐ ${t("premiumT")}</h1><p style="margin:0 auto 16px">${t("premiumSub")}</p>
   <span class="tag" style="background:#fff;color:#1e1b4b;font-size:15px">${CFG.premiumPrecio ? esc(CFG.premiumPrecio) : t("precioPronto")}</span></div>
-  <div class="plans"><div class="plan"><h3>✅ ${t("gratis")} · 0 €</h3><ul>${t("gratisIncl").map(x => `<li>✅ ${x}</li>`).join("")}</ul><a class="btn pri" href="#cuenta">${t("entrar")}</a></div>
+  <div class="plans"><div class="plan"><h3>✅ ${t("gratis")} · ${L === "es" ? "0 €" : "$0"}</h3><ul>${t("gratisIncl").map(x => `<li>✅ ${x}</li>`).join("")}</ul><a class="btn pri" href="#cuenta">${t("entrar")}</a></div>
   <div class="plan prem"><h3>⭐ ${t("premium")}</h3><ul>${t("premiumIncl").map(x => `<li>⭐ ${x}</li>`).join("")}</ul>
    ${CFG.stripePremium ? `<a class="btn acc" href="${esc(CFG.stripePremium)}" target="_blank" rel="noopener">${t("quieroPremium")}</a>` : `<p class="muted" style="margin:0 0 6px">${t("avisame")}:</p>${formSuscripcion("premium")}`}</div></div>
   <div class="grid2" style="margin-top:22px">${hayMuestra ? `<div class="card"><h3>📄 ${t("muestraT")}</h3><p class="muted">${t("muestraP")}</p>
@@ -249,7 +260,7 @@ function telegramPersonal() {
 const _cuenta = V.cuenta;
 V.cuenta = async () => {
   const a = P.actual();
-  if (!a) return (await _cuenta()).replace('<form', googleBoton() + '<form');
+  if (!a) return (await _cuenta()).replace('<form', `<p class="tag int" style="display:inline-block;margin:0 0 10px">⏱️ ${t("entrarRapido")}</p>` + googleBoton() + '<form');
   let h = await _cuenta();
   const act = actividad();
   const cal = [...Array(28)].map((_, i) => { const d = diaISO(i - 27), x = act[d] || 0; return `<i title="${d}: ${x} XP" style="opacity:${x ? Math.min(1, .35 + x / 40) : 1}" class="${x ? "on" : ""}"></i>`; }).join("");

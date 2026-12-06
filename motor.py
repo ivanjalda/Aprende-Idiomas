@@ -454,6 +454,29 @@ def mejora_diaria(idiomas, hoy, estado_prev):
     return mejoras
 
 
+# ------------------------------------------------------------------ Bing y otros buscadores (IndexNow, gratis y sin cuenta)
+INDEXNOW_KEY = "7f3c9a1e5b2d48c6a0e1f4b7d9c2e8a5"
+
+
+def avisar_indexnow(urls):
+    """Avisa a Bing (y Yandex, Seznam...) de las paginas de la web para que las lean antes."""
+    try:
+        p = ruta(INDEXNOW_KEY + ".txt")
+        if not os.path.exists(p):
+            with open(p, "w", encoding="utf-8") as f:
+                f.write(INDEXNOW_KEY)
+        host = urllib.parse.urlparse(WEB).netloc
+        datos = json.dumps({"host": host, "key": INDEXNOW_KEY, "keyLocation": WEB + INDEXNOW_KEY + ".txt",
+                            "urlList": urls[:10000]}).encode()
+        req = urllib.request.Request("https://api.indexnow.org/indexnow", data=datos,
+                                     headers={"Content-Type": "application/json; charset=utf-8"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status in (200, 202)
+    except Exception as ex:
+        print("IndexNow: sin respuesta (%s)" % ex.__class__.__name__)
+        return False
+
+
 # ------------------------------------------------------------------ principal
 def main():
     ahora = datetime.now(timezone.utc)
@@ -538,6 +561,11 @@ def main():
         f.write("\n".join(sm) + "\n")
 
     mej = mejora_diaria(idiomas, hoy, estado)
+
+    # avisar a Bing una vez al dia con todas las paginas
+    if nuevo_dia and not os.environ.get("SIN_RED"):
+        estado_ix = avisar_indexnow([WEB + u for u in ["", "privacidad.html", "legal.html"] + paginas])
+        print("IndexNow (Bing):", "avisado" if estado_ix else "no disponible hoy")
 
     # estado para el panel del administrador
     errores = [a for a in avisos if a["nivel"] == "error"]

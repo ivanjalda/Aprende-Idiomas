@@ -304,3 +304,14 @@ cabecera = function () {
   const co = menu.querySelector('a[href="#como"]'); if (co) co.remove();
   const pl = menu.querySelector('a[href="#planes"]'); if (pl) { pl.href = "#premium"; pl.textContent = "⭐ " + t("premiumMenu"); pl.classList.toggle("on", r === "premium" || r === "planes"); }
 };
+
+/* ====== AUDIOS PROPIOS: si existe el MP3 de LinguaTurbo, se usa; si no, la voz del navegador ====== */
+(function () {
+  let idx = null; fetch("audios/indice.json?v=" + HOY).then(r => r.ok ? r.json() : {}).then(d => idx = d).catch(() => idx = {});
+  const _voz = window.hablar;
+  window.hablar = function (texto, code) {
+    const f = idx && idx[code] && idx[code][String(texto || "").trim()];
+    if (f) { try { if (window._au) window._au.pause(); window._au = new Audio(f); window._au.play().catch(() => _voz(texto, code)); return; } catch (e) {} }
+    _voz(texto, code);
+  };
+})();

@@ -1,0 +1,15 @@
+name = "linguaturbo-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Píldora personal cada mañana (07:30 hora de Madrid ≈ 06:30 UTC)
+[triggers]
+crons = ["30 6 * * *"]
+
+[vars]
+SITE = "https://linguaturbo.com"
+
+# Crear en Cloudflare: Workers → KV → "linguaturbo-users" y poner aquí su id
+[[kv_namespaces]]
+binding = "USERS"
+id = "PENDIENTE_ID_KV"

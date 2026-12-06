@@ -27,6 +27,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Pruebas en seco de los motores
+        run: |
+          python3 test_motores.py
+          node cloudflare/prueba_worker.mjs
+      - name: Audios propios de verbos y frases (voces neuronales, gratis)
+        continue-on-error: true
+        timeout-minutes: 6
+        run: |
+          pip install -q edge-tts
+          python3 -u audio.py
       - name: Ejecutar el motor
         id: motor
         env:

@@ -1,67 +1,98 @@
 {
- "fecha": "2026-12-05",
- "idioma": "en",
- "flag": "🇬🇧",
+ "fecha": "2026-12-06",
+ "idioma": "es",
+ "flag": "🇪🇸",
  "nombre": {
-  "es": "Inglés",
-  "en": "English"
+  "es": "Español",
+  "en": "Spanish"
  },
  "preguntas": [
   {
-   "w": "Goodbye",
-   "pron": "gudbái",
+   "w": "Adiós",
+   "pron": "ah-DYOHS",
    "opciones": [
     {
-     "es": "hacer (y auxiliar de preguntas)",
-     "en": "to do",
+     "es": "saber",
+     "en": "to know (facts, how to)",
+     "ok": false
+    },
+    {
+     "es": "dar",
+     "en": "to give",
+     "ok": false
+    },
+    {
+     "es": "¿Dónde está el baño?",
+     "en": "Where is the bathroom?",
      "ok": false
     },
     {
      "es": "Adiós",
      "en": "Goodbye",
      "ok": true
-    },
-    {
-     "es": "Por favor",
-     "en": "Please",
-     "ok": false
     }
    ]
   },
   {
-   "w": "Could you speak more slowly, please?",
-   "pron": "kud iu spík mor slóuli, plíis",
+   "w": "¿Cómo te llamas?",
+   "pron": "KOH-moh teh YAH-mahs",
    "opciones": [
+    {
+     "es": "Buenos días",
+     "en": "Good morning",
+     "ok": false
+    },
+    {
+     "es": "¿Qué tal? / ¿Cómo estás?",
+     "en": "How are you?",
+     "ok": false
+    },
     {
      "es": "¿Cómo te llamas?",
      "en": "What's your name?",
-     "ok": false
-    },
-    {
-     "es": "pensar / creer",
-     "en": "to think",
-     "ok": false
-    },
-    {
-     "es": "¿Podría hablar más despacio, por favor?",
-     "en": "Could you speak more slowly, please?",
      "ok": true
     },
     {
-     "es": "¿Cuánto cuesta?",
-     "en": "How much is it?",
+     "es": "Gracias",
+     "en": "Thank you",
      "ok": false
     }
    ]
   },
   {
-   "w": "be",
-   "pron": "bi",
+   "w": "llegar",
+   "pron": "yeh-GAR",
    "opciones": [
     {
-     "es": "decir",
-     "en": "to say",
+     "es": "llegar",
+     "en": "to arrive",
+     "ok": true
+    },
+    {
+     "es": "saber",
+     "en": "to know (facts, how to)",
      "ok": false
+    },
+    {
+     "es": "Perdón / Disculpe",
+     "en": "Excuse me / Sorry",
+     "ok": false
+    },
+    {
+     "es": "Adiós",
+     "en": "Goodbye",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "llegar",
+   "pron": "yeh-GAR",
+   "opciones": [
+    {
+     "es": "llegar",
+     "en": "to arrive",
+     "ok": true
     },
     {
      "es": "Gracias",
@@ -74,60 +105,34 @@
      "ok": false
     },
     {
-     "es": "ser / estar",
-     "en": "to be",
-     "ok": true
+     "es": "ver",
+     "en": "to see / to watch",
+     "ok": false
     }
    ]
   },
   {
-   "w": "take",
-   "pron": "téik",
+   "w": "¿Hablas inglés?",
+   "pron": "AH-blahs een-GLEHS",
    "opciones": [
     {
-     "es": "¿Me trae la cuenta, por favor? (en EE. UU. se dice \"check\")",
-     "en": "Can I have the bill, please? (\"check\" in the US)",
+     "es": "Perdón / Disculpe",
+     "en": "Excuse me / Sorry",
      "ok": false
     },
     {
-     "es": "decir",
-     "en": "to say",
-     "ok": false
-    },
-    {
-     "es": "Disculpe / Perdone",
-     "en": "Excuse me",
-     "ok": false
-    },
-    {
-     "es": "tomar / coger / llevar",
-     "en": "to take",
-     "ok": true
-    }
-   ]
-  },
-  {
-   "w": "I need help",
-   "pron": "ai níid jelp",
-   "opciones": [
-    {
-     "es": "Necesito ayuda",
-     "en": "I need help",
+     "es": "¿Hablas inglés?",
+     "en": "Do you speak English?",
      "ok": true
     },
     {
-     "es": "De nada",
-     "en": "You're welcome",
+     "es": "Buenas tardes",
+     "en": "Good afternoon",
      "ok": false
     },
     {
-     "es": "Hasta luego",
-     "en": "See you later",
-     "ok": false
-    },
-    {
-     "es": "¿Cómo estás?",
-     "en": "How are you?",
+     "es": "querer",
+     "en": "to want / to love",
      "ok": false
     }
    ]

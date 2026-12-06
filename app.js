@@ -1,4 +1,4 @@
-/* Aprende Idiomas · Community16 LLC · web estática (sin cookies) */
+/* LinguaTurbo · Community16 LLC · web estática (sin cookies) */
 "use strict";
 
 /* ====== AJUSTES (cuando tengas los enlaces de redes o Telegram, ponlos aquí) ====== */
@@ -43,13 +43,13 @@ const T = {
   planesT:"Planes",gratis:"Gratis",gratisP:"Para siempre",premium:"Premium",premiumP:"al mes",quieroPremium:"Quiero Premium",
   gratisL:["Los 15 idiomas completos","Verbos, frases y estructuras con audio","Exámenes oficiales por país","Técnicas de memoria y lectura rápida","Entrenador con repaso inteligente","Mi espacio con favoritos y progreso","Asistente en la web"],
   premiumL:["Todo lo gratis","Telegram Premium diario: 10 frases extra con pronunciación","Plan personal según tu nivel y tu examen","Simulacros de examen y correcciones","Correo semanal con tu progreso","Sin publicidad"],
-  comoT:"¿Cómo funciona Aprende Idiomas?",
+  comoT:"¿Cómo funciona LinguaTurbo?",
   comoL:[["1. Elige idioma","Abre cualquiera de los 15 idiomas y empieza por la pestaña «Empieza aquí»."],["2. Elige velocidad","Rápido, medio, tranquilo o directo: cada idioma trae su plan."],["3. Aprende lo que más se usa","Verbos clave, frases y estructuras con audio para copiar la pronunciación."],["4. Entrena cada día","El Entrenador te enseña solo lo que toca repasar hoy."],["5. Prepara tu examen","Cambridge, EOI, DELE, DELF, Goethe, JLPT, HSK… con su web oficial."],["6. Todo se actualiza solo","Nuestro motor revisa la web y prepara contenido nuevo cada día."]],
   cuentaT:"Mi espacio",tuNombre:"Tu nombre",tuCorreo:"Tu correo",crear:"Entrar / crear mi espacio",salir:"Salir",cambiar:"Cambiar de perfil",idiomaObj:"Idioma que quiero aprender",miVel:"Mi velocidad",guardar:"Guardar",
   cuentaP:"Tu espacio se guarda en este dispositivo (sin cookies y sin contraseñas). Cada persona tiene el suyo.",racha:"días seguidos",repasos:"tarjetas repasadas",dominadas:"tarjetas dominadas",misFavs:"Mis favoritos",sinFavs:"Aún no tienes favoritos. Pulsa ⭐ en cualquier verbo o frase.",quitar:"Quitar",miPlan:"Mi plan de hoy",
   adminT:"Panel del administrador",adminP:"Estado de los motores, contenido y publicaciones. Se actualiza solo cada día.",motores:"Motores",ultimaEj:"Última ejecución",avisos:"Avisos",sinAvisos:"Todo correcto: sin avisos.",historial:"Últimas ejecuciones",pubHoy:"Publicaciones de hoy para redes",copiar:"Copiar",copiado:"Copiado ✔",conexiones:"Conexiones",
   privacidad:"Privacidad",legal:"Aviso legal",contacto:"Contacto",otrasWebs:"Nuestras otras webs",siguenos:"Síguenos",derechos:"Todos los derechos reservados.",
-  botHola:"¡Hola! Soy el asistente de Aprende Idiomas. Pregúntame, por ejemplo: «¿cómo se dice gracias en japonés?», «exámenes de inglés», «plan rápido de alemán» o «cómo memorizar más rápido».",
+  botHola:"¡Hola! Soy el asistente de LinguaTurbo. Pregúntame, por ejemplo: «¿cómo se dice gracias en japonés?», «exámenes de inglés», «plan rápido de alemán» o «cómo memorizar más rápido».",
   botNo:"No he encontrado eso exactamente. Prueba con: «cómo se dice …en francés», «exámenes de …», «plan rápido de …», «verbos de …» o «técnicas de memoria».",
   chips:["¿Cómo se dice gracias en japonés?","Exámenes de inglés","Plan rápido de alemán","¿Qué idioma es más fácil?","Cómo memorizar más rápido"],
   bienvenido:"Bienvenido",guardado:"Guardado ✔",quitado:"Quitado",reto:"Reto del día",retoP:"¿Qué significa?",aciertos:"aciertos",otraVez:"Repetir",mant:"Mantenimiento automático",mejoras:"Mejora diaria: ideas y novedades",hechoHoy:"Hecho hoy",ideas:"Ideas para crecer",enlacesRotos:"Enlaces que no responden",enLinea:"Web en línea",arreglados:"Arreglados solos"},
@@ -75,13 +75,13 @@ const T = {
   planesT:"Plans",gratis:"Free",gratisP:"Forever",premium:"Premium",premiumP:"per month",quieroPremium:"I want Premium",
   gratisL:["All 15 languages","Verbs, phrases and structures with audio","Official exams by country","Memory and speed-reading techniques","Trainer with smart review","My space with favourites and progress","On-site assistant"],
   premiumL:["Everything in Free","Daily Premium Telegram: 10 extra phrases with pronunciation","Personal plan for your level and exam","Mock exams and corrections","Weekly progress email","No ads"],
-  comoT:"How does Aprende Idiomas work?",
+  comoT:"How does LinguaTurbo work?",
   comoL:[["1. Pick a language","Open any of the 15 languages and start with the «Start here» tab."],["2. Pick a speed","Fast, medium, relaxed or direct: every language has its plan."],["3. Learn what's used most","Key verbs, phrases and structures with audio to copy the pronunciation."],["4. Train every day","The Trainer shows only what's due today."],["5. Prepare your exam","Cambridge, EOI, DELE, DELF, Goethe, JLPT, HSK… with their official sites."],["6. Updated automatically","Our engine checks the site and prepares new content every day."]],
   cuentaT:"My space",tuNombre:"Your name",tuCorreo:"Your email",crear:"Enter / create my space",salir:"Log out",cambiar:"Switch profile",idiomaObj:"Language I want to learn",miVel:"My speed",guardar:"Save",
   cuentaP:"Your space is saved on this device (no cookies, no passwords). Everyone has their own.",racha:"day streak",repasos:"cards reviewed",dominadas:"cards mastered",misFavs:"My favourites",sinFavs:"No favourites yet. Tap ⭐ on any verb or phrase.",quitar:"Remove",miPlan:"My plan for today",
   adminT:"Admin panel",adminP:"Status of engines, content and posts. Updates itself every day.",motores:"Engines",ultimaEj:"Last run",avisos:"Alerts",sinAvisos:"All good: no alerts.",historial:"Latest runs",pubHoy:"Today's social media posts",copiar:"Copy",copiado:"Copied ✔",conexiones:"Connections",
   privacidad:"Privacy",legal:"Legal notice",contacto:"Contact",otrasWebs:"Our other websites",siguenos:"Follow us",derechos:"All rights reserved.",
-  botHola:"Hi! I'm the Aprende Idiomas assistant. Ask me, for example: «how do you say thank you in Japanese?», «English exams», «fast plan for German» or «how to memorise faster».",
+  botHola:"Hi! I'm the LinguaTurbo assistant. Ask me, for example: «how do you say thank you in Japanese?», «English exams», «fast plan for German» or «how to memorise faster».",
   botNo:"I couldn't find that exactly. Try: «how do you say … in French», «… exams», «fast plan for …», «… verbs» or «memory techniques».",
   chips:["How do you say thank you in Japanese?","English exams","Fast plan for German","Which language is easiest?","How to memorise faster"],
   bienvenido:"Welcome",guardado:"Saved ✔",quitado:"Removed",reto:"Daily challenge",retoP:"What does it mean?",aciertos:"correct",otraVez:"Try again",mant:"Automatic maintenance",mejoras:"Daily improvement: ideas and news",hechoHoy:"Done today",ideas:"Ideas to grow",enlacesRotos:"Links not responding",enLinea:"Website online",arreglados:"Fixed automatically"}
@@ -169,10 +169,10 @@ function pie() {
   const redes = Object.entries(CFG.redes).filter(([, u]) => u).map(([k, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${k[0].toUpperCase() + k.slice(1)}</a></li>`).join("");
   const tg = CFG.telegram[L] || CFG.telegram.es;
   $("#pie").innerHTML = `<div class="fgrid">
-   <div><div class="brand" style="color:#fff"><img src="logo.svg" alt=""><span>Aprende Idiomas<small style="color:#94a3b8">${t("lema")}</small></span></div>
+   <div><div class="brand" style="color:#fff"><img src="logo.svg" alt=""><span>LinguaTurbo<small style="color:#94a3b8">${t("lema")}</small></span></div>
     <p style="font-size:14px;max-width:460px">${L === "es" ? "15 idiomas, exámenes oficiales y técnicas de estudio rápido. Una web de" : "15 languages, official exams and fast study techniques. A website by"} ${CFG.empresa}.</p></div>
    <div><h4>${t("idiomas")}</h4><ul>${(DB.idx ? DB.idx.idiomas : []).slice(0, 8).map(i => `<li><a href="#idioma/${i.code}">${i.flag} ${esc(tx(i.name))}</a></li>`).join("")}</ul></div>
-   <div><h4>Aprende Idiomas</h4><ul><li><a href="#como">${t("como")}</a></li><li><a href="#planes">${t("planes")}</a></li><li><a href="#blog">${t("blog")}</a></li><li><a href="privacidad.html">${t("privacidad")}</a></li><li><a href="legal.html">${t("legal")}</a></li><li><a href="mailto:${CFG.contacto}">${t("contacto")}</a></li></ul></div>
+   <div><h4>LinguaTurbo</h4><ul><li><a href="#como">${t("como")}</a></li><li><a href="#planes">${t("planes")}</a></li><li><a href="#blog">${t("blog")}</a></li><li><a href="privacidad.html">${t("privacidad")}</a></li><li><a href="legal.html">${t("legal")}</a></li><li><a href="mailto:${CFG.contacto}">${t("contacto")}</a></li></ul></div>
    <div><h4>${t("siguenos")}</h4><ul>${tg ? `<li><a href="${esc(tg)}" target="_blank" rel="noopener">Telegram</a></li>` : ""}${redes || `<li class="muted">${t("pronto")}</li>`}</ul>
     <h4 style="margin-top:14px">${t("otrasWebs")}</h4><ul>${CFG.otrasWebs.map(w => `<li><a href="${w[0]}" target="_blank" rel="noopener">${w[1]}</a></li>`).join("")}</ul></div>
   </div><div class="copy">© ${new Date().getFullYear()} ${CFG.empresa} · ${CFG.direccion} · ${t("derechos")}</div>`;
@@ -384,7 +384,7 @@ V.blog = (fecha) => {
 V.planes = () => `<h2 class="sec" style="justify-content:center">⭐ ${t("planesT")}</h2><div class="plans">
   <div class="plan"><h3>${t("gratis")}</h3><div class="price">0 €</div><div class="muted">${t("gratisP")}</div><ul>${t("gratisL").map(x => `<li>✅ ${x}</li>`).join("")}</ul><a class="btn pri" href="#cuenta">${t("entrar")}</a></div>
   <div class="plan prem"><h3>${t("premium")}</h3><div class="price">${CFG.premiumPrecio} <span class="muted" style="font-size:16px">${t("premiumP")}</span></div><span class="tag">${t("pronto")}</span><ul>${t("premiumL").map(x => `<li>⭐ ${x}</li>`).join("")}</ul>
-   <a class="btn acc" href="mailto:${CFG.contacto}?subject=${encodeURIComponent(L === "es" ? "Quiero Aprende Idiomas Premium" : "I want Aprende Idiomas Premium")}">${t("quieroPremium")}</a></div></div>`;
+   <a class="btn acc" href="mailto:${CFG.contacto}?subject=${encodeURIComponent(L === "es" ? "Quiero LinguaTurbo Premium" : "I want LinguaTurbo Premium")}">${t("quieroPremium")}</a></div></div>`;
 
 V.como = () => `<h2 class="sec">❓ ${t("comoT")}</h2><div class="items">${t("comoL").map(x => `<div class="item"><h3 style="margin-top:0">${x[0]}</h3><p>${x[1]}</p></div>`).join("")}</div>`;
 
@@ -502,7 +502,7 @@ function banderas(root) {
 async function ruta() {
   const p = (location.hash.slice(1) || "inicio").split("/"); const f = V[p[0]] || V.inicio;
   const app = $("#app"); app.innerHTML = await f(p[1], p[2]); cabecera(); banderas(document.body); window.scrollTo(0, 0);
-  document.title = (p[0] === "inicio" ? "" : (t(p[0]) || "") + " · ") + "Aprende Idiomas";
+  document.title = (p[0] === "inicio" ? "" : (t(p[0]) || "") + " · ") + "LinguaTurbo";
 }
 async function arrancar() {
   const th = localStorage.getItem("ai:tema") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");

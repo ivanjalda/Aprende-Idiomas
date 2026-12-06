@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Aprende Idiomas - Motor diario (solo libreria estandar de Python).
+"""LinguaTurbo - Motor diario (solo libreria estandar de Python).
 
 Cada dia, en GitHub Actions:
   1. Lee los 15 idiomas (lang_XX.json), las tecnicas y la biblioteca.
@@ -200,13 +200,13 @@ def pagina_idioma(c, d):
     trucos = "".join("<li>%s</li>" % h((t or {}).get("es")) for t in d.get("tips", []))
     url = WEB + SLUG[c] + ".html"
     ld = json.dumps({"@context": "https://schema.org", "@type": "Course", "name": "Aprende %s" % n, "description": desc, "inLanguage": "es",
-                     "provider": {"@type": "Organization", "name": "Aprende Idiomas", "url": WEB, "logo": WEB + "logo.png"},
+                     "provider": {"@type": "Organization", "name": "LinguaTurbo", "url": WEB, "logo": WEB + "logo.png"},
                      "isAccessibleForFree": True}, ensure_ascii=False)
     return """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s">
 <meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:image" content="%sog.png"><meta property="og:url" content="%s">
 <link rel="icon" type="image/svg+xml" href="logo.svg"><link rel="stylesheet" href="style.css?v=3"><script type="application/ld+json">%s</script></head>
-<body><header class="top"><div class="wrap top-in"><a class="brand" href="./"><img src="logo.svg" alt="Aprende Idiomas"><span>Aprende Idiomas<small>Aprende rápido, directo y sencillo</small></span></a>
+<body><header class="top"><div class="wrap top-in"><a class="brand" href="./"><img src="logo.svg" alt="LinguaTurbo"><span>LinguaTurbo<small>Aprende rápido, directo y sencillo</small></span></a>
 <nav class="menu"><a href="./">Inicio</a><a href="./#idioma/%s">Curso interactivo</a><a href="./#examenes">Exámenes</a><a href="./#entrenador/%s">Entrenador</a></nav></div></header>
 <main><div class="wrap"><div class="hero"><h1>%s Aprende %s gratis</h1><p>%s</p><a class="btn acc" href="./#idioma/%s">🎧 Abrir el curso con audio</a> <a class="btn" href="./#entrenador/%s">🧠 Entrenar ahora</a></div>
 <div class="grid2"><div>
@@ -415,7 +415,7 @@ def mejora_diaria(idiomas, hoy, estado_prev):
     # b) articulo extra escrito por Gemini, si esta conectado
     pildora = (leer("hoy.json", {}) or {}).get("pildora", {})
     nombre = (pildora.get("nombre") or {}).get("es", "idiomas")
-    txt = gemini("Eres redactor de la web Aprende Idiomas. Escribe un artículo práctico y original de unas 350 palabras "
+    txt = gemini("Eres redactor de la web LinguaTurbo. Escribe un artículo práctico y original de unas 350 palabras "
                  "en español sobre cómo aprender %s más rápido, con consejos concretos y sin inventar datos ni cifras. "
                  "Devuelve solo JSON con las claves titulo_es, texto_es, titulo_en, texto_en (texto_en es la traducción al inglés). "
                  "Separa los párrafos con \\n\\n." % nombre)
@@ -442,7 +442,7 @@ def mejora_diaria(idiomas, hoy, estado_prev):
         ideas.append("Conectar el bot de Telegram para publicar solo cada día")
     if not os.environ.get("GEMINI_API_KEY"):
         ideas.append("Conectar Gemini (gratis) para que la web escriba un artículo nuevo cada día")
-    sug = gemini("Eres consultor de crecimiento de la web educativa Aprende Idiomas (15 idiomas, exámenes oficiales, "
+    sug = gemini("Eres consultor de crecimiento de la web educativa LinguaTurbo (15 idiomas, exámenes oficiales, "
                  "entrenador, blog, plan gratis y Premium). Da 3 ideas concretas, gratuitas y realistas para conseguir más "
                  "suscriptores esta semana. Solo una línea por idea, en español, sin numerar.")
     if sug:

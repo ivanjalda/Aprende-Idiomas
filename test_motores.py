@@ -82,7 +82,31 @@ def prueba_indexnow():
     print("OK · IndexNow: avisa a Bing con la llave publicada")
 
 
+def prueba_temas():
+    import importlib
+    sys.path.insert(0, AQUI)
+    import motor
+    importlib.reload(motor)
+    from datetime import date, timedelta
+    idiomas, _ = motor.cargar_idiomas({})
+    vistos = set()
+    for i in range(7):
+        dia = date(2026, 12, 7) + timedelta(days=i)
+        pildora, palabras = motor.contenido_del_dia(idiomas, motor.leer("tecnicas.json", []), dia)
+        t = motor.tema_del_dia(dia, pildora, palabras, idiomas)
+        assert t["es"] and t["en"], (dia, t)
+        for k in ("enlace_es", "enlace_en"):
+            ruta = t[k].replace(motor.WEB, "").split("#")[0].split("?")[0]
+            assert ruta == "" or os.path.exists(os.path.join(AQUI, ruta)) or os.path.exists(os.path.join(AQUI, ruta, "index.html")), (t["tema"], t[k])
+        p = motor.publicaciones(pildora, dia, t)
+        assert p["veto"] is True and p["telegram"]["es"] and len(p["x"]["en"]) <= 270
+        vistos.add(t["tema"])
+    assert {"palabras", "examen", "reto", "pensar", "falsos", "premium"} <= vistos, vistos
+    print("OK · publicaciones: 7 temas de la semana con enlace a una página que existe")
+
+
 if __name__ == "__main__":
+    prueba_temas()
     prueba_audio()
     prueba_indexnow()
     print("Todas las pruebas de motores OK")

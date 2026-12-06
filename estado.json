@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-12-06 20:53 UTC",
+ "ultima_ejecucion": "2026-12-06 20:57 UTC",
  "web": "https://linguaturbo.com/",
  "motores": [
   {
@@ -42,7 +42,7 @@
    "es": "Mantenimiento automático",
    "en": "Automatic maintenance",
    "ok": true,
-   "dato": "38 archivos revisados, 0 arreglados, web sin comprobar"
+   "dato": "38 archivos revisados, 0 arreglados, web en línea"
   },
   {
    "id": "mejora",
@@ -104,6 +104,11 @@
   }
  ],
  "ejecuciones": [
+  {
+   "cuando": "2026-12-06 20:57 UTC",
+   "ok": true,
+   "avisos": 5
+  },
   {
    "cuando": "2026-12-06 20:53 UTC",
    "ok": true,

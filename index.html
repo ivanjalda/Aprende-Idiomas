@@ -26,13 +26,13 @@
 <meta name="twitter:image" content="https://linguaturbo.com/og.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"Organization","@id":"https://linguaturbo.com/#org","name":"LinguaTurbo","url":"https://linguaturbo.com/","logo":"https://linguaturbo.com/logo.png","email":"community16jalda@gmail.com","parentOrganization":{"@type":"Organization","name":"Community16 LLC"}},
+ {"@type":"Organization","@id":"https://linguaturbo.com/#org","name":"LinguaTurbo","url":"https://linguaturbo.com/","logo":"https://linguaturbo.com/logo.png","email":"info@linguaturbo.com","parentOrganization":{"@type":"Organization","name":"Community16 LLC"}},
  {"@type":"WebSite","name":"LinguaTurbo","url":"https://linguaturbo.com/","inLanguage":["es","en"],"publisher":{"@id":"https://linguaturbo.com/#org"}},
  {"@type":"EducationalOrganization","name":"LinguaTurbo","url":"https://linguaturbo.com/","logo":"https://linguaturbo.com/logo.png"},
  {"@type":"Course","name":"Curso de 15 Idiomas y Preparación de Exámenes Oficiales","description":"Aprende 15 idiomas con verbos esenciales, frases prácticas, planes de estudio rápido y preparación para exámenes Cambridge, DELE, Goethe, DELF, JLPT y HSK.","provider":{"@id":"https://linguaturbo.com/#org"},"isAccessibleForFree":true}
 ]}
 </script>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <style>
 .wrap {
   width: 100% !important;
@@ -40,44 +40,6 @@
   padding-left: 2rem !important;
   padding-right: 2rem !important;
   box-sizing: border-box !important;
-}
-.legal-modal {
-  display: none;
-  position: fixed;
-  z-index: 99999;
-  left: 0;
-  top: 0;
-  width: 100vw;
-  height: 100vh;
-  background-color: rgba(0,0,0,0.7);
-  box-sizing: border-box;
-  padding: 2rem;
-  overflow-y: auto;
-}
-.legal-modal-content {
-  background-color: var(--bg-card, #ffffff);
-  color: var(--text-color, #111827);
-  margin: 5vh auto;
-  padding: 2.5rem;
-  width: 100%;
-  max-width: 1000px;
-  border-radius: 12px;
-  box-sizing: border-box;
-  position: relative;
-  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
-}
-.legal-modal-close {
-  color: inherit;
-  float: right;
-  font-size: 2rem;
-  font-weight: bold;
-  cursor: pointer;
-  line-height: 1;
-  background: none;
-  border: none;
-}
-.legal-modal-close:hover {
-  opacity: 0.7;
 }
 </style>
 </head>
@@ -96,30 +58,8 @@
  </div>
 </header>
 <main><div class="wrap" id="app"><div class="empty">Cargando…</div></div></main>
-<footer><div class="wrap" id="pie"></div><div class="wrap legal-footer" style="border-top:1px solid rgba(255,255,255,0.1);padding:1.5rem 1rem;font-size:0.85rem;text-align:center;color:inherit;opacity:0.9;"><p>© 2025 LinguaTurbo · Propiedad de <strong>Community16 LLC</strong> · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA</p><p style="margin-top:0.4rem;">Contacto: <a href="mailto:community16jalda@gmail.com" style="color:inherit;text-decoration:underline;">community16jalda@gmail.com</a> | Tel: <a href="tel:+15054375675" style="color:inherit;text-decoration:underline;">+1 505 437 5675</a> · <a href="#aviso-legal" id="link-aviso" style="color:inherit;text-decoration:underline;cursor:pointer;">Aviso Legal</a> · <a href="#privacidad" id="link-privacidad" style="color:inherit;text-decoration:underline;cursor:pointer;">Política de Privacidad</a></p></div></footer>
+<footer><div class="wrap" id="pie"></div></footer>
 
-<div id="modal-aviso" class="legal-modal">
-  <div class="legal-modal-content">
-    <button class="legal-modal-close" onclick="document.getElementById('modal-aviso').style.display='none'">&times;</button>
-    <h2 style="margin-top:0;font-size:1.8rem;margin-bottom:1.5rem;">Aviso Legal</h2>
-    <p>En cumplimiento con la normativa vigente, se informa que el sitio web <strong>LinguaTurbo</strong> es propiedad de <strong>Community16 LLC</strong>.</p>
-    <p><strong>Domicilio social:</strong> 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA.</p>
-    <p><strong>Correo electrónico de contacto:</strong> <a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a></p>
-    <p><strong>Teléfono de contacto:</strong> <a href="tel:+15054375675">+1 505 437 5675</a></p>
-    <p>Todos los contenidos, textos, imágenes, diseños y códigos fuente de este sitio web son propiedad exclusiva de Community16 LLC o de terceros que han autorizado su uso, estando protegidos por las leyes de propiedad intelectual e industrial.</p>
-  </div>
-</div>
-
-<div id="modal-privacidad" class="legal-modal">
-  <div class="legal-modal-content">
-    <button class="legal-modal-close" onclick="document.getElementById('modal-privacidad').style.display='none'">&times;</button>
-    <h2 style="margin-top:0;font-size:1.8rem;margin-bottom:1.5rem;">Política de Privacidad</h2>
-    <p>En <strong>Community16 LLC</strong> respetamos tu privacidad y nos comprometemos a proteger los datos personales que puedas compartir con nosotros a través de la plataforma <strong>LinguaTurbo</strong>.</p>
-    <p><strong>Responsable del tratamiento:</strong> Community16 LLC, con domicilio en 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA.</p>
-    <p><strong>Finalidad:</strong> Gestionar las consultas recibidas, prestar los servicios educativos solicitados y mejorar continuamente la experiencia de usuario en nuestra plataforma.</p>
-    <p><strong>Derechos:</strong> Puedes ejercer tus derechos de acceso, rectificación, supresión y portabilidad enviando un correo electrónico a <a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a>.</p>
-  </div>
-</div>
 
 <button id="bot-btn">🤖 <span data-t="asistente"></span></button>
 <div id="bot" role="dialog" aria-label="Asistente">
@@ -130,31 +70,7 @@
 </div>
 <div class="toast" id="toast"></div>
 <noscript><p style="padding:20px">LinguaTurbo necesita JavaScript activado.</p></noscript>
-<script src="app.js?v=4"></script>
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  const btnAviso = document.getElementById('link-aviso');
-  const btnPrivacidad = document.getElementById('link-privacidad');
-  const modalAviso = document.getElementById('modal-aviso');
-  const modalPrivacidad = document.getElementById('modal-privacidad');
-
-  if (btnAviso) {
-    btnAviso.addEventListener('click', function(e) {
-      e.preventDefault();
-      modalAviso.style.display = 'block';
-    });
-  }
-  if (btnPrivacidad) {
-    btnPrivacidad.addEventListener('click', function(e) {
-      e.preventDefault();
-      modalPrivacidad.style.display = 'block';
-    });
-  }
-  window.addEventListener('click', function(e) {
-    if (e.target === modalAviso) modalAviso.style.display = 'none';
-    if (e.target === modalPrivacidad) modalPrivacidad.style.display = 'none';
-  });
-});
-</script>
+<script src="app.js?v=5"></script>
+<script src="turbo.js?v=5"></script>
 </body>
 </html>

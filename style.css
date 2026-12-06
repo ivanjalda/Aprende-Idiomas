@@ -168,3 +168,31 @@ footer ul{list-style:none;padding:0;margin:0}footer li{padding:3px 0;font-size:1
 
 img.flag{height:.85em;width:auto;vertical-align:-.08em;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12);display:inline-block}
 .lang .fl img.flag,.lhead .fl img.flag{height:.8em;border-radius:5px}
+
+/* ====== Turbo: oferta, rachas, resúmenes ====== */
+.oferta{display:flex;gap:18px;align-items:center;justify-content:space-between;margin-bottom:18px;border-color:var(--pri)}
+.oferta-col{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end;min-width:280px}
+.racha{margin-bottom:18px}
+.racha-top{display:flex;gap:16px;align-items:center}
+.fuego{font-size:34px;line-height:1;text-align:center;min-width:64px;filter:grayscale(1);opacity:.6}
+.fuego.vivo{filter:none;opacity:1;animation:latido 1.6s ease-in-out infinite}
+.fuego b{display:block;font-size:22px;color:var(--acc)}
+@keyframes latido{50%{transform:scale(1.08)}}
+.barra{height:12px;background:var(--soft);border-radius:99px;overflow:hidden}
+.barra span{display:block;height:100%;background:linear-gradient(90deg,#f59e0b,#16a34a);border-radius:99px;transition:width .4s}
+.semana{display:flex;gap:6px;margin-top:12px}
+.semana i{flex:1;text-align:center;font-style:normal;font-size:12px;font-weight:700;padding:6px 0;border-radius:8px;background:var(--soft);color:var(--muted)}
+.semana i.on{background:#f59e0b;color:#1f1300}
+.semana i.hoy{outline:2px solid var(--pri)}
+.cal{display:grid;grid-template-columns:repeat(14,1fr);gap:5px;max-width:560px}
+.cal i{aspect-ratio:1;border-radius:5px;background:var(--soft)}
+.cal i.on{background:#16a34a}
+.dona-wrap{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.dona{width:140px;height:140px;border-radius:50%;-webkit-mask:radial-gradient(circle,transparent 42%,#000 43%);mask:radial-gradient(circle,transparent 42%,#000 43%)}
+.leyenda{font-size:14px;margin:4px 0;display:flex;align-items:center;gap:6px}
+.leyenda i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.mini-barras{display:flex;height:10px;border-radius:99px;overflow:hidden;gap:2px}
+.suscribir{display:flex;gap:8px;flex-wrap:wrap}
+.suscribir input{flex:1;min-width:200px}
+.plan30{columns:2;column-gap:28px;padding-left:22px}.plan30 li{margin-bottom:6px;break-inside:avoid}
+@media (max-width:900px){.oferta{flex-direction:column;align-items:flex-start}.oferta-col{justify-content:flex-start}.plan30{columns:1}}

@@ -1,0 +1,675 @@
+{
+ "pensar": [
+  {
+   "id": "monologo-interior",
+   "icono": "💭",
+   "titulo": {
+    "es": "Monólogo interior",
+    "en": "Inner monologue"
+   },
+   "resumen": {
+    "es": "Cambia la voz de tu cabeza al nuevo idioma durante ratos cortos del día. Empiezas con frases simples y vas subiendo.",
+    "en": "Switch the voice in your head to the new language for short moments each day. Start with simple sentences and build up."
+   },
+   "pasos": {
+    "es": [
+     "Elige un momento fijo: la ducha, el trayecto o al cocinar.",
+     "Di mentalmente lo que haces con frases cortas: «Abro la puerta», «Tengo hambre».",
+     "Cuando falte una palabra, sigue con otra que sí sepas y apúntala para buscarla luego.",
+     "Cada semana alarga el rato un par de minutos."
+    ],
+    "en": [
+     "Pick a fixed moment: the shower, your commute or while cooking.",
+     "Say what you're doing in your head with short sentences: \"I open the door\", \"I'm hungry\".",
+     "When a word is missing, carry on with one you know and note it down to look up later.",
+     "Add a couple of minutes each week."
+    ]
+   },
+   "minutos_dia": 10,
+   "nivel": "A1+",
+   "por_que": {
+    "es": "Usar el idioma para tus propios pensamientos es práctica de recuperación constante: sacas de la memoria lo que sabes, y eso lo fija.",
+    "en": "Using the language for your own thoughts is constant retrieval practice: you pull out what you know, and that strengthens it."
+   }
+  },
+  {
+   "id": "etiquetas-en-casa",
+   "icono": "🏷️",
+   "titulo": {
+    "es": "Etiquetas en casa",
+    "en": "Label your home"
+   },
+   "resumen": {
+    "es": "Pon notas con el nombre de los objetos en el nuevo idioma. Tu casa se convierte en un diccionario que ves cada día.",
+    "en": "Stick notes with object names in the new language around your home. Your house becomes a dictionary you see every day."
+   },
+   "pasos": {
+    "es": [
+     "Escribe 10 notas con objetos que uses a diario (nevera, espejo, llave…), con su artículo si el idioma lo tiene.",
+     "Cada vez que toques el objeto, di la palabra en voz baja.",
+     "Al acabar la semana, quita las que ya sabes y pon 10 nuevas.",
+     "Sube de nivel: cambia la palabra por una frase («Abro la nevera»)."
+    ],
+    "en": [
+     "Write 10 notes for objects you use daily (fridge, mirror, key…), with their article if the language has one.",
+     "Every time you touch the object, say the word quietly.",
+     "At the end of the week, remove the ones you know and add 10 new ones.",
+     "Level up: swap the word for a sentence (\"I open the fridge\")."
+    ]
+   },
+   "minutos_dia": 5,
+   "nivel": "A1+",
+   "por_que": {
+    "es": "Unir la palabra al objeto real, y no a su traducción, crea un enlace directo entre idioma y mundo (codificación dual: imagen + palabra).",
+    "en": "Linking the word to the real object, not to its translation, builds a direct link between language and world (dual coding: image + word)."
+   }
+  },
+  {
+   "id": "narrar-tu-dia",
+   "icono": "🎙️",
+   "titulo": {
+    "es": "Narra tu día",
+    "en": "Narrate your day"
+   },
+   "resumen": {
+    "es": "Cuenta en voz alta o mentalmente lo que haces, como si fueras el comentarista de tu propia vida.",
+    "en": "Describe out loud or in your head what you're doing, as if you were the commentator of your own life."
+   },
+   "pasos": {
+    "es": [
+     "Empieza en presente: «Ahora camino al trabajo».",
+     "Por la noche, resume el día en pasado en 5 frases.",
+     "Por la mañana, cuenta tus planes en futuro en 3 frases.",
+     "Grábate un minuto una vez por semana y compara cómo mejoras."
+    ],
+    "en": [
+     "Start in the present: \"Now I'm walking to work\".",
+     "At night, sum up your day in the past tense in 5 sentences.",
+     "In the morning, describe your plans in the future tense in 3 sentences.",
+     "Record one minute once a week and compare your progress."
+    ]
+   },
+   "minutos_dia": 10,
+   "nivel": "A2+",
+   "por_que": {
+    "es": "Practicas los tiempos verbales con contenido que te importa, y lo personal se recuerda mejor que las frases de libro.",
+    "en": "You practise verb tenses with content that matters to you, and personal material is remembered better than textbook sentences."
+   }
+  },
+  {
+   "id": "detox-traduccion",
+   "icono": "🚫",
+   "titulo": {
+    "es": "Desintoxícate de traducir",
+    "en": "Translation detox"
+   },
+   "resumen": {
+    "es": "Deja de pasar cada frase por tu idioma materno. Si no sabes una palabra, descríbela con las que ya tienes.",
+    "en": "Stop routing every sentence through your native language. If you don't know a word, describe it with the ones you have."
+   },
+   "pasos": {
+    "es": [
+     "Usa un diccionario monolingüe (definiciones en el propio idioma) en vez de uno bilingüe cuando puedas.",
+     "Si falta una palabra, descríbela: «la cosa para abrir botellas».",
+     "Asocia palabras nuevas a imágenes o gestos, no a su traducción.",
+     "Cuando notes que traduces, para, respira y di una frase más corta."
+    ],
+    "en": [
+     "Use a monolingual dictionary (definitions in the language itself) instead of a bilingual one when you can.",
+     "If a word is missing, describe it: \"the thing for opening bottles\".",
+     "Link new words to images or gestures, not to their translation.",
+     "When you catch yourself translating, stop, breathe and say a shorter sentence."
+    ]
+   },
+   "minutos_dia": 10,
+   "nivel": "A2+",
+   "por_que": {
+    "es": "Traducir añade un paso extra que te frena; describir con lo que sabes entrena la fluidez que se usa en conversaciones reales.",
+    "en": "Translating adds an extra step that slows you down; describing with what you know trains the fluency real conversations need."
+   }
+  },
+  {
+   "id": "movil-en-idioma",
+   "icono": "📱",
+   "titulo": {
+    "es": "Tu móvil en el idioma",
+    "en": "Your phone in the language"
+   },
+   "resumen": {
+    "es": "Pon el móvil, tus apps y tus juegos en el idioma que aprendes. Verás cientos de palabras útiles sin buscarlas.",
+    "en": "Set your phone, apps and games to the language you're learning. You'll see hundreds of useful words without looking for them."
+   },
+   "pasos": {
+    "es": [
+     "Cambia primero una app que conoces de memoria, así no te pierdes.",
+     "Cuando ya te muevas bien, cambia el idioma del sistema completo.",
+     "Sigue en redes a 5 cuentas que publiquen en ese idioma sobre temas que te gusten.",
+     "Apunta 3 palabras nuevas que veas cada día."
+    ],
+    "en": [
+     "First switch one app you know by heart, so you don't get lost.",
+     "Once you're comfortable, switch the whole system language.",
+     "Follow 5 social accounts that post in that language about topics you enjoy.",
+     "Note down 3 new words you see each day."
+    ]
+   },
+   "minutos_dia": 5,
+   "nivel": "A1+",
+   "por_que": {
+    "es": "Es input comprensible gratis: el contexto ya te dice qué significa cada botón, así que aprendes sin esfuerzo extra.",
+    "en": "It's free comprehensible input: the context already tells you what each button means, so you learn with no extra effort."
+   }
+  },
+  {
+   "id": "diario-emocional",
+   "icono": "📓",
+   "titulo": {
+    "es": "Diario de emociones",
+    "en": "Emotional journal"
+   },
+   "resumen": {
+    "es": "Escribe cada noche 3 frases sobre cómo te sientes y por qué. Las emociones ayudan a que las palabras se queden.",
+    "en": "Each night, write 3 sentences about how you feel and why. Emotions help words stick."
+   },
+   "pasos": {
+    "es": [
+     "Ten a mano una lista de 20 palabras de emociones en el idioma.",
+     "Escribe: cómo me siento, qué lo causó y qué haré mañana.",
+     "Busca solo 1 o 2 palabras que te falten; el resto, dilo con lo que sabes.",
+     "Relee la entrada de hace una semana antes de escribir la nueva."
+    ],
+    "en": [
+     "Keep a list of 20 emotion words in the language at hand.",
+     "Write: how I feel, what caused it and what I'll do tomorrow.",
+     "Look up only 1 or 2 missing words; say the rest with what you know.",
+     "Reread last week's entry before writing the new one."
+    ]
+   },
+   "minutos_dia": 10,
+   "nivel": "A2+",
+   "por_que": {
+    "es": "Lo que tiene carga emocional se recuerda mejor, y releer entradas antiguas es repaso espaciado natural.",
+    "en": "Emotionally meaningful material is remembered better, and rereading old entries is natural spaced review."
+   }
+  },
+  {
+   "id": "charla-un-minuto",
+   "icono": "⏱️",
+   "titulo": {
+    "es": "Charlas de un minuto",
+    "en": "One-minute talks"
+   },
+   "resumen": {
+    "es": "Elige un tema al azar y habla sobre él durante 60 segundos sin parar. Entrena tu cerebro para responder rápido.",
+    "en": "Pick a random topic and talk about it for 60 seconds without stopping. It trains your brain to respond quickly."
+   },
+   "pasos": {
+    "es": [
+     "Escribe 30 temas sencillos en papelitos (comida, mi barrio, un viaje…).",
+     "Saca uno, pon un temporizador de 1 minuto y habla sin parar.",
+     "Si te atascas, repite la última idea con otras palabras y sigue.",
+     "Repite el mismo tema al día siguiente: verás que sale más fácil."
+    ],
+    "en": [
+     "Write 30 simple topics on slips of paper (food, my neighbourhood, a trip…).",
+     "Draw one, set a 1-minute timer and talk without stopping.",
+     "If you get stuck, repeat the last idea in other words and keep going.",
+     "Repeat the same topic the next day: you'll notice it comes out more easily."
+    ]
+   },
+   "minutos_dia": 5,
+   "nivel": "B1+",
+   "por_que": {
+    "es": "Hablar con límite de tiempo te obliga a recuperar palabras al momento, que es justo lo que necesitas en una conversación real.",
+    "en": "Speaking against the clock forces you to retrieve words on the spot, which is exactly what you need in a real conversation."
+   }
+  },
+  {
+   "id": "preguntas-a-ti-mismo",
+   "icono": "❓",
+   "titulo": {
+    "es": "Hazte preguntas",
+    "en": "Ask yourself questions"
+   },
+   "resumen": {
+    "es": "Durante el día, hazte preguntas en el idioma y respóndelas: «¿Qué voy a cenar?», «¿Por qué llego tarde?».",
+    "en": "During the day, ask yourself questions in the language and answer them: \"What am I having for dinner?\", \"Why am I late?\"."
+   },
+   "pasos": {
+    "es": [
+     "Aprende las 7 palabras de pregunta: qué, quién, dónde, cuándo, cómo, por qué, cuánto.",
+     "Hazte 5 preguntas al día sobre lo que ves o haces.",
+     "Respóndelas con una frase completa, aunque sea sencilla.",
+     "Cuando una respuesta te cueste, escríbela para repasarla mañana."
+    ],
+    "en": [
+     "Learn the 7 question words: what, who, where, when, how, why, how much.",
+     "Ask yourself 5 questions a day about what you see or do.",
+     "Answer each with a full sentence, even a simple one.",
+     "When an answer is hard, write it down to review tomorrow."
+    ]
+   },
+   "minutos_dia": 5,
+   "nivel": "A1+",
+   "por_que": {
+    "es": "Preguntar y responder es el núcleo de cualquier conversación; practicarlo a solas lo convierte en un hábito automático.",
+    "en": "Asking and answering is the core of any conversation; practising it alone turns it into an automatic habit."
+   }
+  }
+ ],
+ "poliglota": [
+  {
+   "id": "familias-transferencia",
+   "icono": "🌳",
+   "titulo": {
+    "es": "Aprovecha las familias de idiomas",
+    "en": "Use language families"
+   },
+   "resumen": {
+    "es": "Los idiomas de una misma familia comparten muchas palabras y estructuras. Lo que ya sabes te sirve de trampolín.",
+    "en": "Languages in the same family share many words and structures. What you already know becomes a springboard."
+   },
+   "pasos": {
+    "es": [
+     "Mira en la sección de familias qué idiomas están cerca de los que ya hablas.",
+     "Haz una lista de palabras parecidas (cognados) entre tu idioma y el nuevo.",
+     "Aprende las reglas de cambio típicas (por ejemplo, terminaciones que se transforman de forma regular).",
+     "Desconfía de los «falsos amigos» y apúntalos aparte."
+    ],
+    "en": [
+     "Check the families section to see which languages are close to the ones you speak.",
+     "Make a list of similar words (cognates) between your language and the new one.",
+     "Learn the typical change patterns (for example, endings that shift in regular ways).",
+     "Watch out for \"false friends\" and list them separately."
+    ]
+   },
+   "minutos_dia": 10,
+   "nivel": "A1+",
+   "por_que": {
+    "es": "La transferencia de un idioma cercano reduce mucho el vocabulario y la gramática que tienes que aprender desde cero.",
+    "en": "Transfer from a related language greatly cuts the vocabulary and grammar you need to learn from scratch."
+   }
+  },
+  {
+   "id": "escalonar-idiomas",
+   "icono": "🪜",
+   "titulo": {
+    "es": "Escalona, no empieces todos a la vez",
+    "en": "Stagger, don't start them all at once"
+   },
+   "resumen": {
+    "es": "Empieza un idioma nuevo cuando el anterior ya tenga una base estable (más o menos un A2-B1). Así avanzas más rápido en todos.",
+    "en": "Start a new language once the previous one has a stable base (roughly A2-B1). That way you move faster in all of them."
+   },
+   "pasos": {
+    "es": [
+     "Elige un idioma principal y dale el 80 % del tiempo.",
+     "Cuando puedas mantener una conversación sencilla, añade el segundo.",
+     "Mantén el primero con poco tiempo diario (ver «mantenimiento mínimo»).",
+     "Repite el ciclo con el tercero solo cuando el segundo esté estable."
+    ],
+    "en": [
+     "Pick one main language and give it 80% of your time.",
+     "When you can hold a simple conversation, add the second.",
+     "Keep the first alive with little daily time (see \"minimum maintenance\").",
+     "Repeat the cycle with a third only once the second is stable."
+    ]
+   },
+   "minutos_dia": 5,
+   "nivel": "A2+",
+   "por_que": {
+    "es": "Empezar varios a la vez reparte la atención y multiplica las confusiones; con una base sólida, cada idioma nuevo se apoya en lo anterior.",
+    "en": "Starting several at once splits your attention and multiplies confusion; with a solid base, each new language builds on the last."
+   }
+  },
+  {
+   "id": "idioma-puente",
+   "icono": "🌉",
+   "titulo": {
+    "es": "Usa un idioma puente",
+    "en": "Use a bridge language"
+   },
+   "resumen": {
+    "es": "Aprende el idioma nuevo a través de otro que ya domines bien, sobre todo si es más cercano. Matas dos pájaros de un tiro.",
+    "en": "Learn the new language through another one you already know well, especially if it's closer. Two birds, one stone."
+   },
+   "pasos": {
+    "es": [
+     "Elige como puente un idioma en el que estés en B1 o más.",
+     "Usa materiales escritos en ese idioma puente (por ejemplo, italiano desde el francés).",
+     "Fíjate en las diferencias, no en lo que ya es igual.",
+     "Si te cansas, vuelve a tu idioma materno sin culpa."
+    ],
+    "en": [
+     "Choose a bridge language you're at B1 or higher in.",
+     "Use materials written in that bridge language (for example, Italian from French).",
+     "Focus on the differences, not on what's already the same.",
+     "If you get tired, go back to your native language guilt-free."
+    ]
+   },
+   "minutos_dia": 10,
+   "nivel": "B1+",
+   "por_que": {
+    "es": "Repasas el idioma puente mientras aprendes el nuevo, y si son parientes, las comparaciones son más claras.",
+    "en": "You review the bridge language while learning the new one, and when they're related, the comparisons are clearer."
+   }
+  },
+  {
+   "id": "horario-intercalado",
+   "icono": "🔀",
+   "titulo": {
+    "es": "Horario intercalado",
+    "en": "Interleaved schedule"
+   },
+   "resumen": {
+    "es": "Alterna idiomas por bloques de días o de horas fijas, en vez de mezclarlos al azar. Cada idioma tiene su momento.",
+    "en": "Alternate languages in fixed blocks of days or hours instead of mixing them randomly. Each language gets its moment."
+   },
+   "pasos": {
+    "es": [
+     "Asigna a cada idioma un momento fijo (mañana/tarde o días de la semana).",
+     "Empieza cada bloque con 2 minutos de calentamiento: saluda y cuenta tu día en ese idioma.",
+     "No cambies de idioma en mitad de un bloque.",
+     "Revisa cada mes si el reparto encaja con tus objetivos."
+    ],
+    "en": [
+     "Give each language a fixed slot (morning/afternoon or days of the week).",
+     "Start each block with a 2-minute warm-up: greet and describe your day in that language.",
+     "Don't switch languages in the middle of a block.",
+     "Check every month whether the split fits your goals."
+    ]
+   },
+   "minutos_dia": 30,
+   "nivel": "A2+",
+   "por_que": {
+    "es": "El aprendizaje intercalado hace que tu cerebro practique cambiar y distinguir, y los bloques fijos evitan que todo se mezcle.",
+    "en": "Interleaving makes your brain practise switching and telling things apart, and fixed blocks stop everything from blending together."
+   }
+  },
+  {
+   "id": "mantenimiento-minimo",
+   "icono": "🔋",
+   "titulo": {
+    "es": "Mantenimiento mínimo",
+    "en": "Minimum maintenance"
+   },
+   "resumen": {
+    "es": "Un idioma que ya sabes se mantiene vivo con muy poco: unos minutos al día de algo que te guste.",
+    "en": "A language you already know stays alive with very little: a few minutes a day of something you enjoy."
+   },
+   "pasos": {
+    "es": [
+     "Escucha un pódcast o una serie corta en ese idioma 2-3 veces por semana.",
+     "Repasa tus tarjetas antiguas una vez por semana.",
+     "Habla o escribe 5 minutos a la semana (un mensaje, una nota de voz).",
+     "Si notas que se oxida, dale una semana intensiva y vuelve al mantenimiento."
+    ],
+    "en": [
+     "Listen to a podcast or a short series in that language 2-3 times a week.",
+     "Review your old flashcards once a week.",
+     "Speak or write 5 minutes a week (a message, a voice note).",
+     "If it feels rusty, give it an intensive week and go back to maintenance."
+    ]
+   },
+   "minutos_dia": 10,
+   "nivel": "B1+",
+   "por_que": {
+    "es": "La curva del olvido se aplana con cada repaso: lo bien aprendido necesita repasos cada vez más espaciados.",
+    "en": "The forgetting curve flattens with each review: well-learned material needs reviews further and further apart."
+   }
+  },
+  {
+   "id": "evitar-interferencias",
+   "icono": "🧱",
+   "titulo": {
+    "es": "Evita las interferencias",
+    "en": "Avoid interference"
+   },
+   "resumen": {
+    "es": "Cuando dos idiomas se parecen mucho (como español e italiano), es normal que se mezclen. Con unos trucos los mantienes separados.",
+    "en": "When two languages are very similar (like Spanish and Italian), mixing them up is normal. A few tricks keep them apart."
+   },
+   "pasos": {
+    "es": [
+     "Dale a cada idioma un «contexto» propio: un cuaderno, un color, una playlist o un lugar.",
+     "Haz una lista de las palabras que confundes y repásalas juntas, comparándolas.",
+     "No empieces dos idiomas muy parecidos al mismo tiempo.",
+     "Cuando se te escape una palabra del otro idioma, corrígela con calma y sigue."
+    ],
+    "en": [
+     "Give each language its own \"context\": a notebook, a colour, a playlist or a place.",
+     "List the words you mix up and review them side by side, comparing them.",
+     "Don't start two very similar languages at the same time.",
+     "When a word from the other language slips out, correct it calmly and carry on."
+    ]
+   },
+   "minutos_dia": 5,
+   "nivel": "A2+",
+   "por_que": {
+    "es": "Los contextos distintos ayudan a tu memoria a guardar cada idioma en su «cajón», y comparar las confusiones las hace visibles.",
+    "en": "Distinct contexts help your memory file each language in its own \"drawer\", and comparing the mix-ups makes them visible."
+   }
+  }
+ ],
+ "plan_cerebro_30": {
+  "es": [
+   "Pon una app que usas mucho en el idioma.",
+   "Etiqueta 10 objetos de tu casa.",
+   "5 minutos de monólogo interior en la ducha o el trayecto.",
+   "Hazte 5 preguntas en el idioma y respóndelas.",
+   "Narra en presente lo que haces mientras cocinas.",
+   "Escribe 3 frases sobre cómo te sientes hoy.",
+   "Repaso: di en voz alta todas las etiquetas de casa.",
+   "Cambia 10 etiquetas por otras nuevas.",
+   "Describe 3 palabras que no sabes sin traducirlas.",
+   "Resume tu día en pasado en 5 frases.",
+   "Sigue a 3 cuentas en redes en el idioma.",
+   "Primera charla de un minuto (tema fácil).",
+   "Cuenta tus planes de mañana en futuro.",
+   "Repaso: relee tu diario de la primera semana.",
+   "Pon todo el móvil en el idioma.",
+   "10 minutos de monólogo interior durante un paseo.",
+   "Etiquetas con frases completas, no solo palabras.",
+   "Charla de un minuto sobre tu comida favorita.",
+   "Escribe 5 preguntas que harías a alguien nuevo.",
+   "Grábate narrando 1 minuto de tu día.",
+   "Repaso: repite la charla del día 12 y compara.",
+   "Diario: un buen momento de la semana y por qué.",
+   "Piensa en el idioma mientras haces la compra.",
+   "Explica cómo se prepara algo que sabes cocinar.",
+   "Charla de un minuto sin parar sobre tu ciudad.",
+   "Busca 5 palabras de emociones nuevas y úsalas.",
+   "Narra una película o serie que viste.",
+   "Repaso: escucha tu grabación del día 20.",
+   "15 minutos seguidos pensando solo en el idioma.",
+   "Grábate otra vez y celebra lo que has avanzado."
+  ],
+  "en": [
+   "Set an app you use a lot to the language.",
+   "Label 10 objects in your home.",
+   "5 minutes of inner monologue in the shower or on your commute.",
+   "Ask yourself 5 questions in the language and answer them.",
+   "Narrate in the present what you do while cooking.",
+   "Write 3 sentences about how you feel today.",
+   "Review: say all your home labels out loud.",
+   "Swap 10 labels for new ones.",
+   "Describe 3 words you don't know without translating them.",
+   "Sum up your day in the past tense in 5 sentences.",
+   "Follow 3 social accounts in the language.",
+   "First one-minute talk (easy topic).",
+   "Describe tomorrow's plans in the future tense.",
+   "Review: reread your journal from week one.",
+   "Set your whole phone to the language.",
+   "10 minutes of inner monologue during a walk.",
+   "Labels with full sentences, not just words.",
+   "One-minute talk about your favourite food.",
+   "Write 5 questions you'd ask someone new.",
+   "Record yourself narrating 1 minute of your day.",
+   "Review: repeat day 12's talk and compare.",
+   "Journal: a good moment this week and why.",
+   "Think in the language while grocery shopping.",
+   "Explain how to make something you can cook.",
+   "Non-stop one-minute talk about your city.",
+   "Find 5 new emotion words and use them.",
+   "Narrate a film or series you watched.",
+   "Review: listen to your recording from day 20.",
+   "15 minutes in a row thinking only in the language.",
+   "Record yourself again and celebrate your progress."
+  ]
+ },
+ "rutina": {
+  "rapido": {
+   "es": "60-90 min: 10 min de repaso de tarjetas + 20 min de input comprensible (pódcast, serie o lectura) + 15 min de shadowing o lectura en voz alta + 10 min de diario + 1-3 charlas de un minuto + monólogo interior en los ratos muertos. Si estudias varios idiomas, dedica el bloque grande al principal y 10-15 min de mantenimiento al resto.",
+   "en": "60-90 min: 10 min flashcard review + 20 min comprehensible input (podcast, series or reading) + 15 min shadowing or reading aloud + 10 min journaling + 1-3 one-minute talks + inner monologue during idle moments. If you study several languages, give the big block to your main one and 10-15 min of maintenance to the rest."
+  },
+  "medio": {
+   "es": "30-45 min: 10 min de repaso de tarjetas + 15 min de input comprensible + 5 min de diario + 1 charla de un minuto + narra tu día mientras haces tareas de casa.",
+   "en": "30-45 min: 10 min flashcard review + 15 min comprehensible input + 5 min journaling + 1 one-minute talk + narrate your day while doing chores."
+  },
+  "lento": {
+   "es": "15 min: 5 min de repaso de tarjetas + 5 min de escucha + 3 frases de diario antes de dormir. Durante el día, hazte preguntas en el idioma.",
+   "en": "15 min: 5 min flashcard review + 5 min listening + 3 journal sentences before bed. During the day, ask yourself questions in the language."
+  },
+  "directo": {
+   "es": "10 min (mínimo eficaz): 5 min de repaso de tarjetas + 5 min de monólogo interior o narrar tu día. Con el móvil en el idioma, sumas práctica sin darte cuenta. Lo importante es no romper la racha.",
+   "en": "10 min (minimum effective dose): 5 min flashcard review + 5 min inner monologue or narrating your day. With your phone in the language, you add practice without noticing. What matters is keeping the streak."
+  }
+ },
+ "familias": [
+  {
+   "familia": {
+    "es": "Romances (latinas)",
+    "en": "Romance (Latin-based)"
+   },
+   "idiomas": [
+    "es",
+    "fr",
+    "it",
+    "pt"
+   ],
+   "ventaja": {
+    "es": "Para un hispanohablante, gran parte del vocabulario y la gramática (géneros, conjugaciones, subjuntivo) se parece mucho. Para un angloparlante, el inglés tiene muchas palabras de origen latino y francés que ayudan.",
+    "en": "For Spanish speakers, much of the vocabulary and grammar (gender, conjugations, subjunctive) is very similar. For English speakers, English has many words of Latin and French origin that help."
+   }
+  },
+  {
+   "familia": {
+    "es": "Germánicas",
+    "en": "Germanic"
+   },
+   "idiomas": [
+    "en",
+    "de",
+    "nl"
+   ],
+   "ventaja": {
+    "es": "Si sabes inglés, el alemán y el neerlandés comparten con él muchas palabras básicas (casa, agua, mano…) y el orden de muchas frases. El neerlandés suele considerarse un buen paso intermedio entre inglés y alemán.",
+    "en": "If you know English, German and Dutch share many basic words with it (house, water, hand…) and much of the sentence order. Dutch is often seen as a good stepping stone between English and German."
+   }
+  },
+  {
+   "familia": {
+    "es": "Eslavas",
+    "en": "Slavic"
+   },
+   "idiomas": [
+    "ru"
+   ],
+   "ventaja": {
+    "es": "Es indoeuropea como el español y el inglés, así que hay raíces lejanas comunes y muchas palabras internacionales. El alfabeto cirílico se aprende en pocos días y abre la puerta a otras lenguas eslavas.",
+    "en": "It's Indo-European like Spanish and English, so there are distant shared roots and many international words. The Cyrillic alphabet takes only a few days to learn and opens the door to other Slavic languages."
+   }
+  },
+  {
+   "familia": {
+    "es": "Helénica (griego)",
+    "en": "Hellenic (Greek)"
+   },
+   "idiomas": [
+    "el"
+   ],
+   "ventaja": {
+    "es": "Muchas palabras cultas y científicas del español y del inglés vienen del griego (teléfono, biología, democracia), así que reconocerás más de lo que crees. Su alfabeto también ayuda a leer el cirílico.",
+    "en": "Many learned and scientific words in Spanish and English come from Greek (telephone, biology, democracy), so you'll recognise more than you think. Its alphabet also helps with reading Cyrillic."
+   }
+  },
+  {
+   "familia": {
+    "es": "Indoarias",
+    "en": "Indo-Aryan"
+   },
+   "idiomas": [
+    "hi"
+   ],
+   "ventaja": {
+    "es": "También es indoeuropea, con algunas raíces lejanas compartidas. El hindi hablado comparte mucho con el urdu, así que aprender uno facilita entender el otro.",
+    "en": "It's also Indo-European, with some distant shared roots. Spoken Hindi overlaps a lot with Urdu, so learning one makes the other easier to understand."
+   }
+  },
+  {
+   "familia": {
+    "es": "Semíticas",
+    "en": "Semitic"
+   },
+   "idiomas": [
+    "ar"
+   ],
+   "ventaja": {
+    "es": "El español tiene miles de palabras de origen árabe (aceite, almohada, azúcar), una ventaja real para hispanohablantes. Su sistema de raíces de tres consonantes hace que, al aprender una raíz, entiendas familias enteras de palabras.",
+    "en": "Spanish has thousands of words of Arabic origin (aceite, almohada, azúcar), a real advantage for Spanish speakers. Its three-consonant root system means that learning one root unlocks whole word families."
+   }
+  },
+  {
+   "familia": {
+    "es": "Túrquicas",
+    "en": "Turkic"
+   },
+   "idiomas": [
+    "tr"
+   ],
+   "ventaja": {
+    "es": "Usa alfabeto latino y se escribe casi como se pronuncia. Su gramática es muy regular: se añaden terminaciones en orden fijo, y entender ese sistema también ayuda con el japonés y el coreano, que funcionan de forma parecida.",
+    "en": "It uses the Latin alphabet and is written almost as it's pronounced. Its grammar is very regular: endings are added in a fixed order, and understanding that system also helps with Japanese and Korean, which work in a similar way."
+   }
+  },
+  {
+   "familia": {
+    "es": "Sinotibetanas (chino)",
+    "en": "Sino-Tibetan (Chinese)"
+   },
+   "idiomas": [
+    "zh"
+   ],
+   "ventaja": {
+    "es": "La gramática es sencilla: los verbos no se conjugan y no hay géneros. Los caracteres chinos también se usan en japonés y están detrás de buena parte del vocabulario coreano, así que abren camino a los dos.",
+    "en": "The grammar is simple: verbs don't conjugate and there's no gender. Chinese characters are also used in Japanese and underlie much of Korean vocabulary, so they pave the way to both."
+   }
+  },
+  {
+   "familia": {
+    "es": "Japónicas",
+    "en": "Japonic"
+   },
+   "idiomas": [
+    "ja"
+   ],
+   "ventaja": {
+    "es": "Su pronunciación es fácil para hispanohablantes (vocales muy parecidas a las del español). Comparte con el coreano el orden de la frase y gran cantidad de vocabulario de origen chino.",
+    "en": "Its pronunciation is easy for Spanish speakers (vowels very similar to Spanish ones). It shares sentence order and a large amount of Chinese-origin vocabulary with Korean."
+   }
+  },
+  {
+   "familia": {
+    "es": "Coreánicas",
+    "en": "Koreanic"
+   },
+   "idiomas": [
+    "ko"
+   ],
+   "ventaja": {
+    "es": "El alfabeto hangul es muy lógico y se puede aprender a leer en pocos días. Su gramática se parece mucho a la del japonés, así que aprender uno acelera el otro.",
+    "en": "The Hangul alphabet is very logical and you can learn to read it in a few days. Its grammar is very similar to Japanese, so learning one speeds up the other."
+   }
+  }
+ ]
+}

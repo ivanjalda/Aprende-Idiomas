@@ -175,7 +175,7 @@ function pie() {
    <div><h4>LinguaTurbo</h4><ul><li><a href="#como">${t("como")}</a></li><li><a href="#planes">${t("planes")}</a></li><li><a href="#blog">${t("blog")}</a></li><li><a href="privacidad.html">${t("privacidad")}</a></li><li><a href="legal.html">${t("legal")}</a></li><li><a href="mailto:${CFG.contacto}">${t("contacto")}</a></li></ul></div>
    <div><h4>${t("siguenos")}</h4><ul>${tg ? `<li><a href="${esc(tg)}" target="_blank" rel="noopener">Telegram</a></li>` : ""}${redes || `<li class="muted">${t("pronto")}</li>`}</ul>
     <h4 style="margin-top:14px">${t("otrasWebs")}</h4><ul>${CFG.otrasWebs.map(w => `<li><a href="${w[0]}" target="_blank" rel="noopener">${w[1]}</a></li>`).join("")}</ul></div>
-  </div><div class="copy">© ${new Date().getFullYear()} ${CFG.empresa} · ${CFG.direccion} · ${t("derechos")}</div>`;
+  </div><div class="copy">© ${new Date().getFullYear()} ${CFG.empresa} · ${CFG.direccion} · ${CFG.telefono || ""} · <a href="mailto:${CFG.contacto}">${CFG.contacto}</a> · ${t("derechos")}</div>`;
 }
 
 /* ====== PÁGINAS ====== */

@@ -21,7 +21,7 @@ import urllib.parse
 from datetime import datetime, timezone, timedelta
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-WEB = os.environ.get("WEB_URL", "https://ivanjalda.github.io/Aprende-Idiomas/")
+WEB = os.environ.get("WEB_URL", "https://linguaturbo.com/")
 CODIGOS = ["en", "es", "fr", "de", "it", "pt", "zh", "ja", "ko", "ar", "ru", "hi", "tr", "nl", "el"]
 OBLIGATORIO = ["code", "flag", "name", "native", "intro", "verbs", "phrases", "patterns",
                "numbers", "exams", "tips", "plans", "false_friends"]

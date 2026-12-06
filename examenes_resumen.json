@@ -1,0 +1,1687 @@
+{
+ "actualizado": "2026-12-06",
+ "examenes": [
+  {
+   "id": "cambridge-b2-first",
+   "idioma": "en",
+   "nombre": "B2 First (FCE)",
+   "organismo": "Cambridge University Press & Assessment",
+   "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/",
+   "nivel": "B2",
+   "region": [
+    "ES",
+    "INT"
+   ],
+   "duracion_min": 209,
+   "puntuacion": {
+    "es": "Escala Cambridge English: 160–179 = aprobado B2 (nota C/B), 180–190 = nota A (certificado C1). Cada prueba da su propia puntuación.",
+    "en": "Cambridge English Scale: 160–179 = B2 pass (grade C/B), 180–190 = grade A (C1 certificate). Each paper gets its own score."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Reading and Use of English",
+      "en": "Reading and Use of English"
+     },
+     "peso": 40,
+     "minutos": 75,
+     "tareas": {
+      "es": "7 partes, 52 preguntas: huecos con opciones, huecos abiertos, formación de palabras, transformaciones, opción múltiple, texto con huecos, emparejamiento.",
+      "en": "7 parts, 52 questions: multiple-choice cloze, open cloze, word formation, key word transformations, multiple choice, gapped text, multiple matching."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Writing",
+      "en": "Writing"
+     },
+     "peso": 20,
+     "minutos": 80,
+     "tareas": {
+      "es": "2 textos de 140–190 palabras: ensayo obligatorio + uno a elegir (artículo, email/carta, informe, reseña).",
+      "en": "2 texts of 140–190 words: compulsory essay + one choice (article, email/letter, report, review)."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Listening",
+      "en": "Listening"
+     },
+     "peso": 20,
+     "minutos": 40,
+     "tareas": {
+      "es": "4 partes, 30 preguntas: opción múltiple, completar frases, emparejamiento. Cada audio se oye dos veces.",
+      "en": "4 parts, 30 questions: multiple choice, sentence completion, multiple matching. Each recording is heard twice."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Speaking",
+      "en": "Speaking"
+     },
+     "peso": 20,
+     "minutos": 14,
+     "tareas": {
+      "es": "4 partes en pareja: entrevista, comparar fotos (1 min), tarea en colaboración, debate.",
+      "en": "4 parts in pairs: interview, photo comparison (1 min), collaborative task, discussion."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Universidades y empresas en España y Europa; acreditar B2 para el grado, oposiciones o trabajo.",
+    "en": "Universities and employers in Spain and Europe; proving B2 for degrees, public-sector jobs or work."
+   },
+   "consejos": {
+    "es": [
+     "Practica la Parte 4 (transformaciones) a diario: da hasta 2 puntos por pregunta.",
+     "En Writing, planifica 5 minutos antes de escribir y respeta 140–190 palabras.",
+     "En Listening usa la primera escucha para elegir y la segunda para confirmar.",
+     "En Speaking habla con tu compañero, no solo con el examinador: pregúntale su opinión.",
+     "Haz al menos 3 exámenes completos cronometrados con los modelos oficiales."
+    ],
+    "en": [
+     "Practise Part 4 (key word transformations) daily: it is worth up to 2 marks per question.",
+     "In Writing, plan for 5 minutes before you write and stay within 140–190 words.",
+     "In Listening, use the first play to choose and the second to check.",
+     "In Speaking, talk to your partner, not only the examiner: ask for their opinion.",
+     "Do at least 3 full timed tests with the official sample papers."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Dejar preguntas en blanco: no se resta por fallar.",
+     "Escribir un registro equivocado (demasiado informal en un informe).",
+     "Describir las fotos en vez de compararlas en Speaking Parte 2."
+    ],
+    "en": [
+     "Leaving questions blank: there is no penalty for wrong answers.",
+     "Using the wrong register (too informal in a report).",
+     "Describing the photos instead of comparing them in Speaking Part 2."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: examen modelo completo para ver tu nivel y repasar gramática clave (tiempos verbales, condicionales).",
+     "Semana 2: Use of English diario (partes 1–4) + 2 textos de Writing corregidos.",
+     "Semana 3: Listening y Reading cronometrados + práctica de Speaking con grabación.",
+     "Semana 4: 2 simulacros completos, repaso de errores y descanso el día antes."
+    ],
+    "en": [
+     "Week 1: full sample test to check your level and review key grammar (tenses, conditionals).",
+     "Week 2: daily Use of English (parts 1–4) + 2 corrected Writing tasks.",
+     "Week 3: timed Listening and Reading + recorded Speaking practice.",
+     "Week 4: 2 full mock exams, review mistakes and rest the day before."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/"
+  },
+  {
+   "id": "cambridge-c1-advanced",
+   "idioma": "en",
+   "nombre": "C1 Advanced (CAE)",
+   "organismo": "Cambridge University Press & Assessment",
+   "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/",
+   "nivel": "C1",
+   "region": [
+    "ES",
+    "INT"
+   ],
+   "duracion_min": 235,
+   "puntuacion": {
+    "es": "Escala Cambridge English: 180–199 = aprobado C1 (nota C/B), 200–210 = nota A (certificado C2); 160–179 = certificado B2.",
+    "en": "Cambridge English Scale: 180–199 = C1 pass (grade C/B), 200–210 = grade A (C2 certificate); 160–179 = B2 certificate."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Reading and Use of English",
+      "en": "Reading and Use of English"
+     },
+     "peso": 40,
+     "minutos": 90,
+     "tareas": {
+      "es": "8 partes, 56 preguntas: huecos, formación de palabras, transformaciones, opción múltiple, textos cruzados, párrafos desordenados, emparejamiento.",
+      "en": "8 parts, 56 questions: cloze tasks, word formation, transformations, multiple choice, cross-text matching, gapped text, multiple matching."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Writing",
+      "en": "Writing"
+     },
+     "peso": 20,
+     "minutos": 90,
+     "tareas": {
+      "es": "2 textos de 220–260 palabras: ensayo obligatorio + carta/email, propuesta, informe o reseña.",
+      "en": "2 texts of 220–260 words: compulsory essay + letter/email, proposal, report or review."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Listening",
+      "en": "Listening"
+     },
+     "peso": 20,
+     "minutos": 40,
+     "tareas": {
+      "es": "4 partes, 30 preguntas: opción múltiple, completar frases, emparejamiento doble.",
+      "en": "4 parts, 30 questions: multiple choice, sentence completion, dual multiple matching."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Speaking",
+      "en": "Speaking"
+     },
+     "peso": 20,
+     "minutos": 15,
+     "tareas": {
+      "es": "4 partes en pareja: entrevista, fotos (3, hablas de 2), tarea en colaboración, debate.",
+      "en": "4 parts in pairs: interview, pictures (talk about 2 of 3), collaborative task, discussion."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Universidades (incluidas muchas de Reino Unido y Australia), oposiciones y empleos que piden C1.",
+    "en": "Universities (including many in the UK and Australia), public-sector exams and jobs requiring C1."
+   },
+   "consejos": {
+    "es": [
+     "Aprende colocaciones y expresiones fijas: son la base de la Parte 1 y 4 de Use of English.",
+     "En la Parte 7 de Reading busca palabras de enlace y referencias (this, such, however).",
+     "En el ensayo, elige cuál de los dos puntos es más importante y justifícalo claramente.",
+     "Lee prensa en inglés 20 minutos al día para ganar velocidad (3.000–3.500 palabras en el examen).",
+     "En Speaking especula y matiza: 'It might be…', 'I'd imagine…'."
+    ],
+    "en": [
+     "Learn collocations and fixed phrases: they drive Use of English Parts 1 and 4.",
+     "In Reading Part 7, track linking words and references (this, such, however).",
+     "In the essay, choose which of the two points matters more and justify it clearly.",
+     "Read English news 20 minutes a day to build speed (3,000–3,500 words in the exam).",
+     "In Speaking, speculate and hedge: 'It might be…', 'I'd imagine…'."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Quedarse sin tiempo en Reading por empezar por las partes largas.",
+     "Usar vocabulario de nivel B2 repetitivo en Writing.",
+     "Resumir los textos del ensayo en lugar de evaluarlos."
+    ],
+    "en": [
+     "Running out of time in Reading by starting with the long parts.",
+     "Using repetitive B2-level vocabulary in Writing.",
+     "Summarising the essay input instead of evaluating it."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: examen modelo completo y lista personal de errores.",
+     "Semana 2: Use of English diario + 2 ensayos y 1 propuesta corregidos.",
+     "Semana 3: Reading y Listening cronometrados; Speaking grabado con un compañero.",
+     "Semana 4: 2 simulacros completos y repaso final de colocaciones."
+    ],
+    "en": [
+     "Week 1: full sample test and a personal error list.",
+     "Week 2: daily Use of English + 2 essays and 1 proposal corrected.",
+     "Week 3: timed Reading and Listening; recorded Speaking with a partner.",
+     "Week 4: 2 full mock exams and a final collocation review."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/format/"
+  },
+  {
+   "id": "ielts-academic",
+   "idioma": "en",
+   "nombre": "IELTS Academic",
+   "organismo": "British Council, IDP IELTS y Cambridge University Press & Assessment",
+   "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test",
+   "nivel": "A1–C2 (bandas 0–9)",
+   "region": [
+    "AU",
+    "INT"
+   ],
+   "duracion_min": 165,
+   "puntuacion": {
+    "es": "Bandas de 0 a 9 (medios puntos). La nota global es la media de las 4 partes. No hay aprobado: cada universidad o visado pide su banda.",
+    "en": "Bands 0–9 (half bands). The overall band is the average of the 4 parts. There is no pass mark: each university or visa sets its own band."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Listening",
+      "en": "Listening"
+     },
+     "peso": 25,
+     "minutos": 30,
+     "tareas": {
+      "es": "4 grabaciones: conversaciones y monólogos; completar, opción múltiple, mapas.",
+      "en": "4 recordings: conversations and monologues; completion, multiple choice, maps."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Reading",
+      "en": "Reading"
+     },
+     "peso": 25,
+     "minutos": 60,
+     "tareas": {
+      "es": "3 textos académicos largos; verdadero/falso/no se dice, encabezados, completar.",
+      "en": "3 long academic texts; True/False/Not Given, headings, completion."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Writing",
+      "en": "Writing"
+     },
+     "peso": 25,
+     "minutos": 60,
+     "tareas": {
+      "es": "Tarea 1: describir un gráfico o proceso. Tarea 2: ensayo argumentativo.",
+      "en": "Task 1: describe a graph or process. Task 2: argumentative essay."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Speaking",
+      "en": "Speaking"
+     },
+     "peso": 25,
+     "minutos": 14,
+     "tareas": {
+      "es": "Entrevista cara a cara de 11–14 min en 3 partes: preguntas, monólogo de 2 min, debate.",
+      "en": "Face-to-face interview, 11–14 min, 3 parts: questions, 2-minute talk, discussion."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Universidades y visados en Australia, Reino Unido, Canadá y muchos otros países; registros profesionales.",
+    "en": "Universities and visas in Australia, the UK, Canada and many other countries; professional registration."
+   },
+   "consejos": {
+    "es": [
+     "Escribe primero la Tarea 2 de Writing: vale el doble que la Tarea 1.",
+     "En la Tarea 1 incluye siempre un resumen general (overview) de las tendencias.",
+     "Domina el 'Not Given': solo es True si el texto lo dice claramente.",
+     "En Speaking Parte 2 usa el minuto de preparación para anotar 4–5 ideas clave.",
+     "Revisa ortografía y plural en Listening: un error ortográfico anula la respuesta."
+    ],
+    "en": [
+     "Write Writing Task 2 first: it is worth twice as much as Task 1.",
+     "In Task 1 always include an overview of the main trends.",
+     "Master 'Not Given': it is only True if the text clearly says so.",
+     "In Speaking Part 2, use the prep minute to note 4–5 key ideas.",
+     "Check spelling and plurals in Listening: a misspelling makes the answer wrong."
+    ]
+   },
+   "errores": {
+    "es": [
+     "No respetar el límite de palabras en las respuestas cortas.",
+     "Dar opiniones personales en la Tarea 1 de Writing.",
+     "Memorizar respuestas de Speaking: los examinadores lo detectan."
+    ],
+    "en": [
+     "Ignoring the word limit in short answers.",
+     "Giving personal opinions in Writing Task 1.",
+     "Memorising Speaking answers: examiners notice."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: test de práctica oficial y objetivo de banda por parte.",
+     "Semana 2: Reading diario (tipos de pregunta) + 3 tareas de Writing corregidas.",
+     "Semana 3: Listening diario con transcripción + Speaking grabado.",
+     "Semana 4: 2 simulacros completos con tiempo real y repaso de errores."
+    ],
+    "en": [
+     "Week 1: official practice test and a band target for each part.",
+     "Week 2: daily Reading (question types) + 3 corrected Writing tasks.",
+     "Week 3: daily Listening with transcripts + recorded Speaking.",
+     "Week 4: 2 full timed mock tests and error review."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://ielts.org/take-a-test/test-types/ielts-academic-test"
+  },
+  {
+   "id": "toefl-ibt",
+   "idioma": "en",
+   "nombre": "TOEFL iBT (formato 2026)",
+   "organismo": "ETS",
+   "url": "https://www.ets.org/toefl/test-takers/ibt/about/content.html",
+   "nivel": "A1–C2 (escala 1–6, adaptativo)",
+   "region": [
+    "US",
+    "INT"
+   ],
+   "duracion_min": 90,
+   "puntuacion": {
+    "es": "Desde enero de 2026: nota de 1 a 6 por sección y global (media de las 4, redondeada al medio punto). Durante 2 años también se da una nota comparable de 0 a 120. Sin aprobado fijo. Unos 90 min de examen; ETS recomienda reservar unas 2 horas.",
+    "en": "Since January 2026: 1–6 score per section and overall (average of the 4, rounded to the nearest half band). For a 2-year transition a comparable 0–120 score is also given. No fixed pass mark. About 90 min of testing; ETS advises allowing about 2 hours."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Reading",
+      "en": "Reading"
+     },
+     "peso": 25,
+     "minutos": 30,
+     "tareas": {
+      "es": "50 ítems: completar palabras, leer textos cotidianos, leer un texto académico.",
+      "en": "50 items: Complete the Words, Read in Daily Life, Read an Academic Passage."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Listening",
+      "en": "Listening"
+     },
+     "peso": 25,
+     "minutos": 29,
+     "tareas": {
+      "es": "47 ítems: elegir respuesta, conversación, anuncio, charla académica.",
+      "en": "47 items: Listen and Choose a Response, Conversation, Announcement, Academic Talk."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Writing",
+      "en": "Writing"
+     },
+     "peso": 25,
+     "minutos": 23,
+     "tareas": {
+      "es": "12 ítems: construir una frase, escribir un email, discusión académica.",
+      "en": "12 items: Build a Sentence, Write an Email, Academic Discussion."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Speaking",
+      "en": "Speaking"
+     },
+     "peso": 25,
+     "minutos": 8,
+     "tareas": {
+      "es": "11 ítems: escuchar y repetir, entrevista.",
+      "en": "11 items: Listen and Repeat, Take an Interview."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Universidades de EE. UU. y Canadá, becas y algunos visados.",
+    "en": "US and Canadian universities, scholarships and some visas."
+   },
+   "consejos": {
+    "es": [
+     "Estudia el formato nuevo de 2026: los materiales antiguos (de 0 a 120 puntos) ya no sirven igual.",
+     "El examen es adaptativo: concéntrate en cada pregunta, no intentes adivinar tu nota.",
+     "En 'Write an Email' cubre todos los puntos pedidos con un tono adecuado.",
+     "En 'Listen and Repeat' practica repetir frases enteras con buena pronunciación.",
+     "No hay descanso programado: entrena 2 horas seguidas de concentración."
+    ],
+    "en": [
+     "Study the new 2026 format: older 0–120 materials no longer match the test.",
+     "The test is adaptive: focus on each item instead of guessing your score.",
+     "In 'Write an Email', cover every requested point with the right tone.",
+     "In 'Listen and Repeat', practise repeating whole sentences with clear pronunciation.",
+     "There is no scheduled break: train for 2 hours of focus."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Prepararse con libros del formato anterior a 2026.",
+     "Saltarse una sección: si falta una, no se puntúa ninguna.",
+     "Usar correctores o ayudas de escritura (están prohibidos)."
+    ],
+    "en": [
+     "Preparing with pre-2026 format books.",
+     "Skipping a section: if one is missing, no section is scored.",
+     "Using writing-assistance tools (they are banned)."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: prueba de práctica oficial de ETS con el formato 2026.",
+     "Semana 2: Reading y Listening diarios por tipo de tarea.",
+     "Semana 3: Writing (email y discusión académica) + Speaking grabado.",
+     "Semana 4: 2 simulacros completos y repaso de los tipos de tarea más flojos."
+    ],
+    "en": [
+     "Week 1: official ETS practice test in the 2026 format.",
+     "Week 2: daily Reading and Listening by task type.",
+     "Week 3: Writing (email and academic discussion) + recorded Speaking.",
+     "Week 4: 2 full mock tests and review your weakest task types."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://www.ets.org/toefl/test-takers/ibt/about/content.html"
+  },
+  {
+   "id": "duolingo-english-test",
+   "idioma": "en",
+   "nombre": "Duolingo English Test (DET)",
+   "organismo": "Duolingo",
+   "url": "https://englishtest.duolingo.com/",
+   "nivel": "A1–C2 (adaptativo)",
+   "region": [
+    "US",
+    "INT"
+   ],
+   "duracion_min": 60,
+   "puntuacion": {
+    "es": "Escala de 10 a 160. Las 4 subpuntuaciones (Speaking, Writing, Reading, Listening) promedian la nota global. Sin aprobado: cada institución fija su mínimo. Resultados en unos 2 días.",
+    "en": "Scale of 10–160. The 4 subscores (Speaking, Writing, Reading, Listening) average to the overall score. No pass mark: each institution sets its minimum. Results in about 2 days."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Speaking (subpuntuación)",
+      "en": "Speaking (subscore)"
+     },
+     "peso": 25,
+     "minutos": null,
+     "tareas": {
+      "es": "Responder oralmente a preguntas e imágenes; muestra de habla.",
+      "en": "Spoken answers to prompts and images; speaking sample."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Writing (subpuntuación)",
+      "en": "Writing (subscore)"
+     },
+     "peso": 25,
+     "minutos": null,
+     "tareas": {
+      "es": "Escribir sobre imágenes y temas; muestra de escritura.",
+      "en": "Writing about images and topics; writing sample."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Reading (subpuntuación)",
+      "en": "Reading (subscore)"
+     },
+     "peso": 25,
+     "minutos": null,
+     "tareas": {
+      "es": "Completar palabras, reconocer palabras reales, leer textos.",
+      "en": "Completing words, spotting real words, reading passages."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Listening (subpuntuación)",
+      "en": "Listening (subscore)"
+     },
+     "peso": 25,
+     "minutos": null,
+     "tareas": {
+      "es": "Escuchar y escribir, escuchar y elegir.",
+      "en": "Listen and type, listen and select."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Admisión en miles de universidades, sobre todo en EE. UU.; se hace online desde casa.",
+    "en": "Admission to thousands of universities, especially in the US; taken online from home."
+   },
+   "consejos": {
+    "es": [
+     "Haz el test de práctica gratuito para conocer los tipos de pregunta.",
+     "Prepara tu sala: buena luz, silencio, sin otras personas ni papeles.",
+     "En 'Read and Complete' repasa sufijos y ortografía.",
+     "En las respuestas habladas usa todo el tiempo disponible.",
+     "Mira la pantalla del ordenador en todo momento para no anular el test."
+    ],
+    "en": [
+     "Take the free practice test to learn the question types.",
+     "Prepare your room: good light, silence, no people or papers.",
+     "For 'Read and Complete', review suffixes and spelling.",
+     "Use the full time on spoken answers.",
+     "Keep your eyes on the screen to avoid an invalid test."
+    ]
+   },
+   "errores": {
+    "es": [
+     "No cumplir las normas de vigilancia (mirar fuera de la pantalla, auriculares).",
+     "Respuestas habladas o escritas demasiado cortas.",
+     "Escribir palabras inventadas en las preguntas de palabras reales."
+    ],
+    "en": [
+     "Breaking proctoring rules (looking away, headphones).",
+     "Spoken or written answers that are too short.",
+     "Selecting fake words in the real-word questions."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: test de práctica oficial y lista de tipos de pregunta difíciles.",
+     "Semana 2: vocabulario y ortografía diarios + lectura rápida.",
+     "Semana 3: hablar y escribir con cronómetro sobre imágenes.",
+     "Semana 4: 2–3 tests de práctica y prueba técnica del ordenador y la sala."
+    ],
+    "en": [
+     "Week 1: official practice test and a list of hard question types.",
+     "Week 2: daily vocabulary and spelling + fast reading.",
+     "Week 3: timed speaking and writing about images.",
+     "Week 4: 2–3 practice tests and a tech check of computer and room."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://englishtest.duolingo.com/scores"
+  },
+  {
+   "id": "eoi-certificado",
+   "idioma": "es",
+   "nombre": "Certificado EOI (B1, B2, C1, C2)",
+   "organismo": "Escuelas Oficiales de Idiomas (España) – administración educativa de cada comunidad",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-317",
+   "nivel": "B1, B2, C1 o C2",
+   "region": [
+    "ES"
+   ],
+   "puntuacion": {
+    "es": "Apto / No apto. Hay que sacar al menos el 65 % de la nota total y al menos el 50 % en cada una de las 5 partes (RD 1/2019). La duración la fija cada comunidad.",
+    "en": "Pass / Fail. You need at least 65% of the total and at least 50% in each of the 5 parts (Royal Decree 1/2019). Each region sets the timing."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Comprensión de textos escritos",
+      "en": "Reading comprehension"
+     },
+     "peso": 20,
+     "minutos": null,
+     "tareas": {
+      "es": "Al menos 3 tareas de distinto tipo y 25 ítems.",
+      "en": "At least 3 different tasks and 25 items."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Comprensión de textos orales",
+      "en": "Listening comprehension"
+     },
+     "peso": 20,
+     "minutos": null,
+     "tareas": {
+      "es": "Al menos 3 tareas de distinto tipo y 25 ítems.",
+      "en": "At least 3 different tasks and 25 items."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Producción y coproducción de textos escritos",
+      "en": "Written production and interaction"
+     },
+     "peso": 20,
+     "minutos": null,
+     "tareas": {
+      "es": "Al menos 2 tareas (p. ej. texto + mensaje de interacción).",
+      "en": "At least 2 tasks (e.g. a text + an interactive message)."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Producción y coproducción de textos orales",
+      "en": "Spoken production and interaction"
+     },
+     "peso": 20,
+     "minutos": null,
+     "tareas": {
+      "es": "Al menos 2 tareas: monólogo y conversación.",
+      "en": "At least 2 tasks: monologue and conversation."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Mediación",
+      "en": "Mediation"
+     },
+     "peso": 20,
+     "minutos": null,
+     "tareas": {
+      "es": "Al menos 2 tareas: transmitir a otra persona la información de un texto (oral o escrita).",
+      "en": "At least 2 tasks: passing on information from a text to someone else (spoken or written)."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Oposiciones, baremos de docentes, universidades y empleo público en España; título oficial con validez en todo el país.",
+    "en": "Public-sector exams, teacher rankings, universities and public jobs in Spain; official certificate valid nationwide."
+   },
+   "consejos": {
+    "es": [
+     "Descarga las especificaciones y exámenes anteriores de tu comunidad: el formato concreto cambia por región.",
+     "Entrena la mediación: resume y adapta la información para otra persona, no la traduzcas palabra por palabra.",
+     "Asegura el 50 % en todas las partes: una parte floja te suspende aunque la media sea alta.",
+     "En las tareas escritas cumple el número de palabras y el formato (email, artículo).",
+     "Practica el oral en pareja con temas cotidianos y de actualidad."
+    ],
+    "en": [
+     "Download your region's specifications and past papers: the exact format varies by region.",
+     "Train mediation: summarise and adapt the information for someone, do not translate word for word.",
+     "Secure 50% in every part: one weak part fails you even with a high average.",
+     "In writing tasks, respect word count and format (email, article).",
+     "Practise the oral in pairs with everyday and current topics."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Traducir literalmente en la mediación.",
+     "Descuidar una parte y confiar en la media.",
+     "Prepararse con exámenes de otra comunidad sin revisar las diferencias."
+    ],
+    "en": [
+     "Translating literally in mediation.",
+     "Neglecting one part and relying on the average.",
+     "Using another region's papers without checking the differences."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: examen anterior completo de tu comunidad y diagnóstico por partes.",
+     "Semana 2: comprensión lectora y auditiva diaria + 2 escritos corregidos.",
+     "Semana 3: mediación escrita y oral + práctica oral en pareja.",
+     "Semana 4: simulacro completo con tiempos oficiales y repaso de la parte más floja."
+    ],
+    "en": [
+     "Week 1: a full past paper from your region and a diagnosis by part.",
+     "Week 2: daily reading and listening + 2 corrected written tasks.",
+     "Week 3: written and spoken mediation + paired speaking practice.",
+     "Week 4: full mock with official timings and review of your weakest part."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-317"
+  },
+  {
+   "id": "dele-b2",
+   "idioma": "es",
+   "nombre": "DELE B2",
+   "organismo": "Instituto Cervantes",
+   "url": "https://cervantes.org/es/examenes/dele",
+   "nivel": "B2",
+   "region": [
+    "ES",
+    "US",
+    "INT"
+   ],
+   "duracion_min": 210,
+   "puntuacion": {
+    "es": "100 puntos (25 por prueba). Aprobado: 60/100 y al menos 30/50 en cada grupo (Grupo 1: lectura + escritura; Grupo 2: audición + oral). Resultado: Apto / No apto. El oral tiene además 20 min de preparación.",
+    "en": "100 points (25 per test). Pass: 60/100 and at least 30/50 in each group (Group 1: reading + writing; Group 2: listening + speaking). Result: Pass / Fail. The oral also has 20 min of preparation."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Comprensión de lectura",
+      "en": "Reading comprehension"
+     },
+     "peso": 25,
+     "minutos": 70,
+     "tareas": {
+      "es": "Varias tareas con textos de prensa, informes y literatura.",
+      "en": "Several tasks with news, reports and literary texts."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Comprensión auditiva",
+      "en": "Listening comprehension"
+     },
+     "peso": 25,
+     "minutos": 40,
+     "tareas": {
+      "es": "Conversaciones, entrevistas, conferencias y noticias.",
+      "en": "Conversations, interviews, lectures and news."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Expresión e interacción escritas",
+      "en": "Written expression and interaction"
+     },
+     "peso": 25,
+     "minutos": 80,
+     "tareas": {
+      "es": "2 tareas: carta/texto a partir de un audio y texto de opinión o informe.",
+      "en": "2 tasks: letter/text based on audio and an opinion piece or report."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Expresión e interacción orales",
+      "en": "Spoken expression and interaction"
+     },
+     "peso": 25,
+     "minutos": 20,
+     "tareas": {
+      "es": "Monólogo sobre un tema, conversación con el examinador y comentario de una situación.",
+      "en": "Talk on a topic, conversation with the examiner and discussion of a situation."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Universidades españolas, empleo y acreditar el español de forma indefinida (el diploma no caduca).",
+    "en": "Spanish universities, jobs and proving Spanish permanently (the diploma does not expire)."
+   },
+   "consejos": {
+    "es": [
+     "Sigue al pie de la letra el número de palabras y el formato de la prueba escrita.",
+     "Equilibra los dos grupos: necesitas 30/50 en cada uno.",
+     "Prepara un repertorio de conectores de opinión (sin embargo, por lo tanto, cabe destacar).",
+     "Aprovecha los 20 minutos de preparación del oral para hacer un esquema.",
+     "Practica con el modelo de examen y la guía oficial del Instituto Cervantes."
+    ],
+    "en": [
+     "Follow the word count and format of the writing tasks exactly.",
+     "Balance both groups: you need 30/50 in each.",
+     "Build a set of opinion connectors (sin embargo, por lo tanto, cabe destacar).",
+     "Use the 20-minute oral prep to make an outline.",
+     "Practise with the official model exam and exam guide from Instituto Cervantes."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Salirse del número de palabras pedido en la escritura.",
+     "Centrarse solo en el Grupo 1 y descuidar la audición y el oral.",
+     "Responder con frases cortas en el oral sin argumentar."
+    ],
+    "en": [
+     "Going over or under the required word count in writing.",
+     "Focusing only on Group 1 and neglecting listening and speaking.",
+     "Giving short answers in the oral without arguing a point."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: modelo de examen oficial completo y diagnóstico por grupos.",
+     "Semana 2: lectura y audición diarias + 2 textos escritos corregidos.",
+     "Semana 3: práctica oral con los tres tipos de tarea, grabándote.",
+     "Semana 4: simulacro completo con tiempos oficiales y repaso final."
+    ],
+    "en": [
+     "Week 1: full official model exam and diagnosis by group.",
+     "Week 2: daily reading and listening + 2 corrected writing tasks.",
+     "Week 3: oral practice with all three task types, recording yourself.",
+     "Week 4: full mock with official timings and final review."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://liubliana.cervantes.es/es/diplomas_dele/dele_b2.htm"
+  },
+  {
+   "id": "siele-global",
+   "idioma": "es",
+   "nombre": "SIELE Global",
+   "organismo": "Instituto Cervantes, UNAM, Universidad de Salamanca y Universidad de Buenos Aires",
+   "url": "https://siele.org/examenes",
+   "nivel": "A1–C1 (multinivel)",
+   "region": [
+    "ES",
+    "US",
+    "INT"
+   ],
+   "duracion_min": 180,
+   "puntuacion": {
+    "es": "0 a 1000 puntos (suma de 4 pruebas de 250). No hay aprobado: cada prueba se relaciona con un nivel MCER. El certificado vale 5 años.",
+    "en": "0–1000 points (sum of 4 tests of 250). No pass/fail: each test maps to a CEFR level. The certificate is valid for 5 years."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Comprensión de lectura",
+      "en": "Reading comprehension"
+     },
+     "peso": 25,
+     "minutos": 60,
+     "tareas": {
+      "es": "5 tareas, 38 preguntas. Corrección automática.",
+      "en": "5 tasks, 38 questions. Automatic marking."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Comprensión auditiva",
+      "en": "Listening comprehension"
+     },
+     "peso": 25,
+     "minutos": 55,
+     "tareas": {
+      "es": "6 tareas, 38 preguntas. Corrección automática.",
+      "en": "6 tasks, 38 questions. Automatic marking."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Expresión e interacción escritas",
+      "en": "Written expression and interaction"
+     },
+     "peso": 25,
+     "minutos": 50,
+     "tareas": {
+      "es": "2 tareas de redacción, corregidas por expertos.",
+      "en": "2 writing tasks, marked by experts."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Expresión e interacción orales",
+      "en": "Spoken expression and interaction"
+     },
+     "peso": 25,
+     "minutos": 15,
+     "tareas": {
+      "es": "5 tareas grabadas en el ordenador.",
+      "en": "5 tasks recorded on the computer."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Universidades españolas (B1/B2 para grado y posgrado), empleo y quien necesita resultados rápidos y por ordenador.",
+    "en": "Spanish universities (B1/B2 for degrees), jobs and anyone needing fast, computer-based results."
+   },
+   "consejos": {
+    "es": [
+     "Haz la demo oficial para acostumbrarte a la pantalla y la grabación de voz.",
+     "Fíjate en tu nivel objetivo por prueba: por ejemplo, B2 en lectura empieza en 178/250.",
+     "En el oral habla de forma continua: el sistema graba aunque haya silencios.",
+     "Gestiona el tiempo de la escritura: 2 tareas en 50 minutos.",
+     "Practica la audición con acentos de España y de América."
+    ],
+    "en": [
+     "Take the official demo to get used to the screen and voice recording.",
+     "Know your target per test: e.g. B2 in reading starts at 178/250.",
+     "Speak continuously in the oral: the system records even during silence.",
+     "Manage writing time: 2 tasks in 50 minutes.",
+     "Practise listening with accents from Spain and Latin America."
+    ]
+   },
+   "errores": {
+    "es": [
+     "No probar el micrófono y los auriculares antes.",
+     "Dedicar demasiado tiempo a la primera tarea escrita.",
+     "Pensar que existe un aprobado único."
+    ],
+    "en": [
+     "Not testing the microphone and headphones beforehand.",
+     "Spending too long on the first writing task.",
+     "Assuming there is a single pass mark."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: demo oficial y guía del examen; fija tu nivel objetivo por prueba.",
+     "Semana 2: lectura y audición diarias con variedades del español.",
+     "Semana 3: escritura cronometrada + práctica oral grabada.",
+     "Semana 4: simulacro completo de 3 horas y revisión técnica del equipo."
+    ],
+    "en": [
+     "Week 1: official demo and exam guide; set your target level per test.",
+     "Week 2: daily reading and listening with different Spanish accents.",
+     "Week 3: timed writing + recorded speaking practice.",
+     "Week 4: full 3-hour mock and equipment check."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://siele.org/examenes"
+  },
+  {
+   "id": "delf-b2",
+   "idioma": "fr",
+   "nombre": "DELF B2",
+   "organismo": "France Éducation international (Ministerio de Educación de Francia)",
+   "url": "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-b2",
+   "nivel": "B2",
+   "region": [
+    "INT"
+   ],
+   "duracion_min": 170,
+   "puntuacion": {
+    "es": "100 puntos (25 por prueba). Aprobado: 50/100 con al menos 5/25 en cada prueba. El oral tiene 30 min de preparación además de los 20 de examen.",
+    "en": "100 points (25 per test). Pass: 50/100 with at least 5/25 in each test. The oral has 30 min of preparation plus 20 min of exam."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Compréhension de l'oral",
+      "en": "Listening"
+     },
+     "peso": 25,
+     "minutos": 30,
+     "tareas": {
+      "es": "2 ejercicios: escuchar documentos y responder.",
+      "en": "2 exercises: listen to recordings and answer."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Compréhension des écrits",
+      "en": "Reading"
+     },
+     "peso": 25,
+     "minutos": 60,
+     "tareas": {
+      "es": "2 ejercicios: leer documentos y responder.",
+      "en": "2 exercises: read documents and answer."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Production écrite",
+      "en": "Writing"
+     },
+     "peso": 25,
+     "minutos": 60,
+     "tareas": {
+      "es": "1 texto argumentativo de 250 palabras como mínimo.",
+      "en": "1 argumentative text of at least 250 words."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Production orale",
+      "en": "Speaking"
+     },
+     "peso": 25,
+     "minutos": 20,
+     "tareas": {
+      "es": "Monólogo argumentado y conversación con el tribunal.",
+      "en": "Argued monologue and interaction with the examiners."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Universidades francesas (B2 suele ser el mínimo), trabajo y trámites en países francófonos; el diploma no caduca.",
+    "en": "French universities (B2 is often the minimum), work and procedures in French-speaking countries; the diploma does not expire."
+   },
+   "consejos": {
+    "es": [
+     "Estructura el texto escrito: introducción, 2–3 argumentos con ejemplos y conclusión.",
+     "Escribe 250 palabras o más e indica el recuento si te lo piden.",
+     "En el oral, defiende una opinión clara y anticipa las objeciones del tribunal.",
+     "Toma notas en la primera escucha y completa en la segunda.",
+     "Lee prensa francesa (actualidad) cada día."
+    ],
+    "en": [
+     "Structure your essay: introduction, 2–3 arguments with examples, conclusion.",
+     "Write 250+ words and state the word count if asked.",
+     "In the oral, defend a clear opinion and anticipate the examiners' objections.",
+     "Take notes on the first listening and complete on the second.",
+     "Read French news every day."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Sacar menos de 5/25 en una prueba: es eliminatorio.",
+     "Resumir el documento en el oral en vez de argumentar.",
+     "Usar un registro demasiado informal."
+    ],
+    "en": [
+     "Scoring under 5/25 in any test: it is eliminatory.",
+     "Summarising the document in the oral instead of arguing.",
+     "Using a register that is too informal."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: ejemplo de examen oficial y lectura del manual del candidato.",
+     "Semana 2: comprensión oral y escrita diarias con temas de actualidad.",
+     "Semana 3: 3 textos argumentativos corregidos + práctica oral.",
+     "Semana 4: simulacro completo y repaso de conectores argumentativos."
+    ],
+    "en": [
+     "Week 1: official sample exam and the candidate handbook.",
+     "Week 2: daily listening and reading on current topics.",
+     "Week 3: 3 corrected argumentative texts + oral practice.",
+     "Week 4: full mock and review of argumentative connectors."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-b2"
+  },
+  {
+   "id": "goethe-b1",
+   "idioma": "de",
+   "nombre": "Goethe-Zertifikat B1",
+   "organismo": "Goethe-Institut",
+   "url": "https://www.goethe.de/b1",
+   "nivel": "B1",
+   "region": [
+    "INT"
+   ],
+   "duracion_min": 180,
+   "puntuacion": {
+    "es": "Examen por módulos (Lesen, Hören, Schreiben, Sprechen). Cada módulo se aprueba con 60 puntos (60 %). Se pueden hacer y certificar los módulos por separado.",
+    "en": "Modular exam (Reading, Listening, Writing, Speaking). Each module is passed with 60 points (60%). Modules can be taken and certified separately."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Lesen",
+      "en": "Reading"
+     },
+     "peso": null,
+     "minutos": 65,
+     "tareas": {
+      "es": "5 partes: cartas, textos informativos, anuncios, opiniones, instrucciones.",
+      "en": "5 parts: correspondence, informative texts, ads, opinions, instructions."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Hören",
+      "en": "Listening"
+     },
+     "peso": null,
+     "minutos": 40,
+     "tareas": {
+      "es": "4 partes: avisos, charla, conversación, programa de radio.",
+      "en": "4 parts: announcements, talk, conversation, radio programme."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Schreiben",
+      "en": "Writing"
+     },
+     "peso": null,
+     "minutos": 60,
+     "tareas": {
+      "es": "3 tareas: mensaje personal, opinión sobre un tema, mensaje formal corto.",
+      "en": "3 tasks: personal message, opinion on a topic, short formal message."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Sprechen",
+      "en": "Speaking"
+     },
+     "peso": null,
+     "minutos": 15,
+     "tareas": {
+      "es": "En pareja: planificar algo juntos, presentar un tema, reaccionar.",
+      "en": "In pairs: plan something together, present a topic, respond."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Trabajo y estudios en Alemania, Austria y Suiza; trámites de residencia y nacionalidad.",
+    "en": "Work and study in Germany, Austria and Switzerland; residence and citizenship procedures."
+   },
+   "consejos": {
+    "es": [
+     "Usa el material de práctica oficial (Übungssatz) del Goethe-Institut.",
+     "En Schreiben responde a todos los puntos guía de cada tarea.",
+     "En Sprechen Teil 2 prepara una presentación con estructura: experiencia, ventajas, desventajas, opinión.",
+     "En Hören lee las preguntas antes de cada audio.",
+     "Si un módulo te cuesta, puedes repetir solo ese módulo."
+    ],
+    "en": [
+     "Use the official Goethe-Institut practice set (Übungssatz).",
+     "In Writing, address every guiding point of each task.",
+     "In Speaking Part 2, structure your presentation: experience, pros, cons, opinion.",
+     "In Listening, read the questions before each recording.",
+     "If one module is hard, you can retake just that module."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Mezclar el registro formal (Sie) y el informal (du) en la escritura.",
+     "Olvidar algún punto guía en las tareas escritas.",
+     "Hablar solo y no interactuar con la pareja en Teil 1."
+    ],
+    "en": [
+     "Mixing formal (Sie) and informal (du) register in writing.",
+     "Missing a guiding point in the writing tasks.",
+     "Speaking alone and not interacting with your partner in Part 1."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: Übungssatz completo y diagnóstico por módulo.",
+     "Semana 2: Lesen y Hören diarios con textos cotidianos.",
+     "Semana 3: Schreiben (3 tareas corregidas) + práctica de Sprechen en pareja.",
+     "Semana 4: simulacro completo y repaso de los módulos más flojos."
+    ],
+    "en": [
+     "Week 1: full Übungssatz and diagnosis by module.",
+     "Week 2: daily Reading and Listening with everyday texts.",
+     "Week 3: Writing (3 corrected tasks) + paired Speaking practice.",
+     "Week 4: full mock and review of weakest modules."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf"
+  },
+  {
+   "id": "cils-uno-b1",
+   "idioma": "it",
+   "nombre": "CILS UNO-B1",
+   "organismo": "Università per Stranieri di Siena",
+   "url": "https://cils.unistrasi.it/",
+   "nivel": "B1",
+   "region": [
+    "INT"
+   ],
+   "duracion_min": 225,
+   "puntuacion": {
+    "es": "5 partes. Cada parte se aprueba con 11 puntos sobre 20 (60 %). Además hay una pausa de 15 min en la parte escrita.",
+    "en": "5 parts. Each part is passed with 11 out of 20 points (60%). There is also a 15-min break in the written part."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Ascolto",
+      "en": "Listening"
+     },
+     "peso": null,
+     "minutos": 30,
+     "tareas": {
+      "es": "Comprensión de audios de la vida diaria.",
+      "en": "Understanding everyday recordings."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Comprensione della lettura",
+      "en": "Reading"
+     },
+     "peso": null,
+     "minutos": 50,
+     "tareas": {
+      "es": "Textos con preguntas de comprensión.",
+      "en": "Texts with comprehension questions."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Analisi delle strutture di comunicazione",
+      "en": "Language structures"
+     },
+     "peso": null,
+     "minutos": 60,
+     "tareas": {
+      "es": "Gramática y vocabulario en contexto.",
+      "en": "Grammar and vocabulary in context."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Produzione scritta",
+      "en": "Writing"
+     },
+     "peso": null,
+     "minutos": 70,
+     "tareas": {
+      "es": "Redacción de textos sobre temas cotidianos.",
+      "en": "Writing texts on everyday topics."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Produzione orale",
+      "en": "Speaking"
+     },
+     "peso": null,
+     "minutos": 15,
+     "tareas": {
+      "es": "2 pruebas: conversación y monólogo.",
+      "en": "2 tasks: conversation and monologue."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Estudios y trabajo en Italia; la versión UNO-B1 Cittadinanza sirve para la nacionalidad italiana.",
+    "en": "Study and work in Italy; the UNO-B1 Cittadinanza version is used for Italian citizenship."
+   },
+   "consejos": {
+    "es": [
+     "Repasa preposiciones articuladas y tiempos del pasado (passato prossimo/imperfetto).",
+     "Practica con los cuadernos oficiales (Quaderni CILS).",
+     "Asegura 11/20 en cada parte: las partes aprobadas se pueden conservar.",
+     "En la escritura cuida la estructura y los conectores sencillos.",
+     "En el oral prepara temas personales: familia, trabajo, ciudad, viajes."
+    ],
+    "en": [
+     "Review articulated prepositions and past tenses (passato prossimo/imperfetto).",
+     "Practise with the official CILS workbooks (Quaderni CILS).",
+     "Secure 11/20 in every part: passed parts can be kept.",
+     "In writing, take care with structure and simple connectors.",
+     "For the oral, prepare personal topics: family, work, city, travel."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Confundir passato prossimo e imperfetto.",
+     "Subestimar la prueba de estructuras (60 minutos).",
+     "Responder con monosílabos en el oral."
+    ],
+    "en": [
+     "Mixing up passato prossimo and imperfetto.",
+     "Underestimating the structures test (60 minutes).",
+     "Giving one-word answers in the oral."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: examen modelo y repaso de gramática base.",
+     "Semana 2: lectura y estructuras diarias.",
+     "Semana 3: escucha diaria + 3 textos escritos corregidos.",
+     "Semana 4: simulacro completo y práctica oral."
+    ],
+    "en": [
+     "Week 1: sample exam and core grammar review.",
+     "Week 2: daily reading and structures practice.",
+     "Week 3: daily listening + 3 corrected written texts.",
+     "Week 4: full mock and oral practice."
+    ]
+   },
+   "verificado": false,
+   "fuente": "https://cla.unipv.it/?page_id=54510"
+  },
+  {
+   "id": "jlpt-n3",
+   "idioma": "ja",
+   "nombre": "JLPT N3",
+   "organismo": "Japan Foundation y JEES",
+   "url": "https://www.jlpt.jp/e/",
+   "nivel": "N3 (intermedio)",
+   "region": [
+    "INT"
+   ],
+   "duracion_min": 140,
+   "puntuacion": {
+    "es": "0 a 180 puntos (3 secciones de 60). Aprobado: 95 en total y al menos 19 en cada sección. Solo se evalúa comprensión: no hay expresión oral ni escrita.",
+    "en": "0–180 points (3 sections of 60). Pass: 95 overall and at least 19 in each section. Only comprehension is tested: no speaking or writing."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Conocimientos de la lengua (vocabulario y gramática)",
+      "en": "Language knowledge (vocabulary and grammar)"
+     },
+     "peso": 33,
+     "minutos": null,
+     "tareas": {
+      "es": "Kanji, vocabulario y gramática; 60 puntos.",
+      "en": "Kanji, vocabulary and grammar; 60 points."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Lectura",
+      "en": "Reading"
+     },
+     "peso": 33,
+     "minutos": null,
+     "tareas": {
+      "es": "Textos cortos, medios y búsqueda de información; 60 puntos.",
+      "en": "Short and mid-size texts and information retrieval; 60 points."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Comprensión auditiva",
+      "en": "Listening"
+     },
+     "peso": 33,
+     "minutos": 40,
+     "tareas": {
+      "es": "Tareas, puntos clave, expresiones y respuesta rápida; 60 puntos.",
+      "en": "Task-based, key points, expressions and quick response; 60 points."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Trabajo y estudios en Japón; nivel muy pedido por empresas japonesas.",
+    "en": "Work and study in Japan; a level often requested by Japanese companies."
+   },
+   "consejos": {
+    "es": [
+     "Estudia kanji y vocabulario cada día con repetición espaciada.",
+     "No descuides ninguna sección: necesitas 19 puntos en cada una.",
+     "Practica la audición sin leer la pregunta escrita: en algunas partes solo se oye.",
+     "Gestiona el tiempo de lectura: deja los textos largos para el final si te atascas.",
+     "Haz exámenes de práctica oficiales con tiempo real."
+    ],
+    "en": [
+     "Study kanji and vocabulary daily with spaced repetition.",
+     "Do not neglect any section: you need 19 points in each.",
+     "Practise listening without printed questions: some parts are audio only.",
+     "Manage reading time: leave long texts for later if you get stuck.",
+     "Do official practice tests under real timing."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Centrarse solo en kanji y olvidar la audición.",
+     "Leer demasiado despacio y no terminar.",
+     "No practicar con el formato de hoja de respuestas."
+    ],
+    "en": [
+     "Focusing only on kanji and forgetting listening.",
+     "Reading too slowly and not finishing.",
+     "Not practising with the answer-sheet format."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: test de práctica y lista de vocabulario y gramática N3 pendientes.",
+     "Semana 2: vocabulario y gramática diarios + lectura corta.",
+     "Semana 3: audición diaria + lectura de textos medios.",
+     "Semana 4: 2 simulacros completos y repaso de errores."
+    ],
+    "en": [
+     "Week 1: practice test and a list of missing N3 vocabulary and grammar.",
+     "Week 2: daily vocabulary and grammar + short reading.",
+     "Week 3: daily listening + mid-length reading.",
+     "Week 4: 2 full mock tests and error review."
+    ]
+   },
+   "verificado": false,
+   "fuente": "https://en.wikipedia.org/wiki/Japanese-Language_Proficiency_Test"
+  },
+  {
+   "id": "hsk-4-hsk30",
+   "idioma": "zh",
+   "nombre": "HSK 4 (formato HSK 3.0)",
+   "organismo": "Chinese Testing International (CTI)",
+   "url": "https://www.chinesetest.cn/HSK/4",
+   "nivel": "HSK 4 (HSK 3.0)",
+   "region": [
+    "INT"
+   ],
+   "duracion_min": 80,
+   "puntuacion": {
+    "es": "Versión HSK 3.0 (la que muestra ahora la web oficial). 300 puntos como máximo; aprobado con 180. El informe da 4 notas: escucha, lectura, escritura y total. Válido 2 años.",
+    "en": "HSK 3.0 version (the one now shown on the official site). Maximum 300 points; pass with 180. The report gives 4 scores: listening, reading, writing and total. Valid for 2 years."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Escucha (听力)",
+      "en": "Listening (听力)"
+     },
+     "peso": null,
+     "minutos": 25,
+     "tareas": {
+      "es": "32 ítems en 2 secciones (unos 20 min + 5 min para pasar respuestas).",
+      "en": "32 items in 2 sections (about 20 min + 5 min to transfer answers)."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Lectura (阅读)",
+      "en": "Reading (阅读)"
+     },
+     "peso": null,
+     "minutos": 30,
+     "tareas": {
+      "es": "32 ítems en 3 secciones.",
+      "en": "32 items in 3 sections."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Escritura (书写)",
+      "en": "Writing (书写)"
+     },
+     "peso": null,
+     "minutos": 25,
+     "tareas": {
+      "es": "6 ítems en 2 secciones.",
+      "en": "6 items in 2 sections."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Becas y universidades en China, empleo con empresas chinas.",
+    "en": "Scholarships and universities in China, jobs with Chinese companies."
+   },
+   "consejos": {
+    "es": [
+     "Comprueba si tu convocatoria es HSK 3.0: la web oficial muestra ya el formato nuevo (70 preguntas, 80 min).",
+     "Usa el temario y las preguntas de muestra oficiales de HSK 3.0.",
+     "Practica escribir caracteres a mano y con teclado según tu modalidad.",
+     "Entrena la audición a velocidad real con audios oficiales.",
+     "Repasa el vocabulario del temario oficial por temas."
+    ],
+    "en": [
+     "Check whether your session is HSK 3.0: the official site already shows the new format (70 questions, 80 min).",
+     "Use the official HSK 3.0 syllabus and sample questions.",
+     "Practise writing characters by hand or keyboard, depending on your test mode.",
+     "Train listening at real speed with official audio.",
+     "Review the official syllabus vocabulary by topic."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Prepararse con libros del HSK antiguo (100 preguntas, 105 min) sin revisar el cambio.",
+     "Olvidar pasar las respuestas de escucha a la hoja.",
+     "Estudiar solo pinyin y no caracteres."
+    ],
+    "en": [
+     "Preparing with old HSK books (100 questions, 105 min) without checking the change.",
+     "Forgetting to transfer listening answers to the sheet.",
+     "Studying only pinyin and not characters."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: preguntas de muestra oficiales de HSK 3.0 y diagnóstico.",
+     "Semana 2: vocabulario y lectura diarios.",
+     "Semana 3: escucha diaria + escritura de frases.",
+     "Semana 4: 2 simulacros de 80 min y repaso final."
+    ],
+    "en": [
+     "Week 1: official HSK 3.0 sample questions and diagnosis.",
+     "Week 2: daily vocabulary and reading.",
+     "Week 3: daily listening + sentence writing.",
+     "Week 4: 2 mock tests of 80 min and final review."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://www.chinesetest.cn/HSK/4"
+  },
+  {
+   "id": "topik-ii",
+   "idioma": "ko",
+   "nombre": "TOPIK II",
+   "organismo": "NIIED (Instituto Nacional de Educación Internacional, Corea)",
+   "url": "https://www.topik.go.kr/",
+   "nivel": "Niveles 3–6",
+   "region": [
+    "INT"
+   ],
+   "duracion_min": 180,
+   "puntuacion": {
+    "es": "300 puntos. Nivel 3: 120+, nivel 4: 150+, nivel 5: 190+, nivel 6: 230+. El nivel se da según el total.",
+    "en": "300 points. Level 3: 120+, level 4: 150+, level 5: 190+, level 6: 230+. The level is based on the total."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Escucha (듣기)",
+      "en": "Listening (듣기)"
+     },
+     "peso": 33,
+     "minutos": 60,
+     "tareas": {
+      "es": "50 preguntas de opción múltiple.",
+      "en": "50 multiple-choice questions."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Escritura (쓰기)",
+      "en": "Writing (쓰기)"
+     },
+     "peso": 33,
+     "minutos": 50,
+     "tareas": {
+      "es": "4 preguntas: 2 de completar frases, 1 descripción de un gráfico y 1 ensayo.",
+      "en": "4 questions: 2 sentence completions, 1 chart description and 1 essay."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Lectura (읽기)",
+      "en": "Reading (읽기)"
+     },
+     "peso": 33,
+     "minutos": 70,
+     "tareas": {
+      "es": "50 preguntas de opción múltiple.",
+      "en": "50 multiple-choice questions."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Universidades y becas en Corea, visados de trabajo y empresas coreanas.",
+    "en": "Universities and scholarships in Korea, work visas and Korean companies."
+   },
+   "consejos": {
+    "es": [
+     "Practica el ensayo final (pregunta 54): estructura clara en 3 partes.",
+     "Aprende expresiones fijas para describir gráficos (증가하다, 감소하다).",
+     "En escucha, lee las opciones antes de cada audio.",
+     "En lectura gestiona el tiempo: 50 preguntas en 70 minutos.",
+     "Haz exámenes anteriores oficiales con tiempo real."
+    ],
+    "en": [
+     "Practise the final essay (question 54): clear 3-part structure.",
+     "Learn fixed phrases for describing charts (증가하다, 감소하다).",
+     "In listening, read the options before each audio.",
+     "In reading, manage time: 50 questions in 70 minutes.",
+     "Do official past papers under real timing."
+    ]
+   },
+   "errores": {
+    "es": [
+     "No escribir el ensayo por falta de tiempo.",
+     "Usar estilo hablado (-요) en la escritura en vez de estilo escrito (-다).",
+     "Quedarse atascado en una pregunta de lectura."
+    ],
+    "en": [
+     "Not writing the essay due to lack of time.",
+     "Using spoken style (-요) in writing instead of written style (-다).",
+     "Getting stuck on one reading question."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: examen anterior completo y nivel objetivo.",
+     "Semana 2: lectura y escucha diarias.",
+     "Semana 3: escritura: frases, gráfico y 2 ensayos corregidos.",
+     "Semana 4: 2 simulacros completos y repaso."
+    ],
+    "en": [
+     "Week 1: full past paper and target level.",
+     "Week 2: daily reading and listening.",
+     "Week 3: writing: sentences, chart and 2 corrected essays.",
+     "Week 4: 2 full mock tests and review."
+    ]
+   },
+   "verificado": false,
+   "fuente": "https://en.wikipedia.org/wiki/Test_of_Proficiency_in_Korean"
+  },
+  {
+   "id": "celpe-bras",
+   "idioma": "pt",
+   "nombre": "Celpe-Bras",
+   "organismo": "Inep (Ministerio de Educación de Brasil)",
+   "url": "https://celpebras.inep.gov.br/celpebras/",
+   "nivel": "Intermedio a Avanzado Superior (4 niveles)",
+   "region": [
+    "INT"
+   ],
+   "duracion_min": 200,
+   "puntuacion": {
+    "es": "Un único examen que certifica 4 niveles: Intermediário, Intermediário Superior, Avançado y Avançado Superior. Se hace dos veces al año.",
+    "en": "A single exam that certifies 4 levels: Intermediário, Intermediário Superior, Avançado and Avançado Superior. Held twice a year."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Parte escrita (colectiva)",
+      "en": "Written part (group)"
+     },
+     "peso": null,
+     "minutos": 180,
+     "tareas": {
+      "es": "4 tareas de producción de textos a partir de vídeos, audios y textos.",
+      "en": "4 writing tasks based on videos, audio and texts."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Parte oral (individual)",
+      "en": "Oral part (individual)"
+     },
+     "peso": null,
+     "minutos": 20,
+     "tareas": {
+      "es": "5 min de conversación sobre ti + 15 min sobre temas cotidianos a partir de 3 materiales.",
+      "en": "5 min of conversation about you + 15 min on everyday topics using 3 prompts."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Universidades brasileñas, trabajo y registro profesional en Brasil (p. ej. médicos).",
+    "en": "Brazilian universities, work and professional registration in Brazil (e.g. doctors)."
+   },
+   "consejos": {
+    "es": [
+     "Identifica en cada tarea quién escribe, a quién y con qué propósito: es la base de la nota.",
+     "Usa la información de los vídeos y audios; no copies frases enteras.",
+     "Practica géneros: carta, email, artículo, anuncio.",
+     "En el oral, comenta los materiales con tu opinión y ejemplos.",
+     "Trabaja con exámenes anteriores publicados por el Inep."
+    ],
+    "en": [
+     "For each task, identify who is writing, to whom and why: that drives your score.",
+     "Use the information from the videos and audio; do not copy whole sentences.",
+     "Practise genres: letter, email, article, notice.",
+     "In the oral, discuss the prompts with your opinion and examples.",
+     "Work with past exams published by Inep."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Ignorar el género o el destinatario de la tarea.",
+     "Copiar literalmente del material de apoyo.",
+     "Usar español en vez de portugués (portuñol)."
+    ],
+    "en": [
+     "Ignoring the task's genre or reader.",
+     "Copying the input material word for word.",
+     "Mixing Spanish into Portuguese ('portuñol')."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: examen anterior del Inep y análisis de las 4 tareas.",
+     "Semana 2: 2 tareas escritas por semana con vídeo y audio.",
+     "Semana 3: 2 tareas más + práctica oral con materiales.",
+     "Semana 4: simulacro completo de 3 horas y repaso de errores de portuñol."
+    ],
+    "en": [
+     "Week 1: an Inep past exam and analysis of the 4 tasks.",
+     "Week 2: 2 written tasks per week with video and audio.",
+     "Week 3: 2 more tasks + oral practice with prompts.",
+     "Week 4: full 3-hour mock and review of 'portuñol' errors."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/celpe-bras/inep-inicia-nesta-terca-feira-24-a-aplicacao-da-edicao-2026-2-do-celpe-bras-no-exterior"
+  }
+ ]
+}

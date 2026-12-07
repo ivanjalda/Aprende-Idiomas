@@ -1,0 +1,40 @@
+{
+ "negocio": "LinguaTurbo",
+ "web": "https://linguaturbo.com",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "fuente_publicaciones": "publicaciones.json",
+ "minimo_muestras": 3,
+ "meta_version": "v21.0",
+ "metricas_facebook": [
+  "post_impressions_unique",
+  "post_clicks"
+ ],
+ "json_vigilados": [
+  "estado.json",
+  "hoy.json",
+  "publicaciones.json",
+  "mejoras.json",
+  "mantenimiento.json",
+  "idiomas.json",
+  "tecnicas.json",
+  "biblioteca.json",
+  "articulos.json",
+  "reto.json",
+  "examenes_resumen.json",
+  "manifest.json",
+  "metodo_cerebro.json"
+ ],
+ "urls_clave": [
+  "https://linguaturbo.com/",
+  "https://linguaturbo.com/guias/",
+  "https://linguaturbo.com/guides/"
+ ],
+ "competencia": [
+  "https://www.duolingo.com/",
+  "https://www.babbel.com/",
+  "https://www.busuu.com/"
+ ]
+}

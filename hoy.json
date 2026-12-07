@@ -1,115 +1,115 @@
 {
- "fecha": "2026-12-06",
+ "fecha": "2026-12-07",
  "pildora": {
-  "idioma": "ar",
-  "flag": "🇸🇦",
+  "idioma": "ru",
+  "flag": "🇷🇺",
   "nombre": {
-   "es": "Árabe (estándar moderno)",
-   "en": "Arabic (Modern Standard)"
+   "es": "Ruso",
+   "en": "Russian"
   },
   "verbo": {
-   "w": "عَرَفَ",
-   "pron": "'arafa",
-   "es": "saber, conocer",
-   "en": "to know",
-   "ex": "لا أعرف. (laa a'rif.)",
-   "ex_es": "No sé.",
-   "ex_en": "I don't know."
+   "w": "быть",
+   "pron": "bit",
+   "es": "ser / estar",
+   "en": "to be",
+   "ex": "Я буду дома вечером.",
+   "ex_es": "Estaré en casa por la tarde.",
+   "ex_en": "I will be at home in the evening."
   },
   "frase": {
-   "w": "السلام عليكم",
-   "pron": "as-salaamu 'alaykum",
-   "es": "Hola (la paz sea con vosotros)",
-   "en": "Hello (peace be upon you)"
+   "w": "Извините",
+   "pron": "izviníte",
+   "es": "Perdón / Disculpe",
+   "en": "Excuse me / Sorry"
   },
   "truco": {
-   "es": "Combina el árabe estándar (lectura, noticias) con un dialecto (por ejemplo egipcio o levantino) para poder conversar en la calle.",
-   "en": "Combine Standard Arabic (reading, news) with a dialect (for example Egyptian or Levantine) so you can chat on the street."
+   "es": "Aprende el cirílico el primer día: varias letras son iguales (А, К, М, О, Т) y otras engañan: Р = r, Н = n, В = v, С = s, Х = j.",
+   "en": "Learn Cyrillic on day one: several letters match (А, К, М, О, Т) and others are tricky: Р = r, Н = n, В = v, С = s, Х = kh."
   },
   "tecnica": {
-   "id": "hablar-dia-uno",
+   "id": "shadowing",
    "titulo": {
-    "es": "Habla desde el primer día",
-    "en": "Speak from day one"
+    "es": "Shadowing (hablar como un eco)",
+    "en": "Shadowing"
    },
    "resumen": {
-    "es": "No esperes a 'saber suficiente'. Habla desde el primer día con frases hechas, aunque sea contigo mismo.",
-    "en": "Don't wait to 'know enough'. Speak from day one with set phrases, even to yourself."
+    "es": "Pon un audio corto y repítelo a la vez, como un eco, copiando el ritmo y la entonación.",
+    "en": "Play a short audio and repeat it at the same time, like an echo, copying rhythm and intonation."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "What's your name?",
-   "pron": "uóts iur néim",
-   "es": "¿Cómo te llamas?",
-   "en": "What's your name?"
+   "w": "take",
+   "pron": "téik",
+   "es": "tomar / coger / llevar",
+   "en": "to take"
   },
   "es": {
-   "w": "Me llamo...",
-   "pron": "meh YAH-moh",
-   "es": "Me llamo...",
-   "en": "My name is..."
+   "w": "tener",
+   "pron": "teh-NEHR",
+   "es": "tener",
+   "en": "to have"
   },
   "fr": {
-   "w": "parler",
-   "pron": "parlé",
-   "es": "hablar",
-   "en": "to speak"
+   "w": "C'est combien ?",
+   "pron": "se combián",
+   "es": "¿Cuánto es?",
+   "en": "How much is it?"
   },
   "de": {
-   "w": "wollen",
-   "pron": "vólen",
-   "es": "querer",
-   "en": "to want"
+   "w": "sehen",
+   "pron": "séen",
+   "es": "ver",
+   "en": "to see"
   },
   "it": {
-   "w": "A dopo",
-   "pron": "a dópo",
-   "es": "Hasta luego",
-   "en": "See you later"
-  },
-  "pt": {
-   "w": "Com licença",
-   "pron": "kon lisénsa",
-   "es": "Con permiso",
-   "en": "Excuse me (to pass)"
-  },
-  "zh": {
-   "w": "你叫什么名字？",
-   "pron": "nǐ jiào shénme míngzi?",
-   "es": "¿Cómo te llamas?",
-   "en": "What's your name?"
-  },
-  "ja": {
-   "w": "食べる",
-   "pron": "taberu",
-   "es": "comer",
-   "en": "to eat"
-  },
-  "ko": {
-   "w": "안녕히 계세요",
-   "pron": "annyeonghi gyeseyo",
-   "es": "Adiós (a quien se queda)",
-   "en": "Goodbye (to someone staying)"
-  },
-  "ar": {
-   "w": "شكرًا",
-   "pron": "shukran",
+   "w": "Grazie",
+   "pron": "grátsie",
    "es": "Gracias",
    "en": "Thank you"
   },
+  "pt": {
+   "w": "Desculpe",
+   "pron": "deskúlpe",
+   "es": "Perdón / Disculpe",
+   "en": "Sorry / Excuse me"
+  },
+  "zh": {
+   "w": "说",
+   "pron": "shuō",
+   "es": "hablar; decir",
+   "en": "to speak; to say"
+  },
+  "ja": {
+   "w": "ありがとうございます",
+   "pron": "arigatō gozaimasu",
+   "es": "Muchas gracias",
+   "en": "Thank you very much"
+  },
+  "ko": {
+   "w": "말하다",
+   "pron": "malhada",
+   "es": "hablar, decir",
+   "en": "to speak, to say"
+  },
+  "ar": {
+   "w": "صباح الخير",
+   "pron": "sabaah al-khayr",
+   "es": "Buenos días",
+   "en": "Good morning"
+  },
   "ru": {
-   "w": "Здравствуйте",
-   "pron": "zdrástvuitie",
-   "es": "Hola (formal)",
-   "en": "Hello (formal)"
+   "w": "Привет",
+   "pron": "priviét",
+   "es": "Hola (informal)",
+   "en": "Hi"
   },
   "hi": {
-   "w": "कहना",
-   "pron": "kahnaa",
-   "es": "decir",
-   "en": "to say"
+   "w": "जाना",
+   "pron": "jaanaa",
+   "es": "ir",
+   "en": "to go"
   },
   "tr": {
    "w": "Tuvalet nerede?",
@@ -118,29 +118,29 @@
    "en": "Where is the toilet?"
   },
   "nl": {
-   "w": "Pardon",
-   "pron": "pardón",
-   "es": "Perdón / Disculpe",
-   "en": "Excuse me / Sorry"
+   "w": "doen",
+   "pron": "dun",
+   "es": "hacer",
+   "en": "to do"
   },
   "el": {
-   "w": "κάνω",
-   "pron": "káno",
-   "es": "hacer",
-   "en": "to do / to make"
+   "w": "ξέρω",
+   "pron": "kséro",
+   "es": "saber",
+   "en": "to know"
   }
  },
  "articulo": {
-  "fecha": "2026-12-06",
-  "idioma": "ar",
-  "flag": "🇸🇦",
+  "fecha": "2026-12-07",
+  "idioma": "ru",
+  "flag": "🇷🇺",
   "titulo": {
-   "es": "Árabe (estándar moderno) en 3 velocidades: tu plan para empezar hoy",
-   "en": "Arabic (Modern Standard) at 3 speeds: your plan to start today"
+   "es": "Ruso en 3 velocidades: tu plan para empezar hoy",
+   "en": "Russian at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇸🇦 Hoy toca Árabe (estándar moderno). El árabe es lengua oficial en más de 20 países y una de las seis lenguas oficiales de la ONU. El árabe estándar moderno se usa en prensa, libros y discursos, mientras que en la calle se habla cada dialecto local. El español tiene miles de palabras de origen árabe, como 'aceite', 'azúcar' u 'ojalá'.\n\nEmpieza por los verbos que más se usan: كَانَ, قَالَ, ذَهَبَ, جَاءَ, أَرَادَ. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semanas 1–2, el alfabeto y sus formas; semana 3, las 20 frases y los números; semana 4, los 15 verbos clave y frases básicas en presente.\n\nPlan medio (90 días): 90 días: 45 minutos al día. Primer mes, alfabeto y lectura con vocales; segundo mes, raíces, pronombres y presente; tercer mes, pasado, diálogos cotidianos y escucha de noticias sencillas.\n\nPlan tranquilo (6 meses): 6 meses: 20–30 minutos al día. Un tema por semana, vocabulario por raíces con repaso espaciado y una conversación semanal; al final podrás leer textos sencillos y preparar el nivel A2 de la EOI.\n\nExámenes oficiales: Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT.",
-   "en": "🇸🇦 Today's language is Arabic (Modern Standard). Arabic is an official language in more than 20 countries and one of the six official UN languages. Modern Standard Arabic is used in news, books and speeches, while each local dialect is spoken on the street. Spanish has thousands of words of Arabic origin, such as 'aceite' (oil), 'azúcar' (sugar) and 'ojalá' (hopefully).\n\nStart with the most used verbs: كَانَ, قَالَ, ذَهَبَ, جَاءَ, أَرَادَ. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 intensive days: 1–2 hours daily. Weeks 1–2, the alphabet and its forms; week 3, the 20 phrases and numbers; week 4, the 15 key verbs and basic present-tense sentences.\n\nMedium plan (90 days): 90 days: 45 minutes a day. Month one, alphabet and reading with vowel marks; month two, roots, pronouns and present tense; month three, past tense, everyday dialogues and simple news listening.\n\nRelaxed plan (6 months): 6 months: 20–30 minutes a day. One topic per week, root-based vocabulary with spaced review and one weekly conversation; by the end you can read simple texts and prepare for the EOI A2 level.\n\nOfficial exams: Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT."
+   "es": "🇷🇺 Hoy toca Ruso. El ruso es la lengua eslava más hablada del mundo y una de las seis lenguas oficiales de la ONU. Se escribe en alfabeto cirílico, que se aprende en pocos días, y su pronunciación tiene una r vibrante muy parecida a la española. Abre las puertas a una gran literatura, a la ciencia y a negocios en toda Europa del Este y Asia Central.\n\nEmpieza por los verbos que más se usan: быть, говорить, знать, мочь, хотеть. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días: semana 1, alfabeto cirílico y sonidos; semanas 2-4, una hora diaria con las 15 palabras clave, las 20 frases de supervivencia y audios cortos. Al final podrás leer carteles, presentarte y resolver situaciones básicas de viaje.\n\nPlan medio (90 días): 90 días: tras el alfabeto, estudia 30-45 minutos al día los casos más usados (nominativo, acusativo, preposicional) y los pares de verbos. Añade una conversación semanal con un nativo para alcanzar un nivel A2.\n\nPlan tranquilo (6 meses): 6 meses: 20-30 minutos al día, cubriendo poco a poco los 6 casos, el aspecto verbal y 1.500 palabras frecuentes. Mira series rusas con subtítulos y prepárate para el TORFL-1 (B1) o el nivel B1 de la EOI.\n\nExámenes oficiales: TORFL / ТРКИ (Test of Russian as a Foreign Language), Certificado de ruso de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc (ruso).",
+   "en": "🇷🇺 Today's language is Russian. Russian is the most widely spoken Slavic language and one of the six official languages of the UN. It uses the Cyrillic alphabet, which can be learned in a few days, and its rolled r is very similar to the Spanish one. It opens the door to great literature, science and business across Eastern Europe and Central Asia.\n\nStart with the most used verbs: быть, говорить, знать, мочь, хотеть. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 days: week 1, Cyrillic alphabet and sounds; weeks 2-4, one hour a day with the 15 key verbs, the 20 survival phrases and short audio. By the end you will read signs, introduce yourself and handle basic travel situations.\n\nMedium plan (90 days): 90 days: after the alphabet, study 30-45 minutes a day the most common cases (nominative, accusative, prepositional) and verb pairs. Add one weekly conversation with a native speaker to reach A2 level.\n\nRelaxed plan (6 months): 6 months: 20-30 minutes a day, gradually covering the 6 cases, verbal aspect and 1,500 frequent words. Watch Russian series with subtitles and prepare for TORFL-1 (B1) or the EOI B1 level.\n\nOfficial exams: TORFL / ТРКИ (Test of Russian as a Foreign Language), Certificado de ruso de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc (ruso)."
   }
  }
 }

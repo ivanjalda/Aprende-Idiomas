@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-12-06 22:18 UTC",
+ "ultima_ejecucion": "2026-12-07 00:40 UTC",
  "web": "https://linguaturbo.com/",
  "motores": [
   {
@@ -14,14 +14,14 @@
    "es": "Revisor y autocorrección",
    "en": "Checker and self-repair",
    "ok": true,
-   "dato": "5 avisos"
+   "dato": "4 avisos"
   },
   {
    "id": "pildora",
    "es": "Píldora y artículo del día",
    "en": "Daily pill and article",
    "ok": true,
-   "dato": "2026-12-06"
+   "dato": "2026-12-07"
   },
   {
    "id": "redes",
@@ -68,10 +68,10 @@
   "idiomas": 15,
   "tecnicas": 12,
   "recursos": 16,
-  "articulos": 8
+  "articulos": 9
  },
  "telegram": {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "es": null,
   "en": null,
   "premium": null
@@ -85,25 +85,25 @@
   {
    "nivel": "pendiente",
    "idioma": "-",
-   "texto": "enlace que no responde: https://www.gov.br/inep"
-  },
-  {
-   "nivel": "pendiente",
-   "idioma": "-",
-   "texto": "enlace que no responde: https://www.gutenberg.org"
-  },
-  {
-   "nivel": "pendiente",
-   "idioma": "-",
-   "texto": "enlace que no responde: https://www.jlpt.jp"
+   "texto": "enlace que no responde: https://www.cnavt.org"
   },
   {
    "nivel": "pendiente",
    "idioma": "-",
    "texto": "enlace que no responde: https://www.unistrapg.it"
+  },
+  {
+   "nivel": "pendiente",
+   "idioma": "-",
+   "texto": "Telegram aun sin conectar (faltan las llaves del bot)"
   }
  ],
  "ejecuciones": [
+  {
+   "cuando": "2026-12-07 00:40 UTC",
+   "ok": true,
+   "avisos": 4
+  },
   {
    "cuando": "2026-12-06 22:18 UTC",
    "ok": true,

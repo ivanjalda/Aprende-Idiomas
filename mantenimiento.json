@@ -1,13 +1,11 @@
 {
- "fecha": "2026-12-06",
+ "fecha": "2026-12-07",
  "revisado": 40,
  "arreglado": [],
  "pendiente": [],
  "enlaces_rotos": [
   "https://www.britishcouncil.org",
-  "https://www.gov.br/inep",
-  "https://www.gutenberg.org",
-  "https://www.jlpt.jp",
+  "https://www.cnavt.org",
   "https://www.unistrapg.it"
  ],
  "web_en_linea": true

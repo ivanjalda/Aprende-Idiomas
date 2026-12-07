@@ -502,7 +502,8 @@ function banderas(root) {
 async function ruta() {
   const p = (location.hash.slice(1) || "inicio").split("/"); const f = V[p[0]] || V.inicio;
   const app = $("#app"); app.innerHTML = await f(p[1], p[2]); cabecera(); banderas(document.body); window.scrollTo(0, 0);
-  document.title = (p[0] === "inicio" ? "" : (t(p[0]) || "") + " · ") + "LinguaTurbo";
+  window.__t0 = window.__t0 || document.title;
+  document.title = p[0] === "inicio" ? window.__t0 : (t(p[0]) || "") + " · LinguaTurbo";
 }
 async function arrancar() {
   const th = localStorage.getItem("ai:tema") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");

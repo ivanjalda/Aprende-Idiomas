@@ -46,6 +46,7 @@ Object.assign(T.es, {
   tuEmail: "Tu correo", enviar: "Suscribirme", gracias: "¡Gracias! Te hemos apuntado.", graciasMail: "Se abrirá tu correo para confirmar la suscripción.",
   tgT: "Tu Telegram personal", tgP: "Conecta Telegram y recibe tu píldora diaria y tus avisos en privado, en tu idioma.", tgBtn: "Conectar mi Telegram", tgPronto: "Telegram personal: muy pronto",
   googleBtn: "Entrar con Google", o: "o",
+  altaT: "Último paso: confirma tu alta", altaP: "Pulsa el botón: se abre tu correo con tus datos ya escritos para info@linguaturbo.com. Así te enviamos tu plan y la píldora diaria.", altaBtn: "Enviar mi alta", altaOkT: "Alta enviada", altaOkP: "¡Gracias! Te escribiremos a tu correo con tu plan y las novedades.", altaAsunto: "Alta gratis LinguaTurbo", altaCuerpo: "Quiero recibir mi plan de estudio gratis y la píldora diaria de LinguaTurbo.", altaNombre: "Nombre", altaCorreo: "Correo", altaIdioma: "Idioma que aprendo", altaRitmo: "Ritmo", altaWeb: "Idioma de la web",
   humano: "Hablar con una persona", humanoOk: "Te hemos pasado con el equipo. Te responderemos lo antes posible.",
   faq: {
     precio: "Empezar es gratis: los 15 idiomas, retos diarios, entrenador y resúmenes de exámenes. Premium añade guías PDF descargables, audios propios, Telegram personal y planes de examen. Su precio se anunciará muy pronto.",
@@ -88,6 +89,7 @@ Object.assign(T.en, {
   tuEmail: "Your email", enviar: "Subscribe", gracias: "Thanks! You're on the list.", graciasMail: "Your email app will open to confirm the subscription.",
   tgT: "Your personal Telegram", tgP: "Connect Telegram and get your daily pill and alerts in private, in your language.", tgBtn: "Connect my Telegram", tgPronto: "Personal Telegram: coming soon",
   googleBtn: "Sign in with Google", o: "or",
+  altaT: "Last step: confirm your sign-up", altaP: "Tap the button: your email app opens with your details already written to info@linguaturbo.com. That way we can send you your plan and the daily pill.", altaBtn: "Send my sign-up", altaOkT: "Sign-up sent", altaOkP: "Thanks! We'll email you your plan and news.", altaAsunto: "LinguaTurbo free sign-up", altaCuerpo: "I want my free study plan and LinguaTurbo's daily pill.", altaNombre: "Name", altaCorreo: "Email", altaIdioma: "Language I'm learning", altaRitmo: "Pace", altaWeb: "Site language",
   humano: "Talk to a person", humanoOk: "We've passed you to the team. We'll reply as soon as possible.",
   faq: {
     precio: "Starting is free: all 15 languages, daily challenges, the trainer and exam summaries. Premium adds downloadable PDF guides, our own audio, personal Telegram and exam plans. Its price will be announced very soon.",
@@ -257,6 +259,20 @@ function telegramPersonal() {
   if (CFG.api && a.email) fetch(CFG.api + "/vincular", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: a.email, codigo: code, idioma: L, objetivo: (P.get("perfil", {}) || {}).objetivo || "" }) }).catch(() => {});
   return `<div class="card"><h3>✈️ ${t("tgT")}</h3><p class="muted">${t("tgP")}</p><a class="btn pri" target="_blank" rel="noopener" href="https://t.me/${esc(CFG.telegramBot)}?start=${code}">${t("tgBtn")}</a></div>`;
 }
+/* Mientras no exista el servidor de suscriptores (CFG.api), cada alta llega como correo a info@ para que no se pierda ningún cliente */
+function altaPorCorreo() {
+  if (CFG.api) return "";
+  const a = P.actual() || {}; if (!a.email) return "";
+  if (P.get("altaMail", false)) return `<div class="card" style="margin-bottom:18px"><h3>✉️ ${t("altaOkT")}</h3><p class="muted" style="margin:0">${t("altaOkP")}</p></div>`;
+  return `<div class="card" style="border-color:var(--acc);margin-bottom:18px"><h3>✉️ ${t("altaT")}</h3><p class="muted" style="font-size:14px">${t("altaP")}</p><a class="btn acc" href="${esc(altaMailto())}" onclick="P.set('altaMail',true);setTimeout(ruta,800)">${t("altaBtn")}</a></div>`;
+}
+function altaMailto() {
+  const a = P.actual() || {}; const pf = P.get("perfil", { objetivo: "en", vel: "medio" }) || {};
+  const obj = (DB.idx.idiomas || []).find(i => i.code === pf.objetivo) || {};
+  const cuerpo = t("altaCuerpo") + "\n\n" + t("altaNombre") + ": " + (a.nombre || "") + "\n" + t("altaCorreo") + ": " + (a.email || "")
+    + "\n" + t("altaIdioma") + ": " + (tx(obj.name) || pf.objetivo || "") + "\n" + t("altaRitmo") + ": " + (t(pf.vel) || pf.vel || "") + "\n" + t("altaWeb") + ": " + L.toUpperCase();
+  return "mailto:" + CFG.contacto + "?subject=" + encodeURIComponent(t("altaAsunto")) + "&body=" + encodeURIComponent(cuerpo);
+}
 const _cuenta = V.cuenta;
 V.cuenta = async () => {
   const a = P.actual();
@@ -278,6 +294,7 @@ V.cuenta = async () => {
    ${porIdioma ? `<h2 class="sec">📚 ${t("porIdioma")}</h2><div class="items">${porIdioma}</div>` : ""}`;
   h = h.replace(/<b>🔥 \d+<\/b>/, "<b>🔥 " + rachaActual() + "</b>");
   h = h.replace('<div class="card"><h3>🎯', bloque + '<div class="card"><h3>🎯');
+  h = h.replace('<div class="grid2"><div>', '<div class="grid2"><div>' + altaPorCorreo());
   h = h.replace('<aside>', '<aside>' + telegramPersonal() + `<div class="card"><h3>⭐ ${t("premiumMenu")}</h3><p class="muted" style="font-size:14px">${t("premiumSub")}</p><a class="btn acc" href="#premium">${t("abrir")} →</a></div>`);
   return h;
 };

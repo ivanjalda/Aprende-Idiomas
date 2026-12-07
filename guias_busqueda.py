@@ -161,16 +161,25 @@ def paginas_idioma(langs, salida):
 
 
 # ---------------------------------------------------------------- páginas de examen (inglés y español)
+EN_NOMBRE = {"toefl-ibt": "TOEFL iBT (2026 format)", "eoi-certificado": "Spain's EOI Certificate (B1, B2, C1, C2)",
+             "hsk-4-hsk30": "HSK 4 (HSK 3.0 format)"}
+EN_ORG = {"ielts-academic": "British Council, IDP IELTS and Cambridge University Press & Assessment",
+          "eoi-certificado": "Spain's Official Language Schools (Escuelas Oficiales de Idiomas)",
+          "siele-global": "Instituto Cervantes, UNAM, University of Salamanca and University of Buenos Aires",
+          "delf-b2": "France Éducation international (French Ministry of Education)", "jlpt-n3": "Japan Foundation and JEES",
+          "topik-ii": "NIIED (National Institute for International Education, Korea)", "celpe-bras": "Inep (Brazilian Ministry of Education)"}
+
 def paginas_examen(examenes, salida):
     out = {"en": [], "es": []}
     for e in examenes:
         for ui in ("en", "es"):
             ruta = ("guides/%s.html" if ui == "en" else "guias/%s.html") % e["id"]
             alt = ("guias/%s.html" if ui == "en" else "guides/%s.html") % e["id"]
-            nom = e["nombre"]
+            nom = EN_NOMBRE.get(e["id"], e["nombre"]) if ui == "en" else e["nombre"]
+            org = EN_ORG.get(e["id"], e.get("organismo", "")) if ui == "en" else e.get("organismo", "")
             if ui == "en":
                 titulo = "%s: Format, Scoring, Tips & 4-Week Study Plan" % nom
-                desc = "Everything about the %s by %s: each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass." % (nom, e.get("organismo", ""))
+                desc = "Everything about the %s by %s: each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass." % (nom, org)
                 h1 = "%s: complete guide" % nom
             else:
                 titulo = "%s: estructura, puntuación, consejos y plan de 4 semanas" % nom
@@ -191,7 +200,7 @@ def paginas_examen(examenes, salida):
             plan = (e.get("plan_4_semanas") or {}).get(ui, [])
             if plan:
                 cuerpo += '<div class="card"><h2>%s</h2><ol>%s</ol></div>' % ("4-week study plan" if ui == "en" else "Plan de estudio de 4 semanas", "".join("<li>%s</li>" % h(x) for x in plan))
-            cuerpo += '<p class="muted">%s <a href="%s" rel="noopener">%s</a>.</p>' % ("Source:" if ui == "en" else "Fuente:", h(e.get("url", "")), h(e.get("organismo", "")))
+            cuerpo += '<p class="muted">%s <a href="%s" rel="noopener">%s</a>.</p>' % ("Source:" if ui == "en" else "Fuente:", h(e.get("url", "")), h(org))
             faqs = []
             if e.get("duracion_min"):
                 faqs.append((("How long is the %s?" if ui == "en" else "¿Cuánto dura el %s?") % nom, ("About %d minutes of testing." if ui == "en" else "Unos %d minutos de examen.") % e["duracion_min"]))
@@ -237,16 +246,17 @@ def paginas_temas(langs, examenes, metodo, salida):
     if a and b:
         for ui in ("en", "es"):
             P = lambda o: (o or {}).get(ui, "")
-            filas = [(("Body" if ui == "en" else "Organismo"), a.get("organismo"), b.get("organismo")),
+            na, nb = (EN_NOMBRE.get(a["id"], a["nombre"]), EN_NOMBRE.get(b["id"], b["nombre"])) if ui == "en" else (a["nombre"], b["nombre"])
+            filas = [(("Body" if ui == "en" else "Organismo"), EN_ORG.get(a["id"], a.get("organismo")) if ui == "en" else a.get("organismo"), b.get("organismo")),
                      (("Duration" if ui == "en" else "Duración"), "%s min" % (a.get("duracion_min") or "—"), "%s min" % (b.get("duracion_min") or "—")),
                      (("Scoring" if ui == "en" else "Puntuación"), P(a.get("puntuacion")), P(b.get("puntuacion"))),
                      (("Parts" if ui == "en" else "Partes"), ", ".join(P(p.get("nombre")) for p in a.get("partes", [])), ", ".join(P(p.get("nombre")) for p in b.get("partes", []))),
                      (("Who needs it" if ui == "en" else "Para quién"), P(a.get("para_quien")), P(b.get("para_quien")))]
-            cuerpo = '<div class="card"><h2>%s</h2>%s</div>' % ("Side by side" if ui == "en" else "Comparación", tabla(filas, ["", a["nombre"], b["nombre"]]))
+            cuerpo = '<div class="card"><h2>%s</h2>%s</div>' % ("Side by side" if ui == "en" else "Comparación", tabla(filas, ["", na, nb]))
             r_en, r_es = "guides/ielts-vs-toefl.html", "guias/ielts-o-toefl.html"
             ruta, alt = (r_en, r_es) if ui == "en" else (r_es, r_en)
             cuerpo += '<p><a class="btn" href="../%s">%s</a> <a class="btn" href="../%s">%s</a></p>' % (
-                ("guides/" if ui == "en" else "guias/") + "ielts-academic.html", a["nombre"], ("guides/" if ui == "en" else "guias/") + "toefl-ibt.html", b["nombre"])
+                ("guides/" if ui == "en" else "guias/") + "ielts-academic.html", na, ("guides/" if ui == "en" else "guias/") + "toefl-ibt.html", nb)
             faqs = [(("Is IELTS or TOEFL easier?" if ui == "en" else "¿Qué es más fácil, IELTS o TOEFL?"),
                      ("Neither is easier for everyone: compare the format above (TOEFL is shorter since its 2026 change; IELTS includes a face-to-face speaking test) and check which one your university or visa accepts." if ui == "en"
                       else "Ninguno es más fácil para todos: compara el formato (el TOEFL es más corto desde su cambio de 2026; el IELTS tiene la prueba oral cara a cara) y mira cuál acepta tu universidad o tu visado."))]

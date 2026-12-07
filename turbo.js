@@ -326,3 +326,102 @@ cabecera = function () {
     _voz(texto, code);
   };
 })();
+
+/* ====== SIMULACRO TIPO TEST: 15 preguntas con reloj, con el vocabulario real de cada idioma ====== */
+Object.assign(T.es, {
+  simMenu: "Test", simT: "Simulacro tipo test con reloj", simP: "15 preguntas en 6 minutos con los verbos, frases y ejemplos más usados de cada idioma. Mide tu nivel de partida, gana XP y repite cuando quieras. Es práctica de LinguaTurbo, no un examen oficial.",
+  simElige: "Elige el idioma", simEmpezar: "Empezar el test", simMejor: "Tu mejor nota", simPregunta: "Pregunta", simQue: "¿Qué significa?", simComo: "¿Cómo se dice?", simFrase: "¿Qué significa esta frase?",
+  simFin: "¡Test terminado!", simAciertos: "aciertos", simTiempo: "Tiempo", simRepasa: "Repasa tus fallos", simTodoBien: "¡Perfecto! Sin fallos.", simRepetir: "Repetir con otras preguntas",
+  simResumen: "Ver cómo es el examen oficial", simCompartir: "Compartir mi nota", simCompartirTxt: "He sacado {n}/15 en el test de {i} de LinguaTurbo. ¿Me superas? https://linguaturbo.com/#simulacro/{c}",
+  simGuardar: "Entra gratis para guardar tu nota y tu racha", simSeAcabo: "⏱️ ¡Se acabó el tiempo!", simNivel: ["Empieza por lo básico: el entrenador te lo pone fácil.", "Buen comienzo: repasa tus fallos y repite mañana.", "¡Muy bien! Ya dominas lo esencial.", "¡Excelente! Estás listo para preparar el examen oficial."]
+});
+Object.assign(T.en, {
+  simMenu: "Test", simT: "Timed practice test", simP: "15 questions in 6 minutes with the most used verbs, phrases and examples of each language. Check your starting level, earn XP and retry anytime. This is LinguaTurbo practice, not an official exam.",
+  simElige: "Choose the language", simEmpezar: "Start the test", simMejor: "Your best score", simPregunta: "Question", simQue: "What does it mean?", simComo: "How do you say it?", simFrase: "What does this sentence mean?",
+  simFin: "Test finished!", simAciertos: "correct", simTiempo: "Time", simRepasa: "Review your mistakes", simTodoBien: "Perfect! No mistakes.", simRepetir: "Retry with new questions",
+  simResumen: "See what the official exam looks like", simCompartir: "Share my score", simCompartirTxt: "I scored {n}/15 on LinguaTurbo's {i} test. Can you beat me? https://linguaturbo.com/#simulacro/{c}",
+  simGuardar: "Sign up free to save your score and streak", simSeAcabo: "⏱️ Time's up!", simNivel: ["Start with the basics: the trainer makes it easy.", "Good start: review your mistakes and retry tomorrow.", "Great! You already know the essentials.", "Excellent! You're ready to prepare the official exam."]
+});
+const SIM_N = 15, SIM_SEG = 360;
+let SIM = null;
+function simBarajar(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const k = Math.floor(Math.random() * (i + 1)); [a[i], a[k]] = [a[k], a[i]]; } return a; }
+function simPreguntas(d) {
+  const m = d.code === L ? (L === "es" ? "en" : "es") : L;
+  const base = [];
+  (d.verbs || []).forEach(v => { if (v.w && v[m]) base.push({ w: v.w, s: v[m], g: "v" }); });
+  (d.phrases || []).forEach(p => { if (p.w && p[m] && p[m] !== p.w) base.push({ w: p.w, s: p[m], g: "p" }); });
+  const ej = (d.verbs || []).filter(v => v.ex && v["ex_" + m] && v.ex !== v["ex_" + m]).map(v => ({ w: v.ex, s: v["ex_" + m], g: "e" }));
+  const qs = [];
+  simBarajar(ej).slice(0, 4).forEach(x => qs.push({ tipo: "simFrase", txt: x.w, voz: x.w, ok: x.s, ops: simBarajar([x.s, ...simBarajar(ej.filter(y => y.s !== x.s)).slice(0, 3).map(y => y.s)]) }));
+  simBarajar(base).slice(0, SIM_N - qs.length).forEach((x, i) => {
+    const pool = base.filter(y => y.g === x.g && y.s !== x.s && y.w !== x.w);
+    if (i % 3 === 2) qs.push({ tipo: "simComo", txt: x.s, voz: x.w, ok: x.w, ops: simBarajar([x.w, ...simBarajar(pool).slice(0, 3).map(y => y.w)]) });
+    else qs.push({ tipo: "simQue", txt: x.w, voz: x.w, ok: x.s, ops: simBarajar([x.s, ...simBarajar(pool).slice(0, 3).map(y => y.s)]) });
+  });
+  return simBarajar(qs).slice(0, SIM_N);
+}
+function simParar() { if (SIM && SIM.reloj) clearInterval(SIM.reloj); }
+window.addEventListener("hashchange", simParar);
+V.simulacro = async (code) => {
+  simParar(); SIM = null;
+  const idi = DB.idx.idiomas || [];
+  if (!code || !idi.find(i => i.code === code)) {
+    return `<h2 class="sec">🎯 ${t("simT")}</h2><p class="muted">${t("simP")}</p><h3>${t("simElige")}</h3><div class="items">${idi.map(i => { const b = P.get("sim_" + i.code, null); return `<a class="item" style="color:inherit" href="#simulacro/${i.code}"><div style="font-size:30px">${i.flag}</div><h3 style="margin:6px 0">${esc(tx(i.name))}</h3><p class="muted" style="margin:0;font-size:14px">${b !== null ? `🏆 ${t("simMejor")}: ${b}/${SIM_N}` : `⏱️ ${SIM_N} · 6 ${t("minutos")}`}</p></a>`; }).join("")}</div>`;
+  }
+  const d = await idioma(code); if (!d) return `<div class="empty">${t("pronto")}</div>`;
+  SIM = { code, nombre: tx(d.name), qs: simPreguntas(d), i: 0, ok: 0, fallos: [], t0: Date.now(), fin: false };
+  setTimeout(simPintar, 0);
+  return `<div class="sim card" id="sim"><p class="muted">⏳</p></div>`;
+};
+function simPintar() {
+  const box = document.getElementById("sim"); if (!box || !SIM) return;
+  if (SIM.fin || SIM.i >= SIM.qs.length) return simFin();
+  const q = SIM.qs[SIM.i], pct = Math.round(SIM.i / SIM.qs.length * 100);
+  box.innerHTML = `<div class="sim-top"><b>${esc(SIM.nombre)} · ${t("simPregunta")} ${SIM.i + 1}/${SIM.qs.length}</b><span class="tag" id="sim-reloj">⏱️ --:--</span></div>
+   <div class="barra"><i style="width:${pct}%"></i></div>
+   <p class="muted" style="margin:14px 0 4px">${t(q.tipo)}</p><h2 class="sim-q">${esc(q.txt)} <button class="btn sm" aria-label="audio" onclick="hablar(SIM.qs[SIM.i].voz,'${SIM.code}')">🔊</button></h2>
+   <div class="sim-ops">${q.ops.map((o, k) => `<button class="btn" onclick="simResp(${k})">${esc(o)}</button>`).join("")}</div>`;
+  if (!SIM.reloj) { simTic(); SIM.reloj = setInterval(simTic, 1000); }
+}
+function simTic() {
+  if (!SIM) return; const r = Math.max(0, SIM_SEG - Math.floor((Date.now() - SIM.t0) / 1000));
+  const e = document.getElementById("sim-reloj"); if (e) { e.textContent = "⏱️ " + Math.floor(r / 60) + ":" + String(r % 60).padStart(2, "0"); e.classList.toggle("int", r > 60); }
+  if (r === 0 && !SIM.fin) { toast(t("simSeAcabo")); SIM.fin = true; simFin(); }
+}
+function simResp(k) {
+  if (!SIM || SIM.fin || SIM.bloq) return; const q = SIM.qs[SIM.i], o = q.ops[k], bien = o === q.ok;
+  SIM.bloq = true;
+  document.querySelectorAll(".sim-ops button").forEach((b, j) => { if (q.ops[j] === q.ok) b.classList.add("bien"); else if (j === k) b.classList.add("mal"); b.disabled = true; });
+  if (bien) SIM.ok++; else SIM.fallos.push(q);
+  setTimeout(() => { SIM.bloq = false; SIM.i++; simPintar(); }, bien ? 500 : 1300);
+}
+function simFin() {
+  simParar(); const box = document.getElementById("sim"); if (!box || !SIM) return; SIM.fin = true;
+  const n = SIM.ok, seg = Math.min(SIM_SEG, Math.round((Date.now() - SIM.t0) / 1000));
+  const best = P.get("sim_" + SIM.code, null); if (best === null || n > best) P.set("sim_" + SIM.code, n);
+  if (n) ganarXP(n * 2, "🎯 Test");
+  const nivel = t("simNivel")[n < 6 ? 0 : n < 10 ? 1 : n < 14 ? 2 : 3];
+  const exa = ((DB.res && DB.res.examenes) || []).find(e => e.idioma === SIM.code);
+  const share = t("simCompartirTxt").replace("{n}", n).replace("{i}", SIM.nombre).replace("{c}", SIM.code);
+  box.innerHTML = `<h2 style="margin-top:0">🏁 ${t("simFin")}</h2>
+   <div class="sim-nota"><div class="sim-num">${n}<small>/${SIM.qs.length}</small></div><div><p style="margin:0"><b>${Math.round(n / SIM.qs.length * 100)}%</b> ${t("simAciertos")} · ${t("simTiempo")}: ${Math.floor(seg / 60)}:${String(seg % 60).padStart(2, "0")}</p><p style="margin:6px 0 0">${nivel}</p></div></div>
+   ${P.actual() ? "" : `<p class="confianza"><a href="#cuenta"><b>${t("simGuardar")}</b></a> · ${t("entrarRapido")}</p>`}
+   <h3>${t("simRepasa")}</h3>${SIM.fallos.length ? `<table class="t">${SIM.fallos.map(q => `<tr><td>${esc(q.txt)} <button class="btn sm" onclick="hablar(${esc(JSON.stringify(q.voz))},'${SIM.code}')">🔊</button></td><td><b>${esc(q.ok)}</b></td></tr>`).join("")}</table>` : `<p>✅ ${t("simTodoBien")}</p>`}
+   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button class="btn pri" onclick="ruta()">🔁 ${t("simRepetir")}</button>
+   <button class="btn" onclick="simCompartir(${esc(JSON.stringify(share))})">📣 ${t("simCompartir")}</button>
+   ${exa ? `<a class="btn" href="#resumenes/${exa.id}">📑 ${t("simResumen")}</a>` : ""}<a class="btn acc" href="#premium">⭐ ${t("premiumMenu")}</a></div>`;
+}
+function simCompartir(txt) { if (navigator.share) navigator.share({ text: txt }).catch(() => {}); else copiar(txt); }
+(function () {
+  const _c = cabecera;
+  cabecera = function () {
+    _c(); const menu = document.getElementById("menu"); if (!menu || menu.querySelector('a[href="#simulacro"]')) return;
+    const r = (location.hash.slice(1) || "inicio").split("/")[0], ref = menu.querySelector('a[href="#resumenes"]');
+    const a = `<a href="#simulacro" class="${r === "simulacro" ? "on" : ""}">🎯 ${t("simMenu")}</a>`;
+    if (ref) ref.insertAdjacentHTML("afterend", a); else menu.insertAdjacentHTML("beforeend", a);
+  };
+  const _i = V.inicio;
+  V.inicio = () => _i().replace(`<p class="confianza">`, `<a class="card sim-cta" href="#simulacro" style="display:flex;align-items:center;gap:14px;color:inherit;text-decoration:none"><div style="font-size:36px">🎯</div><div><b>${t("simT")}</b><p class="muted" style="margin:4px 0 0">${t("simP").split(". ")[0]}.</p></div><span class="btn pri" style="margin-left:auto">${t("simEmpezar")}</span></a><p class="confianza">`);
+  const _r = V.resumenes;
+  V.resumenes = async (id) => { const h = await _r(id); if (!id) return h; const e = (DB.res.examenes || []).find(x => x.id === id); return e ? h.replace(`href="#entrenador/${e.idioma}">`, `href="#simulacro/${e.idioma}">🎯 ${t("simEmpezar")}</a> <a class="btn sm" href="#entrenador/${e.idioma}">`) : h; };
+})();

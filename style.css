@@ -205,3 +205,10 @@ nav.menu.sub{display:flex;flex-wrap:nowrap}
 
 .confianza{margin:-8px 0 18px;font-size:13px;color:var(--muted);text-align:center}
 @media (min-width:901px) and (max-width:1700px){nav.menu{gap:0}nav.menu a{padding:7px 7px;font-size:14px}.brand small{display:none}}
+/* Simulacro tipo test */
+.sim{max-width:820px;margin:0 auto}.sim-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.sim-q{font-size:clamp(22px,3vw,30px);margin:0 0 16px}.sim-ops{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sim-ops .btn{text-align:left;white-space:normal;padding:14px;font-size:16px;min-height:56px}
+.sim-ops .btn.bien{background:#16a34a;color:#fff;border-color:#16a34a}.sim-ops .btn.mal{background:#dc2626;color:#fff;border-color:#dc2626}
+.sim-nota{display:flex;gap:18px;align-items:center;margin:8px 0 14px}.sim-num{font-size:56px;font-weight:800;line-height:1;color:#4f46e5}.sim-num small{font-size:22px;color:inherit;opacity:.6}
+@media(max-width:600px){.sim-ops{grid-template-columns:1fr}.sim-cta{flex-wrap:wrap}.sim-cta .btn{margin-left:0!important}}

@@ -11,7 +11,9 @@ Object.assign(CFG, {
   api: "",               // dirección del Worker de Cloudflare (suscriptores, Telegram personal, chat)
   googleClientId: "",    // ID de cliente de Google para "Entrar con Google"
   telegramBot: "",       // nombre del bot de LinguaTurbo, sin @ (p. ej. LinguaTurboBot)
-  stripePremium: "",     // enlace de pago de Stripe del plan Premium (solo cuando exista y lo autorice el dueño)
+  stripePremium: "",     // enlace de pago de Stripe del plan Premium mensual (solo cuando exista y lo autorice el dueño)
+  stripeAnual: "",       // enlace de pago del plan anual (opcional)
+  stripeExamPro: "",     // enlace de pago de Exam Pro, 6 meses (opcional)
   premiumPrecio: ""      // precio aprobado por el dueño; vacío = "Próximamente"
 });
 
@@ -225,13 +227,14 @@ async function suscribir(email, origen) {
   location.href = "mailto:" + CFG.contacto + "?subject=" + encodeURIComponent((origen === "premium" ? "Premium · " : "") + "LinguaTurbo: " + (L === "es" ? "suscripción" : "subscription")) + "&body=" + encodeURIComponent(email);
   toast(t("graciasMail"));
 }
-V.premium = async () => {
+V.premium = async (id, ses) => {
+  if (id === "ok") return premiumOk(ses);
   const hayMuestra = await fetch("muestras/linguaturbo-guia-ingles-muestra-es.pdf", { method: "HEAD" }).then(r => r.ok).catch(() => false);
   return `<div class="hero" style="text-align:center"><h1>⭐ ${t("premiumT")}</h1><p style="margin:0 auto 16px">${t("premiumSub")}</p>
   <span class="tag" style="background:#fff;color:#1e1b4b;font-size:15px">${CFG.premiumPrecio ? esc(CFG.premiumPrecio) : t("precioPronto")}</span></div>
   <div class="plans"><div class="plan"><h3>✅ ${t("gratis")} · ${L === "es" ? "0 €" : "$0"}</h3><ul>${t("gratisIncl").map(x => `<li>✅ ${x}</li>`).join("")}</ul><a class="btn pri" href="#cuenta">${t("entrar")}</a></div>
   <div class="plan prem"><h3>⭐ ${t("premium")}</h3><ul>${t("premiumIncl").map(x => `<li>⭐ ${x}</li>`).join("")}</ul>
-   ${CFG.stripePremium ? `<a class="btn acc" href="${esc(CFG.stripePremium)}" target="_blank" rel="noopener">${t("quieroPremium")}</a>` : `<p class="muted" style="margin:0 0 6px">${t("avisame")}:</p>${formSuscripcion("premium")}`}</div></div>
+   ${CFG.stripePremium ? botonesPago() : `<p class="muted" style="margin:0 0 6px">${t("avisame")}:</p>${formSuscripcion("premium")}`}</div></div>
   <div class="grid2" style="margin-top:22px">${hayMuestra ? `<div class="card"><h3>📄 ${t("muestraT")}</h3><p class="muted">${t("muestraP")}</p>
    <a class="btn" href="muestras/linguaturbo-guia-ingles-muestra-es.pdf" download>⬇️ PDF · Español</a> <a class="btn" href="muestras/linguaturbo-guia-ingles-muestra-en.pdf" download>⬇️ PDF · English</a></div>` : ""}
    <div class="card"><h3>✉️ ${t("suscribirT")}</h3><p class="muted">${t("suscribirP")}</p>${formSuscripcion("gratis")}</div></div>`;
@@ -441,4 +444,73 @@ function simCompartir(txt) { if (navigator.share) navigator.share({ text: txt })
   V.inicio = () => _i().replace(`<p class="confianza">`, `<a class="card sim-cta" href="#simulacro" style="display:flex;align-items:center;gap:14px;color:inherit;text-decoration:none"><div style="font-size:36px">🎯</div><div><b>${t("simT")}</b><p class="muted" style="margin:4px 0 0">${t("simP").split(". ")[0]}.</p></div><span class="btn pri" style="margin-left:auto">${t("simEmpezar")}</span></a><p class="confianza">`);
   const _r = V.resumenes;
   V.resumenes = async (id) => { const h = await _r(id); if (!id) return h; const e = (DB.res.examenes || []).find(x => x.id === id); return e ? h.replace(`href="#entrenador/${e.idioma}">`, `href="#simulacro/${e.idioma}">🎯 ${t("simEmpezar")}</a> <a class="btn sm" href="#entrenador/${e.idioma}">`) : h; };
+})();
+
+
+/* ====== MOTOR 8 · VENTAS Y COBROS (lado de la web) ======
+   El cobro lo hace Stripe con enlaces que solo crea el dueño. Tras pagar, Stripe vuelve a
+   linguaturbo.com/#premium/ok/{CHECKOUT_SESSION_ID} y la web pregunta al Worker si el pago entró. */
+Object.assign(T.es, { pagarMes: "Hazte Premium · mensual", pagarAno: "Plan anual (ahorras)", pagarExam: "Exam Pro · 6 meses", pagoSeguro: "🔒 Pago seguro con Stripe · cancela cuando quieras",
+  premiumOkT: "¡Bienvenido a Premium! ⭐", premiumOkP: "Tu plan ya está activo. Conecta tu Telegram personal y empieza hoy tu plan de examen.", premiumCompr: "Estamos confirmando tu pago…", premiumGracias: "¡Gracias por tu compra! En unos minutos te llegará la confirmación a tu correo.", premiumActivo: "⭐ Premium activo" });
+Object.assign(T.en, { pagarMes: "Go Premium · monthly", pagarAno: "Yearly plan (save)", pagarExam: "Exam Pro · 6 months", pagoSeguro: "🔒 Secure payment with Stripe · cancel anytime",
+  premiumOkT: "Welcome to Premium! ⭐", premiumOkP: "Your plan is active. Connect your personal Telegram and start your exam plan today.", premiumCompr: "Confirming your payment…", premiumGracias: "Thank you for your purchase! Your confirmation will reach your inbox in a few minutes.", premiumActivo: "⭐ Premium active" });
+function enlacePago(u) { const e = (P.actual() || {}).email; return esc(u + (e ? (u.includes("?") ? "&" : "?") + "prefilled_email=" + encodeURIComponent(e) : "")); }
+function botonesPago() {
+  const b = [[CFG.stripePremium, "pagarMes", "acc"], [CFG.stripeAnual, "pagarAno", "pri"], [CFG.stripeExamPro, "pagarExam", ""]].filter(x => x[0]);
+  return `<div style="display:flex;flex-direction:column;gap:8px">${b.map(([u, k, c]) => `<a class="btn ${c}" href="${enlacePago(u)}" rel="noopener">${t(k)}</a>`).join("")}<p class="muted" style="font-size:13px;margin:4px 0 0">${t("pagoSeguro")}</p></div>`;
+}
+async function premiumOk(ses) {
+  let plan = "desconocido";
+  if (CFG.api && /^cs_[A-Za-z0-9_]{8,200}$/.test(ses || "")) {
+    const r = await fetch(CFG.api + "/plan", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ses }) }).then(x => x.json()).catch(() => ({}));
+    plan = r.plan || plan; if (plan === "premium") { if (r.email && !P.actual()) P.entrar("", r.email); P.set("plan", "premium"); }
+  }
+  const ok = plan === "premium";
+  return `<div class="hero" style="text-align:center"><h1>${ok ? t("premiumOkT") : "🎉"}</h1><p style="margin:0 auto 16px">${ok ? t("premiumOkP") : t("premiumGracias")}</p>
+   <a class="btn acc" href="#cuenta">${t("abrir")} · ${t("cuenta") || "Mi espacio"}</a> <a class="btn" href="#simulacro">🎯 ${t("simMenu")}</a></div>`;
+}
+async function refrescarPlan() {
+  const a = P.actual(); const code = P.get("tgcode", null);
+  if (!CFG.api || !a || !a.email || !code) return;
+  const r = await fetch(CFG.api + "/plan", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: a.email, codigo: code }) }).then(x => x.json()).catch(() => null);
+  if (r && (r.plan === "premium" || r.plan === "gratis")) P.set("plan", r.plan);
+}
+(function () {
+  const _c = V.cuenta;
+  V.cuenta = async (...a) => { await refrescarPlan(); const h = await _c(...a); return P.get("plan", "gratis") === "premium" ? h.replace("<h2", `<p><span class="tag" style="background:#fef3c7;color:#92400e;font-size:15px">${t("premiumActivo")}</span></p><h2`) : h; };
+})();
+
+/* ====== ASISTENTE «TURBO» (punto 33): acompaña, ayuda a empezar y a elegir plan; con IA si el Worker la tiene ====== */
+Object.assign(T.es, {
+  botHola: "👋 ¡Hola! Soy Turbo, tu compañero de idiomas en LinguaTurbo. Te ayudo a empezar, a elegir entre Gratis y Premium o a preparar tu examen oficial. ¿Qué idioma quieres aprender?",
+  botEmpezar: "🚀 Empieza así (5 minutos):\n1) Haz el test con reloj para ver tu punto de partida → #simulacro\n2) Crea tu espacio gratis para guardar tu racha → #cuenta\n3) Haz el reto del día y repite mañana: la constancia es lo que más cuenta.",
+  botPlan: "✅ Gratis: los 15 idiomas, retos con rachas, entrenador, test con reloj y resúmenes de exámenes.\n⭐ Premium: guías PDF, audios propios, plan de examen y Telegram personal.\nMi consejo: empieza gratis hoy y pasa a Premium cuando tengas fecha de examen → #premium",
+  botNoHumano: "Esa no la sé con seguridad y no quiero inventarme nada. ¿Quieres que se la pase a una persona del equipo? Escribe «hablar con una persona»."
+});
+Object.assign(T.en, {
+  botHola: "👋 Hi! I'm Turbo, your language buddy at LinguaTurbo. I can help you get started, choose between Free and Premium or prepare your official exam. Which language do you want to learn?",
+  botEmpezar: "🚀 Start like this (5 minutes):\n1) Take the timed test to see your starting point → #simulacro\n2) Create your free space to save your streak → #cuenta\n3) Do today's challenge and come back tomorrow: consistency matters most.",
+  botPlan: "✅ Free: all 15 languages, streak challenges, trainer, timed test and exam summaries.\n⭐ Premium: PDF guides, own audio, exam plan and personal Telegram.\nMy tip: start free today and go Premium once you have an exam date → #premium",
+  botNoHumano: "I'm not sure about that one and I don't want to make anything up. Shall I pass it to a person on the team? Type «talk to a person»."
+});
+T.es.chips = ["¿Por dónde empiezo?", "¿Gratis o Premium?", "Haz el test de nivel", "Exámenes de inglés", "¿Cómo se dice gracias en japonés?", "Hablar con una persona"];
+T.en.chips = ["Where do I start?", "Free or Premium?", "Take the level test", "English exams", "How do you say thank you in Japanese?", "Talk to a person"];
+const HIST = [];
+(function () {
+  const _b = bot;
+  bot = async function (q) {
+    const n = " " + norm(q) + " ";
+    let r;
+    if (/por donde empiezo|como empiezo|como empezar|empezar de cero|where do i start|how do i start|get started|getting started|soy principiante|beginner/.test(n)) r = t("botEmpezar");
+    else if (/test de nivel|nivel|level test|placement|my level/.test(n)) r = (L === "es" ? "🎯 Test con reloj: 15 preguntas en 6 minutos, en cualquiera de los 15 idiomas." : "🎯 Timed test: 15 questions in 6 minutes, in any of the 15 languages.") + "\n→ #simulacro";
+    else if (/gratis o premium|free or premium|que plan|which plan|merece la pena premium|worth it|diferencia|difference/.test(n)) r = t("botPlan");
+    else r = await _b(q);
+    if (r === t("botNo") && CFG.api) {
+      const d = await fetch(CFG.api + "/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ mensaje: q, idioma: L, historial: HIST.slice(-6) }) }).then(x => x.json()).catch(() => ({}));
+      if (d.humano) r = t("humanoOk"); else if (d.respuesta) r = d.respuesta;
+    }
+    if (r === t("botNo")) r = t("botNoHumano");
+    HIST.push({ r: "u", t: q }, { r: "bot", t: r }); if (HIST.length > 12) HIST.splice(0, 2);
+    return r;
+  };
 })();

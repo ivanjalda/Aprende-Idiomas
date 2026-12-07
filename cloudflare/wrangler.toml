@@ -13,3 +13,9 @@ SITE = "https://linguaturbo.com"
 [[kv_namespaces]]
 binding = "USERS"
 id = "PENDIENTE_ID_KV"
+
+# IA gratis de Cloudflare para el asistente «Turbo» de la web (quitar el # para activarla)
+# [ai]
+# binding = "AI"
+
+# Aviso de pago de Stripe (motor 8): secreto STRIPE_WEBHOOK_SECRET con  wrangler secret put STRIPE_WEBHOOK_SECRET

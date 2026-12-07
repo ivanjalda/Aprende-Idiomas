@@ -14,3 +14,15 @@ Para encenderlo (lo hace Claude con tu permiso, ver `noche/autorizaciones.md` en
 5. En `turbo.js` poner `api` (dirección del Worker) y `telegramBot` (usuario del bot). La web activa sola el botón de Telegram y el formulario de suscripción.
 
 Prueba sin riesgo: `node cloudflare/prueba_worker.mjs` (simula Telegram y KV; no envía nada real).
+
+
+## Motor 8 · ventas y cobros (aviso de pago de Stripe)
+Solo cuando el dueño diga «sí a los avisos de pago de Stripe»:
+1. Stripe → Desarrolladores → Webhooks → Añadir punto final: `https://<worker>/stripe`, eventos `checkout.session.completed`, `customer.subscription.updated`, `customer.subscription.deleted` e `invoice.payment_failed`.
+2. Copiar su «Signing secret» (whsec_…) y guardarlo como secreto `STRIPE_WEBHOOK_SECRET` del Worker. Nunca en el repositorio.
+3. En cada enlace de pago de Stripe, «Después del pago» → redirigir a `https://linguaturbo.com/#premium/ok/{CHECKOUT_SESSION_ID}`.
+4. Poner los enlaces en `turbo.js` (`stripePremium`, `stripeAnual`, `stripeExamPro`) y el precio aprobado en `premiumPrecio`.
+El Worker no crea productos ni enlaces: solo comprueba la firma de cada aviso, activa o quita Premium, avisa al dueño por Telegram y, si es Exam Pro (pago único), da 6 meses.
+
+## Asistente «Turbo» con IA (punto 33)
+Con el enlace `AI` de Workers AI (gratis) la web pregunta a `/chat` lo que sus respuestas fijas no saben. La IA sigue la política de la marca (sin inventar precios ni prometer aprobados) y lo que no sabe se pasa al Telegram del dueño. Sin IA, la web sigue respondiendo con sus respuestas fijas.

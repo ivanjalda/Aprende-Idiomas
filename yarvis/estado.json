@@ -3,8 +3,8 @@
  "repo": "Aprende-Idiomas",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-06T20:16:32+00:00",
- "dominio": null,
+ "actualizado": "2026-12-07T02:28:35+00:00",
+ "dominio": "linguaturbo.com",
  "web": {
   "responde": true,
   "codigo": 200,
@@ -44,16 +44,17 @@
  "ejecuciones": {
   "motor.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T15:35:00Z",
+   "fecha": "2026-12-07T00:41:54Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:16:39Z",
    "fallos_recientes": 0
   }
  },
  "problemas": [],
  "pendientes": [
-  {
-   "codigo": "dominio",
-   "texto": "Falta dominio propio"
-  },
   {
    "codigo": "cobro",
    "texto": "Falta un sistema de cobro"

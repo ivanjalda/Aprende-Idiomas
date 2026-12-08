@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+ser;to be (permanent)<br>[ser]<br>Eu sou professor.<br><i>I am a teacher.</i>;linguaturbo pt verb
+estar;to be (temporary)<br>[estár]<br>Estou cansado.<br><i>I am tired.</i>;linguaturbo pt verb
+ter;to have<br>[ter]<br>Tenho dois irmãos.<br><i>I have two brothers.</i>;linguaturbo pt verb
+haver;there to be<br>[avér]<br>Há um problema.<br><i>There is a problem.</i>;linguaturbo pt verb
+fazer;to do, to make<br>[fasér (s suave, como zumbido)]<br>O que você faz?<br><i>What do you do?</i>;linguaturbo pt verb
+ir;to go<br>[ir]<br>Vou ao mercado.<br><i>I'm going to the market.</i>;linguaturbo pt verb
+poder;can, to be able to<br>[podér]<br>Posso entrar?<br><i>May I come in?</i>;linguaturbo pt verb
+dizer;to say, to tell<br>[disér (s suave)]<br>Ele diz a verdade.<br><i>He tells the truth.</i>;linguaturbo pt verb
+dar;to give<br>[dar]<br>Ela dá um livro ao filho.<br><i>She gives her son a book.</i>;linguaturbo pt verb
+ver;to see<br>[ver]<br>Vejo o mar daqui.<br><i>I can see the sea from here.</i>;linguaturbo pt verb
+saber;to know<br>[sabér]<br>Não sei.<br><i>I don't know.</i>;linguaturbo pt verb
+querer;to want<br>[kerér]<br>Quero um café.<br><i>I want a coffee.</i>;linguaturbo pt verb
+ficar;"to stay; to be located; to become<br>[fikár]<br>Fico em casa hoje.<br><i>I'm staying home today.</i>";linguaturbo pt verb
+vir;to come<br>[vir]<br>Você vem amanhã?<br><i>Are you coming tomorrow?</i>;linguaturbo pt verb
+falar;to speak, to talk<br>[falár]<br>Falo um pouco de português.<br><i>I speak a little Portuguese.</i>;linguaturbo pt verb
+Olá;Hello<br>[olá];linguaturbo pt phrase
+Bom dia;Good morning<br>[bon día (nasal)];linguaturbo pt phrase
+Boa tarde;Good afternoon<br>[bóa tárde];linguaturbo pt phrase
+Boa noite;Good evening / Good night<br>[bóa nóite];linguaturbo pt phrase
+Obrigado / Obrigada;Thank you (said by a man / a woman)<br>[obrigádu / obrigáda];linguaturbo pt phrase
+De nada;You're welcome<br>[de náda];linguaturbo pt phrase
+Por favor;Please<br>[por favór];linguaturbo pt phrase
+Desculpe;Sorry / Excuse me<br>[deskúlpe];linguaturbo pt phrase
+Com licença;Excuse me (to pass)<br>[kon lisénsa];linguaturbo pt phrase
+Tudo bem?;How are you? / All good?<br>[túdu bein];linguaturbo pt phrase
+Como você se chama?;What's your name?<br>[kómu vosê se cháma];linguaturbo pt phrase
+Meu nome é...;My name is...<br>[méu nóme é];linguaturbo pt phrase
+Muito prazer;Nice to meet you<br>[múintu prasér];linguaturbo pt phrase
+Não entendo;I don't understand<br>[nãu entêndu (nasal)];linguaturbo pt phrase
+Pode repetir, por favor?;Could you repeat, please?<br>[póde repetír, por favór];linguaturbo pt phrase
+Fala espanhol?;Do you speak Spanish?<br>[fála españól];linguaturbo pt phrase
+Quanto custa?;How much is it?<br>[kuántu kústa];linguaturbo pt phrase
+Onde fica o banheiro?;Where is the bathroom? (in Portugal: a casa de banho)<br>[ónde fíka u bañéiru];linguaturbo pt phrase
+A conta, por favor;The check, please<br>[a kónta, por favór];linguaturbo pt phrase
+Tchau / Até logo;Bye / See you later<br>[cháu / até lógu];linguaturbo pt phrase
+Eu sou + [origen/profesión];I am + [origin/profession]<br>Eu sou da Espanha.;linguaturbo pt pattern
+Eu quero + [infinitivo/sustantivo];I want + [infinitive/noun]<br>Eu quero comprar um bilhete.;linguaturbo pt pattern
+Você pode + [infinitivo]?;Can you + [verb]?<br>Você pode me ajudar?;linguaturbo pt pattern
+Onde fica...?;Where is...?<br>Onde fica a estação?;linguaturbo pt pattern
+Eu vou + [infinitivo];I'm going to + [verb]<br>Eu vou viajar amanhã.;linguaturbo pt pattern
+Estou + [gerundio] (Brasil) / Estou a + [infinitivo] (Portugal);I am + [verb-ing]<br>Estou trabalhando. / Estou a trabalhar.;linguaturbo pt pattern

@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+كَانَ;ser, estar (en pasado: era, estaba)<br>[kaana]<br>كان الجو جميلًا. (kaana al-jawwu jamiilan.)<br><i>Hacía buen tiempo.</i>;linguaturbo ar verbo
+قَالَ;decir<br>[qaala]<br>قال إنه مشغول. (qaala innahu mashghuul.)<br><i>Dijo que está ocupado.</i>;linguaturbo ar verbo
+ذَهَبَ;ir<br>[dhahaba]<br>ذهبتُ إلى السوق. (dhahabtu ilaa as-suuq.)<br><i>Fui al mercado.</i>;linguaturbo ar verbo
+جَاءَ;venir<br>[jaa'a]<br>جاء صديقي أمس. (jaa'a sadiiqii ams.)<br><i>Mi amigo vino ayer.</i>;linguaturbo ar verbo
+أَرَادَ;querer<br>[araada]<br>أريد قهوة من فضلك. (uriidu qahwa min fadlak.)<br><i>Quiero un café, por favor.</i>;linguaturbo ar verbo
+عَرَفَ;saber, conocer<br>['arafa]<br>لا أعرف. (laa a'rif.)<br><i>No sé.</i>;linguaturbo ar verbo
+رَأَى;ver<br>[ra'aa]<br>رأيتُ البحر. (ra'aytu al-bahr.)<br><i>Vi el mar.</i>;linguaturbo ar verbo
+أَكَلَ;comer<br>[akala]<br>نأكل الخبز. (na'kulu al-khubz.)<br><i>Comemos pan.</i>;linguaturbo ar verbo
+شَرِبَ;beber<br>[shariba]<br>أشرب الماء. (ashrabu al-maa'.)<br><i>Bebo agua.</i>;linguaturbo ar verbo
+كَتَبَ;escribir<br>[kataba]<br>أكتب رسالة. (aktubu risaala.)<br><i>Escribo una carta.</i>;linguaturbo ar verbo
+قَرَأَ;leer<br>[qara'a]<br>أقرأ كتابًا. (aqra'u kitaaban.)<br><i>Leo un libro.</i>;linguaturbo ar verbo
+فَعَلَ;hacer<br>[fa'ala]<br>ماذا تفعل؟ (maadhaa taf'al?)<br><i>¿Qué haces?</i>;linguaturbo ar verbo
+عَمِلَ;trabajar<br>['amila]<br>أعمل في مستشفى. (a'malu fii mustashfaa.)<br><i>Trabajo en un hospital.</i>;linguaturbo ar verbo
+تَكَلَّمَ;hablar<br>[takallama]<br>هل تتكلم الإسبانية؟ (hal tatakallam al-isbaaniyya?)<br><i>¿Hablas español?</i>;linguaturbo ar verbo
+أَحَبَّ;amar, gustar<br>[ahabba]<br>أحب القراءة. (uhibbu al-qiraa'a.)<br><i>Me gusta leer.</i>;linguaturbo ar verbo
+السلام عليكم;Hola (la paz sea con vosotros)<br>[as-salaamu 'alaykum];linguaturbo ar frase
+وعليكم السلام;Respuesta al saludo<br>[wa 'alaykum as-salaam];linguaturbo ar frase
+مرحبًا;Hola<br>[marhaban];linguaturbo ar frase
+صباح الخير;Buenos días<br>[sabaah al-khayr];linguaturbo ar frase
+مساء الخير;Buenas tardes / noches<br>[masaa' al-khayr];linguaturbo ar frase
+شكرًا;Gracias<br>[shukran];linguaturbo ar frase
+عفوًا;De nada / Perdón<br>['afwan];linguaturbo ar frase
+من فضلك;Por favor<br>[min fadlak (a un hombre) / min fadlik (a una mujer)];linguaturbo ar frase
+نعم / لا;Sí / No<br>[na'am / laa];linguaturbo ar frase
+آسف / آسفة;Lo siento (dicho por hombre / mujer)<br>[aasif / aasifa];linguaturbo ar frase
+ما اسمك؟;¿Cómo te llamas?<br>[maa ismuk?];linguaturbo ar frase
+اسمي...;Me llamo...<br>[ismii...];linguaturbo ar frase
+تشرفنا;Encantado<br>[tasharrafnaa];linguaturbo ar frase
+لا أفهم;No entiendo<br>[laa afham];linguaturbo ar frase
+هل تتكلم الإنجليزية؟;¿Habla inglés?<br>[hal tatakallam al-injliiziyya?];linguaturbo ar frase
+كم الثمن؟;¿Cuánto cuesta?<br>[kam ath-thaman?];linguaturbo ar frase
+أين الحمام؟;¿Dónde está el baño?<br>[ayna al-hammaam?];linguaturbo ar frase
+الحساب من فضلك;La cuenta, por favor<br>[al-hisaab min fadlak];linguaturbo ar frase
+إن شاء الله;Si Dios quiere / Ojalá<br>[in shaa' allaah];linguaturbo ar frase
+مع السلامة;Adiós<br>[ma'a as-salaama];linguaturbo ar frase
+[pronombre] + [sustantivo/adjetivo];En presente no se usa el verbo 'ser/estar'<br>أنا طالب. (anaa taalib.) = Soy estudiante.;linguaturbo ar estructura
+هل ...؟;Pregunta de sí/no: se empieza con هل (hal)<br>هل أنت مصري؟ (hal anta misrii?);linguaturbo ar estructura
+أريد أن + [verbo];Quiero + [verbo]<br>أريد أن أسافر. (uriidu an usaafir.);linguaturbo ar estructura
+أين ...؟;¿Dónde está...?<br>أين المحطة؟ (ayna al-mahatta?);linguaturbo ar estructura
+عندي + [sustantivo];Tengo + [sustantivo] (literalmente 'junto a mí')<br>عندي سؤال. ('indii su'aal.);linguaturbo ar estructura
+هناك + [sustantivo];Hay + [sustantivo]<br>هناك مطعم قريب. (hunaaka mat'am qariib.);linguaturbo ar estructura

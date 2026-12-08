@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+是;ser<br>[shì]<br>我是老师。(Wǒ shì lǎoshī.)<br><i>Soy profesor.</i>;linguaturbo zh verbo
+有;"tener; haber<br>[yǒu]<br>我有两个哥哥。(Wǒ yǒu liǎng ge gēge.)<br><i>Tengo dos hermanos mayores.</i>";linguaturbo zh verbo
+在;estar en (un lugar)<br>[zài]<br>我在家。(Wǒ zài jiā.)<br><i>Estoy en casa.</i>;linguaturbo zh verbo
+去;ir<br>[qù]<br>我去北京。(Wǒ qù Běijīng.)<br><i>Voy a Pekín.</i>;linguaturbo zh verbo
+来;venir<br>[lái]<br>他明天来。(Tā míngtiān lái.)<br><i>Él viene mañana.</i>;linguaturbo zh verbo
+说;"hablar; decir<br>[shuō]<br>我说一点儿中文。(Wǒ shuō yìdiǎnr Zhōngwén.)<br><i>Hablo un poco de chino.</i>";linguaturbo zh verbo
+要;"querer; necesitar<br>[yào]<br>我要一杯咖啡。(Wǒ yào yì bēi kāfēi.)<br><i>Quiero un café.</i>";linguaturbo zh verbo
+想;"querer (hacer); pensar; echar de menos<br>[xiǎng]<br>我想去中国。(Wǒ xiǎng qù Zhōngguó.)<br><i>Me gustaría ir a China.</i>";linguaturbo zh verbo
+看;"mirar; ver; leer<br>[kàn]<br>我们看电影吧。(Wǒmen kàn diànyǐng ba.)<br><i>Veamos una película.</i>";linguaturbo zh verbo
+做;hacer<br>[zuò]<br>你做什么工作？(Nǐ zuò shénme gōngzuò?)<br><i>¿En qué trabajas?</i>;linguaturbo zh verbo
+吃;comer<br>[chī]<br>我们吃饭吧。(Wǒmen chī fàn ba.)<br><i>Vamos a comer.</i>;linguaturbo zh verbo
+知道;saber<br>[zhīdào]<br>我不知道。(Wǒ bù zhīdào.)<br><i>No lo sé.</i>;linguaturbo zh verbo
+会;"saber (hacer algo aprendido); ir a (futuro)<br>[huì]<br>你会说英语吗？(Nǐ huì shuō Yīngyǔ ma?)<br><i>¿Sabes hablar inglés?</i>";linguaturbo zh verbo
+能;poder<br>[néng]<br>我能进来吗？(Wǒ néng jìnlái ma?)<br><i>¿Puedo entrar?</i>;linguaturbo zh verbo
+喜欢;gustar<br>[xǐhuan]<br>我喜欢中国菜。(Wǒ xǐhuan Zhōngguó cài.)<br><i>Me gusta la comida china.</i>;linguaturbo zh verbo
+你好;Hola<br>[nǐ hǎo];linguaturbo zh frase
+早上好;Buenos días<br>[zǎoshang hǎo];linguaturbo zh frase
+谢谢;Gracias<br>[xièxie];linguaturbo zh frase
+不客气;De nada<br>[bú kèqi];linguaturbo zh frase
+对不起;Lo siento / Perdón<br>[duìbuqǐ];linguaturbo zh frase
+没关系;No pasa nada<br>[méi guānxi];linguaturbo zh frase
+请;Por favor (invitando a hacer algo)<br>[qǐng];linguaturbo zh frase
+是 / 不是;Sí (es así) / No (no es así)<br>[shì / bú shì];linguaturbo zh frase
+你叫什么名字？;¿Cómo te llamas?<br>[nǐ jiào shénme míngzi?];linguaturbo zh frase
+我叫…;Me llamo...<br>[wǒ jiào…];linguaturbo zh frase
+很高兴认识你;Encantado de conocerte<br>[hěn gāoxìng rènshi nǐ];linguaturbo zh frase
+我是西班牙人;Soy español / española<br>[wǒ shì Xībānyá rén];linguaturbo zh frase
+我听不懂;No entiendo (lo que oigo)<br>[wǒ tīng bu dǒng];linguaturbo zh frase
+请再说一遍;Repita, por favor<br>[qǐng zài shuō yí biàn];linguaturbo zh frase
+你会说西班牙语吗？;¿Hablas español?<br>[nǐ huì shuō Xībānyáyǔ ma?];linguaturbo zh frase
+多少钱？;¿Cuánto cuesta?<br>[duōshao qián?];linguaturbo zh frase
+太贵了;Es demasiado caro<br>[tài guì le];linguaturbo zh frase
+洗手间在哪儿？;¿Dónde está el baño?<br>[xǐshǒujiān zài nǎr?];linguaturbo zh frase
+买单;La cuenta, por favor<br>[mǎidān];linguaturbo zh frase
+再见;Adiós<br>[zàijiàn];linguaturbo zh frase
+A 是 B;A es B<br>我是学生。(Wǒ shì xuésheng.);linguaturbo zh estructura
+… 吗？;Pregunta de sí/no: se añade 吗 (ma) al final<br>你忙吗？(Nǐ máng ma?);linguaturbo zh estructura
+Sujeto + 在 + lugar + verbo;Hacer algo en un lugar (el lugar va antes del verbo)<br>我在银行工作。(Wǒ zài yínháng gōngzuò.);linguaturbo zh estructura
+我想 + verbo;Me gustaría + verbo<br>我想喝茶。(Wǒ xiǎng hē chá.);linguaturbo zh estructura
+Verbo + 了;Acción terminada<br>我买了一本书。(Wǒ mǎile yì běn shū.);linguaturbo zh estructura
+Número + clasificador + sustantivo;Contar cosas: siempre con clasificador (个 es el más común)<br>三个人 (sān ge rén) · 一杯水 (yì bēi shuǐ);linguaturbo zh estructura

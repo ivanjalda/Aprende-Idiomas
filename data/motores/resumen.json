@@ -1,38 +1,49 @@
 {
  "motor": "resumen",
  "fecha": "2026-12-08",
- "generado": "2026-12-08 20:55 UTC",
+ "generado": "2026-12-08 21:21 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "motores_que_funcionaron_hoy",
-  "valor": 21
+  "valor": 31
  },
  "detalle": {
-  "motores_total": 46,
+  "motores_total": 56,
   "motores_nuevos_lote_1": 10,
   "motores_nuevos_lote_2": 10,
+  "motores_nuevos_lote_3": 10,
   "funcionaron_hoy": [
    "accesibilidad",
    "boletin",
    "claves_traduccion",
    "como_se_dice",
+   "comparativas_examenes",
    "datos",
    "enlaces",
    "enlazado",
    "feed",
+   "guion_video",
+   "hreflang_pares",
    "huecos",
    "imagen_diaria",
    "kit:competencia",
    "kit:kit_mantenimiento",
    "kit:viralidad",
    "og_idiomas",
+   "paginas_estructuras",
+   "paginas_numeros",
+   "paginas_verbos",
    "peso",
    "pin_diario",
    "podcast",
    "revision_tecnica",
    "seo",
+   "sitemap_imagenes",
    "tamano_repo",
+   "tarjetas_repaso",
+   "tipos_schema",
+   "video_diario",
    "vigilancia_examenes"
   ],
   "con_avisos_hoy": [
@@ -56,6 +67,10 @@
     "nombre": "paginas_totales",
     "valor": 20
    },
+   "comparativas_examenes": {
+    "nombre": "comparativas_totales",
+    "valor": 13
+   },
    "datos": {
     "nombre": "problemas_en_datos",
     "valor": 0
@@ -70,11 +85,19 @@
    },
    "enlazado": {
     "nombre": "enlaces_internos_anadidos",
-    "valor": 100
+    "valor": 250
    },
    "feed": {
     "nombre": "entradas",
     "valor": 30
+   },
+   "guion_video": {
+    "nombre": "guiones_creados",
+    "valor": 2
+   },
+   "hreflang_pares": {
+    "nombre": "pares_correctos",
+    "valor": 87
    },
    "huecos": {
     "nombre": "huecos",
@@ -87,6 +110,18 @@
    "og_idiomas": {
     "nombre": "imagenes_og",
     "valor": 15
+   },
+   "paginas_estructuras": {
+    "nombre": "paginas_totales",
+    "valor": 10
+   },
+   "paginas_numeros": {
+    "nombre": "paginas_totales",
+    "valor": 28
+   },
+   "paginas_verbos": {
+    "nombre": "paginas_totales",
+    "valor": 20
    },
    "peso": {
     "nombre": "paginas_sobre_presupuesto",
@@ -108,9 +143,25 @@
     "nombre": "nota_media_0_100",
     "valor": 77.9
    },
+   "sitemap_imagenes": {
+    "nombre": "imagenes_listadas",
+    "valor": 17
+   },
    "tamano_repo": {
     "nombre": "mb_totales",
     "valor": 13.39
+   },
+   "tarjetas_repaso": {
+    "nombre": "mazos_disponibles",
+    "valor": 28
+   },
+   "tipos_schema": {
+    "nombre": "paginas_con_problemas",
+    "valor": 0
+   },
+   "video_diario": {
+    "nombre": "videos_guardados",
+    "valor": 1
    },
    "vigilancia_examenes": {
     "nombre": "cambios_detectados",
@@ -148,7 +199,7 @@
    }
   },
   "motor_diario": {
-   "ultima_ejecucion": "2026-12-08 18:11 UTC",
+   "ultima_ejecucion": "2026-12-08 21:06 UTC",
    "motores": [
     {
      "id": "contenido",

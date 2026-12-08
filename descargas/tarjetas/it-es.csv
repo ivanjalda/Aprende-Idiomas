@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+essere;ser / estar<br>[ésere]<br>Sono stanco.<br><i>Estoy cansado.</i>;linguaturbo it verbo
+avere;tener / haber<br>[avére]<br>Ho fame.<br><i>Tengo hambre.</i>;linguaturbo it verbo
+fare;hacer<br>[fáre]<br>Che cosa fai?<br><i>¿Qué haces?</i>;linguaturbo it verbo
+dire;decir<br>[díre]<br>Che cosa dici?<br><i>¿Qué dices?</i>;linguaturbo it verbo
+potere;poder<br>[potére]<br>Posso entrare?<br><i>¿Puedo entrar?</i>;linguaturbo it verbo
+volere;querer<br>[volére]<br>Voglio un gelato.<br><i>Quiero un helado.</i>;linguaturbo it verbo
+sapere;saber<br>[sapére]<br>Non lo so.<br><i>No lo sé.</i>;linguaturbo it verbo
+stare;estar / quedarse<br>[stáre]<br>Come stai?<br><i>¿Cómo estás?</i>;linguaturbo it verbo
+dovere;deber / tener que<br>[dovére]<br>Devo andare.<br><i>Tengo que irme.</i>;linguaturbo it verbo
+vedere;ver<br>[vedére]<br>Ci vediamo domani.<br><i>Nos vemos mañana.</i>;linguaturbo it verbo
+andare;ir<br>[andáre]<br>Andiamo al mare.<br><i>Vamos al mar.</i>;linguaturbo it verbo
+venire;venir<br>[veníre]<br>Vieni con me?<br><i>¿Vienes conmigo?</i>;linguaturbo it verbo
+dare;dar<br>[dáre]<br>Mi dai il sale?<br><i>¿Me das la sal?</i>;linguaturbo it verbo
+parlare;hablar<br>[parláre]<br>Parli spagnolo?<br><i>¿Hablas español?</i>;linguaturbo it verbo
+prendere;tomar / coger<br>[préndere]<br>Prendo un caffè.<br><i>Tomo un café.</i>;linguaturbo it verbo
+Ciao;Hola / Adiós (informal)<br>[chao];linguaturbo it frase
+Buongiorno;Buenos días<br>[buonyórno];linguaturbo it frase
+Buonasera;Buenas tardes / Buenas noches<br>[buonaséra];linguaturbo it frase
+Arrivederci;Adiós<br>[arrivedérchi];linguaturbo it frase
+A dopo;Hasta luego<br>[a dópo];linguaturbo it frase
+Per favore;Por favor<br>[per favóre];linguaturbo it frase
+Grazie;Gracias<br>[grátsie];linguaturbo it frase
+Prego;De nada<br>[prégo];linguaturbo it frase
+Scusi;Disculpe<br>[skúsi];linguaturbo it frase
+Mi dispiace;Lo siento<br>[mi dispiáche];linguaturbo it frase
+Sì / No;Sí / No<br>[si / no];linguaturbo it frase
+Come stai?;¿Cómo estás?<br>[cóme stái];linguaturbo it frase
+Mi chiamo...;Me llamo...<br>[mi kiámo];linguaturbo it frase
+Piacere;Encantado<br>[piachére];linguaturbo it frase
+Parli spagnolo?;¿Hablas español?<br>[párli spañólo];linguaturbo it frase
+Non capisco;No entiendo<br>[non capísco];linguaturbo it frase
+Può parlare più lentamente?;¿Puede hablar más despacio?<br>[puó parláre piú lentaménte];linguaturbo it frase
+Quanto costa?;¿Cuánto cuesta?<br>[cuánto cósta];linguaturbo it frase
+Dov'è il bagno?;¿Dónde está el baño?<br>[dové il baño];linguaturbo it frase
+Il conto, per favore;La cuenta, por favor<br>[il cónto, per favóre];linguaturbo it frase
+Vorrei + nome / infinito;"Forma educada de pedir algo (""quisiera"").<br>Vorrei un caffè, per favore.";linguaturbo it estructura
+C'è / Ci sono;"Equivale a ""hay"": ""c'è"" en singular y ""ci sono"" en plural.<br>C'è una farmacia qui vicino?";linguaturbo it estructura
+Posso + infinito?;"Para pedir permiso (""¿puedo...?"").<br>Posso pagare con la carta?";linguaturbo it estructura
+Devo + infinito;"Para expresar obligación (""tengo que"").<br>Devo partire domani.";linguaturbo it estructura
+Mi piace / Mi piacciono;"Igual que ""me gusta / me gustan"".<br>Mi piace la pizza.";linguaturbo it estructura
+Sto + gerundio;"Acción en curso, igual que ""estoy"" + gerundio.<br>Sto mangiando.";linguaturbo it estructura

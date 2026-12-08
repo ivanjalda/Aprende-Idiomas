@@ -69,6 +69,23 @@ Se ejecutan en el mismo flujo que el lote 1 (`.github/workflows/motores-extra.ym
 | 45 | `claves_traduccion` | Compara las claves de `T.es` y `T.en` de `app.js` y `turbo.js` (con análisis de texto y, si hay node, comprobación de los textos) | diario | `motores_extra2.py claves_traduccion` | `claves_que_faltan` |
 | 46 | `tamano_repo` | Mide `audios/`, `img/`, `guides/`, `guias/`, `data/` y el total frente a un presupuesto de 800 MB (GitHub Pages admite 1 GB) y avisa si al ritmo actual se pasaría en menos de 90 días | diario | `motores_extra2.py tamano_repo` | `mb_totales` (y `dias_hasta_el_limite`) |
 
-Total de motores: **46**
+## Motores nuevos (lote 3, `motores_extra3.py`)
 
-Objetivo: llegar a 70. Faltan 24.
+Se ejecutan en el mismo flujo diario (`.github/workflows/motores-extra.yml`, antes de `resumen`) o a mano con `python3 motores_extra.py <motor> [--seco]`. No usan internet, no publican nada y todo sale de los datos del repositorio. El motor `resumen` (36) los incluye. El vídeo necesita `ffmpeg` (el flujo lo instala; si falta, el motor lo detecta y sigue sin fallar).
+
+| Nº | Motor | Qué hace | Cada cuánto | Archivo | Métrica |
+|---|---|---|---|---|---|
+| 47 | `paginas_verbos` | Crea hasta 20 páginas nuevas al día «<verbo> in <Language>: meaning, examples and pronunciation» (`guides/verbs/`) y «<verbo> en <idioma>: significado, ejemplos y pronunciación» (`guias/verbos/`) solo con los verbos reales de `lang_*.json` (ejemplo con traducción, pronunciación, audio si existe, hreflang EN/ES, FAQ y JSON-LD), más un índice por carpeta | diario | `motores_extra3.py paginas_verbos` | `paginas_totales` (y nuevas hoy) |
+| 48 | `paginas_estructuras` | Igual con las estructuras gramaticales (`patterns`): `guides/patterns/` y `guias/estructuras/`, hasta 10 páginas nuevas al día | diario | `motores_extra3.py paginas_estructuras` | `paginas_totales` |
+| 49 | `paginas_numeros` | Una página por idioma «Numbers in <Language>» / «Los números en <idioma>» con el campo `numbers` y su pronunciación (`guides/numbers/`, `guias/numeros/`); solo crea las que faltan | diario | `motores_extra3.py paginas_numeros` | `paginas_totales` |
+| 50 | `comparativas_examenes` | Páginas «<Examen A> vs <Examen B>» solo entre exámenes del mismo idioma de `examenes_resumen.json` (formato, duración, nivel, organismo y fuente oficial tal cual vienen; `guides/compare/`, `guias/comparar/`); no duplica IELTS vs TOEFL, que ya existía | diario | `motores_extra3.py comparativas_examenes` | `comparativas_totales` |
+| 51 | `tarjetas_repaso` | Mazo CSV de tarjetas para Anki (frente;reverso;etiquetas, UTF-8) por idioma con verbos, frases y estructuras reales en `descargas/tarjetas/<code>-es.csv` y `-en.csv`, y página índice ES/EN con botón al registro gratis. Solo regenera si cambian los datos (huella) | diario | `motores_extra3.py tarjetas_repaso` | `mazos_disponibles` |
+| 52 | `guion_video` | Guion diario de vídeo corto (15–30 s) para TikTok, Reels y Shorts en español e inglés con la frase del día (gancho, frase, pronunciación, verbo de apoyo con ejemplo y llamada a linguaturbo.com) en `data/guiones/AAAA-MM-DD.json`. No publica nada | diario | `motores_extra3.py guion_video` | `guiones_creados` |
+| 53 | `video_diario` | Con ffmpeg crea un vídeo vertical 1080x1920 de 6–12 s (`video/diario/AAAA-MM-DD.mp4`) con la imagen del día (`img/pin/`) y el audio MP3 real de la frase repetido 2 veces con pausa (H.264 `-preset veryfast` + AAC). Conserva los 7 últimos y vigila que cada uno pese menos de 2 MB. No publica nada | diario | `motores_extra3.py video_diario` | `videos_guardados` |
+| 54 | `sitemap_imagenes` | Crea `sitemap-imagenes.xml` (espacio de nombres image de Google) con las imágenes propias de `img/og/`, `img/pin/` e `img/diaria/` asociadas a sus páginas, y lo enlaza en `robots.txt` | diario | `motores_extra3.py sitemap_imagenes` | `imagenes_listadas` |
+| 55 | `hreflang_pares` | Comprueba que cada página EN de `guides/` tenga su pareja ES con hreflang recíproco (y al revés), arregla los que faltan cuando la pareja existe y lista las que no tienen pareja | diario | `motores_extra3.py hreflang_pares` | `pares_correctos` (de `pares_en_total`, y arreglados) |
+| 56 | `tipos_schema` | Inventario de todos los JSON-LD (tipos, campos obligatorios de Article, Course, FAQPage, BreadcrumbList, ItemList, Organization, HowTo) y lista de los que no se leen o les faltan campos. Solo informa | diario | `motores_extra3.py tipos_schema` | `paginas_con_problemas` |
+
+Total de motores: **56**
+
+Objetivo: llegar a 70. Faltan 14.

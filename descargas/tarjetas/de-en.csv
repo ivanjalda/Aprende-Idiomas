@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+sein;to be<br>[sain]<br>Ich bin müde.<br><i>I am tired.</i>;linguaturbo de verb
+haben;to have<br>[jáben]<br>Ich habe Hunger.<br><i>I am hungry.</i>;linguaturbo de verb
+werden;to become (and future auxiliary)<br>[vérden]<br>Es wird kalt.<br><i>It's getting cold.</i>;linguaturbo de verb
+können;can / to be able to<br>[kœnen (o con labios redondeados)]<br>Kannst du mir helfen?<br><i>Can you help me?</i>;linguaturbo de verb
+müssen;"must / to have to<br>[müsen (ü: di ""i"" con labios de ""u"")]<br>Ich muss arbeiten.<br><i>I have to work.</i>";linguaturbo de verb
+sagen;to say<br>[ságuen]<br>Was sagst du?<br><i>What are you saying?</i>;linguaturbo de verb
+machen;to do / to make<br>[májen]<br>Was machst du?<br><i>What are you doing?</i>;linguaturbo de verb
+geben;to give<br>[guében]<br>Gib mir das Buch.<br><i>Give me the book.</i>;linguaturbo de verb
+kommen;to come<br>[kómen]<br>Woher kommst du?<br><i>Where are you from?</i>;linguaturbo de verb
+gehen;to go<br>[guéen]<br>Wir gehen nach Hause.<br><i>We're going home.</i>;linguaturbo de verb
+wissen;to know (facts)<br>[vísen]<br>Ich weiß es nicht.<br><i>I don't know.</i>;linguaturbo de verb
+sehen;to see<br>[séen]<br>Siehst du das Haus?<br><i>Do you see the house?</i>;linguaturbo de verb
+wollen;to want<br>[vólen]<br>Ich will Deutsch lernen.<br><i>I want to learn German.</i>;linguaturbo de verb
+finden;to find<br>[fínden]<br>Ich finde meinen Schlüssel nicht.<br><i>I can't find my key.</i>;linguaturbo de verb
+sprechen;to speak<br>[shpréjen]<br>Sprechen Sie Spanisch?<br><i>Do you speak Spanish?</i>;linguaturbo de verb
+Hallo;Hello<br>[jálo];linguaturbo de phrase
+Guten Morgen;Good morning<br>[gúten mórguen];linguaturbo de phrase
+Guten Tag;Good day / Hello<br>[gúten tak];linguaturbo de phrase
+Tschüss;Bye<br>[chüs];linguaturbo de phrase
+Auf Wiedersehen;Goodbye<br>[auf víderseen];linguaturbo de phrase
+Bis später;See you later<br>[bis shpéter];linguaturbo de phrase
+Bitte;Please / You're welcome<br>[bíte];linguaturbo de phrase
+Danke;Thank you<br>[dánke];linguaturbo de phrase
+Entschuldigung;Excuse me / Sorry<br>[entshúldigung];linguaturbo de phrase
+Ja / Nein;Yes / No<br>[ya / nain];linguaturbo de phrase
+Wie geht's?;How are you?<br>[vi guets];linguaturbo de phrase
+Ich heiße...;My name is...<br>[ij jáise];linguaturbo de phrase
+Freut mich;Nice to meet you<br>[froit mij];linguaturbo de phrase
+Sprechen Sie Spanisch?;Do you speak Spanish?<br>[shpréjen si shpánish];linguaturbo de phrase
+Ich verstehe nicht;I don't understand<br>[ij fershtée nijt];linguaturbo de phrase
+Können Sie bitte langsamer sprechen?;Could you speak more slowly, please?<br>[kœnen si bíte lángsamer shpréjen];linguaturbo de phrase
+Was kostet das?;How much is it?<br>[vas kóstet das];linguaturbo de phrase
+Wo ist die Toilette?;Where is the toilet?<br>[vo ist di toaléte];linguaturbo de phrase
+Die Rechnung, bitte;The bill, please<br>[di réjnung, bíte];linguaturbo de phrase
+Ich brauche Hilfe;I need help<br>[ij bráuje jílfe];linguaturbo de phrase
+Ich möchte + Akkusativ / Infinitiv;"Polite way to ask for something (""I would like""); any other verb goes to the end.<br>Ich möchte einen Kaffee, bitte.";linguaturbo de pattern
+Modalverb + ... + Infinitiv (al final);With können, müssen, wollen... the second verb goes to the end of the sentence.<br>Ich muss heute arbeiten.;linguaturbo de pattern
+Es gibt + Akkusativ;"Means ""there is / there are"".<br>Gibt es hier ein Restaurant?";linguaturbo de pattern
+Verbo en segunda posición;In main clauses, the conjugated verb always comes second.<br>Heute gehe ich ins Kino.;linguaturbo de pattern
+haben / sein + Partizip (Perfekt);The most common spoken past: auxiliary in second position and participle at the end.<br>Ich habe Pizza gegessen.;linguaturbo de pattern
+W-Frage + Verb + Subjekt?;Questions with wo, was, wer, wie...: the verb comes right after.<br>Wo ist der Bahnhof?;linguaturbo de pattern

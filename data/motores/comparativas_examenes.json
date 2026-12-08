@@ -1,0 +1,129 @@
+{
+ "motor": "comparativas_examenes",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:21 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "comparativas_totales",
+  "valor": 13
+ },
+ "detalle": {
+  "paginas_html": 26,
+  "nuevas": [],
+  "nuevas_en_esta_ejecucion": 0,
+  "ya_existian": 25,
+  "regla": "solo entre exámenes del mismo idioma de examenes_resumen.json; ielts-vs-toefl ya existía y no se duplica",
+  "anadidas_al_sitemap": 0,
+  "comparativas": [
+   {
+    "a": "cambridge-b2-first",
+    "b": "cambridge-c1-advanced",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-b2-first-vs-cambridge-c1-advanced.html",
+    "es": "guias/comparar/cambridge-b2-first-vs-cambridge-c1-advanced.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-b2-first",
+    "b": "ielts-academic",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-b2-first-vs-ielts-academic.html",
+    "es": "guias/comparar/cambridge-b2-first-vs-ielts-academic.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-b2-first",
+    "b": "toefl-ibt",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-b2-first-vs-toefl-ibt.html",
+    "es": "guias/comparar/cambridge-b2-first-vs-toefl-ibt.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-b2-first",
+    "b": "duolingo-english-test",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-b2-first-vs-duolingo-english-test.html",
+    "es": "guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-c1-advanced",
+    "b": "ielts-academic",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-c1-advanced-vs-ielts-academic.html",
+    "es": "guias/comparar/cambridge-c1-advanced-vs-ielts-academic.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-c1-advanced",
+    "b": "toefl-ibt",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-c1-advanced-vs-toefl-ibt.html",
+    "es": "guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-c1-advanced",
+    "b": "duolingo-english-test",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-c1-advanced-vs-duolingo-english-test.html",
+    "es": "guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "ielts-academic",
+    "b": "toefl-ibt",
+    "idioma": "en",
+    "en": "guides/ielts-vs-toefl.html",
+    "es": "guias/ielts-o-toefl.html",
+    "origen": "guias_busqueda.py"
+   },
+   {
+    "a": "ielts-academic",
+    "b": "duolingo-english-test",
+    "idioma": "en",
+    "en": "guides/compare/ielts-academic-vs-duolingo-english-test.html",
+    "es": "guias/comparar/ielts-academic-vs-duolingo-english-test.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "toefl-ibt",
+    "b": "duolingo-english-test",
+    "idioma": "en",
+    "en": "guides/compare/toefl-ibt-vs-duolingo-english-test.html",
+    "es": "guias/comparar/toefl-ibt-vs-duolingo-english-test.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "eoi-certificado",
+    "b": "dele-b2",
+    "idioma": "es",
+    "en": "guides/compare/eoi-certificado-vs-dele-b2.html",
+    "es": "guias/comparar/eoi-certificado-vs-dele-b2.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "eoi-certificado",
+    "b": "siele-global",
+    "idioma": "es",
+    "en": "guides/compare/eoi-certificado-vs-siele-global.html",
+    "es": "guias/comparar/eoi-certificado-vs-siele-global.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "dele-b2",
+    "b": "siele-global",
+    "idioma": "es",
+    "en": "guides/compare/dele-b2-vs-siele-global.html",
+    "es": "guias/comparar/dele-b2-vs-siele-global.html",
+    "origen": "comparativas_examenes"
+   }
+  ],
+  "indices": [
+   "guides/compare/index.html",
+   "guias/comparar/index.html"
+  ]
+ }
+}

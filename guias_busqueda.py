@@ -47,13 +47,15 @@ T = {
 }
 
 
-def pagina(ui, ruta, titulo, desc, h1, cuerpo, faqs, alterna=None, tipo="Article", migas=None, raiz="../"):
+def pagina(ui, ruta, titulo, desc, h1, cuerpo, faqs, alterna=None, tipo="Article", migas=None, raiz="../", extra=None):
     """ruta: 'guides/x.html'. alterna: ruta de la versión en el otro idioma."""
     t = T[ui]
     url = WEB + ruta
     ld = [{"@context": "https://schema.org", "@type": tipo, "name": h1, "headline": h1, "description": desc,
            "inLanguage": ui, "url": url, "image": WEB + "og.png",
            ("provider" if tipo == "Course" else "publisher"): {"@type": "Organization", "name": "LinguaTurbo", "url": WEB, "logo": WEB + "logo.png"}}]
+    if extra:                 # campos opcionales del primer bloque (p. ej. datePublished, author)
+        ld[0].update(extra)
     if tipo == "Course":
         ld[0]["isAccessibleForFree"] = True
         ld[0]["hasCourseInstance"] = {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "PT15M"}
@@ -313,9 +315,17 @@ def main():
             cuerpo += '<h2 class="sec">🌍 %s</h2><div class="items">%s</div>' % (t["langs"], "".join(
                 '<a class="item" style="color:inherit;display:block" href="../%s.html">Aprender %s</a>' % (SLUG_ES[c], h(d["name"]["es"].lower())) for c, d in langs.items()))
         cuerpo += '<h2 class="sec">🎓 %s</h2><div class="items">%s</div>' % (t["exams"], lista(exam[ui]))
-        extra_say = "guides/say/index.html" if ui == "en" else "guias/decir/index.html"
-        if os.path.isfile(os.path.join(AQUI, extra_say)):     # motores_extra.py (como_se_dice)
-            temas[ui] = temas[ui] + [(extra_say, "How to say it in 14 languages" if ui == "en" else "Cómo se dice en 14 idiomas")]
+        # indices que crean los motores (motores_extra*.py): frases, verbos, estructuras, numeros, comparativas y tarjetas
+        for extra_idx, t_en, t_es in (("%s/say/index.html", "How to say it in 14 languages", "Cómo se dice en 14 idiomas"),
+                                      ("%s/verbs/index.html", "Key verbs in 15 languages", "Verbos clave en 15 idiomas"),
+                                      ("%s/patterns/index.html", "Grammar patterns in 15 languages", "Estructuras gramaticales en 15 idiomas"),
+                                      ("%s/numbers/index.html", "Numbers in 15 languages", "Los números en 15 idiomas"),
+                                      ("%s/compare/index.html", "Compare official exams", "Compara exámenes oficiales"),
+                                      ("%s/flashcards/index.html", "Free Anki flashcards", "Tarjetas Anki gratis")):
+            rel_idx = (extra_idx % "guides") if ui == "en" else (extra_idx % "guias").replace("/say/", "/decir/").replace("/verbs/", "/verbos/").replace(
+                "/patterns/", "/estructuras/").replace("/numbers/", "/numeros/").replace("/compare/", "/comparar/").replace("/flashcards/", "/tarjetas/")
+            if os.path.isfile(os.path.join(AQUI, rel_idx)):
+                temas[ui] = temas[ui] + [(rel_idx, t_en if ui == "en" else t_es)]
         cuerpo += '<h2 class="sec">🧠 %s</h2><div class="items">%s</div>' % (t["topics"], lista(temas[ui]))
         ruta = carpeta + "/index.html"
         open(os.path.join(AQUI, ruta), "w", encoding="utf-8").write(pagina(ui, ruta, t["hub_t"], t["hub_d"], t["hub_h1"], cuerpo, [],

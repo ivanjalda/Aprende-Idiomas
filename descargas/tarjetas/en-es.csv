@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+be;ser / estar<br>[bi]<br>I am a teacher.<br><i>Soy profesor.</i>;linguaturbo en verbo
+have;tener / haber<br>[jav]<br>I have two brothers.<br><i>Tengo dos hermanos.</i>;linguaturbo en verbo
+do;hacer (y auxiliar de preguntas)<br>[du]<br>What do you do?<br><i>¿A qué te dedicas?</i>;linguaturbo en verbo
+say;decir<br>[séi]<br>She says hello.<br><i>Ella dice hola.</i>;linguaturbo en verbo
+go;ir<br>[góu]<br>We go to work by bus.<br><i>Vamos al trabajo en autobús.</i>;linguaturbo en verbo
+get;conseguir / obtener / llegar<br>[guet]<br>I get home at six.<br><i>Llego a casa a las seis.</i>;linguaturbo en verbo
+make;hacer / fabricar / preparar<br>[méik]<br>I make breakfast every day.<br><i>Preparo el desayuno todos los días.</i>;linguaturbo en verbo
+know;saber / conocer<br>[nóu]<br>I don't know the answer.<br><i>No sé la respuesta.</i>;linguaturbo en verbo
+think;pensar / creer<br>[zink]<br>I think it's a good idea.<br><i>Creo que es una buena idea.</i>;linguaturbo en verbo
+take;tomar / coger / llevar<br>[téik]<br>Take the first street on the left.<br><i>Toma la primera calle a la izquierda.</i>;linguaturbo en verbo
+see;ver<br>[sii]<br>I can see the sea.<br><i>Puedo ver el mar.</i>;linguaturbo en verbo
+come;venir<br>[cam]<br>Come with me.<br><i>Ven conmigo.</i>;linguaturbo en verbo
+want;querer<br>[uont]<br>I want a coffee, please.<br><i>Quiero un café, por favor.</i>;linguaturbo en verbo
+look;mirar / parecer<br>[luk]<br>Look at this photo.<br><i>Mira esta foto.</i>;linguaturbo en verbo
+use;usar<br>[iús]<br>Can I use your phone?<br><i>¿Puedo usar tu teléfono?</i>;linguaturbo en verbo
+Hello;Hola<br>[jelóu];linguaturbo en frase
+Good morning;Buenos días<br>[gud mórnin];linguaturbo en frase
+Goodbye;Adiós<br>[gudbái];linguaturbo en frase
+See you later;Hasta luego<br>[si iu léiter];linguaturbo en frase
+Please;Por favor<br>[plíis];linguaturbo en frase
+Thank you;Gracias<br>[zénk iu];linguaturbo en frase
+You're welcome;De nada<br>[iur uélcam];linguaturbo en frase
+Excuse me;Disculpe / Perdone<br>[ekskiús mi];linguaturbo en frase
+I'm sorry;Lo siento<br>[aim sóri];linguaturbo en frase
+How are you?;¿Cómo estás?<br>[jáu ar iu];linguaturbo en frase
+What's your name?;¿Cómo te llamas?<br>[uóts iur néim];linguaturbo en frase
+My name is...;Me llamo...<br>[mai néim is];linguaturbo en frase
+Nice to meet you;Encantado de conocerte<br>[náis tu mít iu];linguaturbo en frase
+Do you speak Spanish?;¿Hablas español?<br>[du iu spík spánish];linguaturbo en frase
+I don't understand;No entiendo<br>[ai dóunt anderstánd];linguaturbo en frase
+Could you speak more slowly, please?;¿Podría hablar más despacio, por favor?<br>[kud iu spík mor slóuli, plíis];linguaturbo en frase
+How much is it?;¿Cuánto cuesta?<br>[jáu mach is it];linguaturbo en frase
+Where is the bathroom?;¿Dónde está el baño?<br>[uér is de bázrum];linguaturbo en frase
+Can I have the bill, please?;"¿Me trae la cuenta, por favor? (en EE. UU. se dice ""check"")<br>[kan ai jav de bil, plíis]";linguaturbo en frase
+I need help;Necesito ayuda<br>[ai níid jelp];linguaturbo en frase
+I want to + verb;"Para decir lo que quieres hacer: ""I want to"" + verbo en forma base.<br>I want to learn English.";linguaturbo en estructura
+Can I + verb...?;"Para pedir permiso o algo con educación: ""Can I"" + verbo.<br>Can I pay by card?";linguaturbo en estructura
+I'm going to + verb;"Futuro de planes: ""I'm going to"" + verbo (equivale a ""voy a"").<br>I'm going to travel tomorrow.";linguaturbo en estructura
+There is / There are;"Equivale a ""hay"": ""there is"" para singular y ""there are"" para plural.<br>There is a bank near here.";linguaturbo en estructura
+Do you + verb...?;"Las preguntas en presente necesitan el auxiliar ""do"" (o ""does"" con he/she/it).<br>Do you like coffee?";linguaturbo en estructura
+I have to + verb;"Para obligaciones: ""I have to"" + verbo (equivale a ""tengo que"").<br>I have to work today.";linguaturbo en estructura

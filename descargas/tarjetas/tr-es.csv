@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+olmak;ser / estar / llegar a ser<br>[olmák]<br>Doktor olmak istiyorum.<br><i>Quiero ser médico.</i>;linguaturbo tr verbo
+yapmak;hacer<br>[yapmák]<br>Ne yapıyorsun?<br><i>¿Qué haces?</i>;linguaturbo tr verbo
+etmek;hacer (verbo auxiliar)<br>[etmék]<br>Teşekkür ederim.<br><i>Gracias.</i>;linguaturbo tr verbo
+gitmek;ir<br>[guitmék]<br>Eve gidiyorum.<br><i>Voy a casa.</i>;linguaturbo tr verbo
+gelmek;venir<br>[guelmék]<br>Yarın geliyorum.<br><i>Vengo mañana.</i>;linguaturbo tr verbo
+demek;decir / significar<br>[demék]<br>Bu ne demek?<br><i>¿Qué significa esto?</i>;linguaturbo tr verbo
+almak;tomar / comprar<br>[almák]<br>Ekmek aldım.<br><i>He comprado pan.</i>;linguaturbo tr verbo
+vermek;dar<br>[vermék]<br>Bana su verir misiniz?<br><i>¿Me da agua, por favor?</i>;linguaturbo tr verbo
+bilmek;saber<br>[bilmék]<br>Bilmiyorum.<br><i>No lo sé.</i>;linguaturbo tr verbo
+istemek;querer<br>[istemék]<br>Kahve istiyorum.<br><i>Quiero café.</i>;linguaturbo tr verbo
+görmek;ver<br>[görmék (ö como «eu» francesa)]<br>Seni görüyorum.<br><i>Te veo.</i>;linguaturbo tr verbo
+konuşmak;hablar<br>[konushmák]<br>Türkçe konuşuyorum.<br><i>Hablo turco.</i>;linguaturbo tr verbo
+anlamak;entender<br>[anlamák]<br>Anlamıyorum.<br><i>No entiendo.</i>;linguaturbo tr verbo
+yemek;comer<br>[yemék]<br>Balık yiyorum.<br><i>Como pescado.</i>;linguaturbo tr verbo
+sevmek;amar / gustar<br>[sevmék]<br>Seni seviyorum.<br><i>Te quiero.</i>;linguaturbo tr verbo
+Merhaba;Hola<br>[mérhaba];linguaturbo tr frase
+Günaydın;Buenos días<br>[giunaidín];linguaturbo tr frase
+Teşekkür ederim;Gracias<br>[teshekkiúr ederím];linguaturbo tr frase
+Lütfen;Por favor<br>[liútfen];linguaturbo tr frase
+Evet;Sí<br>[evét];linguaturbo tr frase
+Hayır;No<br>[háyer (h suave)];linguaturbo tr frase
+Affedersiniz;Disculpe<br>[afedersinís];linguaturbo tr frase
+Özür dilerim;Lo siento / Perdón<br>[ösiur dilerím];linguaturbo tr frase
+Nasılsınız?;¿Cómo está usted?<br>[náselsenes];linguaturbo tr frase
+İyiyim, teşekkürler;Bien, gracias<br>[iyiyím, teshekkiurlér];linguaturbo tr frase
+Adım …;Me llamo…<br>[adém];linguaturbo tr frase
+Tekrar eder misiniz?;¿Puede repetirlo?<br>[tekrár edér misinís];linguaturbo tr frase
+Ne kadar?;¿Cuánto cuesta?<br>[ne kadár];linguaturbo tr frase
+Tuvalet nerede?;¿Dónde está el baño?<br>[tualét neredé];linguaturbo tr frase
+İngilizce biliyor musunuz?;¿Sabe inglés?<br>[inguilízye biliyór musunús];linguaturbo tr frase
+Yardım edin!;¡Ayuda!<br>[yardém edín];linguaturbo tr frase
+Hesap, lütfen;La cuenta, por favor<br>[hesáp, liútfen];linguaturbo tr frase
+Memnun oldum;Encantado / Encantada<br>[memnún oldúm];linguaturbo tr frase
+Hoşça kalın;Adiós (lo dice quien se va)<br>[hoshchá kalén];linguaturbo tr frase
+Tamam;Vale / De acuerdo<br>[tamám];linguaturbo tr frase
+… var / … yok;"«Hay / no hay…»; con posesivo sirve para «tengo / no tengo».<br>Arabam var.";linguaturbo tr estructura
+… istiyorum;«Quiero…».<br>Bir çay istiyorum.;linguaturbo tr estructura
+… nerede?;«¿Dónde está…?»<br>Otel nerede?;linguaturbo tr estructura
+… -ı/-i seviyorum;«Me encanta / quiero…» (el objeto lleva sufijo).<br>Çayı çok seviyorum.;linguaturbo tr estructura
+verbo + -abilir miyim?;«¿Puedo + verbo?» para pedir permiso.<br>Fotoğraf çekebilir miyim?;linguaturbo tr estructura
+… mı / mi / mu / mü?;La partícula «mi» (que cambia de vocal) convierte la frase en pregunta de sí/no.<br>Bu otobüs Taksim'e gidiyor mu?;linguaturbo tr estructura

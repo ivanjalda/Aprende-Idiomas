@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+होना;to be<br>[hónaa]<br>मैं ठीक हूँ।<br><i>I am fine.</i>;linguaturbo hi verb
+करना;to do<br>[karnaa]<br>आप क्या करते हैं?<br><i>What do you do?</i>;linguaturbo hi verb
+जाना;to go<br>[jaanaa]<br>मैं घर जा रहा हूँ।<br><i>I'm going home.</i>;linguaturbo hi verb
+आना;to come<br>[aanaa]<br>वह कल आएगा।<br><i>He will come tomorrow.</i>;linguaturbo hi verb
+देना;to give<br>[denaa]<br>मुझे पानी दीजिए।<br><i>Please give me water.</i>;linguaturbo hi verb
+लेना;to take<br>[lenaa]<br>मैं चाय लूँगा।<br><i>I'll have tea.</i>;linguaturbo hi verb
+कहना;to say<br>[kahnaa]<br>उसने क्या कहा?<br><i>What did he/she say?</i>;linguaturbo hi verb
+देखना;to see / to watch<br>[dekhnaa]<br>मैं फ़िल्म देख रहा हूँ।<br><i>I'm watching a film.</i>;linguaturbo hi verb
+खाना;to eat<br>[khaanaa]<br>हम खाना खा रहे हैं।<br><i>We are eating.</i>;linguaturbo hi verb
+पीना;to drink<br>[piinaa]<br>मैं पानी पीता हूँ।<br><i>I drink water.</i>;linguaturbo hi verb
+बोलना;to speak<br>[bolnaa]<br>क्या आप अंग्रेज़ी बोलते हैं?<br><i>Do you speak English?</i>;linguaturbo hi verb
+समझना;to understand<br>[samajhnaa]<br>मैं समझता हूँ।<br><i>I understand.</i>;linguaturbo hi verb
+चाहना;to want / to wish<br>[chaahnaa]<br>मैं चाय चाहता हूँ।<br><i>I want tea.</i>;linguaturbo hi verb
+सकना;can / to be able to<br>[saknaa]<br>मैं हिंदी बोल सकता हूँ।<br><i>I can speak Hindi.</i>;linguaturbo hi verb
+रहना;to live / to stay<br>[rahnaa]<br>मैं दिल्ली में रहता हूँ।<br><i>I live in Delhi.</i>;linguaturbo hi verb
+नमस्ते;Hello / Goodbye<br>[namasté];linguaturbo hi phrase
+धन्यवाद;Thank you<br>[dhanyavaad];linguaturbo hi phrase
+शुक्रिया;Thanks<br>[shukriyaa];linguaturbo hi phrase
+हाँ;Yes<br>[haan (nasal)];linguaturbo hi phrase
+नहीं;No<br>[nahíin];linguaturbo hi phrase
+माफ़ कीजिए;Excuse me / Sorry<br>[maaf kíijie];linguaturbo hi phrase
+आप कैसे हैं?;"How are you? (to a man; to a woman: कैसी, kaisī)<br>[aap kéise hain]";linguaturbo hi phrase
+मैं ठीक हूँ;I'm fine<br>[main thiik huun];linguaturbo hi phrase
+मेरा नाम … है;My name is…<br>[meraa naam … hai];linguaturbo hi phrase
+आपका नाम क्या है?;What is your name?<br>[aapkaa naam kyaa hai];linguaturbo hi phrase
+मुझे समझ नहीं आया;I didn't understand<br>[mujhe samajh nahíin aayaa];linguaturbo hi phrase
+यह कितने का है?;How much is this?<br>[yah kitne kaa hai];linguaturbo hi phrase
+टॉयलेट कहाँ है?;Where is the toilet?<br>[toilet kahaan hai];linguaturbo hi phrase
+मदद कीजिए!;Help!<br>[madad kíijie];linguaturbo hi phrase
+मुझे पानी चाहिए;I need water<br>[mujhe paanii chaahie];linguaturbo hi phrase
+ठीक है;OK<br>[thiik hai];linguaturbo hi phrase
+फिर मिलेंगे;See you again<br>[phir milenge];linguaturbo hi phrase
+बहुत अच्छा;Very good<br>[bahut achchhaa];linguaturbo hi phrase
+कोई बात नहीं;No problem / Never mind<br>[koii baat nahíin];linguaturbo hi phrase
+मुझे थोड़ी हिंदी आती है;I know a little Hindi<br>[mujhe thorii hindii aatii hai];linguaturbo hi phrase
+Sujeto + objeto + verbo;The verb always goes at the end of the sentence.<br>मैं चाय पीता हूँ।;linguaturbo hi pattern
+मुझे … चाहिए;«I need / want…» (literally: «to me … is needed»).<br>मुझे पानी चाहिए।;linguaturbo hi pattern
+… कहाँ है?;«Where is…?»<br>स्टेशन कहाँ है?;linguaturbo hi pattern
+मुझे … पसंद है;«I like…», with the same logic as Spanish «me gusta».<br>मुझे भारतीय खाना पसंद है।;linguaturbo hi pattern
+क्या … ?;«क्या» at the start turns a sentence into a yes/no question.<br>क्या आप भारत से हैं?;linguaturbo hi pattern
+Nombre + posposición (में, से, को);«Prepositions» go after the noun: में = in, से = from, को = to.<br>मैं दिल्ली में हूँ।;linguaturbo hi pattern

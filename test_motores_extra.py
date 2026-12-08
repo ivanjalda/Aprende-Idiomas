@@ -370,11 +370,13 @@ def prueba_resumen_y_todos():
     assert p.returncode == 0, (p.stdout, p.stderr)
     d = res(r, "resumen")
     det = d["detalle"]
-    assert det["motores_total"] and det["motores_total"] >= 10 + 10 + 20, det["motores_total"]
+    assert det["motores_total"] and det["motores_total"] >= 10 + 10 + 10 + 20, det["motores_total"]
     esperados = {"enlaces", "seo", "peso", "datos", "accesibilidad", "vigilancia_examenes", "como_se_dice", "podcast", "imagen_diaria",
                  "boletin", "enlazado", "huecos", "revision_tecnica", "feed", "pin_diario", "og_idiomas", "duplicados",
-                 "claves_traduccion", "tamano_repo"}
-    assert det["motores_nuevos_lote_1"] == 10 and det["motores_nuevos_lote_2"] == 10, det
+                 "claves_traduccion", "tamano_repo",
+                 "paginas_verbos", "paginas_estructuras", "paginas_numeros", "comparativas_examenes", "tarjetas_repaso", "guion_video",
+                 "video_diario", "sitemap_imagenes", "hreflang_pares", "tipos_schema"}
+    assert det["motores_nuevos_lote_1"] == 10 and det["motores_nuevos_lote_2"] == 10 and det["motores_nuevos_lote_3"] == 10, det
     assert set(det["metricas_nuevos"]) == esperados, det["metricas_nuevos"].keys()
     assert esperados - set(det["sin_ejecutar_hoy"]) == esperados or det["sin_ejecutar_hoy"] == []
     hoy_ok = set(det["funcionaron_hoy"]) | set(det["con_avisos_hoy"])

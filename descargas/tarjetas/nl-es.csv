@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+zijn;ser / estar<br>[zéin]<br>Ik ben moe.<br><i>Estoy cansado.</i>;linguaturbo nl verbo
+hebben;tener / haber<br>[hében (h aspirada)]<br>Ik heb een vraag.<br><i>Tengo una pregunta.</i>;linguaturbo nl verbo
+worden;llegar a ser / volverse<br>[wórden]<br>Het wordt koud.<br><i>Empieza a hacer frío.</i>;linguaturbo nl verbo
+kunnen;poder<br>[kúnen]<br>Kun je me helpen?<br><i>¿Puedes ayudarme?</i>;linguaturbo nl verbo
+zullen;futuro (auxiliar)<br>[zúlen]<br>Ik zal het doen.<br><i>Lo haré.</i>;linguaturbo nl verbo
+moeten;tener que / deber<br>[múten]<br>Ik moet werken.<br><i>Tengo que trabajar.</i>;linguaturbo nl verbo
+willen;querer<br>[wílen]<br>Ik wil koffie.<br><i>Quiero café.</i>;linguaturbo nl verbo
+gaan;ir<br>[jáan]<br>Ik ga naar huis.<br><i>Me voy a casa.</i>;linguaturbo nl verbo
+komen;venir<br>[kómen]<br>Ik kom uit Spanje.<br><i>Soy de España.</i>;linguaturbo nl verbo
+doen;hacer<br>[dun]<br>Wat doe je?<br><i>¿Qué haces?</i>;linguaturbo nl verbo
+zeggen;decir<br>[zéjen]<br>Wat zeg je?<br><i>¿Qué dices?</i>;linguaturbo nl verbo
+weten;saber<br>[wéten]<br>Ik weet het niet.<br><i>No lo sé.</i>;linguaturbo nl verbo
+zien;ver<br>[zin]<br>Ik zie je morgen.<br><i>Te veo mañana.</i>;linguaturbo nl verbo
+maken;hacer / fabricar<br>[máken]<br>Ik maak het eten.<br><i>Preparo la comida.</i>;linguaturbo nl verbo
+spreken;hablar<br>[spréken]<br>Spreekt u Engels?<br><i>¿Habla usted inglés?</i>;linguaturbo nl verbo
+Hallo;Hola<br>[hálo];linguaturbo nl frase
+Goedemorgen;Buenos días<br>[judemórjen];linguaturbo nl frase
+Dank u wel;Muchas gracias<br>[dank ü wel];linguaturbo nl frase
+Alsjeblieft;Por favor / Aquí tienes<br>[álsheblift];linguaturbo nl frase
+Ja;Sí<br>[ia];linguaturbo nl frase
+Nee;No<br>[ne];linguaturbo nl frase
+Pardon;Perdón / Disculpe<br>[pardón];linguaturbo nl frase
+Hoe gaat het?;¿Qué tal?<br>[hu jaat et];linguaturbo nl frase
+Goed, dank je;Bien, gracias<br>[jut, dank ye];linguaturbo nl frase
+Ik heet …;Me llamo…<br>[ik heet];linguaturbo nl frase
+Ik begrijp het niet;No lo entiendo<br>[ik bejréip et nit];linguaturbo nl frase
+Kunt u dat herhalen?;¿Puede repetirlo?<br>[kunt ü dat herhálen];linguaturbo nl frase
+Hoeveel kost het?;¿Cuánto cuesta?<br>[huvél kost et];linguaturbo nl frase
+Waar is het toilet?;¿Dónde está el baño?<br>[waar is et tualét];linguaturbo nl frase
+Help!;¡Ayuda!<br>[help];linguaturbo nl frase
+De rekening, alstublieft;La cuenta, por favor<br>[de rékening, álstüblift];linguaturbo nl frase
+Aangenaam;Encantado / Encantada<br>[áanjenaam];linguaturbo nl frase
+Tot ziens;Adiós<br>[tot zins];linguaturbo nl frase
+Doei;Chao (informal)<br>[dui];linguaturbo nl frase
+Eet smakelijk;¡Que aproveche!<br>[eet smákelek];linguaturbo nl frase
+Verbo en segunda posición;En las frases principales el verbo conjugado va siempre en el segundo lugar, aunque empieces con el tiempo o el lugar.<br>Morgen ga ik naar Amsterdam.;linguaturbo nl estructura
+Ik wil + … + infinitivo;«Quiero + verbo»: el infinitivo se va al final de la frase.<br>Ik wil een fiets huren.;linguaturbo nl estructura
+Waar is …?;«¿Dónde está…?»<br>Waar is het station?;linguaturbo nl estructura
+Ik heb … nodig;«Necesito…» (literalmente: «tengo … necesario»).<br>Ik heb hulp nodig.;linguaturbo nl estructura
+Mag ik …?;«¿Puedo…? / ¿Me da…?» para pedir algo con educación.<br>Mag ik de rekening?;linguaturbo nl estructura
+Verbo + sujeto …?;Para preguntar sí/no, el verbo va primero.<br>Heb je tijd?;linguaturbo nl estructura

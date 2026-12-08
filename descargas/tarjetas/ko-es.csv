@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+하다;hacer<br>[hada]<br>저는 매일 운동해요. (Jeoneun maeil undonghaeyo.)<br><i>Hago ejercicio todos los días.</i>;linguaturbo ko verbo
+있다;"haber; tener; estar (en un lugar)<br>[itda]<br>시간 있어요? (Sigan isseoyo?)<br><i>¿Tienes tiempo?</i>";linguaturbo ko verbo
+없다;"no haber; no tener<br>[eopda]<br>돈이 없어요. (Doni eopseoyo.)<br><i>No tengo dinero.</i>";linguaturbo ko verbo
+이다;ser<br>[ida]<br>저는 학생이에요. (Jeoneun haksaengieyo.)<br><i>Soy estudiante.</i>;linguaturbo ko verbo
+가다;ir<br>[gada]<br>학교에 가요. (Hakgyoe gayo.)<br><i>Voy a la escuela.</i>;linguaturbo ko verbo
+오다;venir<br>[oda]<br>친구가 와요. (Chinguga wayo.)<br><i>Viene un amigo.</i>;linguaturbo ko verbo
+보다;ver, mirar<br>[boda]<br>영화를 봐요. (Yeonghwareul bwayo.)<br><i>Veo una película.</i>;linguaturbo ko verbo
+먹다;comer<br>[meokda]<br>김치를 먹어요. (Gimchireul meogeoyo.)<br><i>Como kimchi.</i>;linguaturbo ko verbo
+마시다;beber<br>[masida]<br>커피를 마셔요. (Keopireul masyeoyo.)<br><i>Bebo café.</i>;linguaturbo ko verbo
+알다;saber, conocer<br>[alda]<br>알아요. (Arayo.)<br><i>Lo sé.</i>;linguaturbo ko verbo
+모르다;no saber, no conocer<br>[moreuda]<br>잘 몰라요. (Jal mollayo.)<br><i>No lo sé bien.</i>;linguaturbo ko verbo
+주다;dar<br>[juda]<br>물 좀 주세요. (Mul jom juseyo.)<br><i>Deme agua, por favor.</i>;linguaturbo ko verbo
+말하다;hablar, decir<br>[malhada]<br>천천히 말해 주세요. (Cheoncheonhi malhae juseyo.)<br><i>Hable despacio, por favor.</i>;linguaturbo ko verbo
+좋아하다;gustar<br>[joahada]<br>한국 음식을 좋아해요. (Hanguk eumsigeul joahaeyo.)<br><i>Me gusta la comida coreana.</i>;linguaturbo ko verbo
+되다;convertirse en, llegar a ser<br>[doeda]<br>의사가 되고 싶어요. (Uisaga doego sipeoyo.)<br><i>Quiero ser médico.</i>;linguaturbo ko verbo
+안녕하세요;Hola<br>[annyeonghaseyo];linguaturbo ko frase
+감사합니다;Gracias<br>[gamsahamnida];linguaturbo ko frase
+죄송합니다;Lo siento (formal)<br>[joesonghamnida];linguaturbo ko frase
+미안해요;Perdón (menos formal)<br>[mianhaeyo];linguaturbo ko frase
+네 / 아니요;Sí / No<br>[ne / aniyo];linguaturbo ko frase
+괜찮아요;Está bien / No pasa nada<br>[gwaenchanayo];linguaturbo ko frase
+처음 뵙겠습니다;Encantado (primera vez que nos vemos)<br>[cheoeum boepgetseumnida];linguaturbo ko frase
+만나서 반갑습니다;Encantado de conocerle<br>[mannaseo bangapseumnida];linguaturbo ko frase
+저는 …입니다;Yo soy...<br>[jeoneun … imnida];linguaturbo ko frase
+이름이 뭐예요?;¿Cómo te llamas?<br>[ireumi mwoyeyo?];linguaturbo ko frase
+이해 못 했어요;No he entendido<br>[ihae mot haesseoyo];linguaturbo ko frase
+다시 한번 말해 주세요;Repítalo, por favor<br>[dasi hanbeon malhae juseyo];linguaturbo ko frase
+영어 할 수 있어요?;¿Habla inglés?<br>[yeongeo hal su isseoyo?];linguaturbo ko frase
+얼마예요?;¿Cuánto cuesta?<br>[eolmayeyo?];linguaturbo ko frase
+이거 주세요;Deme esto, por favor<br>[igeo juseyo];linguaturbo ko frase
+화장실이 어디예요?;¿Dónde está el baño?<br>[hwajangsiri eodiyeyo?];linguaturbo ko frase
+계산서 주세요;La cuenta, por favor<br>[gyesanseo juseyo];linguaturbo ko frase
+잘 먹겠습니다;Se dice antes de comer (≈ ¡que aproveche!)<br>[jal meokgetseumnida];linguaturbo ko frase
+안녕히 가세요;Adiós (a quien se va)<br>[annyeonghi gaseyo];linguaturbo ko frase
+안녕히 계세요;Adiós (a quien se queda)<br>[annyeonghi gyeseyo];linguaturbo ko frase
+[N]은/는 [N]이에요/예요;[A] es [B]<br>저는 마리아예요. (Jeoneun Mariayeyo.);linguaturbo ko estructura
+[N]이/가 있어요 / 없어요;"Hay / no hay; tengo / no tengo [N]<br>질문이 있어요. (Jilmuni isseoyo.)";linguaturbo ko estructura
+[N] 주세요;Deme [N], por favor<br>커피 주세요. (Keopi juseyo.);linguaturbo ko estructura
+[V]-고 싶어요;Quiero + [verbo]<br>한국에 가고 싶어요. (Hanguge gago sipeoyo.);linguaturbo ko estructura
+[N]이/가 어디예요?;¿Dónde está [N]?<br>역이 어디예요? (Yeogi eodiyeyo?);linguaturbo ko estructura
+[V]-(으)ㄹ 수 있어요;Puedo / sé + [verbo]<br>한국어를 할 수 있어요. (Hangugeoreul hal su isseoyo.);linguaturbo ko estructura

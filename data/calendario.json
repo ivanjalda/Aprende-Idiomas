@@ -1,0 +1,1097 @@
+{
+ "generado": "2026-12-08",
+ "dias_planificados": 30,
+ "temas_de_la_semana": [
+  "palabras",
+  "examen",
+  "reto",
+  "pensar",
+  "falsos",
+  "premium",
+  "premium"
+ ],
+ "fuente": "motor.py (contenido_del_dia y tema_del_dia): lo mismo que publicarán preparar, imagen_diaria y podcast",
+ "red_principal": "la recomendación de data/viralidad.json si ya hay datos; si no, rotación por día de la semana",
+ "dias": [
+  {
+   "fecha": "2026-12-08",
+   "dia_semana": "Tuesday",
+   "idioma": "hi",
+   "nombre": {
+    "es": "Hindi",
+    "en": "Hindi"
+   },
+   "frase": {
+    "w": "फिर मिलेंगे",
+    "pron": "phir milenge",
+    "es": "Hasta luego / Nos vemos",
+    "en": "See you again"
+   },
+   "verbo": {
+    "w": "रहना",
+    "pron": "rahnaa",
+    "es": "vivir / quedarse",
+    "en": "to live / to stay"
+   },
+   "tema": "examen",
+   "tema_texto_es": "🎓 Así es el TOEFL iBT (formato 2026) (90 min). Peso oficial: Reading 25%, Listening 25%, Writing 25%, Speaking 25%.\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the TOEFL iBT (formato 2026) (90 min). Official weight: Reading 25%, Listening 25%, Writing 25%, Speaking 25%.\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/toefl-ibt.html",
+   "enlace_en": "https://linguaturbo.com/guides/toefl-ibt.html",
+   "red_principal": "tiktok",
+   "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "dia_semana": "Wednesday",
+   "idioma": "tr",
+   "nombre": {
+    "es": "Turco",
+    "en": "Turkish"
+   },
+   "frase": {
+    "w": "Hesap, lütfen",
+    "pron": "hesáp, liútfen",
+    "es": "La cuenta, por favor",
+    "en": "The bill, please"
+   },
+   "verbo": {
+    "w": "almak",
+    "pron": "almák",
+    "es": "tomar / comprar",
+    "en": "to take / to buy"
+   },
+   "tema": "reto",
+   "tema_texto_es": "🏆 Reto del día 🇩🇪: ¿qué significa «Können Sie bitte langsamer sprechen?» (kœnen si bíte lángsamer shpréjen)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇩🇪: what does «Können Sie bitte langsamer sprechen?» (kœnen si bíte lángsamer shpréjen) mean? Answer in the comments; solution tomorrow.",
+   "enlace_es": "https://linguaturbo.com/?lang=es",
+   "enlace_en": "https://linguaturbo.com/?lang=en",
+   "red_principal": "pinterest",
+   "pieza_principal": "pin vertical (pin_diario)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "dia_semana": "Thursday",
+   "idioma": "nl",
+   "nombre": {
+    "es": "Neerlandés",
+    "en": "Dutch"
+   },
+   "frase": {
+    "w": "Ja",
+    "pron": "ia",
+    "es": "Sí",
+    "en": "Yes"
+   },
+   "verbo": {
+    "w": "weten",
+    "pron": "wéten",
+    "es": "saber",
+    "en": "to know"
+   },
+   "tema": "pensar",
+   "tema_texto_es": "🧠 Piensa en el idioma: Tu móvil en el idioma. Pon el móvil, tus apps y tus juegos en el idioma que aprendes. Verás cientos de palabras útiles sin buscarlas.",
+   "tema_texto_en": "🧠 Think in the language: Your phone in the language. Set your phone, apps and games to the language you're learning. You'll see hundreds of useful words without looking for them.",
+   "enlace_es": "https://linguaturbo.com/guias/pensar-en-otro-idioma.html",
+   "enlace_en": "https://linguaturbo.com/guides/how-to-think-in-another-language.html",
+   "red_principal": "facebook",
+   "pieza_principal": "publicación del kit con veto de 2 horas (preparar y salir)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "dia_semana": "Friday",
+   "idioma": "el",
+   "nombre": {
+    "es": "Griego",
+    "en": "Greek"
+   },
+   "frase": {
+    "w": "Πού είναι η τουαλέτα;",
+    "pron": "pu íne i tualéta",
+    "es": "¿Dónde está el baño?",
+    "en": "Where is the toilet?"
+   },
+   "verbo": {
+    "w": "έχω",
+    "pron": "éjo",
+    "es": "tener",
+    "en": "to have"
+   },
+   "tema": "falsos",
+   "tema_texto_es": "⚠️ Trampa en Griego: «σόμπα (sómba)» parece «sopa», pero significa estufa (la sopa es «σούπα»).",
+   "tema_texto_en": "⚠️ Greek trap: «σόμπα (sómba)» looks like «sopa», but it means stove, heater (soup is «σούπα»).",
+   "enlace_es": "https://linguaturbo.com/guias/",
+   "enlace_en": "https://linguaturbo.com/guides/",
+   "red_principal": "x",
+   "pieza_principal": "texto corto de publicaciones.json",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-12",
+   "dia_semana": "Saturday",
+   "idioma": "en",
+   "nombre": {
+    "es": "Inglés",
+    "en": "English"
+   },
+   "frase": {
+    "w": "I don't understand",
+    "pron": "ai dóunt anderstánd",
+    "es": "No entiendo",
+    "en": "I don't understand"
+   },
+   "verbo": {
+    "w": "know",
+    "pron": "nóu",
+    "es": "saber / conocer",
+    "en": "to know"
+   },
+   "tema": "premium",
+   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
+   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
+   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
+   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
+   "red_principal": "instagram",
+   "pieza_principal": "imagen cuadrada (imagen_diaria)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-13",
+   "dia_semana": "Sunday",
+   "idioma": "es",
+   "nombre": {
+    "es": "Español",
+    "en": "Spanish"
+   },
+   "frase": {
+    "w": "Me llamo...",
+    "pron": "meh YAH-moh",
+    "es": "Me llamo...",
+    "en": "My name is..."
+   },
+   "verbo": {
+    "w": "ser",
+    "pron": "sehr",
+    "es": "ser (identidad, origen)",
+    "en": "to be (identity, origin)"
+   },
+   "tema": "premium",
+   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
+   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
+   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
+   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
+   "red_principal": "telegram",
+   "pieza_principal": "píldora diaria",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-14",
+   "dia_semana": "Monday",
+   "idioma": "fr",
+   "nombre": {
+    "es": "Francés",
+    "en": "French"
+   },
+   "frase": {
+    "w": "Je m'appelle...",
+    "pron": "ye mapél",
+    "es": "Me llamo...",
+    "en": "My name is..."
+   },
+   "verbo": {
+    "w": "être",
+    "pron": "etr",
+    "es": "ser / estar",
+    "en": "to be"
+   },
+   "tema": "palabras",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 What's your name? = ¿Cómo te llamas?\n🇪🇸 De nada = De nada\n🇫🇷 prendre = tomar / coger\n🇩🇪 Auf Wiedersehen = Adiós (formal)\n🇮🇹 fare = hacer\n🇵🇹 Muito prazer = Mucho gusto\n🇨🇳 没关系 = No pasa nada\n🇯🇵 おはようございます = Buenos días",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 What's your name? = What's your name?\n🇪🇸 De nada = You're welcome\n🇫🇷 prendre = to take\n🇩🇪 Auf Wiedersehen = Goodbye\n🇮🇹 fare = to do / to make\n🇵🇹 Muito prazer = Nice to meet you\n🇨🇳 没关系 = It's okay / No problem\n🇯🇵 おはようございます = Good morning",
+   "enlace_es": "https://linguaturbo.com/guias/",
+   "enlace_en": "https://linguaturbo.com/guides/",
+   "red_principal": "instagram",
+   "pieza_principal": "imagen cuadrada (imagen_diaria)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
+   "dia_semana": "Tuesday",
+   "idioma": "de",
+   "nombre": {
+    "es": "Alemán",
+    "en": "German"
+   },
+   "frase": {
+    "w": "Die Rechnung, bitte",
+    "pron": "di réjnung, bíte",
+    "es": "La cuenta, por favor",
+    "en": "The bill, please"
+   },
+   "verbo": {
+    "w": "finden",
+    "pron": "fínden",
+    "es": "encontrar / opinar",
+    "en": "to find"
+   },
+   "tema": "examen",
+   "tema_texto_es": "🎓 Así es el Duolingo English Test (DET) (60 min). Peso oficial: Speaking (subpuntuación) 25%, Writing (subpuntuación) 25%, Reading (subpuntuación) 25%, Listening (subpuntuación) 25%.\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the Duolingo English Test (DET) (60 min). Official weight: Speaking (subscore) 25%, Writing (subscore) 25%, Reading (subscore) 25%, Listening (subscore) 25%.\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/duolingo-english-test.html",
+   "enlace_en": "https://linguaturbo.com/guides/duolingo-english-test.html",
+   "red_principal": "tiktok",
+   "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "dia_semana": "Wednesday",
+   "idioma": "it",
+   "nombre": {
+    "es": "Italiano",
+    "en": "Italian"
+   },
+   "frase": {
+    "w": "Sì / No",
+    "pron": "si / no",
+    "es": "Sí / No",
+    "en": "Yes / No"
+   },
+   "verbo": {
+    "w": "venire",
+    "pron": "veníre",
+    "es": "venir",
+    "en": "to come"
+   },
+   "tema": "reto",
+   "tema_texto_es": "🏆 Reto del día 🇩🇪: ¿qué significa «Können Sie bitte langsamer sprechen?» (kœnen si bíte lángsamer shpréjen)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇩🇪: what does «Können Sie bitte langsamer sprechen?» (kœnen si bíte lángsamer shpréjen) mean? Answer in the comments; solution tomorrow.",
+   "enlace_es": "https://linguaturbo.com/?lang=es",
+   "enlace_en": "https://linguaturbo.com/?lang=en",
+   "red_principal": "pinterest",
+   "pieza_principal": "pin vertical (pin_diario)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "dia_semana": "Thursday",
+   "idioma": "pt",
+   "nombre": {
+    "es": "Portugués",
+    "en": "Portuguese"
+   },
+   "frase": {
+    "w": "De nada",
+    "pron": "de náda",
+    "es": "De nada",
+    "en": "You're welcome"
+   },
+   "verbo": {
+    "w": "fazer",
+    "pron": "fasér (s suave, como zumbido)",
+    "es": "hacer",
+    "en": "to do, to make"
+   },
+   "tema": "pensar",
+   "tema_texto_es": "🧠 Piensa en el idioma: Diario de emociones. Escribe cada noche 3 frases sobre cómo te sientes y por qué. Las emociones ayudan a que las palabras se queden.",
+   "tema_texto_en": "🧠 Think in the language: Emotional journal. Each night, write 3 sentences about how you feel and why. Emotions help words stick.",
+   "enlace_es": "https://linguaturbo.com/guias/pensar-en-otro-idioma.html",
+   "enlace_en": "https://linguaturbo.com/guides/how-to-think-in-another-language.html",
+   "red_principal": "facebook",
+   "pieza_principal": "publicación del kit con veto de 2 horas (preparar y salir)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-18",
+   "dia_semana": "Friday",
+   "idioma": "zh",
+   "nombre": {
+    "es": "Chino mandarín",
+    "en": "Mandarin Chinese"
+   },
+   "frase": {
+    "w": "太贵了",
+    "pron": "tài guì le",
+    "es": "Es demasiado caro",
+    "en": "It's too expensive"
+   },
+   "verbo": {
+    "w": "在",
+    "pron": "zài",
+    "es": "estar en (un lugar)",
+    "en": "to be at/in"
+   },
+   "tema": "falsos",
+   "tema_texto_es": "⚠️ Trampa en Chino mandarín: «妈 mā / 马 mǎ / 骂 mà» parece «Son la misma palabra 'ma' dicha con distinta emoción», pero significa El tono cambia el significado: madre / caballo / regañar.",
+   "tema_texto_en": "⚠️ Mandarin Chinese trap: «妈 mā / 马 mǎ / 骂 mà» looks like «Son la misma palabra 'ma' dicha con distinta emoción», but it means Tone changes the meaning: mother / horse / to scold.",
+   "enlace_es": "https://linguaturbo.com/guias/",
+   "enlace_en": "https://linguaturbo.com/guides/",
+   "red_principal": "x",
+   "pieza_principal": "texto corto de publicaciones.json",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-19",
+   "dia_semana": "Saturday",
+   "idioma": "ja",
+   "nombre": {
+    "es": "Japonés",
+    "en": "Japanese"
+   },
+   "frase": {
+    "w": "ごめんなさい",
+    "pron": "gomen nasai",
+    "es": "Lo siento",
+    "en": "I'm sorry"
+   },
+   "verbo": {
+    "w": "行く",
+    "pron": "iku",
+    "es": "ir",
+    "en": "to go"
+   },
+   "tema": "premium",
+   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
+   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
+   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
+   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
+   "red_principal": "instagram",
+   "pieza_principal": "imagen cuadrada (imagen_diaria)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-20",
+   "dia_semana": "Sunday",
+   "idioma": "ko",
+   "nombre": {
+    "es": "Coreano",
+    "en": "Korean"
+   },
+   "frase": {
+    "w": "저는 …입니다",
+    "pron": "jeoneun … imnida",
+    "es": "Yo soy...",
+    "en": "I am..."
+   },
+   "verbo": {
+    "w": "되다",
+    "pron": "doeda",
+    "es": "convertirse en, llegar a ser",
+    "en": "to become"
+   },
+   "tema": "premium",
+   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
+   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
+   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
+   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
+   "red_principal": "telegram",
+   "pieza_principal": "píldora diaria",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-21",
+   "dia_semana": "Monday",
+   "idioma": "ar",
+   "nombre": {
+    "es": "Árabe (estándar moderno)",
+    "en": "Arabic (Modern Standard)"
+   },
+   "frase": {
+    "w": "من فضلك",
+    "pron": "min fadlak (a un hombre) / min fadlik (a una mujer)",
+    "es": "Por favor",
+    "en": "Please"
+   },
+   "verbo": {
+    "w": "عَرَفَ",
+    "pron": "'arafa",
+    "es": "saber, conocer",
+    "en": "to know"
+   },
+   "tema": "palabras",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 Where is the bathroom? = ¿Dónde está el baño?\n🇪🇸 ver = ver\n🇫🇷 pouvoir = poder\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Il conto, per favore = La cuenta, por favor\n🇵🇹 Como você se chama? = ¿Cómo te llamas?\n🇨🇳 去 = ir\n🇯🇵 これをください = Deme esto, por favor",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 Where is the bathroom? = Where is the bathroom?\n🇪🇸 ver = to see / to watch\n🇫🇷 pouvoir = can / to be able to\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Il conto, per favore = The bill, please\n🇵🇹 Como você se chama? = What's your name?\n🇨🇳 去 = to go\n🇯🇵 これをください = This o",
+   "enlace_es": "https://linguaturbo.com/guias/",
+   "enlace_en": "https://linguaturbo.com/guides/",
+   "red_principal": "instagram",
+   "pieza_principal": "imagen cuadrada (imagen_diaria)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-22",
+   "dia_semana": "Tuesday",
+   "idioma": "ru",
+   "nombre": {
+    "es": "Ruso",
+    "en": "Russian"
+   },
+   "frase": {
+    "w": "Извините",
+    "pron": "izviníte",
+    "es": "Perdón / Disculpe",
+    "en": "Excuse me / Sorry"
+   },
+   "verbo": {
+    "w": "понимать",
+    "pron": "panimát",
+    "es": "entender",
+    "en": "to understand"
+   },
+   "tema": "examen",
+   "tema_texto_es": "🎓 Así es el Certificado EOI (B1, B2, C1, C2). Peso oficial: Comprensión de textos escritos 20%, Comprensión de textos orales 20%, Producción y coproducción de textos escritos 20%, Producción y coproducción de textos orales 20%, Mediación 20%.\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the Certificado EOI (B1, B2, C1, C2). Official weight: Reading comprehension 20%, Listening comprehension 20%, Written production and interaction 20%, Spoken production and interaction 20%, Mediation 20%.\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/eoi-certificado.html",
+   "enlace_en": "https://linguaturbo.com/guides/eoi-certificado.html",
+   "red_principal": "tiktok",
+   "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-23",
+   "dia_semana": "Wednesday",
+   "idioma": "hi",
+   "nombre": {
+    "es": "Hindi",
+    "en": "Hindi"
+   },
+   "frase": {
+    "w": "मैं ठीक हूँ",
+    "pron": "main thiik huun",
+    "es": "Estoy bien",
+    "en": "I'm fine"
+   },
+   "verbo": {
+    "w": "करना",
+    "pron": "karnaa",
+    "es": "hacer",
+    "en": "to do"
+   },
+   "tema": "reto",
+   "tema_texto_es": "🏆 Reto del día 🇩🇪: ¿qué significa «Können Sie bitte langsamer sprechen?» (kœnen si bíte lángsamer shpréjen)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇩🇪: what does «Können Sie bitte langsamer sprechen?» (kœnen si bíte lángsamer shpréjen) mean? Answer in the comments; solution tomorrow.",
+   "enlace_es": "https://linguaturbo.com/?lang=es",
+   "enlace_en": "https://linguaturbo.com/?lang=en",
+   "red_principal": "pinterest",
+   "pieza_principal": "pin vertical (pin_diario)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-24",
+   "dia_semana": "Thursday",
+   "idioma": "tr",
+   "nombre": {
+    "es": "Turco",
+    "en": "Turkish"
+   },
+   "frase": {
+    "w": "Evet",
+    "pron": "evét",
+    "es": "Sí",
+    "en": "Yes"
+   },
+   "verbo": {
+    "w": "yemek",
+    "pron": "yemék",
+    "es": "comer",
+    "en": "to eat"
+   },
+   "tema": "pensar",
+   "tema_texto_es": "🧠 Piensa en el idioma: Charlas de un minuto. Elige un tema al azar y habla sobre él durante 60 segundos sin parar. Entrena tu cerebro para responder rápido.",
+   "tema_texto_en": "🧠 Think in the language: One-minute talks. Pick a random topic and talk about it for 60 seconds without stopping. It trains your brain to respond quickly.",
+   "enlace_es": "https://linguaturbo.com/guias/pensar-en-otro-idioma.html",
+   "enlace_en": "https://linguaturbo.com/guides/how-to-think-in-another-language.html",
+   "red_principal": "facebook",
+   "pieza_principal": "publicación del kit con veto de 2 horas (preparar y salir)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-25",
+   "dia_semana": "Friday",
+   "idioma": "nl",
+   "nombre": {
+    "es": "Neerlandés",
+    "en": "Dutch"
+   },
+   "frase": {
+    "w": "Ik begrijp het niet",
+    "pron": "ik bejréip et nit",
+    "es": "No lo entiendo",
+    "en": "I don't understand"
+   },
+   "verbo": {
+    "w": "worden",
+    "pron": "wórden",
+    "es": "llegar a ser / volverse",
+    "en": "to become"
+   },
+   "tema": "falsos",
+   "tema_texto_es": "⚠️ Trampa en Neerlandés: «pan» parece «pan», pero significa sartén (el pan es «brood»).",
+   "tema_texto_en": "⚠️ Dutch trap: «pan» looks like «pan», but it means frying pan (bread is «brood»).",
+   "enlace_es": "https://linguaturbo.com/guias/",
+   "enlace_en": "https://linguaturbo.com/guides/",
+   "red_principal": "x",
+   "pieza_principal": "texto corto de publicaciones.json",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-26",
+   "dia_semana": "Saturday",
+   "idioma": "el",
+   "nombre": {
+    "es": "Griego",
+    "en": "Greek"
+   },
+   "frase": {
+    "w": "Βοήθεια!",
+    "pron": "voízia",
+    "es": "¡Ayuda!",
+    "en": "Help!"
+   },
+   "verbo": {
+    "w": "καταλαβαίνω",
+    "pron": "katalavéno",
+    "es": "entender",
+    "en": "to understand"
+   },
+   "tema": "premium",
+   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
+   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
+   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
+   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
+   "red_principal": "instagram",
+   "pieza_principal": "imagen cuadrada (imagen_diaria)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-27",
+   "dia_semana": "Sunday",
+   "idioma": "en",
+   "nombre": {
+    "es": "Inglés",
+    "en": "English"
+   },
+   "frase": {
+    "w": "Excuse me",
+    "pron": "ekskiús mi",
+    "es": "Disculpe / Perdone",
+    "en": "Excuse me"
+   },
+   "verbo": {
+    "w": "have",
+    "pron": "jav",
+    "es": "tener / haber",
+    "en": "to have"
+   },
+   "tema": "premium",
+   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
+   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
+   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
+   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
+   "red_principal": "telegram",
+   "pieza_principal": "píldora diaria",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-28",
+   "dia_semana": "Monday",
+   "idioma": "es",
+   "nombre": {
+    "es": "Español",
+    "en": "Spanish"
+   },
+   "frase": {
+    "w": "Me llamo...",
+    "pron": "meh YAH-moh",
+    "es": "Me llamo...",
+    "en": "My name is..."
+   },
+   "verbo": {
+    "w": "dar",
+    "pron": "dahr",
+    "es": "dar",
+    "en": "to give"
+   },
+   "tema": "palabras",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 use = usar\n🇪🇸 Gracias = Gracias\n🇫🇷 De rien = De nada\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Ciao = Hola / Adiós (informal)\n🇵🇹 ver = ver\n🇨🇳 你好 = Hola\n🇯🇵 食べる = comer",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 use = to use\n🇪🇸 Gracias = Thank you\n🇫🇷 De rien = You're welcome\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Ciao = Hi / Bye\n🇵🇹 ver = to see\n🇨🇳 你好 = Hello\n🇯🇵 食べる = to eat",
+   "enlace_es": "https://linguaturbo.com/guias/",
+   "enlace_en": "https://linguaturbo.com/guides/",
+   "red_principal": "instagram",
+   "pieza_principal": "imagen cuadrada (imagen_diaria)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "dia_semana": "Tuesday",
+   "idioma": "fr",
+   "nombre": {
+    "es": "Francés",
+    "en": "French"
+   },
+   "frase": {
+    "w": "Où sont les toilettes ?",
+    "pron": "u son le tualét",
+    "es": "¿Dónde están los servicios?",
+    "en": "Where is the toilet?"
+   },
+   "verbo": {
+    "w": "parler",
+    "pron": "parlé",
+    "es": "hablar",
+    "en": "to speak"
+   },
+   "tema": "examen",
+   "tema_texto_es": "🎓 Así es el DELE B2 (210 min). Peso oficial: Comprensión de lectura 25%, Comprensión auditiva 25%, Expresión e interacción escritas 25%, Expresión e interacción orales 25%.\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the DELE B2 (210 min). Official weight: Reading comprehension 25%, Listening comprehension 25%, Written expression and interaction 25%, Spoken expression and interaction 25%.\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/dele-b2.html",
+   "enlace_en": "https://linguaturbo.com/guides/dele-b2.html",
+   "red_principal": "tiktok",
+   "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "dia_semana": "Wednesday",
+   "idioma": "de",
+   "nombre": {
+    "es": "Alemán",
+    "en": "German"
+   },
+   "frase": {
+    "w": "Was kostet das?",
+    "pron": "vas kóstet das",
+    "es": "¿Cuánto cuesta?",
+    "en": "How much is it?"
+   },
+   "verbo": {
+    "w": "haben",
+    "pron": "jáben",
+    "es": "tener / haber",
+    "en": "to have"
+   },
+   "tema": "reto",
+   "tema_texto_es": "🏆 Reto del día 🇩🇪: ¿qué significa «Können Sie bitte langsamer sprechen?» (kœnen si bíte lángsamer shpréjen)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇩🇪: what does «Können Sie bitte langsamer sprechen?» (kœnen si bíte lángsamer shpréjen) mean? Answer in the comments; solution tomorrow.",
+   "enlace_es": "https://linguaturbo.com/?lang=es",
+   "enlace_en": "https://linguaturbo.com/?lang=en",
+   "red_principal": "pinterest",
+   "pieza_principal": "pin vertical (pin_diario)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2026-12-31",
+   "dia_semana": "Thursday",
+   "idioma": "it",
+   "nombre": {
+    "es": "Italiano",
+    "en": "Italian"
+   },
+   "frase": {
+    "w": "Grazie",
+    "pron": "grátsie",
+    "es": "Gracias",
+    "en": "Thank you"
+   },
+   "verbo": {
+    "w": "volere",
+    "pron": "volére",
+    "es": "querer",
+    "en": "to want"
+   },
+   "tema": "pensar",
+   "tema_texto_es": "🧠 Piensa en el idioma: Hazte preguntas. Durante el día, hazte preguntas en el idioma y respóndelas: «¿Qué voy a cenar?», «¿Por qué llego tarde?».",
+   "tema_texto_en": "🧠 Think in the language: Ask yourself questions. During the day, ask yourself questions in the language and answer them: \"What am I having for dinner?\", \"Why am I late?\".",
+   "enlace_es": "https://linguaturbo.com/guias/pensar-en-otro-idioma.html",
+   "enlace_en": "https://linguaturbo.com/guides/how-to-think-in-another-language.html",
+   "red_principal": "facebook",
+   "pieza_principal": "publicación del kit con veto de 2 horas (preparar y salir)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-01",
+   "dia_semana": "Friday",
+   "idioma": "pt",
+   "nombre": {
+    "es": "Portugués",
+    "en": "Portuguese"
+   },
+   "frase": {
+    "w": "Não entendo",
+    "pron": "nãu entêndu (nasal)",
+    "es": "No entiendo",
+    "en": "I don't understand"
+   },
+   "verbo": {
+    "w": "querer",
+    "pron": "kerér",
+    "es": "querer",
+    "en": "to want"
+   },
+   "tema": "falsos",
+   "tema_texto_es": "⚠️ Trampa en Portugués: «borracha» parece «borracha (ebria)», pero significa goma de borrar; caucho.",
+   "tema_texto_en": "⚠️ Portuguese trap: «borracha» looks like «borracha (ebria)», but it means eraser; rubber.",
+   "enlace_es": "https://linguaturbo.com/guias/",
+   "enlace_en": "https://linguaturbo.com/guides/",
+   "red_principal": "x",
+   "pieza_principal": "texto corto de publicaciones.json",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-02",
+   "dia_semana": "Saturday",
+   "idioma": "zh",
+   "nombre": {
+    "es": "Chino mandarín",
+    "en": "Mandarin Chinese"
+   },
+   "frase": {
+    "w": "是 / 不是",
+    "pron": "shì / bú shì",
+    "es": "Sí (es así) / No (no es así)",
+    "en": "Yes (it is) / No (it isn't)"
+   },
+   "verbo": {
+    "w": "喜欢",
+    "pron": "xǐhuan",
+    "es": "gustar",
+    "en": "to like"
+   },
+   "tema": "premium",
+   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
+   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
+   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
+   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
+   "red_principal": "instagram",
+   "pieza_principal": "imagen cuadrada (imagen_diaria)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-03",
+   "dia_semana": "Sunday",
+   "idioma": "ja",
+   "nombre": {
+    "es": "Japonés",
+    "en": "Japanese"
+   },
+   "frase": {
+    "w": "はじめまして",
+    "pron": "hajimemashite",
+    "es": "Encantado (al conocer a alguien)",
+    "en": "Nice to meet you"
+   },
+   "verbo": {
+    "w": "ある",
+    "pron": "aru",
+    "es": "haber, existir (cosas)",
+    "en": "to exist, there is (things)"
+   },
+   "tema": "premium",
+   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
+   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
+   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
+   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
+   "red_principal": "telegram",
+   "pieza_principal": "píldora diaria",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-04",
+   "dia_semana": "Monday",
+   "idioma": "ko",
+   "nombre": {
+    "es": "Coreano",
+    "en": "Korean"
+   },
+   "frase": {
+    "w": "저는 …입니다",
+    "pron": "jeoneun … imnida",
+    "es": "Yo soy...",
+    "en": "I am..."
+   },
+   "verbo": {
+    "w": "있다",
+    "pron": "itda",
+    "es": "haber; tener; estar (en un lugar)",
+    "en": "there is; to have; to be (somewhere)"
+   },
+   "tema": "palabras",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 Excuse me = Disculpe / Perdone\n🇪🇸 ¿Cómo te llamas? = ¿Cómo te llamas?\n🇫🇷 être = ser / estar\n🇩🇪 gehen = ir (a pie)\n🇮🇹 andare = ir\n🇵🇹 Fala espanhol? = ¿Habla español?\n🇨🇳 很高兴认识你 = Encantado de conocerte\n🇯🇵 もう一度お願いします = Otra vez, por favor",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 Excuse me = Excuse me\n🇪🇸 ¿Cómo te llamas? = What's your name?\n🇫🇷 être = to be\n🇩🇪 gehen = to go\n🇮🇹 andare = to go\n🇵🇹 Fala espanhol? = Do you speak Spanish?\n🇨🇳 很高兴认识你 = Nice to meet you\n🇯🇵 もう一度お願いします = Once more, please",
+   "enlace_es": "https://linguaturbo.com/guias/",
+   "enlace_en": "https://linguaturbo.com/guides/",
+   "red_principal": "instagram",
+   "pieza_principal": "imagen cuadrada (imagen_diaria)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-05",
+   "dia_semana": "Tuesday",
+   "idioma": "ar",
+   "nombre": {
+    "es": "Árabe (estándar moderno)",
+    "en": "Arabic (Modern Standard)"
+   },
+   "frase": {
+    "w": "تشرفنا",
+    "pron": "tasharrafnaa",
+    "es": "Encantado",
+    "en": "Nice to meet you"
+   },
+   "verbo": {
+    "w": "أَحَبَّ",
+    "pron": "ahabba",
+    "es": "amar, gustar",
+    "en": "to love, to like"
+   },
+   "tema": "examen",
+   "tema_texto_es": "🎓 Así es el SIELE Global (180 min). Peso oficial: Comprensión de lectura 25%, Comprensión auditiva 25%, Expresión e interacción escritas 25%, Expresión e interacción orales 25%.\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the SIELE Global (180 min). Official weight: Reading comprehension 25%, Listening comprehension 25%, Written expression and interaction 25%, Spoken expression and interaction 25%.\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/siele-global.html",
+   "enlace_en": "https://linguaturbo.com/guides/siele-global.html",
+   "red_principal": "tiktok",
+   "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-06",
+   "dia_semana": "Wednesday",
+   "idioma": "ru",
+   "nombre": {
+    "es": "Ruso",
+    "en": "Russian"
+   },
+   "frase": {
+    "w": "Да",
+    "pron": "da",
+    "es": "Sí",
+    "en": "Yes"
+   },
+   "verbo": {
+    "w": "говорить",
+    "pron": "gavarít",
+    "es": "hablar / decir",
+    "en": "to speak / to say"
+   },
+   "tema": "reto",
+   "tema_texto_es": "🏆 Reto del día 🇩🇪: ¿qué significa «Können Sie bitte langsamer sprechen?» (kœnen si bíte lángsamer shpréjen)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇩🇪: what does «Können Sie bitte langsamer sprechen?» (kœnen si bíte lángsamer shpréjen) mean? Answer in the comments; solution tomorrow.",
+   "enlace_es": "https://linguaturbo.com/?lang=es",
+   "enlace_en": "https://linguaturbo.com/?lang=en",
+   "red_principal": "pinterest",
+   "pieza_principal": "pin vertical (pin_diario)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  }
+ ]
+}

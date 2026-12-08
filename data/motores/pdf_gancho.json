@@ -1,0 +1,260 @@
+{
+ "motor": "pdf_gancho",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:53 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "pdfs",
+  "valor": 28
+ },
+ "detalle": {
+  "semana": "2026-W50",
+  "regenerados": [
+   "descargas/pdf/en-es.pdf",
+   "descargas/pdf/es-en.pdf",
+   "descargas/pdf/fr-es.pdf",
+   "descargas/pdf/fr-en.pdf",
+   "descargas/pdf/de-es.pdf",
+   "descargas/pdf/de-en.pdf",
+   "descargas/pdf/it-es.pdf",
+   "descargas/pdf/it-en.pdf",
+   "descargas/pdf/pt-es.pdf",
+   "descargas/pdf/pt-en.pdf",
+   "descargas/pdf/zh-es.pdf",
+   "descargas/pdf/zh-en.pdf",
+   "descargas/pdf/ja-es.pdf",
+   "descargas/pdf/ja-en.pdf",
+   "descargas/pdf/ko-es.pdf",
+   "descargas/pdf/ko-en.pdf",
+   "descargas/pdf/ar-es.pdf",
+   "descargas/pdf/ar-en.pdf",
+   "descargas/pdf/ru-es.pdf",
+   "descargas/pdf/ru-en.pdf",
+   "descargas/pdf/hi-es.pdf",
+   "descargas/pdf/hi-en.pdf",
+   "descargas/pdf/tr-es.pdf",
+   "descargas/pdf/tr-en.pdf",
+   "descargas/pdf/nl-es.pdf",
+   "descargas/pdf/nl-en.pdf",
+   "descargas/pdf/el-es.pdf",
+   "descargas/pdf/el-en.pdf"
+  ],
+  "sin_cambios": 0,
+  "huellas": {
+   "en-es": "c34be57df952e0f2",
+   "es-en": "ae43994f39e0b9b1",
+   "fr-es": "c560393e60ac5881",
+   "fr-en": "6f9f3d4fbaf11c96",
+   "de-es": "60a92d3ab374d88e",
+   "de-en": "4408c7dcb289c4b0",
+   "it-es": "facb90d63cf0265c",
+   "it-en": "7f91c77cf3ce010a",
+   "pt-es": "d78ffa13fb1250fa",
+   "pt-en": "664cc1e5b4f8339f",
+   "zh-es": "f2d2fd75e369d004",
+   "zh-en": "982181085df2c6b0",
+   "ja-es": "c8ea980f5f91ad04",
+   "ja-en": "519340d6c9637ead",
+   "ko-es": "6a66c9489601aa0b",
+   "ko-en": "d69336d5874c16bb",
+   "ar-es": "d6c122d924d57381",
+   "ar-en": "f0e4fe82f2478bf9",
+   "ru-es": "cfd05b2efd57e277",
+   "ru-en": "c8192bd238a9ae61",
+   "hi-es": "5514347505dbf4fb",
+   "hi-en": "14bd7b990705ca33",
+   "tr-es": "d5e12e9eeaa484ad",
+   "tr-en": "26a535e6a0f0180e",
+   "nl-es": "d51abb232d4a798c",
+   "nl-en": "60460199b0ef8c3f",
+   "el-es": "090d4c7226f1742b",
+   "el-en": "71d8c2e502323799"
+  },
+  "pdfs": {
+   "en": {
+    "es": {
+     "ruta": "descargas/pdf/en-es.pdf",
+     "frases": 20,
+     "bytes": 72405
+    }
+   },
+   "es": {
+    "en": {
+     "ruta": "descargas/pdf/es-en.pdf",
+     "frases": 20,
+     "bytes": 72154
+    }
+   },
+   "fr": {
+    "es": {
+     "ruta": "descargas/pdf/fr-es.pdf",
+     "frases": 20,
+     "bytes": 72832
+    },
+    "en": {
+     "ruta": "descargas/pdf/fr-en.pdf",
+     "frases": 20,
+     "bytes": 72418
+    }
+   },
+   "de": {
+    "es": {
+     "ruta": "descargas/pdf/de-es.pdf",
+     "frases": 20,
+     "bytes": 73055
+    },
+    "en": {
+     "ruta": "descargas/pdf/de-en.pdf",
+     "frases": 20,
+     "bytes": 72465
+    }
+   },
+   "it": {
+    "es": {
+     "ruta": "descargas/pdf/it-es.pdf",
+     "frases": 20,
+     "bytes": 72314
+    },
+    "en": {
+     "ruta": "descargas/pdf/it-en.pdf",
+     "frases": 20,
+     "bytes": 71937
+    }
+   },
+   "pt": {
+    "es": {
+     "ruta": "descargas/pdf/pt-es.pdf",
+     "frases": 20,
+     "bytes": 72873
+    },
+    "en": {
+     "ruta": "descargas/pdf/pt-en.pdf",
+     "frases": 20,
+     "bytes": 72562
+    }
+   },
+   "zh": {
+    "es": {
+     "ruta": "descargas/pdf/zh-es.pdf",
+     "frases": 20,
+     "bytes": 152910
+    },
+    "en": {
+     "ruta": "descargas/pdf/zh-en.pdf",
+     "frases": 20,
+     "bytes": 152315
+    }
+   },
+   "ja": {
+    "es": {
+     "ruta": "descargas/pdf/ja-es.pdf",
+     "frases": 20,
+     "bytes": 208290
+    },
+    "en": {
+     "ruta": "descargas/pdf/ja-en.pdf",
+     "frases": 20,
+     "bytes": 207276
+    }
+   },
+   "ko": {
+    "es": {
+     "ruta": "descargas/pdf/ko-es.pdf",
+     "frases": 20,
+     "bytes": 161351
+    },
+    "en": {
+     "ruta": "descargas/pdf/ko-en.pdf",
+     "frases": 20,
+     "bytes": 160365
+    }
+   },
+   "ar": {
+    "es": {
+     "ruta": "descargas/pdf/ar-es.pdf",
+     "frases": 20,
+     "bytes": 141165
+    },
+    "en": {
+     "ruta": "descargas/pdf/ar-en.pdf",
+     "frases": 20,
+     "bytes": 140436
+    }
+   },
+   "ru": {
+    "es": {
+     "ruta": "descargas/pdf/ru-es.pdf",
+     "frases": 20,
+     "bytes": 75518
+    },
+    "en": {
+     "ruta": "descargas/pdf/ru-en.pdf",
+     "frases": 20,
+     "bytes": 74898
+    }
+   },
+   "hi": {
+    "es": {
+     "ruta": "descargas/pdf/hi-es.pdf",
+     "frases": 20,
+     "bytes": 163923
+    },
+    "en": {
+     "ruta": "descargas/pdf/hi-en.pdf",
+     "frases": 20,
+     "bytes": 161571
+    }
+   },
+   "tr": {
+    "es": {
+     "ruta": "descargas/pdf/tr-es.pdf",
+     "frases": 20,
+     "bytes": 73132
+    },
+    "en": {
+     "ruta": "descargas/pdf/tr-en.pdf",
+     "frases": 20,
+     "bytes": 72447
+    }
+   },
+   "nl": {
+    "es": {
+     "ruta": "descargas/pdf/nl-es.pdf",
+     "frases": 20,
+     "bytes": 72574
+    },
+    "en": {
+     "ruta": "descargas/pdf/nl-en.pdf",
+     "frases": 20,
+     "bytes": 71836
+    }
+   },
+   "el": {
+    "es": {
+     "ruta": "descargas/pdf/el-es.pdf",
+     "frases": 20,
+     "bytes": 75740
+    },
+    "en": {
+     "ruta": "descargas/pdf/el-en.pdf",
+     "frases": 20,
+     "bytes": 75131
+    }
+   }
+  },
+  "errores": {},
+  "frases_sin_dibujar_en_pdf": {},
+  "fuente_latina": "DejaVu Sans",
+  "indices": [
+   "guides/free-pdfs/index.html",
+   "guias/pdf-gratis/index.html"
+  ],
+  "indices_reescritos": [
+   "guides/free-pdfs/index.html",
+   "guias/pdf-gratis/index.html"
+  ],
+  "anadidas_al_sitemap": 2,
+  "regla": "Se revisa cada semana (el flujo es diario) y un PDF solo se vuelve a crear si cambian los datos de lang_XX.json o falta el archivo."
+ }
+}

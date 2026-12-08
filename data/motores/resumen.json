@@ -1,43 +1,58 @@
 {
  "motor": "resumen",
  "fecha": "2026-12-08",
- "generado": "2026-12-08 21:21 UTC",
+ "generado": "2026-12-08 21:53 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "motores_que_funcionaron_hoy",
-  "valor": 31
+  "valor": 45
  },
  "detalle": {
-  "motores_total": 56,
+  "motores_total": 70,
   "motores_nuevos_lote_1": 10,
   "motores_nuevos_lote_2": 10,
   "motores_nuevos_lote_3": 10,
+  "motores_nuevos_lote_4": 14,
   "funcionaron_hoy": [
    "accesibilidad",
+   "aviso_fallos",
    "boletin",
+   "botones_compartir",
+   "calendario_contenido",
    "claves_traduccion",
+   "cobertura_audio",
    "como_se_dice",
    "comparativas_examenes",
    "datos",
+   "embudo_cta",
    "enlaces",
+   "enlaces_externos",
    "enlazado",
    "feed",
    "guion_video",
    "hreflang_pares",
    "huecos",
    "imagen_diaria",
+   "imagenes_optimizar",
    "kit:competencia",
    "kit:kit_mantenimiento",
    "kit:viralidad",
    "og_idiomas",
+   "ortografia",
    "paginas_estructuras",
    "paginas_numeros",
    "paginas_verbos",
+   "palabra_dia_archivo",
+   "pdf_gancho",
    "peso",
    "pin_diario",
    "podcast",
+   "precios_competencia",
+   "quiz_semanal",
    "revision_tecnica",
+   "salud_motores",
+   "schema_completar",
    "seo",
    "sitemap_imagenes",
    "tamano_repo",
@@ -55,13 +70,29 @@
     "nombre": "problemas_de_accesibilidad",
     "valor": 0
    },
+   "aviso_fallos": {
+    "nombre": "incidencias_abiertas",
+    "valor": 0
+   },
    "boletin": {
     "nombre": "boletines_listos",
     "valor": 2
    },
+   "botones_compartir": {
+    "nombre": "paginas_con_botones",
+    "valor": 192
+   },
+   "calendario_contenido": {
+    "nombre": "dias_planificados",
+    "valor": 30
+   },
    "claves_traduccion": {
     "nombre": "claves_que_faltan",
     "valor": 0
+   },
+   "cobertura_audio": {
+    "nombre": "pct_total_con_audio",
+    "valor": 99.6
    },
    "como_se_dice": {
     "nombre": "paginas_totales",
@@ -79,9 +110,17 @@
     "nombre": "grupos_de_duplicados",
     "valor": 1
    },
+   "embudo_cta": {
+    "nombre": "pct_paginas_con_llamada",
+    "valor": 100.0
+   },
    "enlaces": {
     "nombre": "enlaces_revisados",
     "valor": 2260
+   },
+   "enlaces_externos": {
+    "nombre": "rotos",
+    "valor": 0
    },
    "enlazado": {
     "nombre": "enlaces_internos_anadidos",
@@ -107,9 +146,17 @@
     "nombre": "imagenes_guardadas",
     "valor": 1
    },
+   "imagenes_optimizar": {
+    "nombre": "kb_ahorrados",
+    "valor": 0.0
+   },
    "og_idiomas": {
     "nombre": "imagenes_og",
     "valor": 15
+   },
+   "ortografia": {
+    "nombre": "avisos",
+    "valor": 0
    },
    "paginas_estructuras": {
     "nombre": "paginas_totales",
@@ -123,6 +170,14 @@
     "nombre": "paginas_totales",
     "valor": 20
    },
+   "palabra_dia_archivo": {
+    "nombre": "dias_archivados",
+    "valor": 1
+   },
+   "pdf_gancho": {
+    "nombre": "pdfs",
+    "valor": 28
+   },
    "peso": {
     "nombre": "paginas_sobre_presupuesto",
     "valor": 0
@@ -135,9 +190,25 @@
     "nombre": "episodios_en_el_feed",
     "valor": 1
    },
+   "precios_competencia": {
+    "nombre": "cambios_detectados",
+    "valor": 0
+   },
+   "quiz_semanal": {
+    "nombre": "quizzes_publicados",
+    "valor": 2
+   },
    "revision_tecnica": {
     "nombre": "comprobaciones_ok",
     "valor": 11
+   },
+   "salud_motores": {
+    "nombre": "motores_sanos",
+    "valor": 41
+   },
+   "schema_completar": {
+    "nombre": "campos_completados",
+    "valor": 78
    },
    "seo": {
     "nombre": "nota_media_0_100",

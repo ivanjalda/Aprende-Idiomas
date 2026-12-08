@@ -1,0 +1,50 @@
+{
+ "motor": "calendario_contenido",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:53 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "dias_planificados",
+  "valor": 30
+ },
+ "detalle": {
+  "desde": "2026-12-08",
+  "hasta": "2027-01-06",
+  "archivo": "data/calendario.json",
+  "temas": [
+   "examen",
+   "falsos",
+   "palabras",
+   "pensar",
+   "premium",
+   "reto"
+  ],
+  "redes": [
+   "facebook",
+   "instagram",
+   "pinterest",
+   "telegram",
+   "tiktok",
+   "x"
+  ],
+  "idiomas": [
+   "ar",
+   "de",
+   "el",
+   "en",
+   "es",
+   "fr",
+   "hi",
+   "it",
+   "ja",
+   "ko",
+   "nl",
+   "pt",
+   "ru",
+   "tr",
+   "zh"
+  ],
+  "red_segun_viralidad": false
+ }
+}

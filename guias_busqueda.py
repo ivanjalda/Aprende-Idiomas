@@ -47,6 +47,19 @@ T = {
 }
 
 
+_FECHAS = {}
+
+
+def _fechas_paginas():
+    """{pagina: {publicada, modificada}} que deja el motor schema_completar (vacio si no existe)."""
+    if not _FECHAS:
+        try:
+            _FECHAS.update(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "fechas_paginas.json"), encoding="utf-8")))
+        except Exception:
+            _FECHAS["_"] = {}
+    return _FECHAS
+
+
 def pagina(ui, ruta, titulo, desc, h1, cuerpo, faqs, alterna=None, tipo="Article", migas=None, raiz="../", extra=None):
     """ruta: 'guides/x.html'. alterna: ruta de la versión en el otro idioma."""
     t = T[ui]
@@ -54,6 +67,13 @@ def pagina(ui, ruta, titulo, desc, h1, cuerpo, faqs, alterna=None, tipo="Article
     ld = [{"@context": "https://schema.org", "@type": tipo, "name": h1, "headline": h1, "description": desc,
            "inLanguage": ui, "url": url, "image": WEB + "og.png",
            ("provider" if tipo == "Course" else "publisher"): {"@type": "Organization", "name": "LinguaTurbo", "url": WEB, "logo": WEB + "logo.png"}}]
+    if tipo == "Article":     # autor y fechas de los Article: las fechas las fija el motor schema_completar en data/fechas_paginas.json
+        ld[0]["author"] = {"@type": "Organization", "name": "LinguaTurbo", "url": WEB}
+        fe = _fechas_paginas().get(ruta) or {}
+        if fe.get("publicada"):
+            ld[0]["datePublished"] = fe["publicada"]
+        if fe.get("modificada"):
+            ld[0]["dateModified"] = fe["modificada"]
     if extra:                 # campos opcionales del primer bloque (p. ej. datePublished, author)
         ld[0].update(extra)
     if tipo == "Course":
@@ -321,9 +341,12 @@ def main():
                                       ("%s/patterns/index.html", "Grammar patterns in 15 languages", "Estructuras gramaticales en 15 idiomas"),
                                       ("%s/numbers/index.html", "Numbers in 15 languages", "Los números en 15 idiomas"),
                                       ("%s/compare/index.html", "Compare official exams", "Compara exámenes oficiales"),
-                                      ("%s/flashcards/index.html", "Free Anki flashcards", "Tarjetas Anki gratis")):
+                                      ("%s/flashcards/index.html", "Free Anki flashcards", "Tarjetas Anki gratis"),
+                                      ("%s/free-pdfs/index.html", "Free PDFs: 20 phrases per language", "PDF gratis: 20 frases por idioma"),
+                                      ("%s/quiz/index.html", "Weekly language quiz", "Test semanal de idiomas"),
+                                      ("%s/word-of-the-day/index.html", "Word of the day archive", "Archivo de la palabra del día")):
             rel_idx = (extra_idx % "guides") if ui == "en" else (extra_idx % "guias").replace("/say/", "/decir/").replace("/verbs/", "/verbos/").replace(
-                "/patterns/", "/estructuras/").replace("/numbers/", "/numeros/").replace("/compare/", "/comparar/").replace("/flashcards/", "/tarjetas/")
+                "/patterns/", "/estructuras/").replace("/numbers/", "/numeros/").replace("/compare/", "/comparar/").replace("/flashcards/", "/tarjetas/").replace("/free-pdfs/", "/pdf-gratis/").replace("/quiz/", "/test/").replace("/word-of-the-day/", "/palabra-del-dia/")
             if os.path.isfile(os.path.join(AQUI, rel_idx)):
                 temas[ui] = temas[ui] + [(rel_idx, t_en if ui == "en" else t_es)]
         cuerpo += '<h2 class="sec">🧠 %s</h2><div class="items">%s</div>' % (t["topics"], lista(temas[ui]))

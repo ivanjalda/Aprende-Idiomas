@@ -1,0 +1,36 @@
+{
+ "motor": "palabra_dia_archivo",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:53 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "dias_archivados",
+  "valor": 1
+ },
+ "detalle": {
+  "hoy": "2026-12-08",
+  "creadas_hoy": [
+   "guides/word-of-the-day/2026-12-08.html",
+   "guias/palabra-del-dia/2026-12-08.html"
+  ],
+  "paginas_de_indice": 1,
+  "indices_reescritos": [
+   "guides/word-of-the-day/index.html",
+   "guias/palabra-del-dia/index.html"
+  ],
+  "anadidas_al_sitemap": 4,
+  "nota": null,
+  "fuente": "la misma que imagen_diaria (verbo del día de hoy.json) y frase_del_dia de pin_diario",
+  "dias": [
+   {
+    "fecha": "2026-12-08",
+    "idioma": "hi",
+    "w": "रहना",
+    "pron": "rahnaa",
+    "es": "vivir / quedarse",
+    "en": "to live / to stay"
+   }
+  ]
+ }
+}

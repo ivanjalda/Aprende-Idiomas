@@ -1,0 +1,22 @@
+{
+ "motor": "ortografia",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:53 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "avisos",
+  "valor": 0
+ },
+ "detalle": {
+  "revisados": {
+   "textos_js": 471,
+   "paginas": 192,
+   "textos_pagina": 3943
+  },
+  "por_tipo": {},
+  "lista": [],
+  "lista_completa": true,
+  "nota": "Solo informa: no cambia ningún texto. Revisa palabras repetidas, dobles espacios, espacio antes de signo, ¿ ¡ sin cerrar (español) y minúscula tras punto."
+ }
+}

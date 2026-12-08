@@ -1,0 +1,21 @@
+{
+ "motor": "imagenes_optimizar",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:53 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "kb_ahorrados",
+  "valor": 0.0
+ },
+ "detalle": {
+  "umbral_kb": 200,
+  "imagenes_sobre_el_umbral": 0,
+  "optimizadas": [],
+  "sin_mejora": [],
+  "saltadas": [],
+  "errores": [],
+  "intentadas": {},
+  "regla": "PNG sin pérdida (se comprueba que los píxeles son idénticos) y JPG con calidad 90; mismas dimensiones; los logos no se tocan."
+ }
+}

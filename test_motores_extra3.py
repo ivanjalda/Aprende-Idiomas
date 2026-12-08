@@ -416,7 +416,7 @@ def prueba_registro():
     me = importlib.import_module("motores_extra")
     esperados = ["paginas_verbos", "paginas_estructuras", "paginas_numeros", "comparativas_examenes", "tarjetas_repaso", "guion_video",
                  "video_diario", "sitemap_imagenes", "hreflang_pares", "tipos_schema"]
-    assert sorted(me.MOTORES_LOTE3) == sorted(esperados) and me.MOTORES[-1] == "resumen" and len(me.MOTORES) == 30
+    assert sorted(me.MOTORES_LOTE3) == sorted(esperados) and me.MOTORES[-1] == "resumen" and len(me.MOTORES) == 44
     assert set(esperados) <= set(me._todas_las_funciones())
     cat = open(os.path.join(AQUI, "MOTORES.md"), encoding="utf-8").read()
     wf = open(os.path.join(AQUI, ".github", "workflows", "motores-extra.yml"), encoding="utf-8").read()
@@ -428,7 +428,7 @@ def prueba_registro():
         assert re.search(r"^\|\s*%d\s*\|\s*`%s`" % (47 + i, n), cat, re.M), (47 + i, n)
     assert "test_motores_extra3.py" in wf and "ffmpeg" in wf and "sitemap-imagenes.xml" in wf and "descargas" in wf and "video/diario" in wf
     total = re.search(r"Total de motores:\s*\*\*(\d+)\*\*", cat)
-    assert total and int(total.group(1)) == 56 and "Faltan 14" in cat
+    assert total and int(total.group(1)) == 70
 
 
 PRUEBAS = [prueba_verbos, prueba_estructuras, prueba_numeros, prueba_comparativas, prueba_tarjetas, prueba_guion, prueba_video,

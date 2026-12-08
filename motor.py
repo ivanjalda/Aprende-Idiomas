@@ -274,9 +274,13 @@ def alternas(c, d, url):
 
 def pagina_idioma(c, d):
     n = d.get("name", {}).get("es", c)
-    titulo = "Aprende %s gratis: verbos clave, frases, exámenes oficiales y plan de estudio" % n
-    desc = "%s desde cero: los %d verbos que más se usan, %d frases útiles con pronunciación, plan rápido, medio y lento y exámenes oficiales (%s)." % (
-        n, len(d.get("verbs", [])), len(d.get("phrases", [])), ", ".join(e.get("name", "").split(" (")[0] for e in d.get("exams", [])[:4]))
+    titulo = "Aprende %s gratis: verbos, frases y exámenes" % n
+    examenes = [e.get("name", "").split(" (")[0] for e in d.get("exams", [])]
+    for k in (3, 2, 1, 0):  # descripción de 70-160 caracteres (lo pide el motor de SEO)
+        desc = "%s desde cero: %d verbos clave y %d frases con pronunciación, plan de estudio y exámenes oficiales%s." % (
+            n, len(d.get("verbs", [])), len(d.get("phrases", [])), " (%s)" % ", ".join(examenes[:k]) if k and examenes else "")
+        if len(desc) <= 160:
+            break
     filas = lambda lista: "".join("<tr><td><b>%s</b></td><td>%s</td><td>%s</td></tr>" % (h(x.get("w")), h(x.get("pron")), h(x.get("es"))) for x in lista)
     pl = d.get("plans", {})
     ex = "".join("<li><b>%s</b> (%s) · %s · <a href=\"%s\" rel=\"noopener\">web oficial</a></li>" % (h(e.get("name")), h(e.get("body")), h(e.get("levels")), h(e.get("url"))) for e in d.get("exams", []))

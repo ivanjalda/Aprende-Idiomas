@@ -1,0 +1,37 @@
+{
+ "fecha": "2026-12-08",
+ "fuentes": "solo paginas publicas",
+ "https://www.duolingo.com/": {
+  "titulo": "Duolingo",
+  "descripcion": "Duolingo is the world",
+  "h1": 0,
+  "json_ld": false,
+  "faq": false,
+  "hreflang": 34,
+  "idiomas_visibles": 32,
+  "itemlist": false,
+  "faq_visible": false
+ },
+ "https://www.babbel.com/": {
+  "titulo": "Learn a Language Online - Fast &amp; Effective | Babbel",
+  "descripcion": "Babbel is the effective way to learn a new language. Our system uses scientifically proven methods to improve your grammar, vocabulary, and pronunciation.",
+  "h1": 1,
+  "json_ld": true,
+  "faq": true,
+  "hreflang": 28,
+  "idiomas_visibles": 9,
+  "itemlist": true,
+  "faq_visible": true
+ },
+ "https://www.busuu.com/": {
+  "titulo": "Busuu - Learn Languages Online: Start for Free",
+  "descripcion": "Study a new language online with Busuu",
+  "h1": 1,
+  "json_ld": false,
+  "faq": false,
+  "hreflang": 17,
+  "idiomas_visibles": 15,
+  "itemlist": false,
+  "faq_visible": true
+ }
+}

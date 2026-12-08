@@ -1,0 +1,28 @@
+{
+ "aplicadas": [
+  {
+   "fecha": "2026-12-08",
+   "mejora": "h1",
+   "motivo": "Título principal visible al cargar, como en la portada de babbel.com, busuu.com.",
+   "fuente": [
+    "babbel.com",
+    "busuu.com"
+   ]
+  }
+ ],
+ "dias": [
+  {
+   "fecha": "2026-12-08",
+   "competidores": [
+    "www.babbel.com",
+    "www.busuu.com",
+    "www.duolingo.com"
+   ],
+   "mejora": "h1",
+   "motivo": "Título principal visible al cargar, como en la portada de babbel.com, busuu.com.",
+   "comprobada": true,
+   "detalle": "ok",
+   "resultado": "aplicada y comprobada"
+  }
+ ]
+}

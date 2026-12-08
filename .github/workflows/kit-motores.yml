@@ -38,7 +38,9 @@ jobs:
         with:
           fetch-depth: 20
       - name: Pruebas en seco
-        run: python3 kit/test_kit.py
+        run: |
+          python3 kit/test_kit.py
+          python3 test_mejora_competencia.py
       - name: Ejecutar motores
         env:
           EVENTO: ${{ github.event.schedule }}
@@ -61,13 +63,22 @@ jobs:
             "0 8 * * 1") L="predicciones" ;;
             *) L="$MOTOR" ;;
           esac
+          # Recuperacion: GitHub a veces se salta horarios; si hoy no se hizo lo diario, se hace ahora
+          HOY=$(date -u +%F)
+          if [ "$EVENTO" = "35 * * * *" ]; then
+            grep -q "\"$HOY" data/kit_mantenimiento.json 2>/dev/null || L="mantenimiento competencia analitica suscriptores viralidad $L"
+            [ "$(date -u +%H)" -ge 8 ] && ! grep -q "$HOY" data/cola_redes.json 2>/dev/null && L="preparar $L"
+          fi
           for m in $L; do python3 kit/motores.py $m $S || echo "::warning::motor $m termino con aviso"; done
+          # Motor 5: aplica una mejora comprobada al dia a partir del estudio de la competencia
+          case " $L " in *" competencia "*) python3 mejora_competencia.py $S || echo "::warning::mejora_competencia con aviso" ;; esac
       - name: Guardar resultados
         if: ${{ inputs.seco != true }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          mkdir -p data
+          git add -A data/ index.html
           git diff --cached --quiet && exit 0
           git commit -m "Kit de motores: estado del dia"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 10; done

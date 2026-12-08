@@ -526,3 +526,17 @@ function faqPortada() {
 window.addEventListener("hashchange", () => setTimeout(faqPortada, 0));
 (function () { const _r = ruta; ruta = function () { const x = _r.apply(this, arguments); setTimeout(faqPortada, 0); return x; }; })();
 setTimeout(faqPortada, 0);
+
+/* ====== Portada: elegir idioma lo PRIMERO (mejora nº 1 del estudio de competencia: Babbel y Busuu) ====== */
+Object.assign(T.es, { quieresT: "¿Qué idioma quieres aprender?", quieresP: "Elige uno y empieza ya: es gratis y sin tarjeta.", empiezaGratis: "Empieza gratis", sinTarjeta: "Sin tarjeta", examenFila: "¿Tienes examen? Mide tu nivel en 6 minutos" });
+Object.assign(T.en, { quieresT: "Which language do you want to learn?", quieresP: "Pick one and start now: free, no card needed.", empiezaGratis: "Start free", sinTarjeta: "No card needed", examenFila: "Got an exam? Check your level in 6 minutes" });
+(function () {
+  const _i = V.inicio;
+  V.inicio = () => {
+    const idi = (DB.idx && DB.idx.idiomas) || [];
+    const sel = `<div class="elige card"><h1 class="elige-t">${t("quieresT")}</h1><p class="muted" style="margin:0 0 14px">${t("quieresP")}</p>
+     <div class="elige-g">${idi.map(i => `<a class="elige-i" href="#idioma/${i.code}"><span>${i.flag}</span><b>${esc(tx(i.name))}</b></a>`).join("")}</div>
+     <div class="elige-cta"><a class="btn pri" href="#cuenta">${t("empiezaGratis")}</a><span class="muted">✓ ${t("sinTarjeta")}</span><a class="btn" href="#simulacro">🎯 ${t("examenFila")}</a></div></div>`;
+    return sel + _i();
+  };
+})();

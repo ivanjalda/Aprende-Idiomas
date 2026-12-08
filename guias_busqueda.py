@@ -47,7 +47,7 @@ T = {
 }
 
 
-def pagina(ui, ruta, titulo, desc, h1, cuerpo, faqs, alterna=None, tipo="Article", migas=None):
+def pagina(ui, ruta, titulo, desc, h1, cuerpo, faqs, alterna=None, tipo="Article", migas=None, raiz="../"):
     """ruta: 'guides/x.html'. alterna: ruta de la versión en el otro idioma."""
     t = T[ui]
     url = WEB + ruta
@@ -70,7 +70,6 @@ def pagina(ui, ruta, titulo, desc, h1, cuerpo, faqs, alterna=None, tipo="Article
     if alterna:
         alt = '<link rel="alternate" hreflang="%s" href="%s">\n<link rel="alternate" hreflang="%s" href="%s">\n' % (
             ui, url, "es" if ui == "en" else "en", WEB + alterna)
-    raiz = "../"
     faq_html = ""
     if faqs:
         faq_html = '<div class="card"><h2>%s</h2>%s</div>' % (t["faq"], "".join(
@@ -312,6 +311,9 @@ def main():
             cuerpo += '<h2 class="sec">🌍 %s</h2><div class="items">%s</div>' % (t["langs"], "".join(
                 '<a class="item" style="color:inherit;display:block" href="../%s.html">Aprender %s</a>' % (SLUG_ES[c], h(d["name"]["es"].lower())) for c, d in langs.items()))
         cuerpo += '<h2 class="sec">🎓 %s</h2><div class="items">%s</div>' % (t["exams"], lista(exam[ui]))
+        extra_say = "guides/say/index.html" if ui == "en" else "guias/decir/index.html"
+        if os.path.isfile(os.path.join(AQUI, extra_say)):     # motores_extra.py (como_se_dice)
+            temas[ui] = temas[ui] + [(extra_say, "How to say it in 14 languages" if ui == "en" else "Cómo se dice en 14 idiomas")]
         cuerpo += '<h2 class="sec">🧠 %s</h2><div class="items">%s</div>' % (t["topics"], lista(temas[ui]))
         ruta = carpeta + "/index.html"
         open(os.path.join(AQUI, ruta), "w", encoding="utf-8").write(pagina(ui, ruta, t["hub_t"], t["hub_d"], t["hub_h1"], cuerpo, [],

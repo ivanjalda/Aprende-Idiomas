@@ -1,0 +1,44 @@
+{
+ "motor": "podcast",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 16:02 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "episodios_en_el_feed",
+  "valor": 1
+ },
+ "detalle": {
+  "episodio_de_hoy": {
+   "fecha": "2026-12-08",
+   "guid": "linguaturbo-daily-pill-2026-12-08",
+   "idioma": "hi",
+   "tipo": "verbo",
+   "w": "रहना",
+   "titulo": "Daily Pill 2026-12-08 · Hindi verb: रहना = to live / to stay / vivir / quedarse",
+   "descripcion_en": "Hindi verb of the day: रहना (rahnaa) means \"to live / to stay\". Example: मैं दिल्ली में रहता हूँ। (I live in Delhi.)",
+   "descripcion_es": "Verbo del día en hindi: रहना (rahnaa) significa \"vivir / quedarse\". Ejemplo: मैं दिल्ली में रहता हूँ। (Vivo en Delhi.)",
+   "audio": "audios/hi/5ae9891524.mp3",
+   "bytes": 11232,
+   "enlace": "https://linguaturbo.com/guides/learn-hindi.html"
+  },
+  "imagen": "https://linguaturbo.com/img/podcast-1400.png",
+  "imagen_1400": "creada",
+  "nota": null,
+  "episodios": [
+   {
+    "fecha": "2026-12-08",
+    "guid": "linguaturbo-daily-pill-2026-12-08",
+    "idioma": "hi",
+    "tipo": "verbo",
+    "w": "रहना",
+    "titulo": "Daily Pill 2026-12-08 · Hindi verb: रहना = to live / to stay / vivir / quedarse",
+    "descripcion_en": "Hindi verb of the day: रहना (rahnaa) means \"to live / to stay\". Example: मैं दिल्ली में रहता हूँ। (I live in Delhi.)",
+    "descripcion_es": "Verbo del día en hindi: रहना (rahnaa) significa \"vivir / quedarse\". Ejemplo: मैं दिल्ली में रहता हूँ। (Vivo en Delhi.)",
+    "audio": "audios/hi/5ae9891524.mp3",
+    "bytes": 11232,
+    "enlace": "https://linguaturbo.com/guides/learn-hindi.html"
+   }
+  ]
+ }
+}

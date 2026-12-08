@@ -1,0 +1,29 @@
+{
+ "motor": "imagen_diaria",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 16:02 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "imagenes_guardadas",
+  "valor": 1
+ },
+ "detalle": {
+  "motor_grafico": "Pillow",
+  "fuente": "FreeSansBold.ttf",
+  "palabra_dibujada": true,
+  "imagen": "img/diaria/2026-12-08.png",
+  "ancho": 1080,
+  "alto": 1080,
+  "bytes": 61765,
+  "idioma": "hi",
+  "palabra": "रहना",
+  "pronunciacion": "rahnaa",
+  "es": "vivir / quedarse",
+  "en": "to live / to stay",
+  "borradas": [],
+  "conservadas": [
+   "2026-12-08.png"
+  ]
+ }
+}

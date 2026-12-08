@@ -1,0 +1,80 @@
+name: Motores extra
+
+# Lote 1 de motores (motores_extra.py): como_se_dice, podcast, imagen_diaria, enlaces, seo, peso, datos,
+# accesibilidad, vigilancia_examenes y resumen. Cada uno guarda su resultado en data/motores/<nombre>.json.
+# Diario a las 07:25 UTC; a las 19:55 UTC solo se ejecuta si por la manana no se hizo (recuperacion).
+# A mano: "Run workflow" (el modo seco no descarga nada de internet ni guarda en el repositorio).
+on:
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: "En seco (no usa internet y no guarda cambios)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "25 7 * * *"
+    - cron: "55 19 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: motores-extra
+  cancel-in-progress: false
+
+jobs:
+  motores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Comprobar si hoy ya se hizo (solo en la recuperacion)
+        id: previo
+        env:
+          EVENTO: ${{ github.event.schedule }}
+        run: |
+          HOY=$(date -u +%F)
+          if [ "$EVENTO" = "55 19 * * *" ] && grep -q "\"fecha\": \"$HOY\"" data/motores/resumen.json 2>/dev/null; then
+            echo "Hoy ya se ejecutaron los motores: no hace falta recuperar."
+            echo "hecho=si" >> "$GITHUB_OUTPUT"
+          else
+            echo "hecho=no" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Instalar Pillow y tipografias (imagen diaria)
+        if: steps.previo.outputs.hecho == 'no'
+        continue-on-error: true
+        run: |
+          pip install -q pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-core fonts-dejavu-core
+      - name: Pruebas en seco
+        if: steps.previo.outputs.hecho == 'no'
+        run: python3 test_motores_extra.py
+      - name: Ejecutar los 10 motores
+        if: steps.previo.outputs.hecho == 'no'
+        env:
+          SECO: ${{ inputs.seco }}
+        run: |
+          S=""; [ "$SECO" = "true" ] && S="--seco"
+          mkdir -p data/motores
+          for m in como_se_dice podcast imagen_diaria enlaces seo peso datos accesibilidad vigilancia_examenes resumen; do
+            python3 -u motores_extra.py $m $S || echo "::warning::el motor $m termino con aviso"
+          done
+      - name: Guardar resultados
+        if: steps.previo.outputs.hecho == 'no' && inputs.seco != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p data
+          for p in data guides guias podcast.xml img/diaria img/podcast-1400.png sitemap.xml; do
+            [ -e "$p" ] && git add -A "$p"
+          done
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Motores extra: resultados del dia"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 10; done
+          exit 1

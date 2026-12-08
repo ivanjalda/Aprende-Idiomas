@@ -1,0 +1,106 @@
+{
+ "motor": "datos",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 16:02 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "problemas_en_datos",
+  "valor": 0
+ },
+ "detalle": {
+  "por_idioma": {
+   "en": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "es": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "fr": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "de": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "it": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "pt": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "zh": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "ja": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "ko": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "ar": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "ru": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "hi": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "tr": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "nl": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   },
+   "el": {
+    "problemas": 0,
+    "lista": [],
+    "verbos": 15,
+    "frases": 20
+   }
+  },
+  "idiomas_sin_problemas": 15
+ }
+}

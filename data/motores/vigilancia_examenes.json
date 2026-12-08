@@ -1,0 +1,126 @@
+{
+ "motor": "vigilancia_examenes",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 16:02 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "cambios_detectados",
+  "valor": 0
+ },
+ "detalle": {
+  "fuentes": {
+   "cambridge-b2-first": {
+    "id": "cambridge-b2-first",
+    "nombre": "B2 First (FCE)",
+    "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "cambridge-c1-advanced": {
+    "id": "cambridge-c1-advanced",
+    "nombre": "C1 Advanced (CAE)",
+    "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "ielts-academic": {
+    "id": "ielts-academic",
+    "nombre": "IELTS Academic",
+    "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "toefl-ibt": {
+    "id": "toefl-ibt",
+    "nombre": "TOEFL iBT (formato 2026)",
+    "url": "https://www.ets.org/toefl/test-takers/ibt/about/content.html",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "duolingo-english-test": {
+    "id": "duolingo-english-test",
+    "nombre": "Duolingo English Test (DET)",
+    "url": "https://englishtest.duolingo.com/",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "eoi-certificado": {
+    "id": "eoi-certificado",
+    "nombre": "Certificado EOI (B1, B2, C1, C2)",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-317",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "dele-b2": {
+    "id": "dele-b2",
+    "nombre": "DELE B2",
+    "url": "https://cervantes.org/es/examenes/dele",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "siele-global": {
+    "id": "siele-global",
+    "nombre": "SIELE Global",
+    "url": "https://siele.org/examenes",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "delf-b2": {
+    "id": "delf-b2",
+    "nombre": "DELF B2",
+    "url": "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-b2",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "goethe-b1": {
+    "id": "goethe-b1",
+    "nombre": "Goethe-Zertifikat B1",
+    "url": "https://www.goethe.de/b1",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "cils-uno-b1": {
+    "id": "cils-uno-b1",
+    "nombre": "CILS UNO-B1",
+    "url": "https://cils.unistrasi.it/",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "jlpt-n3": {
+    "id": "jlpt-n3",
+    "nombre": "JLPT N3",
+    "url": "https://www.jlpt.jp/e/",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "hsk-4-hsk30": {
+    "id": "hsk-4-hsk30",
+    "nombre": "HSK 4 (formato HSK 3.0)",
+    "url": "https://www.chinesetest.cn/HSK/4",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "topik-ii": {
+    "id": "topik-ii",
+    "nombre": "TOPIK II",
+    "url": "https://www.topik.go.kr/",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   "celpe-bras": {
+    "id": "celpe-bras",
+    "nombre": "Celpe-Bras",
+    "url": "https://celpebras.inep.gov.br/celpebras/",
+    "estado": "sin_red",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   }
+  },
+  "fuentes_totales": 15,
+  "fuentes_leidas_hoy": 0,
+  "errores": 15,
+  "cambios": [],
+  "historial_cambios": [],
+  "nota": "sin red o sin respuesta de las fuentes hoy: se conservan las huellas anteriores"
+ }
+}

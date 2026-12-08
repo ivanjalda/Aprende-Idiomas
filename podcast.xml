@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+ <channel>
+  <title>LinguaTurbo Daily Pill</title>
+  <link>https://linguaturbo.com/</link>
+  <atom:link href="https://linguaturbo.com/podcast.xml" rel="self" type="application/rss+xml"/>
+  <language>en-us</language>
+  <copyright>© 2026 Community16 LLC</copyright>
+  <description>A tiny daily language pill: one real verb or phrase from LinguaTurbo's 15 languages, spoken by a native-quality neural voice. Una píldora diaria de idiomas: un verbo o frase real de los 15 idiomas de LinguaTurbo, con voz neuronal.</description>
+  <lastBuildDate>Tue, 08 Dec 2026 16:02:48 +0000</lastBuildDate>
+  <itunes:author>LinguaTurbo</itunes:author>
+  <itunes:summary>A tiny daily language pill: one real verb or phrase from LinguaTurbo's 15 languages, spoken by a native-quality neural voice. Una píldora diaria de idiomas: un verbo o frase real de los 15 idiomas de LinguaTurbo, con voz neuronal.</itunes:summary>
+  <itunes:subtitle>One verb or phrase a day / Un verbo o frase al día</itunes:subtitle>
+  <itunes:type>episodic</itunes:type>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>LinguaTurbo</itunes:name><itunes:email>info@linguaturbo.com</itunes:email></itunes:owner>
+  <itunes:image href="https://linguaturbo.com/img/podcast-1400.png"/>
+  <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+  <image><url>https://linguaturbo.com/img/podcast-1400.png</url><title>LinguaTurbo Daily Pill</title><link>https://linguaturbo.com/</link></image>
+  <item>
+   <title>Daily Pill 2026-12-08 · Hindi verb: रहना = to live / to stay / vivir / quedarse</title>
+   <link>https://linguaturbo.com/guides/learn-hindi.html</link>
+   <guid isPermaLink="false">linguaturbo-daily-pill-2026-12-08</guid>
+   <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+   <description>Hindi verb of the day: रहना (rahnaa) means "to live / to stay". Example: मैं दिल्ली में रहता हूँ। (I live in Delhi.)
+
+Verbo del día en hindi: रहना (rahnaa) significa "vivir / quedarse". Ejemplo: मैं दिल्ली में रहता हूँ। (Vivo en Delhi.)</description>
+   <enclosure url="https://linguaturbo.com/audios/hi/5ae9891524.mp3" length="11232" type="audio/mpeg"/>
+   <itunes:title>Daily Pill 2026-12-08 · Hindi verb: रहना = to live / to stay / vivir / quedarse</itunes:title>
+   <itunes:summary>Hindi verb of the day: रहना (rahnaa) means "to live / to stay". Example: मैं दिल्ली में रहता हूँ। (I live in Delhi.)
+
+Verbo del día en hindi: रहना (rahnaa) significa "vivir / quedarse". Ejemplo: मैं दिल्ली में रहता हूँ। (Vivo en Delhi.)</itunes:summary>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>

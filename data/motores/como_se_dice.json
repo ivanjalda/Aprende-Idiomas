@@ -1,0 +1,127 @@
+{
+ "motor": "como_se_dice",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 16:02 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "paginas_totales",
+  "valor": 20
+ },
+ "detalle": {
+  "nuevas_hoy": 20,
+  "nuevas_en_esta_ejecucion": 20,
+  "maximo_por_dia": 20,
+  "creadas_en_el_dia": {
+   "fecha": "2026-12-08",
+   "n": 20
+  },
+  "pendientes_por_crear": 289,
+  "anadidas_al_sitemap": 22,
+  "nuevas": [
+   "guias/decir/como-se-dice-hola-en-ingles.html",
+   "guides/say/how-to-say-hello-in-spanish.html",
+   "guides/say/how-to-say-hello-good-morning-in-french.html",
+   "guias/decir/como-se-dice-buenos-dias-hola-en-frances.html",
+   "guides/say/how-to-say-hello-in-german.html",
+   "guias/decir/como-se-dice-hola-en-aleman.html",
+   "guides/say/how-to-say-hi-bye-in-italian.html",
+   "guias/decir/como-se-dice-hola-adios-informal-en-italiano.html",
+   "guides/say/how-to-say-hello-in-portuguese.html",
+   "guias/decir/como-se-dice-hola-en-portugues.html",
+   "guides/say/how-to-say-hello-in-mandarin-chinese.html",
+   "guias/decir/como-se-dice-hola-en-chino-mandarin.html",
+   "guides/say/how-to-say-hello-good-afternoon-in-japanese.html",
+   "guias/decir/como-se-dice-hola-buenas-tardes-en-japones.html",
+   "guides/say/how-to-say-hello-in-korean.html",
+   "guias/decir/como-se-dice-hola-en-coreano.html",
+   "guides/say/how-to-say-hello-peace-be-upon-you-in-arabic-modern-standard.html",
+   "guias/decir/como-se-dice-hola-la-paz-sea-con-vosotros-en-arabe-estandar-moderno.html",
+   "guides/say/how-to-say-hello-formal-in-russian.html",
+   "guias/decir/como-se-dice-hola-formal-en-ruso.html"
+  ],
+  "paginas": [
+   {
+    "k": "en:Hello",
+    "lang": "en",
+    "w": "Hello",
+    "en": null,
+    "es": "guias/decir/como-se-dice-hola-en-ingles.html"
+   },
+   {
+    "k": "es:Hola",
+    "lang": "es",
+    "w": "Hola",
+    "en": "guides/say/how-to-say-hello-in-spanish.html",
+    "es": null
+   },
+   {
+    "k": "fr:Bonjour",
+    "lang": "fr",
+    "w": "Bonjour",
+    "en": "guides/say/how-to-say-hello-good-morning-in-french.html",
+    "es": "guias/decir/como-se-dice-buenos-dias-hola-en-frances.html"
+   },
+   {
+    "k": "de:Hallo",
+    "lang": "de",
+    "w": "Hallo",
+    "en": "guides/say/how-to-say-hello-in-german.html",
+    "es": "guias/decir/como-se-dice-hola-en-aleman.html"
+   },
+   {
+    "k": "it:Ciao",
+    "lang": "it",
+    "w": "Ciao",
+    "en": "guides/say/how-to-say-hi-bye-in-italian.html",
+    "es": "guias/decir/como-se-dice-hola-adios-informal-en-italiano.html"
+   },
+   {
+    "k": "pt:Olá",
+    "lang": "pt",
+    "w": "Olá",
+    "en": "guides/say/how-to-say-hello-in-portuguese.html",
+    "es": "guias/decir/como-se-dice-hola-en-portugues.html"
+   },
+   {
+    "k": "zh:你好",
+    "lang": "zh",
+    "w": "你好",
+    "en": "guides/say/how-to-say-hello-in-mandarin-chinese.html",
+    "es": "guias/decir/como-se-dice-hola-en-chino-mandarin.html"
+   },
+   {
+    "k": "ja:こんにちは",
+    "lang": "ja",
+    "w": "こんにちは",
+    "en": "guides/say/how-to-say-hello-good-afternoon-in-japanese.html",
+    "es": "guias/decir/como-se-dice-hola-buenas-tardes-en-japones.html"
+   },
+   {
+    "k": "ko:안녕하세요",
+    "lang": "ko",
+    "w": "안녕하세요",
+    "en": "guides/say/how-to-say-hello-in-korean.html",
+    "es": "guias/decir/como-se-dice-hola-en-coreano.html"
+   },
+   {
+    "k": "ar:السلام عليكم",
+    "lang": "ar",
+    "w": "السلام عليكم",
+    "en": "guides/say/how-to-say-hello-peace-be-upon-you-in-arabic-modern-standard.html",
+    "es": "guias/decir/como-se-dice-hola-la-paz-sea-con-vosotros-en-arabe-estandar-moderno.html"
+   },
+   {
+    "k": "ru:Здравствуйте",
+    "lang": "ru",
+    "w": "Здравствуйте",
+    "en": "guides/say/how-to-say-hello-formal-in-russian.html",
+    "es": "guias/decir/como-se-dice-hola-formal-en-ruso.html"
+   }
+  ],
+  "indices": [
+   "guides/say/index.html",
+   "guias/decir/index.html"
+  ]
+ }
+}

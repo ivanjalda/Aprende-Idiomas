@@ -28,8 +28,8 @@ OBLIGATORIO = ["code", "flag", "name", "native", "intro", "verbs", "phrases", "p
 MINIMOS = {"verbs": 10, "phrases": 12, "patterns": 4, "numbers": 10, "exams": 1, "tips": 3}
 
 
-def ruta(n):
-    return os.path.join(AQUI, n)
+def ruta(n, *mas):
+    return os.path.join(AQUI, n, *mas)
 
 
 def leer(n, defecto=None):
@@ -645,6 +645,10 @@ def main():
     for carpeta in ("guides", "guias"):
         if os.path.isdir(ruta(carpeta)):
             paginas += ["%s/%s" % (carpeta, n) if n != "index.html" else carpeta + "/" for n in sorted(os.listdir(ruta(carpeta))) if n.endswith(".html")]
+            for sub in sorted(os.listdir(ruta(carpeta))):      # subcarpetas (guides/say, guias/decir: motores_extra.py)
+                if os.path.isdir(ruta(carpeta, sub)):
+                    paginas += ["%s/%s/%s" % (carpeta, sub, n) if n != "index.html" else "%s/%s/" % (carpeta, sub)
+                                for n in sorted(os.listdir(ruta(carpeta, sub))) if n.endswith(".html")]
     for u in ["", "privacidad.html", "legal.html"] + paginas:
         sm.append("<url><loc>%s%s</loc><lastmod>%s</lastmod></url>" % (WEB, u, hoy))
     sm.append("</urlset>")

@@ -1,0 +1,112 @@
+{
+ "motor": "resumen",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 16:03 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "motores_que_funcionaron_hoy",
+  "valor": 9
+ },
+ "detalle": {
+  "motores_total": 36,
+  "motores_nuevos_lote_1": 10,
+  "funcionaron_hoy": [
+   "accesibilidad",
+   "como_se_dice",
+   "datos",
+   "enlaces",
+   "imagen_diaria",
+   "peso",
+   "podcast",
+   "seo",
+   "vigilancia_examenes"
+  ],
+  "con_avisos_hoy": [],
+  "sin_ejecutar_hoy": [],
+  "metricas_nuevos": {
+   "accesibilidad": {
+    "nombre": "problemas_de_accesibilidad",
+    "valor": 0
+   },
+   "como_se_dice": {
+    "nombre": "paginas_totales",
+    "valor": 20
+   },
+   "datos": {
+    "nombre": "problemas_en_datos",
+    "valor": 0
+   },
+   "enlaces": {
+    "nombre": "enlaces_revisados",
+    "valor": 2260
+   },
+   "imagen_diaria": {
+    "nombre": "imagenes_guardadas",
+    "valor": 1
+   },
+   "peso": {
+    "nombre": "paginas_sobre_presupuesto",
+    "valor": 0
+   },
+   "podcast": {
+    "nombre": "episodios_en_el_feed",
+    "valor": 1
+   },
+   "seo": {
+    "nombre": "nota_media_0_100",
+    "valor": 77.9
+   },
+   "vigilancia_examenes": {
+    "nombre": "cambios_detectados",
+    "valor": 0
+   }
+  },
+  "kit": {},
+  "motor_diario": {
+   "ultima_ejecucion": "2026-12-08 06:17 UTC",
+   "motores": [
+    {
+     "id": "contenido",
+     "ok": true,
+     "dato": "15/15 idiomas"
+    },
+    {
+     "id": "revisor",
+     "ok": true,
+     "dato": "4 avisos"
+    },
+    {
+     "id": "pildora",
+     "ok": true,
+     "dato": "2026-12-08"
+    },
+    {
+     "id": "redes",
+     "ok": true,
+     "dato": "Instagram, Facebook, TikTok, Pinterest, X"
+    },
+    {
+     "id": "telegram",
+     "ok": false,
+     "dato": "pendiente de llaves"
+    },
+    {
+     "id": "mantenimiento",
+     "ok": true,
+     "dato": "40 archivos revisados, 0 arreglados, web en línea"
+    },
+    {
+     "id": "mejora",
+     "ok": true,
+     "dato": "Reto del día nuevo (5 preguntas)"
+    },
+    {
+     "id": "seo",
+     "ok": true,
+     "dato": "sitemap.xml + 15 paginas de idiomas"
+    }
+   ]
+  }
+ }
+}

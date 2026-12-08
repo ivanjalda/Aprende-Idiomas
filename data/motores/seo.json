@@ -1,0 +1,197 @@
+{
+ "motor": "seo",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 16:03 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "nota_media_0_100",
+  "valor": 77.9
+ },
+ "detalle": {
+  "paginas": 93,
+  "peores_10": [
+   {
+    "pagina": "legal.html",
+    "nota": 30,
+    "problemas": [
+     "título de 25 caracteres (debe tener 30-65)",
+     "descripción de 0 caracteres (debe tener 70-160)",
+     "falta canonical https",
+     "JSON-LD ausente o ilegible"
+    ]
+   },
+   {
+    "pagina": "privacidad.html",
+    "nota": 30,
+    "problemas": [
+     "título de 24 caracteres (debe tener 30-65)",
+     "descripción de 0 caracteres (debe tener 70-160)",
+     "falta canonical https",
+     "JSON-LD ausente o ilegible"
+    ]
+   },
+   {
+    "pagina": "index.html",
+    "nota": 45,
+    "problemas": [
+     "título de 105 caracteres (debe tener 30-65)",
+     "descripción de 264 caracteres (debe tener 70-160)",
+     "0 h1 (falta h1)"
+    ]
+   },
+   {
+    "pagina": "aleman.html",
+    "nota": 60,
+    "problemas": [
+     "título de 81 caracteres (debe tener 30-65)",
+     "descripción de 182 caracteres (debe tener 70-160)"
+    ]
+   },
+   {
+    "pagina": "arabe.html",
+    "nota": 60,
+    "problemas": [
+     "título de 99 caracteres (debe tener 30-65)",
+     "descripción de 223 caracteres (debe tener 70-160)"
+    ]
+   },
+   {
+    "pagina": "chino.html",
+    "nota": 60,
+    "problemas": [
+     "título de 89 caracteres (debe tener 30-65)",
+     "descripción de 233 caracteres (debe tener 70-160)"
+    ]
+   },
+   {
+    "pagina": "coreano.html",
+    "nota": 60,
+    "problemas": [
+     "título de 82 caracteres (debe tener 30-65)",
+     "descripción de 213 caracteres (debe tener 70-160)"
+    ]
+   },
+   {
+    "pagina": "espanol.html",
+    "nota": 60,
+    "problemas": [
+     "título de 82 caracteres (debe tener 30-65)",
+     "descripción de 228 caracteres (debe tener 70-160)"
+    ]
+   },
+   {
+    "pagina": "frances.html",
+    "nota": 60,
+    "problemas": [
+     "título de 82 caracteres (debe tener 30-65)",
+     "descripción de 199 caracteres (debe tener 70-160)"
+    ]
+   },
+   {
+    "pagina": "griego.html",
+    "nota": 60,
+    "problemas": [
+     "título de 81 caracteres (debe tener 30-65)",
+     "descripción de 240 caracteres (debe tener 70-160)"
+    ]
+   }
+  ],
+  "perfectas": 33,
+  "notas": {
+   "aleman.html": 60,
+   "arabe.html": 60,
+   "chino.html": 60,
+   "coreano.html": 60,
+   "espanol.html": 60,
+   "frances.html": 60,
+   "griego.html": 60,
+   "hindi.html": 80,
+   "index.html": 45,
+   "ingles.html": 60,
+   "italiano.html": 60,
+   "japones.html": 60,
+   "legal.html": 30,
+   "neerlandes.html": 60,
+   "portugues.html": 60,
+   "privacidad.html": 30,
+   "ruso.html": 60,
+   "turco.html": 60,
+   "guias/cambridge-b2-first.html": 60,
+   "guias/cambridge-c1-advanced.html": 60,
+   "guias/celpe-bras.html": 80,
+   "guias/cils-uno-b1.html": 80,
+   "guias/dele-b2.html": 100,
+   "guias/delf-b2.html": 80,
+   "guias/duolingo-english-test.html": 80,
+   "guias/eoi-certificado.html": 60,
+   "guias/goethe-b1.html": 80,
+   "guias/hsk-4-hsk30.html": 60,
+   "guias/idiomas-mas-faciles.html": 100,
+   "guias/ielts-academic.html": 60,
+   "guias/ielts-o-toefl.html": 100,
+   "guias/index.html": 100,
+   "guias/jlpt-n3.html": 100,
+   "guias/pensar-en-otro-idioma.html": 100,
+   "guias/siele-global.html": 60,
+   "guias/toefl-ibt.html": 80,
+   "guias/topik-ii.html": 80,
+   "guias/decir/como-se-dice-buenos-dias-hola-en-frances.html": 100,
+   "guias/decir/como-se-dice-hola-adios-informal-en-italiano.html": 100,
+   "guias/decir/como-se-dice-hola-buenas-tardes-en-japones.html": 100,
+   "guias/decir/como-se-dice-hola-en-aleman.html": 100,
+   "guias/decir/como-se-dice-hola-en-chino-mandarin.html": 100,
+   "guias/decir/como-se-dice-hola-en-coreano.html": 100,
+   "guias/decir/como-se-dice-hola-en-ingles.html": 100,
+   "guias/decir/como-se-dice-hola-en-portugues.html": 100,
+   "guias/decir/como-se-dice-hola-formal-en-ruso.html": 100,
+   "guias/decir/como-se-dice-hola-la-paz-sea-con-vosotros-en-arabe-estandar-moderno.html": 100,
+   "guias/decir/index.html": 100,
+   "guides/cambridge-b2-first.html": 80,
+   "guides/cambridge-c1-advanced.html": 80,
+   "guides/celpe-bras.html": 80,
+   "guides/cils-uno-b1.html": 80,
+   "guides/dele-b2.html": 100,
+   "guides/delf-b2.html": 80,
+   "guides/duolingo-english-test.html": 80,
+   "guides/easiest-languages-to-learn.html": 80,
+   "guides/eoi-certificado.html": 60,
+   "guides/goethe-b1.html": 100,
+   "guides/how-to-think-in-another-language.html": 100,
+   "guides/hsk-4-hsk30.html": 80,
+   "guides/ielts-academic.html": 80,
+   "guides/ielts-vs-toefl.html": 100,
+   "guides/index.html": 80,
+   "guides/jlpt-n3.html": 100,
+   "guides/learn-arabic-modern-standard.html": 60,
+   "guides/learn-dutch.html": 60,
+   "guides/learn-english.html": 60,
+   "guides/learn-french.html": 60,
+   "guides/learn-german.html": 60,
+   "guides/learn-greek.html": 60,
+   "guides/learn-hindi.html": 60,
+   "guides/learn-italian.html": 60,
+   "guides/learn-japanese.html": 60,
+   "guides/learn-korean.html": 60,
+   "guides/learn-mandarin-chinese.html": 60,
+   "guides/learn-portuguese.html": 60,
+   "guides/learn-russian.html": 60,
+   "guides/learn-spanish.html": 60,
+   "guides/learn-turkish.html": 60,
+   "guides/siele-global.html": 80,
+   "guides/toefl-ibt.html": 80,
+   "guides/topik-ii.html": 80,
+   "guides/say/how-to-say-hello-formal-in-russian.html": 100,
+   "guides/say/how-to-say-hello-good-afternoon-in-japanese.html": 100,
+   "guides/say/how-to-say-hello-good-morning-in-french.html": 100,
+   "guides/say/how-to-say-hello-in-german.html": 100,
+   "guides/say/how-to-say-hello-in-korean.html": 100,
+   "guides/say/how-to-say-hello-in-mandarin-chinese.html": 100,
+   "guides/say/how-to-say-hello-in-portuguese.html": 100,
+   "guides/say/how-to-say-hello-in-spanish.html": 100,
+   "guides/say/how-to-say-hello-peace-be-upon-you-in-arabic-modern-standard.html": 100,
+   "guides/say/how-to-say-hi-bye-in-italian.html": 100,
+   "guides/say/index.html": 100
+  }
+ }
+}

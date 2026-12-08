@@ -23,7 +23,8 @@ for _ in range(4):
         r = json.load(open(reg)); r["dias"] = []; json.dump(r, open(reg, "w"))
     run()
 r = json.load(open(reg)); hechas = [a["mejora"] for a in r["aplicadas"]]
-ok(hechas == ["h1", "faq", "itemlist"], "aplica una mejora al día, en orden y sin repetir: %s" % hechas)
+esperadas = [n for n in ("h1", "faq", "itemlist") if "<!-- mejora:%s -->" % n not in orig]  # las ya aplicadas en la web no se repiten
+ok(hechas == esperadas, "aplica una mejora al día, en orden y sin repetir: %s" % hechas)
 ok(r["dias"][-1]["resultado"].startswith("sin mejora pendiente"), "cuando ya tenemos todo, no inventa cambios")
 h = open(os.path.join(t, "index.html"), encoding="utf-8").read()
 sys.path.insert(0, t); import mejora_competencia as M

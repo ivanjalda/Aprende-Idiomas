@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+ser;ser<br>[ser]<br>Eu sou professor.<br><i>Yo soy profesor.</i>;linguaturbo pt verbo
+estar;estar<br>[estár]<br>Estou cansado.<br><i>Estoy cansado.</i>;linguaturbo pt verbo
+ter;tener<br>[ter]<br>Tenho dois irmãos.<br><i>Tengo dos hermanos.</i>;linguaturbo pt verbo
+haver;haber<br>[avér]<br>Há um problema.<br><i>Hay un problema.</i>;linguaturbo pt verbo
+fazer;hacer<br>[fasér (s suave, como zumbido)]<br>O que você faz?<br><i>¿Qué haces?</i>;linguaturbo pt verbo
+ir;ir<br>[ir]<br>Vou ao mercado.<br><i>Voy al mercado.</i>;linguaturbo pt verbo
+poder;poder<br>[podér]<br>Posso entrar?<br><i>¿Puedo entrar?</i>;linguaturbo pt verbo
+dizer;decir<br>[disér (s suave)]<br>Ele diz a verdade.<br><i>Él dice la verdad.</i>;linguaturbo pt verbo
+dar;dar<br>[dar]<br>Ela dá um livro ao filho.<br><i>Ella le da un libro a su hijo.</i>;linguaturbo pt verbo
+ver;ver<br>[ver]<br>Vejo o mar daqui.<br><i>Veo el mar desde aquí.</i>;linguaturbo pt verbo
+saber;saber<br>[sabér]<br>Não sei.<br><i>No sé.</i>;linguaturbo pt verbo
+querer;querer<br>[kerér]<br>Quero um café.<br><i>Quiero un café.</i>;linguaturbo pt verbo
+ficar;"quedarse; estar situado; ponerse<br>[fikár]<br>Fico em casa hoje.<br><i>Hoy me quedo en casa.</i>";linguaturbo pt verbo
+vir;venir<br>[vir]<br>Você vem amanhã?<br><i>¿Vienes mañana?</i>;linguaturbo pt verbo
+falar;hablar<br>[falár]<br>Falo um pouco de português.<br><i>Hablo un poco de portugués.</i>;linguaturbo pt verbo
+Olá;Hola<br>[olá];linguaturbo pt frase
+Bom dia;Buenos días<br>[bon día (nasal)];linguaturbo pt frase
+Boa tarde;Buenas tardes<br>[bóa tárde];linguaturbo pt frase
+Boa noite;Buenas noches<br>[bóa nóite];linguaturbo pt frase
+Obrigado / Obrigada;Gracias (lo dice un hombre / una mujer)<br>[obrigádu / obrigáda];linguaturbo pt frase
+De nada;De nada<br>[de náda];linguaturbo pt frase
+Por favor;Por favor<br>[por favór];linguaturbo pt frase
+Desculpe;Perdón / Disculpe<br>[deskúlpe];linguaturbo pt frase
+Com licença;Con permiso<br>[kon lisénsa];linguaturbo pt frase
+Tudo bem?;¿Qué tal? / ¿Todo bien?<br>[túdu bein];linguaturbo pt frase
+Como você se chama?;¿Cómo te llamas?<br>[kómu vosê se cháma];linguaturbo pt frase
+Meu nome é...;Me llamo...<br>[méu nóme é];linguaturbo pt frase
+Muito prazer;Mucho gusto<br>[múintu prasér];linguaturbo pt frase
+Não entendo;No entiendo<br>[nãu entêndu (nasal)];linguaturbo pt frase
+Pode repetir, por favor?;¿Puede repetir, por favor?<br>[póde repetír, por favór];linguaturbo pt frase
+Fala espanhol?;¿Habla español?<br>[fála españól];linguaturbo pt frase
+Quanto custa?;¿Cuánto cuesta?<br>[kuántu kústa];linguaturbo pt frase
+Onde fica o banheiro?;¿Dónde está el baño? (en Portugal: a casa de banho)<br>[ónde fíka u bañéiru];linguaturbo pt frase
+A conta, por favor;La cuenta, por favor<br>[a kónta, por favór];linguaturbo pt frase
+Tchau / Até logo;Adiós / Hasta luego<br>[cháu / até lógu];linguaturbo pt frase
+Eu sou + [origen/profesión];Yo soy + [origen/profesión]<br>Eu sou da Espanha.;linguaturbo pt estructura
+Eu quero + [infinitivo/sustantivo];Quiero + [infinitivo/sustantivo]<br>Eu quero comprar um bilhete.;linguaturbo pt estructura
+Você pode + [infinitivo]?;¿Puede(s) + [infinitivo]?<br>Você pode me ajudar?;linguaturbo pt estructura
+Onde fica...?;¿Dónde está...?<br>Onde fica a estação?;linguaturbo pt estructura
+Eu vou + [infinitivo];Voy a + [infinitivo] (futuro próximo, sin 'a')<br>Eu vou viajar amanhã.;linguaturbo pt estructura
+Estou + [gerundio] (Brasil) / Estou a + [infinitivo] (Portugal);Estoy + [gerundio]<br>Estou trabalhando. / Estou a trabalhar.;linguaturbo pt estructura

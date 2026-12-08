@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+ser;to be (identity, origin)<br>[sehr]<br>Soy de Madrid.<br><i>I'm from Madrid.</i>;linguaturbo es verb
+estar;to be (state, location)<br>[ehs-TAR]<br>Estoy en casa.<br><i>I'm at home.</i>;linguaturbo es verb
+tener;to have<br>[teh-NEHR]<br>Tengo dos hijos.<br><i>I have two children.</i>;linguaturbo es verb
+hacer;to do / to make<br>[ah-SEHR]<br>Hoy hace calor.<br><i>It's hot today.</i>;linguaturbo es verb
+poder;can / to be able to<br>[poh-DEHR]<br>¿Puedo pagar con tarjeta?<br><i>Can I pay by card?</i>;linguaturbo es verb
+decir;"to say / to tell<br>[deh-SEER]<br>¿Cómo se dice ""apple"" en español?<br><i>How do you say ""apple"" in Spanish?</i>";linguaturbo es verb
+ir;to go<br>[eer]<br>Voy al supermercado.<br><i>I'm going to the supermarket.</i>;linguaturbo es verb
+ver;to see / to watch<br>[behr]<br>Vemos una película esta noche.<br><i>We're watching a movie tonight.</i>;linguaturbo es verb
+dar;to give<br>[dahr]<br>Dame un minuto.<br><i>Give me a minute.</i>;linguaturbo es verb
+saber;to know (facts, how to)<br>[sah-BEHR]<br>No sé nadar.<br><i>I don't know how to swim.</i>;linguaturbo es verb
+querer;to want / to love<br>[keh-REHR]<br>Quiero un café, por favor.<br><i>I want a coffee, please.</i>;linguaturbo es verb
+llegar;to arrive<br>[yeh-GAR]<br>El tren llega a las ocho.<br><i>The train arrives at eight.</i>;linguaturbo es verb
+pasar;to happen / to pass / to spend (time)<br>[pah-SAR]<br>¿Qué pasa?<br><i>What's happening?</i>;linguaturbo es verb
+deber;must / should / to owe<br>[deh-BEHR]<br>Debes descansar.<br><i>You should rest.</i>;linguaturbo es verb
+poner;to put<br>[poh-NEHR]<br>Pon la mesa, por favor.<br><i>Set the table, please.</i>;linguaturbo es verb
+Hola;Hello<br>[OH-lah];linguaturbo es phrase
+Buenos días;Good morning<br>[BWEH-nohs DEE-ahs];linguaturbo es phrase
+Buenas tardes;Good afternoon<br>[BWEH-nahs TAR-dehs];linguaturbo es phrase
+Adiós;Goodbye<br>[ah-DYOHS];linguaturbo es phrase
+Hasta luego;See you later<br>[AHS-tah LWEH-goh];linguaturbo es phrase
+Por favor;Please<br>[por fah-BOR];linguaturbo es phrase
+Gracias;Thank you<br>[GRAH-syahs];linguaturbo es phrase
+De nada;You're welcome<br>[deh NAH-dah];linguaturbo es phrase
+Perdón;Excuse me / Sorry<br>[pehr-DOHN];linguaturbo es phrase
+Lo siento;I'm sorry<br>[loh SYEHN-toh];linguaturbo es phrase
+Sí / No;Yes / No<br>[see / noh];linguaturbo es phrase
+¿Qué tal?;How are you?<br>[keh TAHL];linguaturbo es phrase
+¿Cómo te llamas?;What's your name?<br>[KOH-moh teh YAH-mahs];linguaturbo es phrase
+Me llamo...;My name is...<br>[meh YAH-moh];linguaturbo es phrase
+Mucho gusto;Nice to meet you<br>[MOO-choh GOOS-toh];linguaturbo es phrase
+¿Hablas inglés?;Do you speak English?<br>[AH-blahs een-GLEHS];linguaturbo es phrase
+No entiendo;I don't understand<br>[noh ehn-TYEHN-doh];linguaturbo es phrase
+¿Puede hablar más despacio?;Can you speak more slowly?<br>[PWEH-deh ah-BLAR mahs dehs-PAH-syoh];linguaturbo es phrase
+¿Cuánto cuesta?;How much is it?<br>[KWAHN-toh KWEHS-tah];linguaturbo es phrase
+¿Dónde está el baño?;Where is the bathroom?<br>[DOHN-deh ehs-TAH ehl BAH-nyoh];linguaturbo es phrase
+Quiero + infinitivo;"To say what you want to do: ""quiero"" + infinitive.<br>Quiero aprender español.";linguaturbo es pattern
+Voy a + infinitivo;"Near future or plans (""I'm going to"").<br>Voy a viajar mañana.";linguaturbo es pattern
+Hay + sustantivo;"Means ""there is / there are""; it doesn't change in the plural.<br>¿Hay un banco cerca?";linguaturbo es pattern
+Me gusta / Me gustan;"""I like"": ""gusta"" with one thing or a verb, ""gustan"" with several things.<br>Me gustan los perros.";linguaturbo es pattern
+Tengo que + infinitivo;"To express obligation (""I have to"").<br>Tengo que trabajar hoy.";linguaturbo es pattern
+¿Puedo + infinitivo?;"To ask for permission politely (""Can I...?"").<br>¿Puedo pagar con tarjeta?";linguaturbo es pattern

@@ -1,0 +1,97 @@
+{
+ "motor": "tipos_schema",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:21 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "paginas_con_problemas",
+  "valor": 0
+ },
+ "detalle": {
+  "paginas_revisadas": 189,
+  "paginas_con_jsonld": 183,
+  "bloques_jsonld": 183,
+  "tipos": {
+   "BreadcrumbList": 167,
+   "FAQPage": 155,
+   "Article": 108,
+   "Course": 61,
+   "CollectionPage": 14,
+   "Organization": 1,
+   "WebSite": 1,
+   "EducationalOrganization": 1
+  },
+  "sin_jsonld": [
+   "404.html",
+   "googleca7daaefe3656615.html",
+   "legal.html",
+   "privacidad.html",
+   "data/boletin/2026-W50-en.html",
+   "data/boletin/2026-W50-es.html"
+  ],
+  "sin_jsonld_total": 6,
+  "ilegibles": [],
+  "ilegibles_total": 0,
+  "campos_obligatorios_que_faltan": [],
+  "campos_obligatorios_que_faltan_total": 0,
+  "campos_recomendados_que_faltan": {
+   "Course: offers": 16,
+   "Article: datePublished, author": 26
+  },
+  "obligatorios_que_se_comprueban": {
+   "Article": [
+    "headline",
+    "image",
+    "publisher"
+   ],
+   "Course": [
+    "name",
+    "description",
+    "provider"
+   ],
+   "CollectionPage": [
+    "name"
+   ],
+   "FAQPage": [
+    "mainEntity"
+   ],
+   "BreadcrumbList": [
+    "itemListElement"
+   ],
+   "ItemList": [
+    "itemListElement"
+   ],
+   "Organization": [
+    "name",
+    "url"
+   ],
+   "HowTo": [
+    "name",
+    "step"
+   ],
+   "WebSite": [
+    "url"
+   ],
+   "WebPage": [
+    "name"
+   ]
+  },
+  "recomendados_que_se_comprueban": {
+   "Article": [
+    "datePublished",
+    "author"
+   ],
+   "Course": [
+    "offers"
+   ],
+   "Organization": [
+    "logo"
+   ],
+   "HowTo": [
+    "totalTime"
+   ]
+  },
+  "nota": "Solo informa: no cambia ninguna página."
+ }
+}

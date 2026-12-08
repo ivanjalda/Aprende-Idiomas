@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+olmak;to be / to become<br>[olmák]<br>Doktor olmak istiyorum.<br><i>I want to become a doctor.</i>;linguaturbo tr verb
+yapmak;to do / to make<br>[yapmák]<br>Ne yapıyorsun?<br><i>What are you doing?</i>;linguaturbo tr verb
+etmek;to do (auxiliary verb)<br>[etmék]<br>Teşekkür ederim.<br><i>Thank you.</i>;linguaturbo tr verb
+gitmek;to go<br>[guitmék]<br>Eve gidiyorum.<br><i>I'm going home.</i>;linguaturbo tr verb
+gelmek;to come<br>[guelmék]<br>Yarın geliyorum.<br><i>I'm coming tomorrow.</i>;linguaturbo tr verb
+demek;to say / to mean<br>[demék]<br>Bu ne demek?<br><i>What does this mean?</i>;linguaturbo tr verb
+almak;to take / to buy<br>[almák]<br>Ekmek aldım.<br><i>I bought bread.</i>;linguaturbo tr verb
+vermek;to give<br>[vermék]<br>Bana su verir misiniz?<br><i>Could you give me some water?</i>;linguaturbo tr verb
+bilmek;to know<br>[bilmék]<br>Bilmiyorum.<br><i>I don't know.</i>;linguaturbo tr verb
+istemek;to want<br>[istemék]<br>Kahve istiyorum.<br><i>I want coffee.</i>;linguaturbo tr verb
+görmek;to see<br>[görmék (ö como «eu» francesa)]<br>Seni görüyorum.<br><i>I see you.</i>;linguaturbo tr verb
+konuşmak;to speak<br>[konushmák]<br>Türkçe konuşuyorum.<br><i>I speak Turkish.</i>;linguaturbo tr verb
+anlamak;to understand<br>[anlamák]<br>Anlamıyorum.<br><i>I don't understand.</i>;linguaturbo tr verb
+yemek;to eat<br>[yemék]<br>Balık yiyorum.<br><i>I'm eating fish.</i>;linguaturbo tr verb
+sevmek;to love / to like<br>[sevmék]<br>Seni seviyorum.<br><i>I love you.</i>;linguaturbo tr verb
+Merhaba;Hello<br>[mérhaba];linguaturbo tr phrase
+Günaydın;Good morning<br>[giunaidín];linguaturbo tr phrase
+Teşekkür ederim;Thank you<br>[teshekkiúr ederím];linguaturbo tr phrase
+Lütfen;Please<br>[liútfen];linguaturbo tr phrase
+Evet;Yes<br>[evét];linguaturbo tr phrase
+Hayır;No<br>[háyer (h suave)];linguaturbo tr phrase
+Affedersiniz;Excuse me<br>[afedersinís];linguaturbo tr phrase
+Özür dilerim;I'm sorry<br>[ösiur dilerím];linguaturbo tr phrase
+Nasılsınız?;How are you?<br>[náselsenes];linguaturbo tr phrase
+İyiyim, teşekkürler;I'm fine, thanks<br>[iyiyím, teshekkiurlér];linguaturbo tr phrase
+Adım …;My name is…<br>[adém];linguaturbo tr phrase
+Tekrar eder misiniz?;Could you repeat that?<br>[tekrár edér misinís];linguaturbo tr phrase
+Ne kadar?;How much is it?<br>[ne kadár];linguaturbo tr phrase
+Tuvalet nerede?;Where is the toilet?<br>[tualét neredé];linguaturbo tr phrase
+İngilizce biliyor musunuz?;Do you know English?<br>[inguilízye biliyór musunús];linguaturbo tr phrase
+Yardım edin!;Help!<br>[yardém edín];linguaturbo tr phrase
+Hesap, lütfen;The bill, please<br>[hesáp, liútfen];linguaturbo tr phrase
+Memnun oldum;Nice to meet you<br>[memnún oldúm];linguaturbo tr phrase
+Hoşça kalın;Goodbye (said by the one leaving)<br>[hoshchá kalén];linguaturbo tr phrase
+Tamam;OK<br>[tamám];linguaturbo tr phrase
+… var / … yok;"«There is / there isn't…»; with a possessive it means «I have / I don't have».<br>Arabam var.";linguaturbo tr pattern
+… istiyorum;«I want…».<br>Bir çay istiyorum.;linguaturbo tr pattern
+… nerede?;«Where is…?»<br>Otel nerede?;linguaturbo tr pattern
+… -ı/-i seviyorum;«I love / like…» (the object takes a suffix).<br>Çayı çok seviyorum.;linguaturbo tr pattern
+verbo + -abilir miyim?;«Can I + verb?» to ask permission.<br>Fotoğraf çekebilir miyim?;linguaturbo tr pattern
+… mı / mi / mu / mü?;The particle «mi» (whose vowel changes) turns a sentence into a yes/no question.<br>Bu otobüs Taksim'e gidiyor mu?;linguaturbo tr pattern

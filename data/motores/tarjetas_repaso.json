@@ -1,0 +1,212 @@
+{
+ "motor": "tarjetas_repaso",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:21 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "mazos_disponibles",
+  "valor": 28
+ },
+ "detalle": {
+  "tarjetas_totales": 1148,
+  "regeneradas": [],
+  "sin_cambios": 28,
+  "huellas": {
+   "en": "140f6cf875c8952f",
+   "es": "f4b5cffb50598373",
+   "fr": "eddde3a88c872944",
+   "de": "8d477362236daee4",
+   "it": "ef9e31b58cb577e9",
+   "pt": "295c5d80979d7249",
+   "zh": "2acaeeb61c0c0fbd",
+   "ja": "eef8101d5e7893b2",
+   "ko": "62a29e2247cca6a6",
+   "ar": "b44503e7d6adac4c",
+   "ru": "d1c49f6372dcc9ef",
+   "hi": "2e0279bcc5d28e9b",
+   "tr": "d7d9ec01d2460625",
+   "nl": "3d2ab6df681b693a",
+   "el": "b633767c7af7a83a"
+  },
+  "mazos": {
+   "en": {
+    "es": {
+     "ruta": "descargas/tarjetas/en-es.csv",
+     "tarjetas": 41,
+     "bytes": 4049
+    }
+   },
+   "es": {
+    "en": {
+     "ruta": "descargas/tarjetas/es-en.csv",
+     "tarjetas": 41,
+     "bytes": 3949
+    }
+   },
+   "fr": {
+    "es": {
+     "ruta": "descargas/tarjetas/fr-es.csv",
+     "tarjetas": 41,
+     "bytes": 3709
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/fr-en.csv",
+     "tarjetas": 41,
+     "bytes": 3734
+    }
+   },
+   "de": {
+    "es": {
+     "ruta": "descargas/tarjetas/de-es.csv",
+     "tarjetas": 41,
+     "bytes": 4046
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/de-en.csv",
+     "tarjetas": 41,
+     "bytes": 4012
+    }
+   },
+   "it": {
+    "es": {
+     "ruta": "descargas/tarjetas/it-es.csv",
+     "tarjetas": 41,
+     "bytes": 3497
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/it-en.csv",
+     "tarjetas": 41,
+     "bytes": 3559
+    }
+   },
+   "pt": {
+    "es": {
+     "ruta": "descargas/tarjetas/pt-es.csv",
+     "tarjetas": 41,
+     "bytes": 3724
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/pt-en.csv",
+     "tarjetas": 41,
+     "bytes": 3805
+    }
+   },
+   "zh": {
+    "es": {
+     "ruta": "descargas/tarjetas/zh-es.csv",
+     "tarjetas": 41,
+     "bytes": 4222
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/zh-en.csv",
+     "tarjetas": 41,
+     "bytes": 4254
+    }
+   },
+   "ja": {
+    "es": {
+     "ruta": "descargas/tarjetas/ja-es.csv",
+     "tarjetas": 41,
+     "bytes": 4528
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/ja-en.csv",
+     "tarjetas": 41,
+     "bytes": 4485
+    }
+   },
+   "ko": {
+    "es": {
+     "ruta": "descargas/tarjetas/ko-es.csv",
+     "tarjetas": 41,
+     "bytes": 4373
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/ko-en.csv",
+     "tarjetas": 41,
+     "bytes": 4311
+    }
+   },
+   "ar": {
+    "es": {
+     "ruta": "descargas/tarjetas/ar-es.csv",
+     "tarjetas": 41,
+     "bytes": 4408
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/ar-en.csv",
+     "tarjetas": 41,
+     "bytes": 4412
+    }
+   },
+   "ru": {
+    "es": {
+     "ruta": "descargas/tarjetas/ru-es.csv",
+     "tarjetas": 41,
+     "bytes": 4027
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/ru-en.csv",
+     "tarjetas": 41,
+     "bytes": 4032
+    }
+   },
+   "hi": {
+    "es": {
+     "ruta": "descargas/tarjetas/hi-es.csv",
+     "tarjetas": 41,
+     "bytes": 4946
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/hi-en.csv",
+     "tarjetas": 41,
+     "bytes": 4887
+    }
+   },
+   "tr": {
+    "es": {
+     "ruta": "descargas/tarjetas/tr-es.csv",
+     "tarjetas": 41,
+     "bytes": 3634
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/tr-en.csv",
+     "tarjetas": 41,
+     "bytes": 3669
+    }
+   },
+   "nl": {
+    "es": {
+     "ruta": "descargas/tarjetas/nl-es.csv",
+     "tarjetas": 41,
+     "bytes": 3591
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/nl-en.csv",
+     "tarjetas": 41,
+     "bytes": 3527
+    }
+   },
+   "el": {
+    "es": {
+     "ruta": "descargas/tarjetas/el-es.csv",
+     "tarjetas": 41,
+     "bytes": 4132
+    },
+    "en": {
+     "ruta": "descargas/tarjetas/el-en.csv",
+     "tarjetas": 41,
+     "bytes": 4119
+    }
+   }
+  },
+  "indices": [
+   "guides/flashcards/index.html",
+   "guias/tarjetas/index.html"
+  ],
+  "indices_reescritos": [],
+  "anadidas_al_sitemap": 0,
+  "formato": "CSV con punto y coma, UTF-8; columnas frente;reverso;etiquetas; cabecera #separator para Anki"
+ }
+}

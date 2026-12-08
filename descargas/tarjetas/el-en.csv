@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+είμαι;to be<br>[íme]<br>Είμαι από την Ισπανία.<br><i>I'm from Spain.</i>;linguaturbo el verb
+έχω;to have<br>[éjo]<br>Έχω έναν αδερφό.<br><i>I have a brother.</i>;linguaturbo el verb
+κάνω;"to do / to make<br>[káno]<br>Τι κάνεις;<br><i>How are you? / What are you doing?</i>";linguaturbo el verb
+θέλω;to want<br>[zélo (z española)]<br>Θέλω έναν καφέ.<br><i>I want a coffee.</i>;linguaturbo el verb
+μπορώ;"can / to be able to<br>[boró]<br>Μπορώ να σας βοηθήσω;<br><i>Can I help you?</i>";linguaturbo el verb
+πάω;to go<br>[páo]<br>Πάω σπίτι.<br><i>I'm going home.</i>;linguaturbo el verb
+λέω;"to say<br>[léo]<br>Τι λες;<br><i>What are you saying?</i>";linguaturbo el verb
+ξέρω;to know<br>[kséro]<br>Δεν ξέρω.<br><i>I don't know.</i>;linguaturbo el verb
+βλέπω;to see<br>[vlépo]<br>Σε βλέπω αύριο.<br><i>See you tomorrow.</i>;linguaturbo el verb
+μιλάω;to speak<br>[miláo]<br>Μιλάω λίγα ελληνικά.<br><i>I speak a little Greek.</i>;linguaturbo el verb
+καταλαβαίνω;to understand<br>[katalavéno]<br>Δεν καταλαβαίνω.<br><i>I don't understand.</i>;linguaturbo el verb
+τρώω;to eat<br>[tróo]<br>Τρώμε στις οκτώ.<br><i>We eat at eight.</i>;linguaturbo el verb
+πίνω;to drink<br>[píno]<br>Πίνω νερό.<br><i>I drink water.</i>;linguaturbo el verb
+έρχομαι;to come<br>[érjome]<br>Έρχομαι αμέσως.<br><i>I'm coming right away.</i>;linguaturbo el verb
+αγαπώ;to love<br>[agapó]<br>Σ' αγαπώ.<br><i>I love you.</i>;linguaturbo el verb
+Γεια σας;Hello / Goodbye (formal or plural)<br>[ia sas];linguaturbo el phrase
+Γεια σου;Hi / Bye (informal)<br>[ia su];linguaturbo el phrase
+Καλημέρα;Good morning<br>[kaliméra];linguaturbo el phrase
+Καλησπέρα;Good evening<br>[kalispéra];linguaturbo el phrase
+Καληνύχτα;Good night<br>[kaliníjta];linguaturbo el phrase
+Ευχαριστώ;Thank you<br>[efjaristó];linguaturbo el phrase
+Παρακαλώ;Please / You're welcome<br>[parakaló];linguaturbo el phrase
+Ναι;Yes<br>[ne];linguaturbo el phrase
+Όχι;No<br>[óji];linguaturbo el phrase
+Συγγνώμη;Sorry / Excuse me<br>[signómi];linguaturbo el phrase
+"Τι κάνετε;";How are you? (formal)<br>[ti kánete];linguaturbo el phrase
+Καλά, ευχαριστώ;Fine, thanks<br>[kalá, efjaristó];linguaturbo el phrase
+Με λένε …;My name is…<br>[me léne];linguaturbo el phrase
+"Πόσο κάνει;";How much is it?<br>[póso káni];linguaturbo el phrase
+"Πού είναι η τουαλέτα;";Where is the toilet?<br>[pu íne i tualéta];linguaturbo el phrase
+"Μιλάτε αγγλικά;";Do you speak English?<br>[miláte angliká];linguaturbo el phrase
+Βοήθεια!;Help!<br>[voízia];linguaturbo el phrase
+Τον λογαριασμό, παρακαλώ;The bill, please<br>[ton logariazmó, parakaló];linguaturbo el phrase
+Χάρηκα;Nice to meet you<br>[járika];linguaturbo el phrase
+Εντάξει;OK<br>[endáksi];linguaturbo el phrase
+Θέλω να + verbo;«I want to + verb». Greek has no infinitive: it uses «να» + a conjugated verb.<br>Θέλω να πάω στην Αθήνα.;linguaturbo el pattern
+"Πού είναι …;";"«Where is…?». Note: the Greek question mark is «;».<br>Πού είναι το μετρό;";linguaturbo el pattern
+Μου αρέσει …;«I like…», built like Spanish «me gusta» (plural: μου αρέσουν).<br>Μου αρέσει η Ελλάδα.;linguaturbo el pattern
+"Μπορώ να …;";"«Can I…?» to ask permission.<br>Μπορώ να πληρώσω με κάρτα;";linguaturbo el pattern
+"Υπάρχει … ;";"«Is there…?» to ask whether something is nearby.<br>Υπάρχει φαρμακείο εδώ κοντά;";linguaturbo el pattern
+Δεν + verbo;Negation: «δεν» before the verb, like «not».<br>Δεν καταλαβαίνω.;linguaturbo el pattern

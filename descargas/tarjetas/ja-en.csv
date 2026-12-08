@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+する;to do<br>[suru]<br>毎日勉強します。(Mainichi benkyō shimasu.)<br><i>I study every day.</i>;linguaturbo ja verb
+ある;to exist, there is (things)<br>[aru]<br>近くに駅があります。(Chikaku ni eki ga arimasu.)<br><i>There is a station nearby.</i>;linguaturbo ja verb
+いる;to exist, to be (people and animals)<br>[iru]<br>公園に子どもがいます。(Kōen ni kodomo ga imasu.)<br><i>There are children in the park.</i>;linguaturbo ja verb
+なる;to become<br>[naru]<br>医者になりたいです。(Isha ni naritai desu.)<br><i>I want to become a doctor.</i>;linguaturbo ja verb
+行く;to go<br>[iku]<br>明日東京に行きます。(Ashita Tōkyō ni ikimasu.)<br><i>I'm going to Tokyo tomorrow.</i>;linguaturbo ja verb
+来る;to come<br>[kuru]<br>友だちが来ます。(Tomodachi ga kimasu.)<br><i>A friend is coming.</i>;linguaturbo ja verb
+言う;to say<br>[iu]<br>もう一度言ってください。(Mō ichido itte kudasai.)<br><i>Please say it again.</i>;linguaturbo ja verb
+見る;to see, to watch<br>[miru]<br>テレビを見ます。(Terebi o mimasu.)<br><i>I watch TV.</i>;linguaturbo ja verb
+食べる;to eat<br>[taberu]<br>すしを食べます。(Sushi o tabemasu.)<br><i>I eat sushi.</i>;linguaturbo ja verb
+飲む;to drink<br>[nomu]<br>水を飲みます。(Mizu o nomimasu.)<br><i>I drink water.</i>;linguaturbo ja verb
+分かる;to understand<br>[wakaru]<br>分かりません。(Wakarimasen.)<br><i>I don't understand.</i>;linguaturbo ja verb
+思う;to think<br>[omou]<br>いいと思います。(Ii to omoimasu.)<br><i>I think it's good.</i>;linguaturbo ja verb
+知る;to know<br>[shiru]<br>彼を知っています。(Kare o shitte imasu.)<br><i>I know him.</i>;linguaturbo ja verb
+できる;can, to be able to<br>[dekiru]<br>日本語ができます。(Nihongo ga dekimasu.)<br><i>I can speak Japanese.</i>;linguaturbo ja verb
+話す;to speak<br>[hanasu]<br>少し日本語を話します。(Sukoshi Nihongo o hanashimasu.)<br><i>I speak a little Japanese.</i>;linguaturbo ja verb
+こんにちは;Hello / Good afternoon<br>[konnichiwa];linguaturbo ja phrase
+おはようございます;Good morning<br>[ohayō gozaimasu];linguaturbo ja phrase
+こんばんは;Good evening<br>[konbanwa];linguaturbo ja phrase
+ありがとうございます;Thank you very much<br>[arigatō gozaimasu];linguaturbo ja phrase
+すみません;Excuse me / Sorry<br>[sumimasen];linguaturbo ja phrase
+ごめんなさい;I'm sorry<br>[gomen nasai];linguaturbo ja phrase
+はい / いいえ;Yes / No<br>[hai / iie];linguaturbo ja phrase
+お願いします;Please<br>[onegai shimasu];linguaturbo ja phrase
+はじめまして;Nice to meet you<br>[hajimemashite];linguaturbo ja phrase
+よろしくお願いします;Pleased to meet you / I appreciate your help<br>[yoroshiku onegai shimasu];linguaturbo ja phrase
+私は…です;I am...<br>[watashi wa … desu];linguaturbo ja phrase
+分かりません;I don't understand<br>[wakarimasen];linguaturbo ja phrase
+もう一度お願いします;Once more, please<br>[mō ichido onegai shimasu];linguaturbo ja phrase
+英語を話せますか;Do you speak English?<br>[eigo o hanasemasu ka];linguaturbo ja phrase
+いくらですか;How much is it?<br>[ikura desu ka];linguaturbo ja phrase
+これをください;This one, please<br>[kore o kudasai];linguaturbo ja phrase
+トイレはどこですか;Where is the restroom?<br>[toire wa doko desu ka];linguaturbo ja phrase
+お会計お願いします;The check, please<br>[okaikei onegai shimasu];linguaturbo ja phrase
+いただきます;Said before eating<br>[itadakimasu];linguaturbo ja phrase
+さようなら;Goodbye<br>[sayōnara];linguaturbo ja phrase
+A は B です;A is B<br>私は学生です。(Watashi wa gakusei desu.);linguaturbo ja pattern
+… ですか？;Question: add か (ka) at the end<br>これは何ですか。(Kore wa nan desu ka?);linguaturbo ja pattern
+[sustantivo] をください;[Noun], please<br>水をください。(Mizu o kudasai.);linguaturbo ja pattern
+[verbo en forma -te] ください;Please do [something]<br>ゆっくり話してください。(Yukkuri hanashite kudasai.);linguaturbo ja pattern
+[lugar] はどこですか;Where is [place]?<br>駅はどこですか。(Eki wa doko desu ka?);linguaturbo ja pattern
+[verbo -masu sin masu] たいです;I want to + [verb]<br>日本に行きたいです。(Nihon ni ikitai desu.);linguaturbo ja pattern

@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+是;to be (identity)<br>[shì]<br>我是老师。(Wǒ shì lǎoshī.)<br><i>I am a teacher.</i>;linguaturbo zh verb
+有;"to have; there is<br>[yǒu]<br>我有两个哥哥。(Wǒ yǒu liǎng ge gēge.)<br><i>I have two older brothers.</i>";linguaturbo zh verb
+在;to be at/in<br>[zài]<br>我在家。(Wǒ zài jiā.)<br><i>I'm at home.</i>;linguaturbo zh verb
+去;to go<br>[qù]<br>我去北京。(Wǒ qù Běijīng.)<br><i>I'm going to Beijing.</i>;linguaturbo zh verb
+来;to come<br>[lái]<br>他明天来。(Tā míngtiān lái.)<br><i>He's coming tomorrow.</i>;linguaturbo zh verb
+说;"to speak; to say<br>[shuō]<br>我说一点儿中文。(Wǒ shuō yìdiǎnr Zhōngwén.)<br><i>I speak a little Chinese.</i>";linguaturbo zh verb
+要;"to want; to need<br>[yào]<br>我要一杯咖啡。(Wǒ yào yì bēi kāfēi.)<br><i>I want a coffee.</i>";linguaturbo zh verb
+想;"would like to; to think; to miss<br>[xiǎng]<br>我想去中国。(Wǒ xiǎng qù Zhōngguó.)<br><i>I'd like to go to China.</i>";linguaturbo zh verb
+看;"to look; to watch; to read<br>[kàn]<br>我们看电影吧。(Wǒmen kàn diànyǐng ba.)<br><i>Let's watch a movie.</i>";linguaturbo zh verb
+做;to do, to make<br>[zuò]<br>你做什么工作？(Nǐ zuò shénme gōngzuò?)<br><i>What do you do for work?</i>;linguaturbo zh verb
+吃;to eat<br>[chī]<br>我们吃饭吧。(Wǒmen chī fàn ba.)<br><i>Let's eat.</i>;linguaturbo zh verb
+知道;to know (a fact)<br>[zhīdào]<br>我不知道。(Wǒ bù zhīdào.)<br><i>I don't know.</i>;linguaturbo zh verb
+会;"can (learned skill); will<br>[huì]<br>你会说英语吗？(Nǐ huì shuō Yīngyǔ ma?)<br><i>Can you speak English?</i>";linguaturbo zh verb
+能;can, to be able to<br>[néng]<br>我能进来吗？(Wǒ néng jìnlái ma?)<br><i>May I come in?</i>;linguaturbo zh verb
+喜欢;to like<br>[xǐhuan]<br>我喜欢中国菜。(Wǒ xǐhuan Zhōngguó cài.)<br><i>I like Chinese food.</i>;linguaturbo zh verb
+你好;Hello<br>[nǐ hǎo];linguaturbo zh phrase
+早上好;Good morning<br>[zǎoshang hǎo];linguaturbo zh phrase
+谢谢;Thank you<br>[xièxie];linguaturbo zh phrase
+不客气;You're welcome<br>[bú kèqi];linguaturbo zh phrase
+对不起;I'm sorry<br>[duìbuqǐ];linguaturbo zh phrase
+没关系;It's okay / No problem<br>[méi guānxi];linguaturbo zh phrase
+请;Please (inviting someone to do something)<br>[qǐng];linguaturbo zh phrase
+是 / 不是;Yes (it is) / No (it isn't)<br>[shì / bú shì];linguaturbo zh phrase
+你叫什么名字？;What's your name?<br>[nǐ jiào shénme míngzi?];linguaturbo zh phrase
+我叫…;My name is...<br>[wǒ jiào…];linguaturbo zh phrase
+很高兴认识你;Nice to meet you<br>[hěn gāoxìng rènshi nǐ];linguaturbo zh phrase
+我是西班牙人;I'm Spanish<br>[wǒ shì Xībānyá rén];linguaturbo zh phrase
+我听不懂;I don't understand (what I hear)<br>[wǒ tīng bu dǒng];linguaturbo zh phrase
+请再说一遍;Please say it again<br>[qǐng zài shuō yí biàn];linguaturbo zh phrase
+你会说西班牙语吗？;Do you speak Spanish?<br>[nǐ huì shuō Xībānyáyǔ ma?];linguaturbo zh phrase
+多少钱？;How much is it?<br>[duōshao qián?];linguaturbo zh phrase
+太贵了;It's too expensive<br>[tài guì le];linguaturbo zh phrase
+洗手间在哪儿？;Where is the restroom?<br>[xǐshǒujiān zài nǎr?];linguaturbo zh phrase
+买单;The check, please<br>[mǎidān];linguaturbo zh phrase
+再见;Goodbye<br>[zàijiàn];linguaturbo zh phrase
+A 是 B;A is B<br>我是学生。(Wǒ shì xuésheng.);linguaturbo zh pattern
+… 吗？;Yes/no question: add 吗 (ma) at the end<br>你忙吗？(Nǐ máng ma?);linguaturbo zh pattern
+Sujeto + 在 + lugar + verbo;Do something at a place (place comes before the verb)<br>我在银行工作。(Wǒ zài yínháng gōngzuò.);linguaturbo zh pattern
+我想 + verbo;I'd like to + verb<br>我想喝茶。(Wǒ xiǎng hē chá.);linguaturbo zh pattern
+Verbo + 了;Completed action<br>我买了一本书。(Wǒ mǎile yì běn shū.);linguaturbo zh pattern
+Número + clasificador + sustantivo;Counting things: always with a measure word (个 is the most common)<br>三个人 (sān ge rén) · 一杯水 (yì bēi shuǐ);linguaturbo zh pattern

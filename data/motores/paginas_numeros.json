@@ -1,0 +1,88 @@
+{
+ "motor": "paginas_numeros",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:21 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "paginas_totales",
+  "valor": 28
+ },
+ "detalle": {
+  "nuevas": [],
+  "nuevas_en_esta_ejecucion": 0,
+  "ya_existian": 28,
+  "idiomas": 15,
+  "sin_pagina_en_el_mismo_idioma": [
+   "en (versión EN)",
+   "es (versión ES)"
+  ],
+  "anadidas_al_sitemap": 0,
+  "paginas": {
+   "en": {
+    "en": null,
+    "es": "guias/numeros/los-numeros-en-ingles.html"
+   },
+   "es": {
+    "en": "guides/numbers/numbers-in-spanish.html",
+    "es": null
+   },
+   "fr": {
+    "en": "guides/numbers/numbers-in-french.html",
+    "es": "guias/numeros/los-numeros-en-frances.html"
+   },
+   "de": {
+    "en": "guides/numbers/numbers-in-german.html",
+    "es": "guias/numeros/los-numeros-en-aleman.html"
+   },
+   "it": {
+    "en": "guides/numbers/numbers-in-italian.html",
+    "es": "guias/numeros/los-numeros-en-italiano.html"
+   },
+   "pt": {
+    "en": "guides/numbers/numbers-in-portuguese.html",
+    "es": "guias/numeros/los-numeros-en-portugues.html"
+   },
+   "zh": {
+    "en": "guides/numbers/numbers-in-mandarin-chinese.html",
+    "es": "guias/numeros/los-numeros-en-chino-mandarin.html"
+   },
+   "ja": {
+    "en": "guides/numbers/numbers-in-japanese.html",
+    "es": "guias/numeros/los-numeros-en-japones.html"
+   },
+   "ko": {
+    "en": "guides/numbers/numbers-in-korean.html",
+    "es": "guias/numeros/los-numeros-en-coreano.html"
+   },
+   "ar": {
+    "en": "guides/numbers/numbers-in-arabic-modern-standard.html",
+    "es": "guias/numeros/los-numeros-en-arabe-estandar-moderno.html"
+   },
+   "ru": {
+    "en": "guides/numbers/numbers-in-russian.html",
+    "es": "guias/numeros/los-numeros-en-ruso.html"
+   },
+   "hi": {
+    "en": "guides/numbers/numbers-in-hindi.html",
+    "es": "guias/numeros/los-numeros-en-hindi.html"
+   },
+   "tr": {
+    "en": "guides/numbers/numbers-in-turkish.html",
+    "es": "guias/numeros/los-numeros-en-turco.html"
+   },
+   "nl": {
+    "en": "guides/numbers/numbers-in-dutch.html",
+    "es": "guias/numeros/los-numeros-en-neerlandes.html"
+   },
+   "el": {
+    "en": "guides/numbers/numbers-in-greek.html",
+    "es": "guias/numeros/los-numeros-en-griego.html"
+   }
+  },
+  "indices": [
+   "guides/numbers/index.html",
+   "guias/numeros/index.html"
+  ]
+ }
+}

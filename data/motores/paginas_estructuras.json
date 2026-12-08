@@ -1,0 +1,94 @@
+{
+ "motor": "paginas_estructuras",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:21 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "paginas_totales",
+  "valor": 10
+ },
+ "detalle": {
+  "nuevas_hoy": 10,
+  "nuevas_en_esta_ejecucion": 10,
+  "maximo_por_dia": 10,
+  "creadas_en_el_dia": {
+   "fecha": "2026-12-08",
+   "n": 10
+  },
+  "pendientes_por_crear": 84,
+  "anadidas_al_sitemap": 0,
+  "nuevas": [
+   "guias/estructuras/i-want-to-verb-en-ingles.html",
+   "guides/patterns/quiero-infinitivo-in-spanish.html",
+   "guides/patterns/je-voudrais-nom-infinitif-in-french.html",
+   "guias/estructuras/je-voudrais-nom-infinitif-en-frances.html",
+   "guides/patterns/ich-mochte-akkusativ-infinitiv-in-german.html",
+   "guias/estructuras/ich-mochte-akkusativ-infinitiv-en-aleman.html",
+   "guides/patterns/vorrei-nome-infinito-in-italian.html",
+   "guias/estructuras/vorrei-nome-infinito-en-italiano.html",
+   "guides/patterns/eu-sou-origen-profesion-in-portuguese.html",
+   "guias/estructuras/eu-sou-origen-profesion-en-portugues.html"
+  ],
+  "paginas": [
+   {
+    "k": "en:I want to + verb",
+    "lang": "en",
+    "w": "I want to + verb",
+    "en": null,
+    "es": "guias/estructuras/i-want-to-verb-en-ingles.html",
+    "txt_en": "I want to + verb",
+    "txt_es": "I want to + verb"
+   },
+   {
+    "k": "es:Quiero + infinitivo",
+    "lang": "es",
+    "w": "Quiero + infinitivo",
+    "en": "guides/patterns/quiero-infinitivo-in-spanish.html",
+    "es": null,
+    "txt_en": "Quiero + infinitivo",
+    "txt_es": "Quiero + infinitivo"
+   },
+   {
+    "k": "fr:Je voudrais + nom / infinitif",
+    "lang": "fr",
+    "w": "Je voudrais + nom / infinitif",
+    "en": "guides/patterns/je-voudrais-nom-infinitif-in-french.html",
+    "es": "guias/estructuras/je-voudrais-nom-infinitif-en-frances.html",
+    "txt_en": "Je voudrais + nom / infinitif",
+    "txt_es": "Je voudrais + nom / infinitif"
+   },
+   {
+    "k": "de:Ich möchte + Akkusativ / Infinitiv",
+    "lang": "de",
+    "w": "Ich möchte + Akkusativ / Infinitiv",
+    "en": "guides/patterns/ich-mochte-akkusativ-infinitiv-in-german.html",
+    "es": "guias/estructuras/ich-mochte-akkusativ-infinitiv-en-aleman.html",
+    "txt_en": "Ich möchte + Akkusativ / Infinitiv",
+    "txt_es": "Ich möchte + Akkusativ / Infinitiv"
+   },
+   {
+    "k": "it:Vorrei + nome / infinito",
+    "lang": "it",
+    "w": "Vorrei + nome / infinito",
+    "en": "guides/patterns/vorrei-nome-infinito-in-italian.html",
+    "es": "guias/estructuras/vorrei-nome-infinito-en-italiano.html",
+    "txt_en": "Vorrei + nome / infinito",
+    "txt_es": "Vorrei + nome / infinito"
+   },
+   {
+    "k": "pt:Eu sou + [origen/profesión]",
+    "lang": "pt",
+    "w": "Eu sou + [origen/profesión]",
+    "en": "guides/patterns/eu-sou-origen-profesion-in-portuguese.html",
+    "es": "guias/estructuras/eu-sou-origen-profesion-en-portugues.html",
+    "txt_en": "Eu sou + [origen/profesión]",
+    "txt_es": "Eu sou + [origen/profesión]"
+   }
+  ],
+  "indices": [
+   "guides/patterns/index.html",
+   "guias/estructuras/index.html"
+  ]
+ }
+}

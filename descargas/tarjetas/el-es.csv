@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+είμαι;ser / estar<br>[íme]<br>Είμαι από την Ισπανία.<br><i>Soy de España.</i>;linguaturbo el verbo
+έχω;tener<br>[éjo]<br>Έχω έναν αδερφό.<br><i>Tengo un hermano.</i>;linguaturbo el verbo
+κάνω;"hacer<br>[káno]<br>Τι κάνεις;<br><i>¿Qué tal? / ¿Qué haces?</i>";linguaturbo el verbo
+θέλω;querer<br>[zélo (z española)]<br>Θέλω έναν καφέ.<br><i>Quiero un café.</i>;linguaturbo el verbo
+μπορώ;"poder<br>[boró]<br>Μπορώ να σας βοηθήσω;<br><i>¿Puedo ayudarle?</i>";linguaturbo el verbo
+πάω;ir<br>[páo]<br>Πάω σπίτι.<br><i>Voy a casa.</i>;linguaturbo el verbo
+λέω;"decir<br>[léo]<br>Τι λες;<br><i>¿Qué dices?</i>";linguaturbo el verbo
+ξέρω;saber<br>[kséro]<br>Δεν ξέρω.<br><i>No lo sé.</i>;linguaturbo el verbo
+βλέπω;ver<br>[vlépo]<br>Σε βλέπω αύριο.<br><i>Te veo mañana.</i>;linguaturbo el verbo
+μιλάω;hablar<br>[miláo]<br>Μιλάω λίγα ελληνικά.<br><i>Hablo un poco de griego.</i>;linguaturbo el verbo
+καταλαβαίνω;entender<br>[katalavéno]<br>Δεν καταλαβαίνω.<br><i>No entiendo.</i>;linguaturbo el verbo
+τρώω;comer<br>[tróo]<br>Τρώμε στις οκτώ.<br><i>Comemos a las ocho.</i>;linguaturbo el verbo
+πίνω;beber<br>[píno]<br>Πίνω νερό.<br><i>Bebo agua.</i>;linguaturbo el verbo
+έρχομαι;venir<br>[érjome]<br>Έρχομαι αμέσως.<br><i>Vengo enseguida.</i>;linguaturbo el verbo
+αγαπώ;amar / querer<br>[agapó]<br>Σ' αγαπώ.<br><i>Te quiero.</i>;linguaturbo el verbo
+Γεια σας;Hola / Adiós (formal o a varios)<br>[ia sas];linguaturbo el frase
+Γεια σου;Hola / Adiós (informal)<br>[ia su];linguaturbo el frase
+Καλημέρα;Buenos días<br>[kaliméra];linguaturbo el frase
+Καλησπέρα;Buenas tardes<br>[kalispéra];linguaturbo el frase
+Καληνύχτα;Buenas noches (al despedirse)<br>[kaliníjta];linguaturbo el frase
+Ευχαριστώ;Gracias<br>[efjaristó];linguaturbo el frase
+Παρακαλώ;Por favor / De nada<br>[parakaló];linguaturbo el frase
+Ναι;Sí<br>[ne];linguaturbo el frase
+Όχι;No<br>[óji];linguaturbo el frase
+Συγγνώμη;Perdón / Disculpe<br>[signómi];linguaturbo el frase
+"Τι κάνετε;";¿Cómo está usted?<br>[ti kánete];linguaturbo el frase
+Καλά, ευχαριστώ;Bien, gracias<br>[kalá, efjaristó];linguaturbo el frase
+Με λένε …;Me llamo…<br>[me léne];linguaturbo el frase
+"Πόσο κάνει;";¿Cuánto cuesta?<br>[póso káni];linguaturbo el frase
+"Πού είναι η τουαλέτα;";¿Dónde está el baño?<br>[pu íne i tualéta];linguaturbo el frase
+"Μιλάτε αγγλικά;";¿Habla inglés?<br>[miláte angliká];linguaturbo el frase
+Βοήθεια!;¡Ayuda!<br>[voízia];linguaturbo el frase
+Τον λογαριασμό, παρακαλώ;La cuenta, por favor<br>[ton logariazmó, parakaló];linguaturbo el frase
+Χάρηκα;Encantado / Encantada<br>[járika];linguaturbo el frase
+Εντάξει;Vale / De acuerdo<br>[endáksi];linguaturbo el frase
+Θέλω να + verbo;«Quiero + verbo». En griego no hay infinitivo: se usa «να» + verbo conjugado.<br>Θέλω να πάω στην Αθήνα.;linguaturbo el estructura
+"Πού είναι …;";"«¿Dónde está…?». Ojo: en griego el signo de interrogación es «;».<br>Πού είναι το μετρό;";linguaturbo el estructura
+Μου αρέσει …;«Me gusta…», igual que en español (en plural: μου αρέσουν).<br>Μου αρέσει η Ελλάδα.;linguaturbo el estructura
+"Μπορώ να …;";"«¿Puedo…?» para pedir permiso.<br>Μπορώ να πληρώσω με κάρτα;";linguaturbo el estructura
+"Υπάρχει … ;";"«¿Hay…?» para preguntar si existe algo cerca.<br>Υπάρχει φαρμακείο εδώ κοντά;";linguaturbo el estructura
+Δεν + verbo;Negación: «δεν» delante del verbo, como «no» en español.<br>Δεν καταλαβαίνω.;linguaturbo el estructura

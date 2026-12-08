@@ -44,7 +44,10 @@ MOTORES_LOTE1 = ["como_se_dice", "podcast", "imagen_diaria", "enlaces", "seo", "
 # lote 2 (motores_extra2.py): primero los que crean cosas, despues los que informan
 MOTORES_LOTE2 = ["boletin", "pin_diario", "og_idiomas", "revision_tecnica", "enlazado", "feed", "huecos", "duplicados",
                  "claves_traduccion", "tamano_repo"]
-MOTORES = MOTORES_LOTE1 + MOTORES_LOTE2 + ["resumen"]
+# lote 3 (motores_extra3.py): primero los que crean paginas, archivos y videos, despues los que auditan
+MOTORES_LOTE3 = ["paginas_verbos", "paginas_estructuras", "paginas_numeros", "comparativas_examenes", "tarjetas_repaso", "guion_video",
+                 "video_diario", "sitemap_imagenes", "hreflang_pares", "tipos_schema"]
+MOTORES = MOTORES_LOTE1 + MOTORES_LOTE2 + MOTORES_LOTE3 + ["resumen"]
 
 
 # ------------------------------------------------------------------ utilidades
@@ -1162,7 +1165,8 @@ def resumen():
     sin_hoy = sorted([k for k in MOTORES if k != "resumen" and not nuevos.get(k, {}).get("hoy")])
     total = contar_motores()
     resultado("resumen", "motores_que_funcionaron_hoy", len(hoy_ok),
-              {"motores_total": total, "motores_nuevos_lote_1": len(MOTORES_LOTE1) + 1, "motores_nuevos_lote_2": len(MOTORES_LOTE2), "funcionaron_hoy": hoy_ok,
+              {"motores_total": total, "motores_nuevos_lote_1": len(MOTORES_LOTE1) + 1, "motores_nuevos_lote_2": len(MOTORES_LOTE2),
+               "motores_nuevos_lote_3": len(MOTORES_LOTE3), "funcionaron_hoy": hoy_ok,
                "con_avisos_hoy": hoy_aviso, "sin_ejecutar_hoy": sin_hoy,
                "metricas_nuevos": {k: v["metrica"] for k, v in nuevos.items()}, "kit": kit,
                "motor_diario": {"ultima_ejecucion": est.get("ultima_ejecucion"), "motores": diario}})
@@ -1179,6 +1183,11 @@ def _todas_las_funciones():
     try:
         import motores_extra2
         f.update(motores_extra2.FUNCIONES_LOTE2)
+    except ImportError:
+        pass
+    try:
+        import motores_extra3
+        f.update(motores_extra3.FUNCIONES_LOTE3)
     except ImportError:
         pass
     return f

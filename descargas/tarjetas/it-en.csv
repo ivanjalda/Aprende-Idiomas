@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+essere;to be<br>[ésere]<br>Sono stanco.<br><i>I am tired.</i>;linguaturbo it verb
+avere;to have<br>[avére]<br>Ho fame.<br><i>I am hungry.</i>;linguaturbo it verb
+fare;to do / to make<br>[fáre]<br>Che cosa fai?<br><i>What are you doing?</i>;linguaturbo it verb
+dire;to say<br>[díre]<br>Che cosa dici?<br><i>What are you saying?</i>;linguaturbo it verb
+potere;can / to be able to<br>[potére]<br>Posso entrare?<br><i>May I come in?</i>;linguaturbo it verb
+volere;to want<br>[volére]<br>Voglio un gelato.<br><i>I want an ice cream.</i>;linguaturbo it verb
+sapere;to know<br>[sapére]<br>Non lo so.<br><i>I don't know.</i>;linguaturbo it verb
+stare;to be / to stay<br>[stáre]<br>Come stai?<br><i>How are you?</i>;linguaturbo it verb
+dovere;must / to have to<br>[dovére]<br>Devo andare.<br><i>I have to go.</i>;linguaturbo it verb
+vedere;to see<br>[vedére]<br>Ci vediamo domani.<br><i>See you tomorrow.</i>;linguaturbo it verb
+andare;to go<br>[andáre]<br>Andiamo al mare.<br><i>Let's go to the sea.</i>;linguaturbo it verb
+venire;to come<br>[veníre]<br>Vieni con me?<br><i>Are you coming with me?</i>;linguaturbo it verb
+dare;to give<br>[dáre]<br>Mi dai il sale?<br><i>Can you pass me the salt?</i>;linguaturbo it verb
+parlare;to speak<br>[parláre]<br>Parli spagnolo?<br><i>Do you speak Spanish?</i>;linguaturbo it verb
+prendere;to take<br>[préndere]<br>Prendo un caffè.<br><i>I'll have a coffee.</i>;linguaturbo it verb
+Ciao;Hi / Bye<br>[chao];linguaturbo it phrase
+Buongiorno;Good morning<br>[buonyórno];linguaturbo it phrase
+Buonasera;Good evening<br>[buonaséra];linguaturbo it phrase
+Arrivederci;Goodbye<br>[arrivedérchi];linguaturbo it phrase
+A dopo;See you later<br>[a dópo];linguaturbo it phrase
+Per favore;Please<br>[per favóre];linguaturbo it phrase
+Grazie;Thank you<br>[grátsie];linguaturbo it phrase
+Prego;You're welcome<br>[prégo];linguaturbo it phrase
+Scusi;Excuse me<br>[skúsi];linguaturbo it phrase
+Mi dispiace;I'm sorry<br>[mi dispiáche];linguaturbo it phrase
+Sì / No;Yes / No<br>[si / no];linguaturbo it phrase
+Come stai?;How are you?<br>[cóme stái];linguaturbo it phrase
+Mi chiamo...;My name is...<br>[mi kiámo];linguaturbo it phrase
+Piacere;Nice to meet you<br>[piachére];linguaturbo it phrase
+Parli spagnolo?;Do you speak Spanish?<br>[párli spañólo];linguaturbo it phrase
+Non capisco;I don't understand<br>[non capísco];linguaturbo it phrase
+Può parlare più lentamente?;Can you speak more slowly?<br>[puó parláre piú lentaménte];linguaturbo it phrase
+Quanto costa?;How much is it?<br>[cuánto cósta];linguaturbo it phrase
+Dov'è il bagno?;Where is the bathroom?<br>[dové il baño];linguaturbo it phrase
+Il conto, per favore;The bill, please<br>[il cónto, per favóre];linguaturbo it phrase
+Vorrei + nome / infinito;"Polite way to ask for something (""I would like"").<br>Vorrei un caffè, per favore.";linguaturbo it pattern
+C'è / Ci sono;"Means ""there is / there are"": ""c'è"" singular, ""ci sono"" plural.<br>C'è una farmacia qui vicino?";linguaturbo it pattern
+Posso + infinito?;"To ask for permission (""Can I...?"").<br>Posso pagare con la carta?";linguaturbo it pattern
+Devo + infinito;"To express obligation (""I have to"").<br>Devo partire domani.";linguaturbo it pattern
+Mi piace / Mi piacciono;"""I like"": ""piace"" with one thing, ""piacciono"" with several.<br>Mi piace la pizza.";linguaturbo it pattern
+Sto + gerundio;"Action in progress, like ""I am"" + -ing.<br>Sto mangiando.";linguaturbo it pattern

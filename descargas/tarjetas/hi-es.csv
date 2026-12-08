@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+होना;ser / estar<br>[hónaa]<br>मैं ठीक हूँ।<br><i>Estoy bien.</i>;linguaturbo hi verbo
+करना;hacer<br>[karnaa]<br>आप क्या करते हैं?<br><i>¿A qué se dedica usted?</i>;linguaturbo hi verbo
+जाना;ir<br>[jaanaa]<br>मैं घर जा रहा हूँ।<br><i>Voy a casa.</i>;linguaturbo hi verbo
+आना;venir<br>[aanaa]<br>वह कल आएगा।<br><i>Él vendrá mañana.</i>;linguaturbo hi verbo
+देना;dar<br>[denaa]<br>मुझे पानी दीजिए।<br><i>Deme agua, por favor.</i>;linguaturbo hi verbo
+लेना;tomar / coger<br>[lenaa]<br>मैं चाय लूँगा।<br><i>Tomaré té.</i>;linguaturbo hi verbo
+कहना;decir<br>[kahnaa]<br>उसने क्या कहा?<br><i>¿Qué dijo?</i>;linguaturbo hi verbo
+देखना;ver / mirar<br>[dekhnaa]<br>मैं फ़िल्म देख रहा हूँ।<br><i>Estoy viendo una película.</i>;linguaturbo hi verbo
+खाना;comer<br>[khaanaa]<br>हम खाना खा रहे हैं।<br><i>Estamos comiendo.</i>;linguaturbo hi verbo
+पीना;beber<br>[piinaa]<br>मैं पानी पीता हूँ।<br><i>Bebo agua.</i>;linguaturbo hi verbo
+बोलना;hablar<br>[bolnaa]<br>क्या आप अंग्रेज़ी बोलते हैं?<br><i>¿Habla usted inglés?</i>;linguaturbo hi verbo
+समझना;entender<br>[samajhnaa]<br>मैं समझता हूँ।<br><i>Entiendo.</i>;linguaturbo hi verbo
+चाहना;querer / desear<br>[chaahnaa]<br>मैं चाय चाहता हूँ।<br><i>Quiero té.</i>;linguaturbo hi verbo
+सकना;poder (auxiliar)<br>[saknaa]<br>मैं हिंदी बोल सकता हूँ।<br><i>Puedo hablar hindi.</i>;linguaturbo hi verbo
+रहना;vivir / quedarse<br>[rahnaa]<br>मैं दिल्ली में रहता हूँ।<br><i>Vivo en Delhi.</i>;linguaturbo hi verbo
+नमस्ते;Hola / Adiós<br>[namasté];linguaturbo hi frase
+धन्यवाद;Gracias<br>[dhanyavaad];linguaturbo hi frase
+शुक्रिया;Gracias (coloquial)<br>[shukriyaa];linguaturbo hi frase
+हाँ;Sí<br>[haan (nasal)];linguaturbo hi frase
+नहीं;No<br>[nahíin];linguaturbo hi frase
+माफ़ कीजिए;Perdone / Disculpe<br>[maaf kíijie];linguaturbo hi frase
+आप कैसे हैं?;"¿Cómo está usted? (a un hombre; a una mujer: कैसी, kéisii)<br>[aap kéise hain]";linguaturbo hi frase
+मैं ठीक हूँ;Estoy bien<br>[main thiik huun];linguaturbo hi frase
+मेरा नाम … है;Me llamo…<br>[meraa naam … hai];linguaturbo hi frase
+आपका नाम क्या है?;¿Cómo se llama usted?<br>[aapkaa naam kyaa hai];linguaturbo hi frase
+मुझे समझ नहीं आया;No lo he entendido<br>[mujhe samajh nahíin aayaa];linguaturbo hi frase
+यह कितने का है?;¿Cuánto cuesta esto?<br>[yah kitne kaa hai];linguaturbo hi frase
+टॉयलेट कहाँ है?;¿Dónde está el baño?<br>[toilet kahaan hai];linguaturbo hi frase
+मदद कीजिए!;¡Ayuda!<br>[madad kíijie];linguaturbo hi frase
+मुझे पानी चाहिए;Necesito agua<br>[mujhe paanii chaahie];linguaturbo hi frase
+ठीक है;Vale / De acuerdo<br>[thiik hai];linguaturbo hi frase
+फिर मिलेंगे;Hasta luego / Nos vemos<br>[phir milenge];linguaturbo hi frase
+बहुत अच्छा;Muy bien<br>[bahut achchhaa];linguaturbo hi frase
+कोई बात नहीं;No pasa nada / De nada<br>[koii baat nahíin];linguaturbo hi frase
+मुझे थोड़ी हिंदी आती है;Sé un poco de hindi<br>[mujhe thorii hindii aatii hai];linguaturbo hi frase
+Sujeto + objeto + verbo;El verbo va siempre al final de la frase.<br>मैं चाय पीता हूँ।;linguaturbo hi estructura
+मुझे … चाहिए;«Necesito / quiero…» (literalmente: «a mí me hace falta…»).<br>मुझे पानी चाहिए।;linguaturbo hi estructura
+… कहाँ है?;«¿Dónde está…?»<br>स्टेशन कहाँ है?;linguaturbo hi estructura
+मुझे … पसंद है;«Me gusta…», con la misma lógica que en español.<br>मुझे भारतीय खाना पसंद है।;linguaturbo hi estructura
+क्या … ?;«क्या» al principio convierte una frase en pregunta de sí/no.<br>क्या आप भारत से हैं?;linguaturbo hi estructura
+Nombre + posposición (में, से, को);Las «preposiciones» van detrás: में = en, से = de/desde, को = a.<br>मैं दिल्ली में हूँ।;linguaturbo hi estructura

@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+être;to be<br>[etr]<br>Je suis fatigué.<br><i>I am tired.</i>;linguaturbo fr verb
+avoir;to have<br>[avuár]<br>J'ai vingt ans.<br><i>I am twenty years old.</i>;linguaturbo fr verb
+faire;to do / to make<br>[fer]<br>Il fait beau aujourd'hui.<br><i>The weather is nice today.</i>;linguaturbo fr verb
+dire;to say<br>[dir]<br>Qu'est-ce que tu dis ?<br><i>What are you saying?</i>;linguaturbo fr verb
+aller;to go<br>[alé]<br>Je vais à Paris.<br><i>I'm going to Paris.</i>;linguaturbo fr verb
+pouvoir;can / to be able to<br>[puvuár]<br>Je peux entrer ?<br><i>May I come in?</i>;linguaturbo fr verb
+vouloir;to want<br>[vuluár]<br>Je voudrais un café.<br><i>I would like a coffee.</i>;linguaturbo fr verb
+savoir;to know<br>[savuár]<br>Je ne sais pas.<br><i>I don't know.</i>;linguaturbo fr verb
+voir;to see<br>[vuár]<br>On se voit demain.<br><i>See you tomorrow.</i>;linguaturbo fr verb
+venir;to come<br>[venír]<br>Tu viens avec nous ?<br><i>Are you coming with us?</i>;linguaturbo fr verb
+devoir;must / to have to<br>[devuár]<br>Je dois partir.<br><i>I have to leave.</i>;linguaturbo fr verb
+prendre;to take<br>[prandr]<br>Je prends le métro.<br><i>I take the metro.</i>;linguaturbo fr verb
+donner;to give<br>[doné]<br>Donne-moi la main.<br><i>Give me your hand.</i>;linguaturbo fr verb
+parler;to speak<br>[parlé]<br>Vous parlez espagnol ?<br><i>Do you speak Spanish?</i>;linguaturbo fr verb
+mettre;to put<br>[metr]<br>Je mets la table.<br><i>I set the table.</i>;linguaturbo fr verb
+Bonjour;Hello / Good morning<br>[bonyúr];linguaturbo fr phrase
+Bonsoir;Good evening<br>[bonsuár];linguaturbo fr phrase
+Salut;Hi<br>[salú];linguaturbo fr phrase
+Au revoir;Goodbye<br>[o revuár];linguaturbo fr phrase
+À bientôt;See you soon<br>[a bientó];linguaturbo fr phrase
+S'il vous plaît;Please<br>[sil vu plé];linguaturbo fr phrase
+Merci;Thank you<br>[mersí];linguaturbo fr phrase
+De rien;You're welcome<br>[de rián];linguaturbo fr phrase
+Excusez-moi;Excuse me<br>[ekskusé muá];linguaturbo fr phrase
+Oui / Non;Yes / No<br>[uí / non];linguaturbo fr phrase
+Comment ça va ?;How are you?<br>[comán sa va];linguaturbo fr phrase
+Je m'appelle...;My name is...<br>[ye mapél];linguaturbo fr phrase
+Enchanté;Nice to meet you<br>[anshanté];linguaturbo fr phrase
+Vous parlez espagnol ?;Do you speak Spanish?<br>[vu parlé españól];linguaturbo fr phrase
+Je ne comprends pas;I don't understand<br>[ye ne comprán pa];linguaturbo fr phrase
+Pouvez-vous parler plus lentement ?;Can you speak more slowly?<br>[puvé vu parlé plü lantmán];linguaturbo fr phrase
+C'est combien ?;How much is it?<br>[se combián];linguaturbo fr phrase
+Où sont les toilettes ?;Where is the toilet?<br>[u son le tualét];linguaturbo fr phrase
+L'addition, s'il vous plaît;The bill, please<br>[ladisión, sil vu plé];linguaturbo fr phrase
+J'ai besoin d'aide;I need help<br>[yé besuán ded];linguaturbo fr phrase
+Je voudrais + nom / infinitif;Polite way to ask for something or say what you'd like to do.<br>Je voudrais réserver une table.;linguaturbo fr pattern
+Je vais + infinitif;"Near future, like ""I'm going to"" + verb.<br>Je vais manger au restaurant.";linguaturbo fr pattern
+Il y a + nom;"Means ""there is / there are"".<br>Il y a une pharmacie près d'ici ?";linguaturbo fr pattern
+Est-ce que + frase ?;Turns any sentence into a question without changing word order.<br>Est-ce que vous avez une chambre ?;linguaturbo fr pattern
+Ne + verbe + pas;"Negation: the verb goes between ""ne"" and ""pas"".<br>Je ne parle pas allemand.";linguaturbo fr pattern
+Je peux + infinitif ?;"To ask for permission (""Can I...?"").<br>Je peux payer par carte ?";linguaturbo fr pattern

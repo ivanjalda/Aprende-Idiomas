@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+sein;ser / estar<br>[sain]<br>Ich bin müde.<br><i>Estoy cansado.</i>;linguaturbo de verbo
+haben;tener / haber<br>[jáben]<br>Ich habe Hunger.<br><i>Tengo hambre.</i>;linguaturbo de verbo
+werden;volverse / llegar a ser (y auxiliar del futuro)<br>[vérden]<br>Es wird kalt.<br><i>Se está poniendo frío.</i>;linguaturbo de verbo
+können;poder / saber hacer<br>[kœnen (o con labios redondeados)]<br>Kannst du mir helfen?<br><i>¿Puedes ayudarme?</i>;linguaturbo de verbo
+müssen;"tener que / deber<br>[müsen (ü: di ""i"" con labios de ""u"")]<br>Ich muss arbeiten.<br><i>Tengo que trabajar.</i>";linguaturbo de verbo
+sagen;decir<br>[ságuen]<br>Was sagst du?<br><i>¿Qué dices?</i>;linguaturbo de verbo
+machen;hacer<br>[májen]<br>Was machst du?<br><i>¿Qué haces?</i>;linguaturbo de verbo
+geben;dar<br>[guében]<br>Gib mir das Buch.<br><i>Dame el libro.</i>;linguaturbo de verbo
+kommen;venir<br>[kómen]<br>Woher kommst du?<br><i>¿De dónde eres?</i>;linguaturbo de verbo
+gehen;ir (a pie)<br>[guéen]<br>Wir gehen nach Hause.<br><i>Nos vamos a casa.</i>;linguaturbo de verbo
+wissen;saber<br>[vísen]<br>Ich weiß es nicht.<br><i>No lo sé.</i>;linguaturbo de verbo
+sehen;ver<br>[séen]<br>Siehst du das Haus?<br><i>¿Ves la casa?</i>;linguaturbo de verbo
+wollen;querer<br>[vólen]<br>Ich will Deutsch lernen.<br><i>Quiero aprender alemán.</i>;linguaturbo de verbo
+finden;encontrar / opinar<br>[fínden]<br>Ich finde meinen Schlüssel nicht.<br><i>No encuentro mi llave.</i>;linguaturbo de verbo
+sprechen;hablar<br>[shpréjen]<br>Sprechen Sie Spanisch?<br><i>¿Habla usted español?</i>;linguaturbo de verbo
+Hallo;Hola<br>[jálo];linguaturbo de frase
+Guten Morgen;Buenos días<br>[gúten mórguen];linguaturbo de frase
+Guten Tag;Buenos días / Buenas tardes<br>[gúten tak];linguaturbo de frase
+Tschüss;Adiós (informal)<br>[chüs];linguaturbo de frase
+Auf Wiedersehen;Adiós (formal)<br>[auf víderseen];linguaturbo de frase
+Bis später;Hasta luego<br>[bis shpéter];linguaturbo de frase
+Bitte;Por favor / De nada<br>[bíte];linguaturbo de frase
+Danke;Gracias<br>[dánke];linguaturbo de frase
+Entschuldigung;Perdón / Disculpe<br>[entshúldigung];linguaturbo de frase
+Ja / Nein;Sí / No<br>[ya / nain];linguaturbo de frase
+Wie geht's?;¿Qué tal?<br>[vi guets];linguaturbo de frase
+Ich heiße...;Me llamo...<br>[ij jáise];linguaturbo de frase
+Freut mich;Encantado<br>[froit mij];linguaturbo de frase
+Sprechen Sie Spanisch?;¿Habla usted español?<br>[shpréjen si shpánish];linguaturbo de frase
+Ich verstehe nicht;No entiendo<br>[ij fershtée nijt];linguaturbo de frase
+Können Sie bitte langsamer sprechen?;¿Puede hablar más despacio, por favor?<br>[kœnen si bíte lángsamer shpréjen];linguaturbo de frase
+Was kostet das?;¿Cuánto cuesta?<br>[vas kóstet das];linguaturbo de frase
+Wo ist die Toilette?;¿Dónde está el baño?<br>[vo ist di toaléte];linguaturbo de frase
+Die Rechnung, bitte;La cuenta, por favor<br>[di réjnung, bíte];linguaturbo de frase
+Ich brauche Hilfe;Necesito ayuda<br>[ij bráuje jílfe];linguaturbo de frase
+Ich möchte + Akkusativ / Infinitiv;"Forma educada de pedir algo (""quisiera""); si hay otro verbo, va al final.<br>Ich möchte einen Kaffee, bitte.";linguaturbo de estructura
+Modalverb + ... + Infinitiv (al final);Con können, müssen, wollen... el segundo verbo va al final de la frase.<br>Ich muss heute arbeiten.;linguaturbo de estructura
+Es gibt + Akkusativ;"Equivale a ""hay"".<br>Gibt es hier ein Restaurant?";linguaturbo de estructura
+Verbo en segunda posición;En las frases principales, el verbo conjugado siempre ocupa el segundo lugar.<br>Heute gehe ich ins Kino.;linguaturbo de estructura
+haben / sein + Partizip (Perfekt);El pasado hablado más común: auxiliar en segunda posición y participio al final.<br>Ich habe Pizza gegessen.;linguaturbo de estructura
+W-Frage + Verb + Subjekt?;Preguntas con wo, was, wer, wie...: el verbo va justo después.<br>Wo ist der Bahnhof?;linguaturbo de estructura

@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+하다;to do<br>[hada]<br>저는 매일 운동해요. (Jeoneun maeil undonghaeyo.)<br><i>I exercise every day.</i>;linguaturbo ko verb
+있다;"there is; to have; to be (somewhere)<br>[itda]<br>시간 있어요? (Sigan isseoyo?)<br><i>Do you have time?</i>";linguaturbo ko verb
+없다;"there isn't; not to have<br>[eopda]<br>돈이 없어요. (Doni eopseoyo.)<br><i>I don't have money.</i>";linguaturbo ko verb
+이다;to be (identity)<br>[ida]<br>저는 학생이에요. (Jeoneun haksaengieyo.)<br><i>I am a student.</i>;linguaturbo ko verb
+가다;to go<br>[gada]<br>학교에 가요. (Hakgyoe gayo.)<br><i>I'm going to school.</i>;linguaturbo ko verb
+오다;to come<br>[oda]<br>친구가 와요. (Chinguga wayo.)<br><i>A friend is coming.</i>;linguaturbo ko verb
+보다;to see, to watch<br>[boda]<br>영화를 봐요. (Yeonghwareul bwayo.)<br><i>I watch a movie.</i>;linguaturbo ko verb
+먹다;to eat<br>[meokda]<br>김치를 먹어요. (Gimchireul meogeoyo.)<br><i>I eat kimchi.</i>;linguaturbo ko verb
+마시다;to drink<br>[masida]<br>커피를 마셔요. (Keopireul masyeoyo.)<br><i>I drink coffee.</i>;linguaturbo ko verb
+알다;to know<br>[alda]<br>알아요. (Arayo.)<br><i>I know.</i>;linguaturbo ko verb
+모르다;not to know<br>[moreuda]<br>잘 몰라요. (Jal mollayo.)<br><i>I don't really know.</i>;linguaturbo ko verb
+주다;to give<br>[juda]<br>물 좀 주세요. (Mul jom juseyo.)<br><i>Some water, please.</i>;linguaturbo ko verb
+말하다;to speak, to say<br>[malhada]<br>천천히 말해 주세요. (Cheoncheonhi malhae juseyo.)<br><i>Please speak slowly.</i>;linguaturbo ko verb
+좋아하다;to like<br>[joahada]<br>한국 음식을 좋아해요. (Hanguk eumsigeul joahaeyo.)<br><i>I like Korean food.</i>;linguaturbo ko verb
+되다;to become<br>[doeda]<br>의사가 되고 싶어요. (Uisaga doego sipeoyo.)<br><i>I want to become a doctor.</i>;linguaturbo ko verb
+안녕하세요;Hello<br>[annyeonghaseyo];linguaturbo ko phrase
+감사합니다;Thank you<br>[gamsahamnida];linguaturbo ko phrase
+죄송합니다;I'm sorry (formal)<br>[joesonghamnida];linguaturbo ko phrase
+미안해요;Sorry (less formal)<br>[mianhaeyo];linguaturbo ko phrase
+네 / 아니요;Yes / No<br>[ne / aniyo];linguaturbo ko phrase
+괜찮아요;It's okay<br>[gwaenchanayo];linguaturbo ko phrase
+처음 뵙겠습니다;Nice to meet you (first meeting)<br>[cheoeum boepgetseumnida];linguaturbo ko phrase
+만나서 반갑습니다;Pleased to meet you<br>[mannaseo bangapseumnida];linguaturbo ko phrase
+저는 …입니다;I am...<br>[jeoneun … imnida];linguaturbo ko phrase
+이름이 뭐예요?;What's your name?<br>[ireumi mwoyeyo?];linguaturbo ko phrase
+이해 못 했어요;I didn't understand<br>[ihae mot haesseoyo];linguaturbo ko phrase
+다시 한번 말해 주세요;Please say it again<br>[dasi hanbeon malhae juseyo];linguaturbo ko phrase
+영어 할 수 있어요?;Can you speak English?<br>[yeongeo hal su isseoyo?];linguaturbo ko phrase
+얼마예요?;How much is it?<br>[eolmayeyo?];linguaturbo ko phrase
+이거 주세요;This one, please<br>[igeo juseyo];linguaturbo ko phrase
+화장실이 어디예요?;Where is the restroom?<br>[hwajangsiri eodiyeyo?];linguaturbo ko phrase
+계산서 주세요;The check, please<br>[gyesanseo juseyo];linguaturbo ko phrase
+잘 먹겠습니다;Said before eating<br>[jal meokgetseumnida];linguaturbo ko phrase
+안녕히 가세요;Goodbye (to someone leaving)<br>[annyeonghi gaseyo];linguaturbo ko phrase
+안녕히 계세요;Goodbye (to someone staying)<br>[annyeonghi gyeseyo];linguaturbo ko phrase
+[N]은/는 [N]이에요/예요;[A] is [B]<br>저는 마리아예요. (Jeoneun Mariayeyo.);linguaturbo ko pattern
+[N]이/가 있어요 / 없어요;"There is / isn't; I have / don't have [N]<br>질문이 있어요. (Jilmuni isseoyo.)";linguaturbo ko pattern
+[N] 주세요;[N], please<br>커피 주세요. (Keopi juseyo.);linguaturbo ko pattern
+[V]-고 싶어요;I want to + [verb]<br>한국에 가고 싶어요. (Hanguge gago sipeoyo.);linguaturbo ko pattern
+[N]이/가 어디예요?;Where is [N]?<br>역이 어디예요? (Yeogi eodiyeyo?);linguaturbo ko pattern
+[V]-(으)ㄹ 수 있어요;I can + [verb]<br>한국어를 할 수 있어요. (Hangugeoreul hal su isseoyo.);linguaturbo ko pattern

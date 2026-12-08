@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+être;ser / estar<br>[etr]<br>Je suis fatigué.<br><i>Estoy cansado.</i>;linguaturbo fr verbo
+avoir;tener / haber<br>[avuár]<br>J'ai vingt ans.<br><i>Tengo veinte años.</i>;linguaturbo fr verbo
+faire;hacer<br>[fer]<br>Il fait beau aujourd'hui.<br><i>Hoy hace buen tiempo.</i>;linguaturbo fr verbo
+dire;decir<br>[dir]<br>Qu'est-ce que tu dis ?<br><i>¿Qué dices?</i>;linguaturbo fr verbo
+aller;ir<br>[alé]<br>Je vais à Paris.<br><i>Voy a París.</i>;linguaturbo fr verbo
+pouvoir;poder<br>[puvuár]<br>Je peux entrer ?<br><i>¿Puedo entrar?</i>;linguaturbo fr verbo
+vouloir;querer<br>[vuluár]<br>Je voudrais un café.<br><i>Quisiera un café.</i>;linguaturbo fr verbo
+savoir;saber<br>[savuár]<br>Je ne sais pas.<br><i>No sé.</i>;linguaturbo fr verbo
+voir;ver<br>[vuár]<br>On se voit demain.<br><i>Nos vemos mañana.</i>;linguaturbo fr verbo
+venir;venir<br>[venír]<br>Tu viens avec nous ?<br><i>¿Vienes con nosotros?</i>;linguaturbo fr verbo
+devoir;deber / tener que<br>[devuár]<br>Je dois partir.<br><i>Tengo que irme.</i>;linguaturbo fr verbo
+prendre;tomar / coger<br>[prandr]<br>Je prends le métro.<br><i>Tomo el metro.</i>;linguaturbo fr verbo
+donner;dar<br>[doné]<br>Donne-moi la main.<br><i>Dame la mano.</i>;linguaturbo fr verbo
+parler;hablar<br>[parlé]<br>Vous parlez espagnol ?<br><i>¿Habla usted español?</i>;linguaturbo fr verbo
+mettre;poner<br>[metr]<br>Je mets la table.<br><i>Pongo la mesa.</i>;linguaturbo fr verbo
+Bonjour;Buenos días / Hola<br>[bonyúr];linguaturbo fr frase
+Bonsoir;Buenas tardes / Buenas noches<br>[bonsuár];linguaturbo fr frase
+Salut;Hola (informal)<br>[salú];linguaturbo fr frase
+Au revoir;Adiós<br>[o revuár];linguaturbo fr frase
+À bientôt;Hasta pronto<br>[a bientó];linguaturbo fr frase
+S'il vous plaît;Por favor<br>[sil vu plé];linguaturbo fr frase
+Merci;Gracias<br>[mersí];linguaturbo fr frase
+De rien;De nada<br>[de rián];linguaturbo fr frase
+Excusez-moi;Disculpe<br>[ekskusé muá];linguaturbo fr frase
+Oui / Non;Sí / No<br>[uí / non];linguaturbo fr frase
+Comment ça va ?;¿Qué tal?<br>[comán sa va];linguaturbo fr frase
+Je m'appelle...;Me llamo...<br>[ye mapél];linguaturbo fr frase
+Enchanté;Encantado<br>[anshanté];linguaturbo fr frase
+Vous parlez espagnol ?;¿Habla usted español?<br>[vu parlé españól];linguaturbo fr frase
+Je ne comprends pas;No entiendo<br>[ye ne comprán pa];linguaturbo fr frase
+Pouvez-vous parler plus lentement ?;¿Puede hablar más despacio?<br>[puvé vu parlé plü lantmán];linguaturbo fr frase
+C'est combien ?;¿Cuánto es?<br>[se combián];linguaturbo fr frase
+Où sont les toilettes ?;¿Dónde están los servicios?<br>[u son le tualét];linguaturbo fr frase
+L'addition, s'il vous plaît;La cuenta, por favor<br>[ladisión, sil vu plé];linguaturbo fr frase
+J'ai besoin d'aide;Necesito ayuda<br>[yé besuán ded];linguaturbo fr frase
+Je voudrais + nom / infinitif;"Forma educada de pedir algo o decir lo que quieres hacer (""quisiera"").<br>Je voudrais réserver une table.";linguaturbo fr estructura
+Je vais + infinitif;"Futuro próximo, igual que ""voy a"" + infinitivo.<br>Je vais manger au restaurant.";linguaturbo fr estructura
+Il y a + nom;"Equivale a ""hay"".<br>Il y a une pharmacie près d'ici ?";linguaturbo fr estructura
+Est-ce que + frase ?;Convierte cualquier frase en pregunta sin cambiar el orden.<br>Est-ce que vous avez une chambre ?;linguaturbo fr estructura
+Ne + verbe + pas;"Negación: el verbo va entre ""ne"" y ""pas"".<br>Je ne parle pas allemand.";linguaturbo fr estructura
+Je peux + infinitif ?;"Para pedir permiso (""¿puedo...?"").<br>Je peux payer par carte ?";linguaturbo fr estructura

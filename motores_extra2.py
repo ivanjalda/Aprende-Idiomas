@@ -184,6 +184,11 @@ def boletin():
 
 
 # ================================================================== 12. enlazado
+# frases (lote 1) y, desde el lote 3, verbos y estructuras: cada pagina enlaza a otras 4 de su carpeta
+CARPETAS_ENLAZADO = ("guides/say/", "guias/decir/", "guides/verbs/", "guias/verbos/", "guides/patterns/", "guias/estructuras/")
+TITULO_ENLAZADO = {"say": ("Related phrases", "Frases relacionadas"), "decir": ("Related phrases", "Frases relacionadas"),
+                   "verbs": ("Related verbs", "Verbos relacionados"), "verbos": ("Related verbs", "Verbos relacionados"),
+                   "patterns": ("Related patterns", "Estructuras relacionadas"), "estructuras": ("Related patterns", "Estructuras relacionadas")}
 BLOQUE = re.compile(r"\n?[ \t]*<!-- enlazado -->.*?<!-- /enlazado -->[ \t]*", re.S)
 
 
@@ -222,14 +227,15 @@ def _entrantes(paginas_ambito, sin_bloque=False):
 def _lenguaje_de(rel):
     try:
         with open(ruta(rel), encoding="utf-8", errors="replace") as fh:
-            m = re.search(r'audios/([a-z]{2})/', fh.read())
+            texto = fh.read()
+        m = re.search(r'<!-- lt-lang:([a-z]{2}) -->', texto) or re.search(r'audios/([a-z]{2})/', texto)
         return m.group(1) if m else None
     except Exception:
         return None
 
 
 def enlazado():
-    ambito = [p for p in _carpetas_html("guides", "guias") if p.startswith(("guides/say/", "guias/decir/"))
+    ambito = [p for p in _carpetas_html("guides", "guias") if p.startswith(CARPETAS_ENLAZADO)
               and not p.endswith("/index.html")]
     todas_guias = _carpetas_html("guides", "guias")
     # antes/despues se miden sobre las paginas tal como estan; el reparto parte de la base sin el bloque
@@ -262,7 +268,7 @@ def enlazado():
                     enlaces.append(("../../" + dest, "Aprender %s" % idiomas[c]["name"]["es"].lower()))
         if not enlaces:
             continue
-        titulo = "🔗 Related phrases" if ui == "en" else "🔗 Frases relacionadas"
+        titulo = "🔗 " + TITULO_ENLAZADO.get(carpeta.rsplit("/", 1)[1], ("Related pages", "Páginas relacionadas"))[0 if ui == "en" else 1]
         cuerpo = "<!-- enlazado -->\n<div class=\"card\"><h3>%s</h3><p>%s</p></div>\n<!-- /enlazado -->" % (
             titulo, "<br>".join('<a href="%s">%s</a>' % (h(href), txt) for href, txt in enlaces))
         with open(ruta(rel), encoding="utf-8") as fh:

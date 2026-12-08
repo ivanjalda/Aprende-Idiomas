@@ -1,0 +1,23 @@
+{
+ "motor": "guion_video",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:21 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "guiones_creados",
+  "valor": 2
+ },
+ "detalle": {
+  "archivo": "data/guiones/2026-12-08.json",
+  "idioma": "hi",
+  "frase": "फिर मिलेंगे",
+  "duracion_estimada_s": {
+   "es": 25,
+   "en": 26
+  },
+  "fuera_de_15_30_s": {},
+  "omitidos": {},
+  "guiones_guardados": 1
+ }
+}

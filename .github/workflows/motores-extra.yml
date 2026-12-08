@@ -2,7 +2,9 @@ name: Motores extra
 
 # Lote 1 de motores (motores_extra.py): como_se_dice, podcast, imagen_diaria, enlaces, seo, peso, datos,
 # accesibilidad, vigilancia_examenes y resumen. Lote 2 (motores_extra2.py): boletin, pin_diario, og_idiomas,
-# revision_tecnica, enlazado, feed, huecos, duplicados, claves_traduccion y tamano_repo.
+# revision_tecnica, enlazado, feed, huecos, duplicados, claves_traduccion y tamano_repo. Lote 3 (motores_extra3.py): paginas_verbos,
+# paginas_estructuras, paginas_numeros, comparativas_examenes, tarjetas_repaso, guion_video, video_diario, sitemap_imagenes,
+# hreflang_pares y tipos_schema.
 # Cada uno guarda su resultado en data/motores/<nombre>.json.
 # Diario a las 07:25 UTC; a las 19:55 UTC solo se ejecuta si por la manana no se hizo (recuperacion).
 # A mano: "Run workflow" (el modo seco no descarga nada de internet ni guarda en el repositorio).
@@ -47,6 +49,11 @@ jobs:
           else
             echo "hecho=no" >> "$GITHUB_OUTPUT"
           fi
+      - name: Instalar ffmpeg (video diario)
+        if: steps.previo.outputs.hecho == 'no'
+        continue-on-error: true
+        run: |
+          command -v ffmpeg >/dev/null 2>&1 || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
       - name: Instalar Pillow y tipografias (imagenes: diaria, pin y og)
         if: steps.previo.outputs.hecho == 'no'
         continue-on-error: true
@@ -59,14 +66,15 @@ jobs:
         run: |
           python3 test_motores_extra.py
           python3 test_motores_extra2.py
-      - name: Ejecutar los 20 motores
+          python3 test_motores_extra3.py
+      - name: Ejecutar los 30 motores
         if: steps.previo.outputs.hecho == 'no'
         env:
           SECO: ${{ inputs.seco }}
         run: |
           S=""; [ "$SECO" = "true" ] && S="--seco"
           mkdir -p data/motores
-          for m in como_se_dice podcast imagen_diaria enlaces seo peso datos accesibilidad vigilancia_examenes boletin pin_diario og_idiomas revision_tecnica enlazado feed huecos duplicados claves_traduccion tamano_repo resumen; do
+          for m in como_se_dice podcast imagen_diaria enlaces seo peso datos accesibilidad vigilancia_examenes boletin pin_diario og_idiomas revision_tecnica enlazado feed huecos duplicados claves_traduccion tamano_repo paginas_verbos paginas_estructuras paginas_numeros comparativas_examenes tarjetas_repaso guion_video video_diario enlazado hreflang_pares sitemap_imagenes tipos_schema resumen; do
             python3 -u motores_extra.py $m $S || echo "::warning::el motor $m termino con aviso"
           done
       - name: Guardar resultados
@@ -75,7 +83,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p data
-          for p in data guides guias podcast.xml img/diaria img/pin img/og img/podcast-1400.png sitemap.xml feed.xml robots.txt 404.html *.html; do
+          for p in data guides guias descargas video/diario podcast.xml img/diaria img/pin img/og img/podcast-1400.png sitemap.xml sitemap-imagenes.xml feed.xml robots.txt 404.html *.html; do
             [ -e "$p" ] && git add -A "$p"
           done
           git diff --cached --quiet && exit 0

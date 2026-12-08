@@ -1,0 +1,45 @@
+#separator:semicolon
+#html:true
+#columns:frente;reverso;etiquetas
+#tags column:3
+быть;to be<br>[bit]<br>Я буду дома вечером.<br><i>I will be at home in the evening.</i>;linguaturbo ru verb
+говорить;to speak / to say<br>[gavarít]<br>Я говорю по-испански.<br><i>I speak Spanish.</i>;linguaturbo ru verb
+знать;to know<br>[znat]<br>Я не знаю.<br><i>I don't know.</i>;linguaturbo ru verb
+мочь;can / to be able to<br>[moch]<br>Я могу помочь.<br><i>I can help.</i>;linguaturbo ru verb
+хотеть;to want<br>[jatiét]<br>Я хочу кофе.<br><i>I want coffee.</i>;linguaturbo ru verb
+делать;to do / to make<br>[diélat]<br>Что ты делаешь?<br><i>What are you doing?</i>;linguaturbo ru verb
+идти;to go (on foot)<br>[ití]<br>Я иду домой.<br><i>I'm going home.</i>;linguaturbo ru verb
+видеть;to see<br>[vídiet]<br>Я тебя вижу.<br><i>I see you.</i>;linguaturbo ru verb
+жить;to live<br>[zhit]<br>Я живу в Москве.<br><i>I live in Moscow.</i>;linguaturbo ru verb
+работать;to work<br>[rabótat]<br>Она работает в банке.<br><i>She works at a bank.</i>;linguaturbo ru verb
+понимать;to understand<br>[panimát]<br>Я не понимаю.<br><i>I don't understand.</i>;linguaturbo ru verb
+любить;to love / to like<br>[liubít]<br>Я люблю музыку.<br><i>I love music.</i>;linguaturbo ru verb
+давать;to give<br>[davát]<br>Он даёт мне книгу.<br><i>He gives me a book.</i>;linguaturbo ru verb
+есть;to eat<br>[iest]<br>Мы едим в семь.<br><i>We eat at seven.</i>;linguaturbo ru verb
+думать;to think<br>[dúmat]<br>Я думаю, что это хорошо.<br><i>I think it's good.</i>;linguaturbo ru verb
+Здравствуйте;Hello (formal)<br>[zdrástvuitie];linguaturbo ru phrase
+Привет;Hi<br>[priviét];linguaturbo ru phrase
+Доброе утро;Good morning<br>[dóbraie útra];linguaturbo ru phrase
+Спасибо;Thank you<br>[spasíba];linguaturbo ru phrase
+Пожалуйста;Please / You're welcome<br>[pazhálsta];linguaturbo ru phrase
+Да;Yes<br>[da];linguaturbo ru phrase
+Нет;No<br>[niet];linguaturbo ru phrase
+Извините;Excuse me / Sorry<br>[izviníte];linguaturbo ru phrase
+До свидания;Goodbye<br>[da svidánia];linguaturbo ru phrase
+Как дела?;How are you?<br>[kak dielá];linguaturbo ru phrase
+Хорошо;Good / OK<br>[jarashó];linguaturbo ru phrase
+Меня зовут…;My name is…<br>[miniá zavút];linguaturbo ru phrase
+Я не понимаю;I don't understand<br>[ia nie panimáiu];linguaturbo ru phrase
+Вы говорите по-английски?;Do you speak English?<br>[vi gavaríte pa-anglíiski];linguaturbo ru phrase
+Сколько это стоит?;How much does this cost?<br>[skólka eta stóit];linguaturbo ru phrase
+Где туалет?;Where is the toilet?<br>[gdie tualiét];linguaturbo ru phrase
+Помогите!;Help!<br>[pamaguíte];linguaturbo ru phrase
+Счёт, пожалуйста;The bill, please<br>[shchot, pazhálsta];linguaturbo ru phrase
+Очень приятно;Nice to meet you<br>[óchin priiátna];linguaturbo ru phrase
+Можно?;May I?<br>[mózhna];linguaturbo ru phrase
+У меня есть …;«I have…» (literally: «by me there is…»).<br>У меня есть брат.;linguaturbo ru pattern
+Я хочу + infinitivo;«I want to + verb».<br>Я хочу пить.;linguaturbo ru pattern
+Где …?;«Where is…?» No verb «to be» needed.<br>Где метро?;linguaturbo ru pattern
+Мне нравится …;"«I like…»; as in Spanish, the thing liked is the subject.<br>Мне нравится Москва.";linguaturbo ru pattern
+Можно + infinitivo?;«May I…? / Is it allowed to…?» to ask permission.<br>Можно войти?;linguaturbo ru pattern
+Это …;«This is…». In the present tense the verb «to be» is dropped.<br>Это мой друг.;linguaturbo ru pattern

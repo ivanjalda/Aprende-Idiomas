@@ -342,17 +342,17 @@ def prueba_registro():
     me = importlib.import_module("motores_extra")
     esperados = ["boletin", "enlazado", "huecos", "revision_tecnica", "feed", "pin_diario", "og_idiomas", "duplicados",
                  "claves_traduccion", "tamano_repo"]
-    assert sorted(me.MOTORES_LOTE2) == sorted(esperados) and me.MOTORES[-1] == "resumen" and len(me.MOTORES) == 20
+    assert sorted(me.MOTORES_LOTE2) == sorted(esperados) and me.MOTORES[-1] == "resumen" and len(me.MOTORES) == 30
     assert set(esperados) <= set(me._todas_las_funciones())
     cat = open(os.path.join(AQUI, "MOTORES.md"), encoding="utf-8").read()
     wf = open(os.path.join(AQUI, ".github", "workflows", "motores-extra.yml"), encoding="utf-8").read()
     for n in esperados:
         assert "`%s`" % n in cat, n
         assert re.search(r"\b%s\b" % n, wf), n
-    assert wf.index("test_motores_extra.py") < wf.index("Ejecutar los 20 motores")
+    assert wf.index("test_motores_extra.py") < wf.index("Ejecutar los 30 motores")
     assert "test_motores_extra2.py" in wf
     total = re.search(r"Total de motores:\s*\*\*(\d+)\*\*", cat)
-    assert total and int(total.group(1)) == 46
+    assert total and int(total.group(1)) == 56
 
 
 PRUEBAS = [prueba_boletin, prueba_enlazado, prueba_huecos, prueba_revision_tecnica, prueba_feed, prueba_pin, prueba_og,

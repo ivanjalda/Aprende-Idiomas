@@ -1,0 +1,144 @@
+{
+ "fecha": "2026-12-08",
+ "idioma": "hi",
+ "nombre": {
+  "es": "Hindi",
+  "en": "Hindi"
+ },
+ "frase": {
+  "w": "फिर मिलेंगे",
+  "pron": "phir milenge",
+  "es": "Hasta luego / Nos vemos",
+  "en": "See you again"
+ },
+ "verbo_de_apoyo": {
+  "w": "रहना",
+  "pron": "rahnaa",
+  "es": "vivir / quedarse",
+  "en": "to live / to stay",
+  "ex": "मैं दिल्ली में रहता हूँ।",
+  "ex_es": "Vivo en Delhi.",
+  "ex_en": "I live in Delhi."
+ },
+ "audio": "audios/hi/c330b86137.mp3",
+ "guiones": {
+  "es": {
+   "idioma_del_guion": "es",
+   "titulo": "Cómo se dice «Hasta luego / Nos vemos» en Hindi",
+   "duracion_estimada_s": 25,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "¿Cómo se dice «Hasta luego / Nos vemos» en Hindi?",
+     "pantalla": "Hasta luego / Nos vemos",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "Se dice: फिर मिलेंगे.",
+     "pantalla": "फिर मिलेंगे",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Se pronuncia así: phir milenge.",
+     "pantalla": "[phir milenge]",
+     "segundos": 4,
+     "desde_s": 9,
+     "hasta_s": 13
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "Y un verbo clave: रहना significa vivir / quedarse. Ejemplo: मैं दिल्ली में रहता हूँ। Es decir: Vivo en Delhi.",
+     "pantalla": "रहना = vivir / quedarse\nमैं दिल्ली में रहता हूँ।",
+     "segundos": 9,
+     "desde_s": 13,
+     "hasta_s": 22
+    },
+    {
+     "paso": "llamada",
+     "voz": "Más frases gratis en linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 22,
+     "hasta_s": 25
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#AprendeHindi",
+    "#AprenderIdiomas"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  },
+  "en": {
+   "idioma_del_guion": "en",
+   "titulo": "How to say \"See you again\" in Hindi",
+   "duracion_estimada_s": 26,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "How do you say \"See you again\" in Hindi?",
+     "pantalla": "See you again",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "It is: फिर मिलेंगे.",
+     "pantalla": "फिर मिलेंगे",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Say it like this: phir milenge.",
+     "pantalla": "[phir milenge]",
+     "segundos": 4,
+     "desde_s": 9,
+     "hasta_s": 13
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "And a key verb: रहना means to live / to stay. Example: मैं दिल्ली में रहता हूँ। That is: I live in Delhi.",
+     "pantalla": "रहना = to live / to stay\nमैं दिल्ली में रहता हूँ।",
+     "segundos": 10,
+     "desde_s": 13,
+     "hasta_s": 23
+    },
+    {
+     "paso": "llamada",
+     "voz": "More free phrases at linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 23,
+     "hasta_s": 26
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#LearnHindi",
+    "#LanguageLearning"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  }
+ },
+ "omitidos": {},
+ "nota": "Solo es el guion: no se publica nada. Los datos salen de lang_hi.json."
+}

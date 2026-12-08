@@ -1,8 +1,8 @@
 # Motores de LinguaTurbo
 
-Catálogo de todos los motores automáticos de linguaturbo.com (repositorio `Aprende-Idiomas`). Cada motor tiene un número, hace una sola cosa y deja su resultado en un archivo que se puede medir. Los 10 últimos (27 a 36) son el lote 1 de `motores_extra.py`; sus resultados están en `data/motores/<nombre>.json` y el resumen para el director en `data/motores/resumen.json`.
+Catálogo de todos los motores automáticos de linguaturbo.com (repositorio `Aprende-Idiomas`). Cada motor tiene un número, hace una sola cosa y deja su resultado en un archivo que se puede medir. Los motores 27 a 36 son el lote 1 de `motores_extra.py` y los 37 a 46 el lote 2 de `motores_extra2.py`; sus resultados están en `data/motores/<nombre>.json` y el resumen para el director en `data/motores/resumen.json`.
 
-Horarios en UTC. Se comprueba este catálogo con `python3 test_motores_extra.py`.
+Horarios en UTC. Se comprueba este catálogo con `python3 test_motores_extra.py` y `python3 test_motores_extra2.py`.
 
 ## Motores que ya existían
 
@@ -52,6 +52,23 @@ Se ejecutan cada día con `.github/workflows/motores-extra.yml` (07:25 y recuper
 | 35 | `imagen_diaria` | Crea la imagen cuadrada (1080 x 1080) de la publicación del día con logo, palabra y traducción; guarda las últimas 14 | diario | `motores_extra.py imagen_diaria` | `imagenes_guardadas` |
 | 36 | `resumen` | Junta todos los resultados (nuevos, kit y `estado.json`) en `data/motores/resumen.json` para el director | diario | `motores_extra.py resumen` | `motores_que_funcionaron_hoy` |
 
-Total de motores: **36**
+## Motores nuevos (lote 2, `motores_extra2.py`)
 
-Objetivo: llegar a 70. Faltan 34.
+Se ejecutan en el mismo flujo que el lote 1 (`.github/workflows/motores-extra.yml`) o a mano con `python3 motores_extra.py <motor> [--seco]`. No usan internet. El motor `resumen` (36) los incluye.
+
+| Nº | Motor | Qué hace | Cada cuánto | Archivo | Métrica |
+|---|---|---|---|---|---|
+| 37 | `boletin` | Prepara el boletín semanal en español e inglés (HTML de correo con logo, 5 frases reales con traducción, una guía, el test con reloj y el enlace de baja). No lo envía: el envío por Brevo lo autoriza el dueño | cada lunes (y si falta el de la semana) | `motores_extra2.py boletin` | `boletines_listos` (en `data/boletin/AAAA-Www-es.html` y `-en.html`) |
+| 38 | `enlazado` | Añade a cada página de `guides/say` y `guias/decir` un bloque `<!-- enlazado -->` con 4 enlaces a otras frases del mismo idioma y uno a la página del idioma; reparte los enlaces para que no queden páginas huérfanas | diario | `motores_extra2.py enlazado` | `enlaces_internos_anadidos` (y huérfanas antes y después) |
+| 39 | `huecos` | Compara los 15 idiomas (verbos, frases, estructuras, ejemplos y pronunciaciones vacías) y lista los que están por debajo de la media. Solo informa | diario | `motores_extra2.py huecos` | `huecos` |
+| 40 | `revision_tecnica` | Comprueba CNAME, robots.txt (con su línea Sitemap), sitemap.xml sin URLs rotas, manifest.json, favicon y 404.html; crea robots.txt y 404.html si faltan | diario | `motores_extra2.py revision_tecnica` | `comprobaciones_ok` (de `total`) |
+| 41 | `feed` | Mantiene `feed.xml` (Atom) con las 30 páginas más recientes de `guides/` y `guias/` y lo enlaza desde las dos portadas de guías | diario | `motores_extra2.py feed` | `entradas` |
+| 42 | `pin_diario` | Crea la imagen vertical 1000 x 1500 para Pinterest con logo, frase del día y linguaturbo.com; guarda las últimas 14 | diario | `motores_extra2.py pin_diario` | `imagen_creada` (`img/pin/AAAA-MM-DD.png`) |
+| 43 | `og_idiomas` | Crea una imagen 1200 x 630 por idioma (`img/og/<code>.png`, con logo, bandera o código, nombre en inglés y español, y lema) y la usa como `og:image` de las páginas de idioma. Solo crea las que faltan | diario | `motores_extra2.py og_idiomas` y `motor.py` (`pagina_idioma`) | `imagenes_og` (y páginas con og propia) |
+| 44 | `duplicados` | Busca títulos y descripciones repetidos o casi iguales entre todas las páginas. Solo informa | diario | `motores_extra2.py duplicados` | `grupos_de_duplicados` |
+| 45 | `claves_traduccion` | Compara las claves de `T.es` y `T.en` de `app.js` y `turbo.js` (con análisis de texto y, si hay node, comprobación de los textos) | diario | `motores_extra2.py claves_traduccion` | `claves_que_faltan` |
+| 46 | `tamano_repo` | Mide `audios/`, `img/`, `guides/`, `guias/`, `data/` y el total frente a un presupuesto de 800 MB (GitHub Pages admite 1 GB) y avisa si al ritmo actual se pasaría en menos de 90 días | diario | `motores_extra2.py tamano_repo` | `mb_totales` (y `dias_hasta_el_limite`) |
+
+Total de motores: **46**
+
+Objetivo: llegar a 70. Faltan 24.

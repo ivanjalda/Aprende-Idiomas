@@ -1,0 +1,39 @@
+{
+ "motor": "claves_traduccion",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 20:55 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "claves_que_faltan",
+  "valor": 0
+ },
+ "detalle": {
+  "claves_es": 286,
+  "claves_en": 286,
+  "faltan_en_ingles": [],
+  "faltan_en_espanol": [],
+  "por_archivo": {
+   "app.js": {
+    "trozos": 2,
+    "asignaciones_sueltas": 0,
+    "claves_es": 170,
+    "claves_en": 170
+   },
+   "turbo.js": {
+    "trozos": 8,
+    "asignaciones_sueltas": 6,
+    "claves_es": 120,
+    "claves_en": 120
+   }
+  },
+  "node": {
+   "disponible": true,
+   "trozos_evaluados": 10,
+   "trozos_totales": 10,
+   "no_evaluables": [],
+   "difieren_del_analisis_de_texto": []
+  },
+  "nota": "La web usa el español si falta una clave en inglés (t(k) cae a T.es), así que esas claves se ven en español."
+ }
+}

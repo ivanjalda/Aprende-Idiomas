@@ -6,7 +6,8 @@ Uso:  python3 motores_extra.py <motor> [--seco] [--max N] [--presupuesto-kb N]
       python3 motores_extra.py todos [--seco]
 
 Motores: enlaces, seo, peso, datos, accesibilidad, vigilancia_examenes, como_se_dice, podcast,
-         imagen_diaria, resumen.
+         imagen_diaria, resumen. Lote 2 (motores_extra2.py): boletin, enlazado, huecos, revision_tecnica, feed,
+         pin_diario, og_idiomas, duplicados, claves_traduccion, tamano_repo.
 
 Cada motor guarda su resultado en data/motores/<nombre>.json:
   {"motor", "fecha", "generado", "ok", "seco", "metrica": {"nombre", "valor"}, "detalle": {...}}
@@ -38,8 +39,12 @@ CODIGOS = ["en", "es", "fr", "de", "it", "pt", "zh", "ja", "ko", "ar", "ru", "hi
 SECO = "--seco" in sys.argv or os.environ.get("MOTORES_SECO") == "1"
 UA = "Mozilla/5.0 (compatible; LinguaTurbo-vigilancia/1.0; +https://linguaturbo.com/)"
 # primero los que crean cosas, despues los que las auditan, al final el resumen
-MOTORES = ["como_se_dice", "podcast", "imagen_diaria", "enlaces", "seo", "peso", "datos", "accesibilidad",
-           "vigilancia_examenes", "resumen"]
+MOTORES_LOTE1 = ["como_se_dice", "podcast", "imagen_diaria", "enlaces", "seo", "peso", "datos", "accesibilidad",
+                 "vigilancia_examenes"]
+# lote 2 (motores_extra2.py): primero los que crean cosas, despues los que informan
+MOTORES_LOTE2 = ["boletin", "pin_diario", "og_idiomas", "revision_tecnica", "enlazado", "feed", "huecos", "duplicados",
+                 "claves_traduccion", "tamano_repo"]
+MOTORES = MOTORES_LOTE1 + MOTORES_LOTE2 + ["resumen"]
 
 
 # ------------------------------------------------------------------ utilidades
@@ -1157,7 +1162,7 @@ def resumen():
     sin_hoy = sorted([k for k in MOTORES if k != "resumen" and not nuevos.get(k, {}).get("hoy")])
     total = contar_motores()
     resultado("resumen", "motores_que_funcionaron_hoy", len(hoy_ok),
-              {"motores_total": total, "motores_nuevos_lote_1": len(MOTORES), "funcionaron_hoy": hoy_ok,
+              {"motores_total": total, "motores_nuevos_lote_1": len(MOTORES_LOTE1) + 1, "motores_nuevos_lote_2": len(MOTORES_LOTE2), "funcionaron_hoy": hoy_ok,
                "con_avisos_hoy": hoy_aviso, "sin_ejecutar_hoy": sin_hoy,
                "metricas_nuevos": {k: v["metrica"] for k, v in nuevos.items()}, "kit": kit,
                "motor_diario": {"ultima_ejecucion": est.get("ultima_ejecucion"), "motores": diario}})
@@ -1169,9 +1174,20 @@ FUNCIONES = {"enlaces": enlaces, "seo": seo, "peso": peso, "datos": datos, "acce
              "imagen_diaria": imagen_diaria, "resumen": resumen}
 
 
+def _todas_las_funciones():
+    f = dict(FUNCIONES)
+    try:
+        import motores_extra2
+        f.update(motores_extra2.FUNCIONES_LOTE2)
+    except ImportError:
+        pass
+    return f
+
+
 def ejecutar(nombre):
     try:
         limpiar_cache()
+        FUNCIONES.update(_todas_las_funciones())
         return FUNCIONES[nombre]()
     except Exception as e:      # error grave: se anota y se devuelve 1
         import traceback
@@ -1187,7 +1203,7 @@ def main(argv=None):
     a = [x for x in (argv if argv is not None else sys.argv[1:]) if not x.startswith("--")]
     # los valores de --max y --presupuesto-kb no son nombres de motor
     a = [x for x in a if not x.isdigit()]
-    if not a or (a[0] != "todos" and a[0] not in FUNCIONES):
+    if not a or (a[0] != "todos" and a[0] not in _todas_las_funciones()):
         print("Motores:", ", ".join(MOTORES), "| todos")
         return 2
     if a[0] == "todos":

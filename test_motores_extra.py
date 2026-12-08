@@ -30,6 +30,12 @@ def copia():
     shutil.rmtree(os.path.join(destino, "img", "diaria"), ignore_errors=True)
     shutil.rmtree(os.path.join(destino, "guides", "say"), ignore_errors=True)
     shutil.rmtree(os.path.join(destino, "guias", "decir"), ignore_errors=True)
+    # lote 2: lo que crean los motores nuevos tambien se parte de cero (404.html, feed.xml, img/pin, img/og)
+    for n in ("404.html", "feed.xml"):
+        if os.path.exists(os.path.join(destino, n)):
+            os.remove(os.path.join(destino, n))
+    shutil.rmtree(os.path.join(destino, "img", "pin"), ignore_errors=True)
+    shutil.rmtree(os.path.join(destino, "img", "og"), ignore_errors=True)
     return destino
 
 
@@ -364,8 +370,11 @@ def prueba_resumen_y_todos():
     assert p.returncode == 0, (p.stdout, p.stderr)
     d = res(r, "resumen")
     det = d["detalle"]
-    assert det["motores_total"] and det["motores_total"] >= 10 + 20, det["motores_total"]
-    esperados = {"enlaces", "seo", "peso", "datos", "accesibilidad", "vigilancia_examenes", "como_se_dice", "podcast", "imagen_diaria"}
+    assert det["motores_total"] and det["motores_total"] >= 10 + 10 + 20, det["motores_total"]
+    esperados = {"enlaces", "seo", "peso", "datos", "accesibilidad", "vigilancia_examenes", "como_se_dice", "podcast", "imagen_diaria",
+                 "boletin", "enlazado", "huecos", "revision_tecnica", "feed", "pin_diario", "og_idiomas", "duplicados",
+                 "claves_traduccion", "tamano_repo"}
+    assert det["motores_nuevos_lote_1"] == 10 and det["motores_nuevos_lote_2"] == 10, det
     assert set(det["metricas_nuevos"]) == esperados, det["metricas_nuevos"].keys()
     assert esperados - set(det["sin_ejecutar_hoy"]) == esperados or det["sin_ejecutar_hoy"] == []
     hoy_ok = set(det["funcionaron_hoy"]) | set(det["con_avisos_hoy"])

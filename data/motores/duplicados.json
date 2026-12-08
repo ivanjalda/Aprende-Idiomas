@@ -1,0 +1,41 @@
+{
+ "motor": "duplicados",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 20:55 UTC",
+ "ok": false,
+ "seco": false,
+ "metrica": {
+  "nombre": "grupos_de_duplicados",
+  "valor": 1
+ },
+ "detalle": {
+  "paginas_revisadas": 97,
+  "grupos": [
+   {
+    "tipo": "descripcion",
+    "clase": "casi igual",
+    "texto": "Learn Dutch starting with what people actually use: the 15 most useful verbs, 20 everyday phrases with pronunciation, a 30, 90 or 180-day plan and the official ",
+    "paginas": [
+     "guides/learn-dutch.html",
+     "guides/learn-english.html",
+     "guides/learn-french.html",
+     "guides/learn-german.html",
+     "guides/learn-greek.html",
+     "guides/learn-hindi.html",
+     "guides/learn-italian.html",
+     "guides/learn-japanese.html",
+     "guides/learn-korean.html",
+     "guides/learn-portuguese.html",
+     "guides/learn-russian.html",
+     "guides/learn-spanish.html",
+     "guides/learn-turkish.html"
+    ],
+    "parecido_minimo": 0.96
+   }
+  ],
+  "grupos_totales": 1,
+  "iguales": 0,
+  "casi_iguales": 1,
+  "nota": "Solo informa: no cambia ninguna página. Los casi iguales se agrupan en bloques (varias páginas con la misma plantilla)."
+ }
+}

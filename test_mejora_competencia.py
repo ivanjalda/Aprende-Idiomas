@@ -9,6 +9,12 @@ t = tempfile.mkdtemp()
 for x in ("index.html", "idiomas.json", "mejora_competencia.py"): shutil.copy(os.path.join(R, x), t)
 shutil.copytree(os.path.join(R, "guides"), os.path.join(t, "guides"))
 os.makedirs(os.path.join(t, "data"))
+# la portada real ya puede traer mejoras puestas por el motor: se parte de la portada sin ellas
+import re
+_ix = os.path.join(t, "index.html")
+_h = open(_ix, encoding="utf-8").read()
+_h = re.sub(r"<!-- mejora:h1 -->.*?<!-- /mejora:h1 -->", '<div class="empty">Cargando…</div>', _h, flags=re.S)   # el h1 sustituye este marcador
+open(_ix, "w", encoding="utf-8").write(re.sub(r"\n?<!-- mejora:(\w+) -->.*?<!-- /mejora:\1 -->", "", _h, flags=re.S))
 orig = open(os.path.join(t, "index.html"), encoding="utf-8").read()
 run = lambda *a: subprocess.run([sys.executable, "mejora_competencia.py", *a], cwd=t, capture_output=True, text=True).stdout
 ok("faltan fichas" in run(), "sin estudio de 3 competidores no toca nada")

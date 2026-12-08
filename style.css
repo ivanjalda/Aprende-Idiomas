@@ -213,3 +213,7 @@ nav.menu.sub{display:flex;flex-wrap:nowrap}
 .sim-nota{display:flex;gap:18px;align-items:center;margin:8px 0 14px}.sim-num{font-size:56px;font-weight:800;line-height:1;color:#4f46e5}.sim-num small{font-size:22px;color:inherit;opacity:.6}
 @media(max-width:600px){.sim-ops{grid-template-columns:1fr}.sim-cta{flex-wrap:wrap}.sim-cta .btn{margin-left:0!important}}
 .grid2>*,.grid3>*{min-width:0}
+/* Preguntas frecuentes de la portada (motor 5) */
+.faq-inicio{margin-top:10px;margin-bottom:30px}.faq-inicio h2{margin:10px 0 12px}
+.faq-inicio details{background:var(--card,#fff);border:1px solid rgba(0,0,0,.08);border-radius:12px;padding:12px 16px;margin:8px 0}
+.faq-inicio summary{cursor:pointer;font-weight:700}.faq-inicio p{margin:8px 0 0}

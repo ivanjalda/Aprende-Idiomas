@@ -143,7 +143,9 @@ def ficha(html):
             "descripcion": re.sub(r"\s+", " ", g(r'<meta[^>]+name=["\']description["\'][^>]+content=["\'](.*?)["\']'))[:240],
             "h1": len(re.findall(r"<h1[\s>]", html, re.I)), "json_ld": "application/ld+json" in html,
             "faq": "FAQPage" in html, "hreflang": len(re.findall(r"hreflang=", html, re.I)),
-            "idiomas_visibles": len(set(re.findall(r'lang=["\']([a-z]{2})', html, re.I)))}
+            "idiomas_visibles": len(set(re.findall(r'lang=["\']([a-z]{2})', html, re.I))),
+            "itemlist": '"ItemList"' in html,
+            "faq_visible": bool(re.search(r"frequently asked|preguntas frecuentes|>\s*FAQ", html, re.I))}
 
 
 def competencia():

@@ -1,123 +1,45 @@
 {
- "fecha": "2026-12-07",
- "idioma": "fr",
- "flag": "🇫🇷",
+ "fecha": "2026-12-08",
+ "idioma": "de",
+ "flag": "🇩🇪",
  "nombre": {
-  "es": "Francés",
-  "en": "French"
+  "es": "Alemán",
+  "en": "German"
  },
  "preguntas": [
   {
-   "w": "De rien",
-   "pron": "de rián",
+   "w": "Können Sie bitte langsamer sprechen?",
+   "pron": "kœnen si bíte lángsamer shpréjen",
    "opciones": [
     {
-     "es": "De nada",
-     "en": "You're welcome",
+     "es": "¿Puede hablar más despacio, por favor?",
+     "en": "Could you speak more slowly, please?",
      "ok": true
     },
     {
-     "es": "hablar",
-     "en": "to speak",
+     "es": "Por favor / De nada",
+     "en": "Please / You're welcome",
      "ok": false
     },
     {
-     "es": "ver",
-     "en": "to see",
-     "ok": false
-    },
-    {
-     "es": "deber / tener que",
-     "en": "must / to have to",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "donner",
-   "pron": "doné",
-   "opciones": [
-    {
-     "es": "Sí / No",
-     "en": "Yes / No",
+     "es": "encontrar / opinar",
+     "en": "to find",
      "ok": false
     },
     {
      "es": "decir",
      "en": "to say",
      "ok": false
-    },
-    {
-     "es": "dar",
-     "en": "to give",
-     "ok": true
-    },
-    {
-     "es": "No entiendo",
-     "en": "I don't understand",
-     "ok": false
     }
    ]
   },
   {
-   "w": "S'il vous plaît",
-   "pron": "sil vu plé",
+   "w": "sprechen",
+   "pron": "shpréjen",
    "opciones": [
     {
-     "es": "Necesito ayuda",
-     "en": "I need help",
-     "ok": false
-    },
-    {
-     "es": "ser / estar",
-     "en": "to be",
-     "ok": false
-    },
-    {
-     "es": "Disculpe",
-     "en": "Excuse me",
-     "ok": false
-    },
-    {
-     "es": "Por favor",
-     "en": "Please",
-     "ok": true
-    }
-   ]
-  },
-  {
-   "w": "Je ne comprends pas",
-   "pron": "ye ne comprán pa",
-   "opciones": [
-    {
-     "es": "¿Dónde están los servicios?",
-     "en": "Where is the toilet?",
-     "ok": false
-    },
-    {
-     "es": "¿Qué tal?",
-     "en": "How are you?",
-     "ok": false
-    },
-    {
-     "es": "ser / estar",
-     "en": "to be",
-     "ok": false
-    },
-    {
-     "es": "No entiendo",
-     "en": "I don't understand",
-     "ok": true
-    }
-   ]
-  },
-  {
-   "w": "donner",
-   "pron": "doné",
-   "opciones": [
-    {
-     "es": "De nada",
-     "en": "You're welcome",
+     "es": "saber",
+     "en": "to know (facts)",
      "ok": false
     },
     {
@@ -126,13 +48,91 @@
      "ok": false
     },
     {
-     "es": "dar",
-     "en": "to give",
+     "es": "querer",
+     "en": "to want",
+     "ok": false
+    },
+    {
+     "es": "hablar",
+     "en": "to speak",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "w": "Ich heiße...",
+   "pron": "ij jáise",
+   "opciones": [
+    {
+     "es": "La cuenta, por favor",
+     "en": "The bill, please",
+     "ok": false
+    },
+    {
+     "es": "poder / saber hacer",
+     "en": "can / to be able to",
+     "ok": false
+    },
+    {
+     "es": "Perdón / Disculpe",
+     "en": "Excuse me / Sorry",
+     "ok": false
+    },
+    {
+     "es": "Me llamo...",
+     "en": "My name is...",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "w": "Die Rechnung, bitte",
+   "pron": "di réjnung, bíte",
+   "opciones": [
+    {
+     "es": "La cuenta, por favor",
+     "en": "The bill, please",
      "ok": true
     },
     {
-     "es": "¿Cuánto es?",
-     "en": "How much is it?",
+     "es": "encontrar / opinar",
+     "en": "to find",
+     "ok": false
+    },
+    {
+     "es": "No entiendo",
+     "en": "I don't understand",
+     "ok": false
+    },
+    {
+     "es": "decir",
+     "en": "to say",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "Guten Morgen",
+   "pron": "gúten mórguen",
+   "opciones": [
+    {
+     "es": "saber",
+     "en": "to know (facts)",
+     "ok": false
+    },
+    {
+     "es": "encontrar / opinar",
+     "en": "to find",
+     "ok": false
+    },
+    {
+     "es": "Buenos días",
+     "en": "Good morning",
+     "ok": true
+    },
+    {
+     "es": "Hasta luego",
+     "en": "See you later",
      "ok": false
     }
    ]

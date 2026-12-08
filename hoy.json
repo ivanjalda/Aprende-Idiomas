@@ -1,30 +1,30 @@
 {
- "fecha": "2026-12-07",
+ "fecha": "2026-12-08",
  "pildora": {
-  "idioma": "ru",
-  "flag": "🇷🇺",
+  "idioma": "hi",
+  "flag": "🇮🇳",
   "nombre": {
-   "es": "Ruso",
-   "en": "Russian"
+   "es": "Hindi",
+   "en": "Hindi"
   },
   "verbo": {
-   "w": "быть",
-   "pron": "bit",
-   "es": "ser / estar",
-   "en": "to be",
-   "ex": "Я буду дома вечером.",
-   "ex_es": "Estaré en casa por la tarde.",
-   "ex_en": "I will be at home in the evening."
+   "w": "रहना",
+   "pron": "rahnaa",
+   "es": "vivir / quedarse",
+   "en": "to live / to stay",
+   "ex": "मैं दिल्ली में रहता हूँ।",
+   "ex_es": "Vivo en Delhi.",
+   "ex_en": "I live in Delhi."
   },
   "frase": {
-   "w": "Извините",
-   "pron": "izviníte",
-   "es": "Perdón / Disculpe",
-   "en": "Excuse me / Sorry"
+   "w": "फिर मिलेंगे",
+   "pron": "phir milenge",
+   "es": "Hasta luego / Nos vemos",
+   "en": "See you again"
   },
   "truco": {
-   "es": "Aprende el cirílico el primer día: varias letras son iguales (А, К, М, О, Т) y otras engañan: Р = r, Н = n, В = v, С = s, Х = j.",
-   "en": "Learn Cyrillic on day one: several letters match (А, К, М, О, Т) and others are tricky: Р = r, Н = n, В = v, С = s, Х = kh."
+   "es": "Mira películas de Bollywood con subtítulos y repite las canciones: el hindi coloquial se aprende muy rápido así.",
+   "en": "Watch Bollywood films with subtitles and sing along: colloquial Hindi is picked up very quickly this way."
   },
   "tecnica": {
    "id": "shadowing",
@@ -40,107 +40,107 @@
  },
  "palabras": {
   "en": {
-   "w": "take",
-   "pron": "téik",
-   "es": "tomar / coger / llevar",
-   "en": "to take"
+   "w": "think",
+   "pron": "zink",
+   "es": "pensar / creer",
+   "en": "to think"
   },
   "es": {
-   "w": "tener",
-   "pron": "teh-NEHR",
-   "es": "tener",
-   "en": "to have"
+   "w": "llegar",
+   "pron": "yeh-GAR",
+   "es": "llegar",
+   "en": "to arrive"
   },
   "fr": {
-   "w": "C'est combien ?",
-   "pron": "se combián",
-   "es": "¿Cuánto es?",
-   "en": "How much is it?"
-  },
-  "de": {
-   "w": "sehen",
-   "pron": "séen",
-   "es": "ver",
-   "en": "to see"
-  },
-  "it": {
-   "w": "Grazie",
-   "pron": "grátsie",
+   "w": "Merci",
+   "pron": "mersí",
    "es": "Gracias",
    "en": "Thank you"
   },
+  "de": {
+   "w": "Ja / Nein",
+   "pron": "ya / nain",
+   "es": "Sí / No",
+   "en": "Yes / No"
+  },
+  "it": {
+   "w": "stare",
+   "pron": "stáre",
+   "es": "estar / quedarse",
+   "en": "to be / to stay"
+  },
   "pt": {
-   "w": "Desculpe",
-   "pron": "deskúlpe",
-   "es": "Perdón / Disculpe",
-   "en": "Sorry / Excuse me"
+   "w": "ter",
+   "pron": "ter",
+   "es": "tener",
+   "en": "to have"
   },
   "zh": {
-   "w": "说",
-   "pron": "shuō",
-   "es": "hablar; decir",
-   "en": "to speak; to say"
+   "w": "多少钱？",
+   "pron": "duōshao qián?",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
   },
   "ja": {
-   "w": "ありがとうございます",
-   "pron": "arigatō gozaimasu",
-   "es": "Muchas gracias",
-   "en": "Thank you very much"
+   "w": "ごめんなさい",
+   "pron": "gomen nasai",
+   "es": "Lo siento",
+   "en": "I'm sorry"
   },
   "ko": {
-   "w": "말하다",
-   "pron": "malhada",
-   "es": "hablar, decir",
-   "en": "to speak, to say"
+   "w": "알다",
+   "pron": "alda",
+   "es": "saber, conocer",
+   "en": "to know"
   },
   "ar": {
-   "w": "صباح الخير",
-   "pron": "sabaah al-khayr",
-   "es": "Buenos días",
-   "en": "Good morning"
-  },
-  "ru": {
-   "w": "Привет",
-   "pron": "priviét",
-   "es": "Hola (informal)",
-   "en": "Hi"
-  },
-  "hi": {
-   "w": "जाना",
-   "pron": "jaanaa",
-   "es": "ir",
-   "en": "to go"
-  },
-  "tr": {
-   "w": "Tuvalet nerede?",
-   "pron": "tualét neredé",
-   "es": "¿Dónde está el baño?",
-   "en": "Where is the toilet?"
-  },
-  "nl": {
-   "w": "doen",
-   "pron": "dun",
+   "w": "فَعَلَ",
+   "pron": "fa'ala",
    "es": "hacer",
    "en": "to do"
   },
+  "ru": {
+   "w": "есть",
+   "pron": "iest",
+   "es": "comer",
+   "en": "to eat"
+  },
+  "hi": {
+   "w": "सकना",
+   "pron": "saknaa",
+   "es": "poder (auxiliar)",
+   "en": "can / to be able to"
+  },
+  "tr": {
+   "w": "demek",
+   "pron": "demék",
+   "es": "decir / significar",
+   "en": "to say / to mean"
+  },
+  "nl": {
+   "w": "spreken",
+   "pron": "spréken",
+   "es": "hablar",
+   "en": "to speak"
+  },
   "el": {
-   "w": "ξέρω",
-   "pron": "kséro",
-   "es": "saber",
-   "en": "to know"
+   "w": "είμαι",
+   "pron": "íme",
+   "es": "ser / estar",
+   "en": "to be"
   }
  },
  "articulo": {
-  "fecha": "2026-12-07",
-  "idioma": "ru",
-  "flag": "🇷🇺",
+  "fecha": "2026-12-08",
+  "idioma": "hi",
+  "flag": "🇮🇳",
   "titulo": {
-   "es": "Ruso en 3 velocidades: tu plan para empezar hoy",
-   "en": "Russian at 3 speeds: your plan to start today"
+   "es": "Hindi en 3 velocidades: tu plan para empezar hoy",
+   "en": "Hindi at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇷🇺 Hoy toca Ruso. El ruso es la lengua eslava más hablada del mundo y una de las seis lenguas oficiales de la ONU. Se escribe en alfabeto cirílico, que se aprende en pocos días, y su pronunciación tiene una r vibrante muy parecida a la española. Abre las puertas a una gran literatura, a la ciencia y a negocios en toda Europa del Este y Asia Central.\n\nEmpieza por los verbos que más se usan: быть, говорить, знать, мочь, хотеть. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días: semana 1, alfabeto cirílico y sonidos; semanas 2-4, una hora diaria con las 15 palabras clave, las 20 frases de supervivencia y audios cortos. Al final podrás leer carteles, presentarte y resolver situaciones básicas de viaje.\n\nPlan medio (90 días): 90 días: tras el alfabeto, estudia 30-45 minutos al día los casos más usados (nominativo, acusativo, preposicional) y los pares de verbos. Añade una conversación semanal con un nativo para alcanzar un nivel A2.\n\nPlan tranquilo (6 meses): 6 meses: 20-30 minutos al día, cubriendo poco a poco los 6 casos, el aspecto verbal y 1.500 palabras frecuentes. Mira series rusas con subtítulos y prepárate para el TORFL-1 (B1) o el nivel B1 de la EOI.\n\nExámenes oficiales: TORFL / ТРКИ (Test of Russian as a Foreign Language), Certificado de ruso de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc (ruso).",
-   "en": "🇷🇺 Today's language is Russian. Russian is the most widely spoken Slavic language and one of the six official languages of the UN. It uses the Cyrillic alphabet, which can be learned in a few days, and its rolled r is very similar to the Spanish one. It opens the door to great literature, science and business across Eastern Europe and Central Asia.\n\nStart with the most used verbs: быть, говорить, знать, мочь, хотеть. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 days: week 1, Cyrillic alphabet and sounds; weeks 2-4, one hour a day with the 15 key verbs, the 20 survival phrases and short audio. By the end you will read signs, introduce yourself and handle basic travel situations.\n\nMedium plan (90 days): 90 days: after the alphabet, study 30-45 minutes a day the most common cases (nominative, accusative, prepositional) and verb pairs. Add one weekly conversation with a native speaker to reach A2 level.\n\nRelaxed plan (6 months): 6 months: 20-30 minutes a day, gradually covering the 6 cases, verbal aspect and 1,500 frequent words. Watch Russian series with subtitles and prepare for TORFL-1 (B1) or the EOI B1 level.\n\nOfficial exams: TORFL / ТРКИ (Test of Russian as a Foreign Language), Certificado de ruso de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc (ruso)."
+   "es": "🇮🇳 Hoy toca Hindi. El hindi es una de las lenguas más habladas del mundo y la lengua oficial del Gobierno de la India junto al inglés. Se escribe en devanagari, una escritura muy fonética: cada signo tiene un sonido fijo. Es la puerta de entrada a la cultura de Bollywood y a uno de los mercados que más crecen del planeta.\n\nEmpieza por los verbos que más se usan: होना, करना, जाना, आना, देना. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días: semanas 1-2, escritura devanagari y sonidos; semanas 3-4, las 15 palabras clave, las 20 frases y el orden de la frase (verbo al final). Al final podrás saludar, presentarte, pedir comida y preguntar precios.\n\nPlan medio (90 días): 90 días: 30-45 minutos al día con presente, pasado y futuro, posposiciones y 600 palabras frecuentes. Añade una conversación semanal con un nativo y series o películas con subtítulos.\n\nPlan tranquilo (6 meses): 6 meses: 20-30 minutos al día, leyendo textos sencillos en devanagari y construyendo 1.500 palabras. Al final podrás mantener conversaciones cotidianas y entender buena parte de las películas.\n\nExámenes oficiales: ACTFL OPI / OPIc (hindi).",
+   "en": "🇮🇳 Today's language is Hindi. Hindi is one of the most widely spoken languages in the world and, together with English, the official language of the Government of India. It is written in Devanagari, a very phonetic script where each sign has a fixed sound. It is the gateway to Bollywood culture and to one of the fastest-growing markets on the planet.\n\nStart with the most used verbs: होना, करना, जाना, आना, देना. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 days: weeks 1-2, Devanagari script and sounds; weeks 3-4, the 15 key verbs, the 20 phrases and sentence order (verb last). By the end you will greet, introduce yourself, order food and ask prices.\n\nMedium plan (90 days): 90 days: 30-45 minutes a day covering present, past and future, postpositions and 600 frequent words. Add a weekly conversation with a native speaker and series or films with subtitles.\n\nRelaxed plan (6 months): 6 months: 20-30 minutes a day, reading simple Devanagari texts and building 1,500 words. By the end you will hold everyday conversations and follow much of a film.\n\nOfficial exams: ACTFL OPI / OPIc (hindi)."
   }
  }
 }

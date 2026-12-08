@@ -238,6 +238,11 @@ def telegram(chat, texto):
     token = os.environ.get("TELEGRAM_TOKEN", "").strip()
     if not token or not chat:
         return None
+    dueno = (os.environ.get("TELEGRAM_CHAT_OWNER") or os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+    if dueno and str(chat).strip() == dueno:
+        # el aviso al dueño (con el boton «No publicar») lo envia el kit: un solo aviso por publicacion
+        print("Telegram: ese chat es el del dueño; el aviso lo envia el kit (un solo aviso).")
+        return True
     datos = urllib.parse.urlencode({"chat_id": chat, "text": texto, "disable_web_page_preview": "false"}).encode()
     try:
         with urllib.request.urlopen("https://api.telegram.org/bot%s/sendMessage" % token, data=datos, timeout=30) as r:

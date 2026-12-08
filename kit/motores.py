@@ -9,6 +9,7 @@ Sin secretos configurados, cada motor se queda en seco por si solo y lo dice en 
 Solo libreria estandar. Nunca inventa cifras: sin datos reales dice "sin datos".
 """
 import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -77,10 +78,23 @@ def telegram(texto, botones=None):
     if SECO or not token or not chat:
         print("[telegram en seco] " + texto.replace("\n", " | ")[:300])
         return False
+    # un solo aviso: el mismo texto no se envia otra vez en 20 horas (se apunta en data/kit_avisos.json)
+    h = hashlib.sha1(texto.encode("utf-8")).hexdigest()[:16]
+    reg = leer("data/kit_avisos.json", {}) or {}
+    if not isinstance(reg, dict):
+        reg = {}
+    if reg.get(h, "") > (AHORA() - dt.timedelta(hours=20)).isoformat():
+        print("[telegram] aviso repetido; no se envia otra vez")
+        return False
     cuerpo = {"chat_id": chat, "text": texto, "disable_web_page_preview": "true"}
     if botones:
         cuerpo["reply_markup"] = json.dumps({"inline_keyboard": botones})
     c, _ = http("https://api.telegram.org/bot%s/sendMessage" % token, urllib.parse.urlencode(cuerpo).encode())
+    if c == 200:
+        corte = (AHORA() - dt.timedelta(days=3)).isoformat()
+        reg = {k: v for k, v in reg.items() if v > corte}
+        reg[h] = AHORA().isoformat()
+        guardar("data/kit_avisos.json", reg)
     return c == 200
 
 
@@ -260,18 +274,42 @@ def preparar():
     return 0
 
 
+VETOS_KIT = "data/kit_vetos.json"
+
+
 def veto_pulsado(pid):
-    """Veto si la cola lo marca, o si el bot guarda la pulsacion y nadie la ha consumido (getUpdates)."""
-    token = env("TELEGRAM_TOKEN")
-    if not token or SECO:
+    """True = vetada; False = sin veto; None = no se pudo comprobar (entonces NO se publica).
+    Todo veto visto se guarda en data/kit_vetos.json: no se pierde aunque otro proceso consuma el mensaje de Telegram."""
+    vet = set()
+    if os.path.exists(ruta(VETOS_KIT)):
+        d = leer(VETOS_KIT)
+        if not isinstance(d, dict) or not isinstance(d.get("vetados"), list):
+            return None  # archivo estropeado: por seguridad no se publica
+        vet = set(str(x) for x in d["vetados"])
+    if pid in vet:
+        return True
+    if SECO:
         return False
+    token = env("TELEGRAM_TOKEN")
+    if not token:
+        return None if env("META_PAGE_TOKEN") else False
     c, t = http("https://api.telegram.org/bot%s/getUpdates" % token)
     if c != 200:
-        return False
+        return None  # p. ej. el bot tiene un webhook activo (409): no se puede leer el veto
     try:
-        return any((u.get("callback_query") or {}).get("data") == "pub_no_" + pid for u in json.loads(t).get("result", []))
+        ups = json.loads(t).get("result", [])
     except ValueError:
-        return False
+        return None
+    if len(ups) >= 100:
+        return None  # demasiados pendientes: puede haber vetos sin ver
+    vistos = set()
+    for u in ups:
+        d = str((u.get("callback_query") or {}).get("data", ""))
+        if d.startswith("pub_no_") and len(d) > 7:
+            vistos.add(d[7:])
+    if vistos - vet:
+        guardar(VETOS_KIT, {"vetados": sorted(vet | vistos)})
+    return pid in (vet | vistos)
 
 
 def publicar_facebook(texto):
@@ -293,8 +331,12 @@ def salir():
     for e in cola:
         if e.get("estado") != "en_veto":
             continue
-        if e.get("vetado") or veto_pulsado(e["id"]):
+        v = True if e.get("vetado") else veto_pulsado(e["id"])
+        if v:
             e["estado"], cambios = "vetada", cambios + 1
+            continue
+        if v is None:
+            print("salir: no se pudo comprobar el veto de %s; no se publica por seguridad" % e["id"])
             continue
         if AHORA() < dt.datetime.fromisoformat(e["salir_a"] + ("+00:00" if "+" not in e["salir_a"] else "")):
             continue

@@ -44,6 +44,7 @@ jobs:
           TELEGRAM_CHAT_ES: ${{ secrets.TELEGRAM_CHAT_ES }}
           TELEGRAM_CHAT_EN: ${{ secrets.TELEGRAM_CHAT_EN }}
           TELEGRAM_CHAT_PREMIUM: ${{ secrets.TELEGRAM_CHAT_PREMIUM }}
+          TELEGRAM_CHAT_OWNER: ${{ secrets.TELEGRAM_CHAT_OWNER }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python3 -u motor.py && echo "fallo=no" >> "$GITHUB_OUTPUT" || echo "fallo=si" >> "$GITHUB_OUTPUT"

@@ -493,6 +493,7 @@ Object.assign(T.en, {
   botPlan: "✅ Free: all 15 languages, streak challenges, trainer, timed test and exam summaries.\n⭐ Premium: PDF guides, own audio, exam plan and personal Telegram.\nMy tip: start free today and go Premium once you have an exam date → #premium",
   botNoHumano: "I'm not sure about that one and I don't want to make anything up. Shall I pass it to a person on the team? Type «talk to a person»."
 });
+T.es.asistente = "Turbo · Asistente"; T.en.asistente = "Turbo · Assistant";
 T.es.chips = ["¿Por dónde empiezo?", "¿Gratis o Premium?", "Haz el test de nivel", "Exámenes de inglés", "¿Cómo se dice gracias en japonés?", "Hablar con una persona"];
 T.en.chips = ["Where do I start?", "Free or Premium?", "Take the level test", "English exams", "How do you say thank you in Japanese?", "Talk to a person"];
 const HIST = [];

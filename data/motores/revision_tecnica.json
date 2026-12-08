@@ -1,0 +1,76 @@
+{
+ "motor": "revision_tecnica",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 20:55 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "comprobaciones_ok",
+  "valor": 11
+ },
+ "detalle": {
+  "total": 11,
+  "texto": "11/11",
+  "creados": [
+   "404.html"
+  ],
+  "fallos": [],
+  "comprobaciones": [
+   {
+    "comprobacion": "CNAME existe y es linguaturbo.com",
+    "ok": true,
+    "detalle": "linguaturbo.com"
+   },
+   {
+    "comprobacion": "robots.txt existe",
+    "ok": true,
+    "detalle": ""
+   },
+   {
+    "comprobacion": "robots.txt permite el rastreo (User-agent: * sin Disallow: /)",
+    "ok": true,
+    "detalle": ""
+   },
+   {
+    "comprobacion": "robots.txt apunta a sitemap.xml",
+    "ok": true,
+    "detalle": ""
+   },
+   {
+    "comprobacion": "sitemap.xml bien formado",
+    "ok": true,
+    "detalle": "93 URLs"
+   },
+   {
+    "comprobacion": "sitemap.xml sin URLs a archivos que no existen",
+    "ok": true,
+    "detalle": ""
+   },
+   {
+    "comprobacion": "manifest.json válido (name, start_url, icons)",
+    "ok": true,
+    "detalle": ""
+   },
+   {
+    "comprobacion": "manifest.json: los iconos existen",
+    "ok": true,
+    "detalle": ""
+   },
+   {
+    "comprobacion": "favicon existe",
+    "ok": true,
+    "detalle": ""
+   },
+   {
+    "comprobacion": "index.html enlaza el favicon",
+    "ok": true,
+    "detalle": ""
+   },
+   {
+    "comprobacion": "404.html existe y enlaza al inicio",
+    "ok": true,
+    "detalle": "creado ahora"
+   }
+  ]
+ }
+}

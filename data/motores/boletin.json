@@ -1,0 +1,54 @@
+{
+ "motor": "boletin",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 20:54 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "boletines_listos",
+  "valor": 2
+ },
+ "detalle": {
+  "semana": "2026-W50",
+  "creado_hoy": true,
+  "es_lunes": false,
+  "archivos": [
+   "data/boletin/2026-W50-es.html",
+   "data/boletin/2026-W50-en.html"
+  ],
+  "frases": [
+   {
+    "idioma": "ru",
+    "frase": "Хорошо",
+    "es": "Bien / Vale",
+    "en": "Good / OK"
+   },
+   {
+    "idioma": "hi",
+    "frase": "मदद कीजिए!",
+    "es": "¡Ayuda!",
+    "en": "Help!"
+   },
+   {
+    "idioma": "tr",
+    "frase": "Hesap, lütfen",
+    "es": "La cuenta, por favor",
+    "en": "The bill, please"
+   },
+   {
+    "idioma": "nl",
+    "frase": "Eet smakelijk",
+    "es": "¡Que aproveche!",
+    "en": "Enjoy your meal"
+   },
+   {
+    "idioma": "el",
+    "frase": "Καλημέρα",
+    "es": "Buenos días",
+    "en": "Good morning"
+   }
+  ],
+  "total_boletines_guardados": 2,
+  "nota": "No se envía: el envío por Brevo lo autoriza el dueño."
+ }
+}

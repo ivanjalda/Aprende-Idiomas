@@ -74,6 +74,8 @@ def pagina(ui, ruta, titulo, desc, h1, cuerpo, faqs, alterna=None, tipo="Article
     if faqs:
         faq_html = '<div class="card"><h2>%s</h2>%s</div>' % (t["faq"], "".join(
             '<details class="faq"><summary>%s</summary><p>%s</p></details>' % (h(q), h(a)) for q, a in faqs))
+    if ruta in ("guides/index.html", "guias/index.html"):      # feed.xml lo crea motores_extra.py (motor feed)
+        alt += '<link rel="alternate" type="application/atom+xml" title="LinguaTurbo" href="%sfeed.xml">\n' % WEB
     otro = ('<a class="btn sm" href="%s%s" hreflang="%s">%s</a>' % (raiz, alterna, "es" if ui == "en" else "en", t["langname"])) if alterna else ""
     app = raiz + ("?lang=en" if ui == "en" else "?lang=es")
     return """<!DOCTYPE html>

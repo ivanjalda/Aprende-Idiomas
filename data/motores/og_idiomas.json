@@ -1,0 +1,38 @@
+{
+ "motor": "og_idiomas",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 20:55 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "imagenes_og",
+  "valor": 15
+ },
+ "detalle": {
+  "idiomas": 15,
+  "creadas_hoy": [
+   "en",
+   "es",
+   "fr",
+   "de",
+   "it",
+   "pt",
+   "zh",
+   "ja",
+   "ko",
+   "ar",
+   "ru",
+   "hi",
+   "tr",
+   "nl",
+   "el"
+  ],
+  "ya_existian": [],
+  "con_bandera_emoji": 15,
+  "paginas_con_og_propia": 15,
+  "paginas_parcheadas_hoy": 15,
+  "errores": [],
+  "sin_og_propia": [],
+  "tamano": "1200x630"
+ }
+}

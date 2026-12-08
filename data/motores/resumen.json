@@ -1,32 +1,55 @@
 {
  "motor": "resumen",
  "fecha": "2026-12-08",
- "generado": "2026-12-08 16:03 UTC",
+ "generado": "2026-12-08 20:55 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "motores_que_funcionaron_hoy",
-  "valor": 9
+  "valor": 21
  },
  "detalle": {
-  "motores_total": 36,
+  "motores_total": 46,
   "motores_nuevos_lote_1": 10,
+  "motores_nuevos_lote_2": 10,
   "funcionaron_hoy": [
    "accesibilidad",
+   "boletin",
+   "claves_traduccion",
    "como_se_dice",
    "datos",
    "enlaces",
+   "enlazado",
+   "feed",
+   "huecos",
    "imagen_diaria",
+   "kit:competencia",
+   "kit:kit_mantenimiento",
+   "kit:viralidad",
+   "og_idiomas",
    "peso",
+   "pin_diario",
    "podcast",
+   "revision_tecnica",
    "seo",
+   "tamano_repo",
    "vigilancia_examenes"
   ],
-  "con_avisos_hoy": [],
+  "con_avisos_hoy": [
+   "duplicados"
+  ],
   "sin_ejecutar_hoy": [],
   "metricas_nuevos": {
    "accesibilidad": {
     "nombre": "problemas_de_accesibilidad",
+    "valor": 0
+   },
+   "boletin": {
+    "nombre": "boletines_listos",
+    "valor": 2
+   },
+   "claves_traduccion": {
+    "nombre": "claves_que_faltan",
     "valor": 0
    },
    "como_se_dice": {
@@ -37,34 +60,95 @@
     "nombre": "problemas_en_datos",
     "valor": 0
    },
+   "duplicados": {
+    "nombre": "grupos_de_duplicados",
+    "valor": 1
+   },
    "enlaces": {
     "nombre": "enlaces_revisados",
     "valor": 2260
+   },
+   "enlazado": {
+    "nombre": "enlaces_internos_anadidos",
+    "valor": 100
+   },
+   "feed": {
+    "nombre": "entradas",
+    "valor": 30
+   },
+   "huecos": {
+    "nombre": "huecos",
+    "valor": 0
    },
    "imagen_diaria": {
     "nombre": "imagenes_guardadas",
     "valor": 1
    },
+   "og_idiomas": {
+    "nombre": "imagenes_og",
+    "valor": 15
+   },
    "peso": {
     "nombre": "paginas_sobre_presupuesto",
     "valor": 0
+   },
+   "pin_diario": {
+    "nombre": "imagen_creada",
+    "valor": 1
    },
    "podcast": {
     "nombre": "episodios_en_el_feed",
     "valor": 1
    },
+   "revision_tecnica": {
+    "nombre": "comprobaciones_ok",
+    "valor": 11
+   },
    "seo": {
     "nombre": "nota_media_0_100",
     "valor": 77.9
+   },
+   "tamano_repo": {
+    "nombre": "mb_totales",
+    "valor": 13.39
    },
    "vigilancia_examenes": {
     "nombre": "cambios_detectados",
     "valor": 0
    }
   },
-  "kit": {},
+  "kit": {
+   "kit_mantenimiento": {
+    "fecha": "2026-12-08",
+    "hoy": true,
+    "datos": {
+     "json_correctos": 13,
+     "urls_revisadas": 3
+    }
+   },
+   "competencia": {
+    "fecha": "2026-12-08",
+    "hoy": true,
+    "datos": {
+     "fuentes": "solo paginas publicas"
+    }
+   },
+   "mejoras_competencia": {
+    "fecha": null,
+    "hoy": false,
+    "datos": {}
+   },
+   "viralidad": {
+    "fecha": "2026-12-08",
+    "hoy": true,
+    "datos": {
+     "fuente": "sin_datos",
+     "publicaciones_medidas": 0
+    }
+   }
+  },
   "motor_diario": {
-   "ultima_ejecucion": "2026-12-08 06:17 UTC",
+   "ultima_ejecucion": "2026-12-08 18:11 UTC",
    "motores": [
     {
      "id": "contenido",
@@ -74,7 +158,7 @@
     {
      "id": "revisor",
      "ok": true,
-     "dato": "4 avisos"
+     "dato": "3 avisos"
     },
     {
      "id": "pildora",

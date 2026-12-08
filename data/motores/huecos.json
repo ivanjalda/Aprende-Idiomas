@@ -1,0 +1,136 @@
+{
+ "motor": "huecos",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 20:55 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "huecos",
+  "valor": 0
+ },
+ "detalle": {
+  "idiomas": 15,
+  "media": {
+   "verbs": 15.0,
+   "phrases": 20.0,
+   "patterns": 6.0,
+   "ejemplos": 21.0,
+   "pron_vacias": 0.0
+  },
+  "por_apartado": {
+   "verbs": [],
+   "phrases": [],
+   "patterns": [],
+   "ejemplos": [],
+   "pron_vacias": []
+  },
+  "datos": {
+   "en": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "es": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "fr": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "de": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "it": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "pt": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "zh": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "ja": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "ko": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "ar": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "ru": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "hi": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "tr": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "nl": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   },
+   "el": {
+    "verbs": 15,
+    "phrases": 20,
+    "patterns": 6,
+    "ejemplos": 21,
+    "pron_vacias": 0
+   }
+  },
+  "nota": "Solo informa. En pron_vacias el hueco es estar POR ENCIMA de la media (más pronunciaciones vacías)."
+ }
+}

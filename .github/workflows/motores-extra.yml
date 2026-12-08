@@ -1,7 +1,9 @@
 name: Motores extra
 
 # Lote 1 de motores (motores_extra.py): como_se_dice, podcast, imagen_diaria, enlaces, seo, peso, datos,
-# accesibilidad, vigilancia_examenes y resumen. Cada uno guarda su resultado en data/motores/<nombre>.json.
+# accesibilidad, vigilancia_examenes y resumen. Lote 2 (motores_extra2.py): boletin, pin_diario, og_idiomas,
+# revision_tecnica, enlazado, feed, huecos, duplicados, claves_traduccion y tamano_repo.
+# Cada uno guarda su resultado en data/motores/<nombre>.json.
 # Diario a las 07:25 UTC; a las 19:55 UTC solo se ejecuta si por la manana no se hizo (recuperacion).
 # A mano: "Run workflow" (el modo seco no descarga nada de internet ni guarda en el repositorio).
 on:
@@ -29,7 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 20
+          fetch-depth: 0      # historial completo: el motor feed ordena por la fecha del ultimo cambio en git
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -45,24 +47,26 @@ jobs:
           else
             echo "hecho=no" >> "$GITHUB_OUTPUT"
           fi
-      - name: Instalar Pillow y tipografias (imagen diaria)
+      - name: Instalar Pillow y tipografias (imagenes: diaria, pin y og)
         if: steps.previo.outputs.hecho == 'no'
         continue-on-error: true
         run: |
           pip install -q pillow
           sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-core fonts-dejavu-core
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-core fonts-dejavu-core fonts-noto-color-emoji
       - name: Pruebas en seco
         if: steps.previo.outputs.hecho == 'no'
-        run: python3 test_motores_extra.py
-      - name: Ejecutar los 10 motores
+        run: |
+          python3 test_motores_extra.py
+          python3 test_motores_extra2.py
+      - name: Ejecutar los 20 motores
         if: steps.previo.outputs.hecho == 'no'
         env:
           SECO: ${{ inputs.seco }}
         run: |
           S=""; [ "$SECO" = "true" ] && S="--seco"
           mkdir -p data/motores
-          for m in como_se_dice podcast imagen_diaria enlaces seo peso datos accesibilidad vigilancia_examenes resumen; do
+          for m in como_se_dice podcast imagen_diaria enlaces seo peso datos accesibilidad vigilancia_examenes boletin pin_diario og_idiomas revision_tecnica enlazado feed huecos duplicados claves_traduccion tamano_repo resumen; do
             python3 -u motores_extra.py $m $S || echo "::warning::el motor $m termino con aviso"
           done
       - name: Guardar resultados
@@ -71,7 +75,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p data
-          for p in data guides guias podcast.xml img/diaria img/podcast-1400.png sitemap.xml; do
+          for p in data guides guias podcast.xml img/diaria img/pin img/og img/podcast-1400.png sitemap.xml feed.xml robots.txt 404.html *.html; do
             [ -e "$p" ] && git add -A "$p"
           done
           git diff --cached --quiet && exit 0

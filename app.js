@@ -188,8 +188,7 @@ V.inicio = () => {
   const exams = []; const vistos = {};
   ["en", "es", "fr", "de", "ja", "zh"].forEach(c => { const i = idx.idiomas.find(x => x.code === c); if (i) (i.exams || []).slice(0, 2).forEach(e => { if (!vistos[e]) { vistos[e] = 1; exams.push([i.flag, e, c]); } }); });
   const tg = CFG.telegram[L] || CFG.telegram.es;
-  const elegir = `<section class="card" id="elige-idioma" style="margin-bottom:18px"><h2 class="sec" style="margin:0 0 12px">🌍 ${L === "es" ? "¿Qué idioma quieres aprender?" : "Which language do you want to learn?"}</h2><div style="display:flex;flex-wrap:wrap;gap:10px">${(idx.idiomas || []).map(i => `<a class="btn" style="display:inline-flex;align-items:center;gap:8px" href="#idioma/${i.code}"><span>${i.flag}</span>${esc(tx(i.name))}</a>`).join("")}</div></section>`;
-  return `${elegir}<div class="grid3">
+  return `<div class="grid3">
   <aside class="left">
    <div class="card"><h3>💊 ${t("pildora")} ${p.flag || ""}</h3>
     <div class="muted" style="font-size:13px">${esc(tx(p.nombre))} · ${esc(h.fecha || "")}</div>

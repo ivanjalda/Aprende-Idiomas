@@ -1,0 +1,22 @@
+{
+ "motor": "enlaces_externos",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:53 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "rotos",
+  "valor": 0
+ },
+ "detalle": {
+  "enlaces_externos_totales": 52,
+  "con_resultado": 0,
+  "revisados_hoy": 0,
+  "limite_por_ejecucion": 60,
+  "rotos": [],
+  "no_comprobables": [],
+  "nota": "sin red: no se pudo conectar con ninguna de las 3 primeras webs; se conservan los resultados anteriores",
+  "estado": {},
+  "regla": "404, 410 y errores 5xx (salvo 503) o un nombre que no existe cuentan como roto; 401, 403, 405, 429 y 503 suelen ser bloqueo a robots y no se cuentan."
+ }
+}

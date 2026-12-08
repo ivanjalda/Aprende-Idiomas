@@ -47,7 +47,10 @@ MOTORES_LOTE2 = ["boletin", "pin_diario", "og_idiomas", "revision_tecnica", "enl
 # lote 3 (motores_extra3.py): primero los que crean paginas, archivos y videos, despues los que auditan
 MOTORES_LOTE3 = ["paginas_verbos", "paginas_estructuras", "paginas_numeros", "comparativas_examenes", "tarjetas_repaso", "guion_video",
                  "video_diario", "sitemap_imagenes", "hreflang_pares", "tipos_schema"]
-MOTORES = MOTORES_LOTE1 + MOTORES_LOTE2 + MOTORES_LOTE3 + ["resumen"]
+# lote 4 (motores_extra4.py): primero los que crean paginas y archivos, despues los que las completan y auditan; salud_motores y aviso_fallos al final
+MOTORES_LOTE4 = ["pdf_gancho", "quiz_semanal", "palabra_dia_archivo", "calendario_contenido", "embudo_cta", "botones_compartir", "schema_completar", "ortografia",
+                 "enlaces_externos", "cobertura_audio", "precios_competencia", "imagenes_optimizar", "salud_motores", "aviso_fallos"]
+MOTORES = MOTORES_LOTE1 + MOTORES_LOTE2 + MOTORES_LOTE3 + MOTORES_LOTE4 + ["resumen"]
 
 
 # ------------------------------------------------------------------ utilidades
@@ -1166,7 +1169,7 @@ def resumen():
     total = contar_motores()
     resultado("resumen", "motores_que_funcionaron_hoy", len(hoy_ok),
               {"motores_total": total, "motores_nuevos_lote_1": len(MOTORES_LOTE1) + 1, "motores_nuevos_lote_2": len(MOTORES_LOTE2),
-               "motores_nuevos_lote_3": len(MOTORES_LOTE3), "funcionaron_hoy": hoy_ok,
+               "motores_nuevos_lote_3": len(MOTORES_LOTE3), "motores_nuevos_lote_4": len(MOTORES_LOTE4), "funcionaron_hoy": hoy_ok,
                "con_avisos_hoy": hoy_aviso, "sin_ejecutar_hoy": sin_hoy,
                "metricas_nuevos": {k: v["metrica"] for k, v in nuevos.items()}, "kit": kit,
                "motor_diario": {"ultima_ejecucion": est.get("ultima_ejecucion"), "motores": diario}})
@@ -1188,6 +1191,11 @@ def _todas_las_funciones():
     try:
         import motores_extra3
         f.update(motores_extra3.FUNCIONES_LOTE3)
+    except ImportError:
+        pass
+    try:
+        import motores_extra4
+        f.update(motores_extra4.FUNCIONES_LOTE4)
     except ImportError:
         pass
     return f

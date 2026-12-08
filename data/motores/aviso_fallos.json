@@ -1,0 +1,22 @@
+{
+ "motor": "aviso_fallos",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08 21:53 UTC",
+ "ok": true,
+ "seco": false,
+ "metrica": {
+  "nombre": "incidencias_abiertas",
+  "valor": 0
+ },
+ "detalle": {
+  "titulo": "Motores en peligro (LinguaTurbo)",
+  "en_peligro": [],
+  "accion": "nada_que_hacer",
+  "ejecutada": false,
+  "numero": null,
+  "error": null,
+  "modo": "sin token o sin repositorio: solo informa",
+  "diria": "no haría nada: no hay motores en peligro ni incidencia abierta",
+  "cuerpo": ""
+ }
+}

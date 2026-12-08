@@ -36,6 +36,17 @@ def textos(code):
     return list(dict.fromkeys(out))
 
 
+def orden_idiomas():
+    """Primero los idiomas con menos cobertura (los apunta el motor cobertura_audio en data/audio_prioridad.json).
+    Sin esa lista, o si no se puede leer, queda el orden de siempre."""
+    try:
+        prio = json.load(open(os.path.join(AQUI, "data", "audio_prioridad.json"), encoding="utf-8")).get("idiomas", [])
+    except Exception:
+        prio = []
+    prio = [c for c in prio if c in VOCES] if isinstance(prio, list) else []
+    return prio + [c for c in VOCES if c not in prio]
+
+
 def generar(texto, voz, destino, ejecutar=subprocess.run):
     r = ejecutar(["edge-tts", "--voice", voz, "--text", texto, "--write-media", destino],
                  capture_output=True, text=True, timeout=60)
@@ -49,7 +60,8 @@ def main(ejecutar=subprocess.run):
     except Exception:
         indice = {}
     hechos = fallos = 0
-    for code, voz in VOCES.items():
+    for code in orden_idiomas():
+        voz = VOCES[code]
         os.makedirs(os.path.join(AQUI, "audios", code), exist_ok=True)
         idx = indice.setdefault(code, {})
         for t in textos(code):

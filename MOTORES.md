@@ -1,8 +1,8 @@
 # Motores de LinguaTurbo
 
-Catálogo de todos los motores automáticos de linguaturbo.com (repositorio `Aprende-Idiomas`). Cada motor tiene un número, hace una sola cosa y deja su resultado en un archivo que se puede medir. Los motores 27 a 36 son el lote 1 de `motores_extra.py` y los 37 a 46 el lote 2 de `motores_extra2.py`; sus resultados están en `data/motores/<nombre>.json` y el resumen para el director en `data/motores/resumen.json`.
+Catálogo de todos los motores automáticos de linguaturbo.com (repositorio `Aprende-Idiomas`). Cada motor tiene un número, hace una sola cosa y deja su resultado en un archivo que se puede medir. Los motores 27 a 36 son el lote 1 de `motores_extra.py`, los 37 a 46 el lote 2 de `motores_extra2.py`, los 47 a 56 el lote 3 de `motores_extra3.py` y los 57 a 70 el lote 4 de `motores_extra4.py`; sus resultados están en `data/motores/<nombre>.json` y el resumen para el director en `data/motores/resumen.json`.
 
-Horarios en UTC. Se comprueba este catálogo con `python3 test_motores_extra.py` y `python3 test_motores_extra2.py`.
+Horarios en UTC. Se comprueba este catálogo con `python3 test_motores_extra.py`, `python3 test_motores_extra2.py`, `python3 test_motores_extra3.py` y `python3 test_motores_extra4.py`.
 
 ## Motores que ya existían
 
@@ -86,6 +86,27 @@ Se ejecutan en el mismo flujo diario (`.github/workflows/motores-extra.yml`, ant
 | 55 | `hreflang_pares` | Comprueba que cada página EN de `guides/` tenga su pareja ES con hreflang recíproco (y al revés), arregla los que faltan cuando la pareja existe y lista las que no tienen pareja | diario | `motores_extra3.py hreflang_pares` | `pares_correctos` (de `pares_en_total`, y arreglados) |
 | 56 | `tipos_schema` | Inventario de todos los JSON-LD (tipos, campos obligatorios de Article, Course, FAQPage, BreadcrumbList, ItemList, Organization, HowTo) y lista de los que no se leen o les faltan campos. Solo informa | diario | `motores_extra3.py tipos_schema` | `paginas_con_problemas` |
 
-Total de motores: **56**
+## Motores nuevos (lote 4, `motores_extra4.py`)
 
-Objetivo: llegar a 70. Faltan 14.
+Se ejecutan en el mismo flujo diario (`.github/workflows/motores-extra.yml`, antes de `resumen`; `salud_motores` y `aviso_fallos` van al final) o a mano con `python3 motores_extra.py <motor> [--seco]`. Solo `enlaces_externos`, `precios_competencia` y `aviso_fallos` usan internet (en `--seco` no usan nada); `pdf_gancho` necesita `reportlab` y `imagenes_optimizar` necesita `Pillow` (el flujo los instala; si faltan, el motor lo detecta y no falla). No tocan precios, pagos, textos legales ni datos de usuarios. El motor `resumen` (36) los incluye.
+
+| Nº | Motor | Qué hace | Cada cuánto | Archivo | Métrica |
+|---|---|---|---|---|---|
+| 57 | `embudo_cta` | Revisa que cada página de contenido (`guides/`, `guias/` con subcarpetas y las 15 páginas de idioma de la raíz) enlace al registro gratis (`#cuenta`) y al test con reloj (`#simulacro`); si falta algo añade un bloque `<!-- cta -->` en español o inglés según la página, sin precios | diario | `motores_extra4.py embudo_cta` | `pct_paginas_con_llamada` |
+| 58 | `pdf_gancho` | Crea un PDF gratis por idioma con el logo: «Las 20 frases que más se usan en <idioma>» (ES) y «The 20 most used phrases in <Language>» (EN) en `descargas/pdf/` con `reportlab`, más una página índice ES/EN con botón al registro gratis (`guides/free-pdfs/`, `guias/pdf-gratis/`). Se revisa cada semana y solo regenera un PDF si cambian los datos | diario (revisión semanal) | `motores_extra4.py pdf_gancho` | `pdfs` |
+| 59 | `quiz_semanal` | Una página nueva cada semana (`guides/quiz/AAAA-Www.html` y `guias/test/AAAA-Www.html`) con 10 preguntas de opción múltiple con verbos y frases reales de 10 idiomas distintos; la respuesta se ve al pulsar (`<details>`, sin JavaScript), con botones de compartir y enlace al test con reloj; más índice por carpeta | semanal (se comprueba a diario) | `motores_extra4.py quiz_semanal` | `quizzes_publicados` |
+| 60 | `palabra_dia_archivo` | Una página por día «Word of the day» / «Palabra del día» (`guides/word-of-the-day/`, `guias/palabra-del-dia/`) con el verbo del día (el mismo de `imagen_diaria`), su ejemplo, audio si existe y la frase del día, más un archivo con índice paginado (30 días por página) | diario | `motores_extra4.py palabra_dia_archivo` | `dias_archivados` |
+| 61 | `calendario_contenido` | Plan editorial de los próximos 30 días en `data/calendario.json`: idioma, frase, verbo, tema de la semana de `motor.py` y red principal de cada día; sale de las mismas funciones de `motor.py` que usan preparar, imagen_diaria y podcast | diario | `motores_extra4.py calendario_contenido` | `dias_planificados` |
+| 62 | `salud_motores` | Lee los resultados de `data/motores/*.json` y `data/kit_*.json`, guarda en `data/motores/salud.json` por motor los días seguidos OK o con fallo y la última ejecución (con el historial de git la primera vez) y marca «en peligro» a los que llevan 2 fallos seguidos o 2 días sin ejecutarse | diario (casi al final) | `motores_extra4.py salud_motores` | `motores_sanos` (de `motores_total`) |
+| 63 | `aviso_fallos` | Si `salud_motores` marca algún motor «en peligro», crea o actualiza UNA incidencia de GitHub «Motores en peligro (LinguaTurbo)» con la lista (necesita `GITHUB_TOKEN` con permiso `issues: write`) y la cierra cuando todo vuelve a estar sano. En seco o sin token solo dice lo que haría | diario (justo antes de resumen) | `motores_extra4.py aviso_fallos` | `incidencias_abiertas` |
+| 64 | `ortografia` | Revisa los textos de `T.es` y `T.en` (`app.js`, `turbo.js`) y de las páginas generadas: palabras repetidas seguidas, dobles espacios, espacio antes de signo, `¿ ¡` sin cerrar en español y minúscula tras punto. Solo informa con la lista | diario | `motores_extra4.py ortografia` | `avisos` |
+| 65 | `enlaces_externos` | Comprueba con internet el código HTTP de los enlaces externos (fuentes oficiales de exámenes y demás), 60 por ejecución en rotación y con espera entre peticiones; sin red no falla y 401, 403, 405, 429 y 503 no cuentan como roto | diario | `motores_extra4.py enlaces_externos` | `rotos` |
+| 66 | `cobertura_audio` | Calcula el porcentaje de verbos, frases y ejemplos con audio propio por idioma (`audios/indice.json`) y deja en `data/audio_prioridad.json` los idiomas con menos cobertura; `audio.py` los hace antes (`orden_idiomas()`) | diario | `motores_extra4.py cobertura_audio` | `pct_total_con_audio` |
+| 67 | `precios_competencia` | Cada semana guarda el texto de precios público de Duolingo Super, Babbel y Busuu (sus páginas oficiales de precios) y avisa si cambia, solo para el estudio de precios del dueño. No cambia nada de LinguaTurbo; sin red no falla | semanal (el flujo es diario) | `motores_extra4.py precios_competencia` | `cambios_detectados` |
+| 68 | `botones_compartir` | Añade a cada página de contenido un bloque `<!-- compartir -->` con enlaces para compartir (WhatsApp, X, Facebook, Telegram y copiar enlace) con la URL y el título de la página, sin scripts de terceros | diario | `motores_extra4.py botones_compartir` | `paginas_con_botones` |
+| 69 | `schema_completar` | Completa en los JSON-LD `Article` lo que falta: `datePublished` (primer commit de la página en git), `dateModified` y `author` (Organization LinguaTurbo). No añade `offers` a `Course`. Guarda las fechas en `data/fechas_paginas.json`, que también lee `guias_busqueda.py` | diario | `motores_extra4.py schema_completar` | `campos_completados` |
+| 70 | `imagenes_optimizar` | Optimiza los PNG y JPG propios de más de 200 KB (Pillow, PNG sin pérdida comprobando los píxeles, JPG con calidad 90, mismas dimensiones) y guarda los KB ahorrados; nunca toca los logos | diario | `motores_extra4.py imagenes_optimizar` | `kb_ahorrados` |
+
+Total de motores: **70**
+
+Objetivo cumplido: 70 motores.

@@ -1,0 +1,85 @@
+{
+ "fecha": "2026-12-08",
+ "pct_total": 99.6,
+ "idiomas": [
+  "el"
+ ],
+ "cobertura": {
+  "en": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 50
+  },
+  "es": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 50
+  },
+  "fr": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 49
+  },
+  "de": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 49
+  },
+  "it": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 48
+  },
+  "pt": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 50
+  },
+  "zh": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 50
+  },
+  "ja": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 50
+  },
+  "ko": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 50
+  },
+  "ar": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 50
+  },
+  "ru": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 50
+  },
+  "hi": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 50
+  },
+  "tr": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 50
+  },
+  "nl": {
+   "pct": 100.0,
+   "faltan": 0,
+   "total": 50
+  },
+  "el": {
+   "pct": 94.0,
+   "faltan": 3,
+   "total": 50
+  }
+ },
+ "uso": "audio.py crea primero los MP3 de los idiomas de esta lista, empezando por el primero"
+}

@@ -154,8 +154,12 @@ def paginas_idioma(langs, salida):
         alt = "%s.html" % SLUG_ES[c]
         fsi = d.get("fsi_hours")
         titulo = "How to Learn %s Fast: Key Verbs, Phrases & a 30-Day Plan (Free)" % n
-        desc = "Learn %s starting with what people actually use: the %d most useful verbs, %d everyday phrases with pronunciation, a 30, 90 or 180-day plan and the official exams." % (
-            n, len(d.get("verbs", [])), len(d.get("phrases", [])))
+        exa = [e.get("name", "").split(" (")[0] for e in d.get("exams", [])]
+        desc = "Learn %s fast: %d key verbs and %d phrases with pronunciation%s%s." % (
+            n, len(d.get("verbs", [])), len(d.get("phrases", [])),
+            (", about %d FSI class hours" % fsi) if fsi else "", (", and the %s exam" % exa[0]) if exa else "")
+        if len(desc) > 160:
+            desc = desc[:157].rsplit(" ", 1)[0] + "…"
         pl = d.get("plans", {})
         cuerpo = '<div class="card"><h2>Why learn %s</h2><p>%s</p>%s</div>' % (h(n), h(d["intro"]["en"]),
             ('<p><b>How long does it take?</b> The US Foreign Service Institute (FSI) estimates about <b>%d class hours</b> for an English speaker to reach professional working proficiency.</p>' % fsi) if fsi else "")

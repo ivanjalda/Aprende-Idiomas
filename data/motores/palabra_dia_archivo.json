@@ -1,25 +1,25 @@
 {
  "motor": "palabra_dia_archivo",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:53 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "dias_archivados",
-  "valor": 1
+  "valor": 2
  },
  "detalle": {
-  "hoy": "2026-12-08",
+  "hoy": "2026-12-09",
   "creadas_hoy": [
-   "guides/word-of-the-day/2026-12-08.html",
-   "guias/palabra-del-dia/2026-12-08.html"
+   "guides/word-of-the-day/2026-12-09.html",
+   "guias/palabra-del-dia/2026-12-09.html"
   ],
   "paginas_de_indice": 1,
   "indices_reescritos": [
    "guides/word-of-the-day/index.html",
    "guias/palabra-del-dia/index.html"
   ],
-  "anadidas_al_sitemap": 4,
+  "anadidas_al_sitemap": 2,
   "nota": null,
   "fuente": "la misma que imagen_diaria (verbo del día de hoy.json) y frase_del_dia de pin_diario",
   "dias": [
@@ -30,6 +30,14 @@
     "pron": "rahnaa",
     "es": "vivir / quedarse",
     "en": "to live / to stay"
+   },
+   {
+    "fecha": "2026-12-09",
+    "idioma": "tr",
+    "w": "almak",
+    "pron": "almák",
+    "es": "tomar / comprar",
+    "en": "to take / to buy"
    }
   ]
  }

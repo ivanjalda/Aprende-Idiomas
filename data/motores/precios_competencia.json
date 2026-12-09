@@ -1,7 +1,7 @@
 {
  "motor": "precios_competencia",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:53 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:54 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,17 +9,35 @@
   "valor": 0
  },
  "detalle": {
-  "ultima_lectura": null,
-  "se_leyo_hoy": false,
-  "precios": {},
+  "ultima_lectura": "2026-12-09",
+  "se_leyo_hoy": true,
+  "precios": {
+   "Duolingo Super": {
+    "url": "https://www.duolingo.com/super",
+    "fecha": "2026-12-09",
+    "huella": "da39a3ee5e6b",
+    "lineas": [],
+    "nota": "la página no trae precios en el HTML sin JavaScript: no se puede vigilar su cambio"
+   },
+   "Babbel": {
+    "url": "https://www.babbel.com/prices",
+    "fecha": "2026-12-09",
+    "huella": "da39a3ee5e6b",
+    "lineas": [],
+    "nota": "la página no trae precios en el HTML sin JavaScript: no se puede vigilar su cambio"
+   },
+   "Busuu": {
+    "url": "https://www.busuu.com/en/premium",
+    "fecha": "2026-12-09",
+    "huella": "da39a3ee5e6b",
+    "lineas": [],
+    "nota": "la página no trae precios en el HTML sin JavaScript: no se puede vigilar su cambio"
+   }
+  },
   "cambios_hoy": [],
   "historial_de_cambios": [],
-  "errores": {
-   "Duolingo Super": "Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)",
-   "Babbel": "Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)",
-   "Busuu": "Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)"
-  },
-  "nota": "sin red o sin respuesta de las 3 páginas: se conservan los precios guardados",
+  "errores": {},
+  "nota": null,
   "paginas": {
    "Duolingo Super": "https://www.duolingo.com/super",
    "Babbel": "https://www.babbel.com/prices",

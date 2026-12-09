@@ -1,8 +1,10 @@
 {
- "fecha": "2026-12-08",
- "motores_sanos": 41,
+ "fecha": "2026-12-09",
+ "motores_sanos": 40,
  "motores_total": 42,
- "en_peligro": [],
+ "en_peligro": [
+  "duplicados"
+ ],
  "regla": "en peligro = 2 fallos seguidos o 2 días sin ejecutarse",
  "fuera_de_la_vigilancia": [
   "salud_motores",
@@ -12,215 +14,499 @@
  "motores": {
   "como_se_dice": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "podcast": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "imagen_diaria": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "enlaces": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "seo": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "peso": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "datos": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "accesibilidad": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "vigilancia_examenes": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "boletin": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "pin_diario": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "og_idiomas": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "revision_tecnica": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "enlazado": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "feed": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "huecos": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "duplicados": {
+   "estado": "en_peligro",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": false,
+   "dias_ok_seguidos": 0,
+   "dias_fallo_seguidos": 2,
+   "dias_sin_ejecutar": 0,
+   "motivos": [
+    "2 fallos seguidos"
+   ],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": false,
+    "2026-12-09": false
+   }
+  },
+  "claves_traduccion": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "tamano_repo": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "paginas_verbos": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "paginas_estructuras": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "paginas_numeros": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "comparativas_examenes": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "tarjetas_repaso": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "guion_video": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "video_diario": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "sitemap_imagenes": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "hreflang_pares": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "tipos_schema": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "pdf_gancho": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "quiz_semanal": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "palabra_dia_archivo": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "calendario_contenido": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "embudo_cta": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "botones_compartir": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-09",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true
+   }
+  },
+  "schema_completar": {
    "estado": "con_aviso",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": false,
    "dias_ok_seguidos": 0,
    "dias_fallo_seguidos": 1,
@@ -228,319 +514,78 @@
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": false
-   }
-  },
-  "claves_traduccion": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "tamano_repo": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "paginas_verbos": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "paginas_estructuras": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "paginas_numeros": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "comparativas_examenes": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "tarjetas_repaso": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "guion_video": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "video_diario": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "sitemap_imagenes": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "hreflang_pares": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "tipos_schema": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "pdf_gancho": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "quiz_semanal": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "palabra_dia_archivo": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "calendario_contenido": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "embudo_cta": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "botones_compartir": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
-   }
-  },
-  "schema_completar": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": false
    }
   },
   "ortografia": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "enlaces_externos": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "cobertura_audio": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "precios_competencia": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "imagenes_optimizar": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   },
   "kit:mantenimiento": {
@@ -549,7 +594,7 @@
    "ok_ultima": true,
    "dias_ok_seguidos": 1,
    "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
+   "dias_sin_ejecutar": 1,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {

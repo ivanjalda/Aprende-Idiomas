@@ -1,16 +1,46 @@
 {
  "motor": "duplicados",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 20:55 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "grupos_de_duplicados",
-  "valor": 1
+  "valor": 4
  },
  "detalle": {
-  "paginas_revisadas": 97,
+  "paginas_revisadas": 220,
   "grupos": [
+   {
+    "tipo": "titulo",
+    "clase": "casi igual",
+    "texto": "B2 First (FCE) vs Duolingo English Test (DET): diferencias",
+    "paginas": [
+     "guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html",
+     "guides/compare/cambridge-b2-first-vs-duolingo-english-test.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "titulo",
+    "clase": "casi igual",
+    "texto": "C1 Advanced (CAE) vs Duolingo English Test (DET): diferencias",
+    "paginas": [
+     "guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html",
+     "guides/compare/cambridge-c1-advanced-vs-duolingo-english-test.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "titulo",
+    "clase": "casi igual",
+    "texto": "IELTS Academic vs Duolingo English Test (DET): diferencias",
+    "paginas": [
+     "guias/comparar/ielts-academic-vs-duolingo-english-test.html",
+     "guides/compare/ielts-academic-vs-duolingo-english-test.html"
+    ],
+    "parecido_minimo": 0.96
+   },
    {
     "tipo": "descripcion",
     "clase": "casi igual",
@@ -33,9 +63,9 @@
     "parecido_minimo": 0.96
    }
   ],
-  "grupos_totales": 1,
+  "grupos_totales": 4,
   "iguales": 0,
-  "casi_iguales": 1,
+  "casi_iguales": 4,
   "nota": "Solo informa: no cambia ninguna página. Los casi iguales se agrupan en bloques (varias páginas con la misma plantilla)."
  }
 }

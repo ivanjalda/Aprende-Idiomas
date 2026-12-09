@@ -1,22 +1,24 @@
 {
  "motor": "aviso_fallos",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:53 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:54 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "incidencias_abiertas",
-  "valor": 0
+  "valor": 1
  },
  "detalle": {
   "titulo": "Motores en peligro (LinguaTurbo)",
-  "en_peligro": [],
-  "accion": "nada_que_hacer",
-  "ejecutada": false,
-  "numero": null,
+  "en_peligro": [
+   "duplicados"
+  ],
+  "accion": "crear",
+  "ejecutada": true,
+  "numero": 16,
   "error": null,
-  "modo": "sin token o sin repositorio: solo informa",
-  "diria": "no haría nada: no hay motores en peligro ni incidencia abierta",
-  "cuerpo": ""
+  "modo": "real",
+  "diria": null,
+  "cuerpo": "Estos motores de LinguaTurbo llevan 2 fallos seguidos o 2 días sin ejecutarse (revisado el 2026-12-09):\n\n- `duplicados`: 2 fallos seguidos\n\nDetalle por motor en `data/motores/salud.json`. Esta incidencia se actualiza sola y se cierra cuando todo vuelve a estar sano.\n<!-- lista:31bd2a72f37d -->"
  }
 }

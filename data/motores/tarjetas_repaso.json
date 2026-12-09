@@ -1,7 +1,7 @@
 {
  "motor": "tarjetas_repaso",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:21 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -205,7 +205,10 @@
    "guides/flashcards/index.html",
    "guias/tarjetas/index.html"
   ],
-  "indices_reescritos": [],
+  "indices_reescritos": [
+   "guides/flashcards/index.html",
+   "guias/tarjetas/index.html"
+  ],
   "anadidas_al_sitemap": 0,
   "formato": "CSV con punto y coma, UTF-8; columnas frente;reverso;etiquetas; cabecera #separator para Anki"
  }

@@ -1,7 +1,7 @@
 {
  "motor": "og_idiomas",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 20:55 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,7 +10,8 @@
  },
  "detalle": {
   "idiomas": 15,
-  "creadas_hoy": [
+  "creadas_hoy": [],
+  "ya_existian": [
    "en",
    "es",
    "fr",
@@ -27,10 +28,9 @@
    "nl",
    "el"
   ],
-  "ya_existian": [],
-  "con_bandera_emoji": 15,
+  "con_bandera_emoji": 0,
   "paginas_con_og_propia": 15,
-  "paginas_parcheadas_hoy": 15,
+  "paginas_parcheadas_hoy": 0,
   "errores": [],
   "sin_og_propia": [],
   "tamano": "1200x630"

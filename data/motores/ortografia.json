@@ -1,7 +1,7 @@
 {
  "motor": "ortografia",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:53 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,9 +10,9 @@
  },
  "detalle": {
   "revisados": {
-   "textos_js": 471,
-   "paginas": 192,
-   "textos_pagina": 3943
+   "textos_js": 479,
+   "paginas": 244,
+   "textos_pagina": 4947
   },
   "por_tipo": {},
   "lista": [],

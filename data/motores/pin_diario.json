@@ -1,7 +1,7 @@
 {
  "motor": "pin_diario",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 20:54 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,20 +10,21 @@
  },
  "detalle": {
   "motor_grafico": "Pillow",
-  "fuente": "FreeSansBold.ttf",
+  "fuente": "DejaVuSans-Bold.ttf",
   "frase_dibujada": true,
   "logo": true,
-  "imagen": "img/pin/2026-12-08.png",
+  "imagen": "img/pin/2026-12-09.png",
   "ancho": 1000,
   "alto": 1500,
-  "bytes": 75286,
-  "idioma": "hi",
-  "frase": "फिर मिलेंगे",
-  "pronunciacion": "phir milenge",
-  "es": "Hasta luego / Nos vemos",
-  "en": "See you again",
+  "bytes": 77070,
+  "idioma": "tr",
+  "frase": "Hesap, lütfen",
+  "pronunciacion": "hesáp, liútfen",
+  "es": "La cuenta, por favor",
+  "en": "The bill, please",
   "conservadas": [
-   "2026-12-08.png"
+   "2026-12-08.png",
+   "2026-12-09.png"
   ],
   "borradas": []
  }

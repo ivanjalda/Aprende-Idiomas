@@ -1,7 +1,7 @@
 {
  "motor": "guion_video",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:21 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,15 +9,15 @@
   "valor": 2
  },
  "detalle": {
-  "archivo": "data/guiones/2026-12-08.json",
-  "idioma": "hi",
-  "frase": "फिर मिलेंगे",
+  "archivo": "data/guiones/2026-12-09.json",
+  "idioma": "tr",
+  "frase": "Hesap, lütfen",
   "duracion_estimada_s": {
-   "es": 25,
-   "en": 26
+   "es": 24,
+   "en": 25
   },
   "fuera_de_15_30_s": {},
   "omitidos": {},
-  "guiones_guardados": 1
+  "guiones_guardados": 2
  }
 }

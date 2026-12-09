@@ -1,22 +1,383 @@
 {
  "motor": "enlaces_externos",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:53 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:54 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "rotos",
-  "valor": 0
+  "valor": 1
  },
  "detalle": {
   "enlaces_externos_totales": 52,
-  "con_resultado": 0,
-  "revisados_hoy": 0,
+  "con_resultado": 50,
+  "revisados_hoy": 52,
   "limite_por_ejecucion": 60,
-  "rotos": [],
-  "no_comprobables": [],
-  "nota": "sin red: no se pudo conectar con ninguna de las 3 primeras webs; se conservan los resultados anteriores",
-  "estado": {},
+  "rotos": [
+   {
+    "url": "https://www.cnavt.org",
+    "codigo": null,
+    "error": "[Errno -2] Name or service not known",
+    "pagina": "neerlandes.html"
+   }
+  ],
+  "no_comprobables": [
+   "https://www.goethe.de",
+   "https://www.goethe.de/b1"
+  ],
+  "nota": null,
+  "estado": {
+   "https://caple.letras.ulisboa.pt": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "portugues.html"
+   },
+   "https://celpebras.inep.gov.br/celpebras/": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/celpe-bras.html"
+   },
+   "https://cervantes.org/es/examenes/dele": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/dele-b2.html"
+   },
+   "https://cils.unistrasi.it/": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/cils-uno-b1.html"
+   },
+   "https://cla.unipv.it/?page_id=54510": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "examenes_resumen.json"
+   },
+   "https://en.wikipedia.org/wiki/Japanese-Language_Proficiency_Test": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "examenes_resumen.json"
+   },
+   "https://en.wikipedia.org/wiki/Test_of_Proficiency_in_Korean": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "examenes_resumen.json"
+   },
+   "https://englishtest.duolingo.com/": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/duolingo-english-test.html"
+   },
+   "https://englishtest.duolingo.com/scores": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "examenes_resumen.json"
+   },
+   "https://ielts.org/take-a-test/test-types/ielts-academic-test": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/ielts-academic.html"
+   },
+   "https://liubliana.cervantes.es/es/diplomas_dele/dele_b2.htm": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "examenes_resumen.json"
+   },
+   "https://siele.org": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "espanol.html"
+   },
+   "https://siele.org/examenes": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/siele-global.html"
+   },
+   "https://www.actfl.org": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "espanol.html"
+   },
+   "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-317": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/eoi-certificado.html"
+   },
+   "https://www.cambridgeenglish.org": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "ingles.html"
+   },
+   "https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/cambridge-c1-advanced.html"
+   },
+   "https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/format/": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "examenes_resumen.json"
+   },
+   "https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/cambridge-b2-first.html"
+   },
+   "https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "examenes_resumen.json"
+   },
+   "https://www.cervantes.es": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "espanol.html"
+   },
+   "https://www.chinesetest.cn": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "chino.html"
+   },
+   "https://www.chinesetest.cn/HSK/4": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/hsk-4-hsk30.html"
+   },
+   "https://www.cnavt.org": {
+    "fecha": "2026-12-09",
+    "codigo": null,
+    "error": "[Errno -2] Name or service not known",
+    "clase": "roto",
+    "pagina": "neerlandes.html"
+   },
+   "https://www.collegeboard.org": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "espanol.html"
+   },
+   "https://www.educacionfpydeportes.gob.es": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "ingles.html"
+   },
+   "https://www.ets.org": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "ingles.html"
+   },
+   "https://www.ets.org/toefl/test-takers/ibt/about/content.html": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/toefl-ibt.html"
+   },
+   "https://www.france-education-international.fr": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "frances.html"
+   },
+   "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-b2": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/delf-b2.html"
+   },
+   "https://www.goethe.de": {
+    "fecha": "2026-12-09",
+    "codigo": 403,
+    "error": null,
+    "clase": "no_comprobable",
+    "pagina": "aleman.html"
+   },
+   "https://www.goethe.de/b1": {
+    "fecha": "2026-12-09",
+    "codigo": 403,
+    "error": null,
+    "clase": "no_comprobable",
+    "pagina": "guides/goethe-b1.html"
+   },
+   "https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B1.pdf": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "examenes_resumen.json"
+   },
+   "https://www.gov.br/inep": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "portugues.html"
+   },
+   "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/celpe-bras/inep-inicia-nesta-terca-feira-24-a-aplicacao-da-edicao-2026-2-do-celpe-bras-no-exterior": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "examenes_resumen.json"
+   },
+   "https://www.greek-language.gr": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "griego.html"
+   },
+   "https://www.ielts.org": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "ingles.html"
+   },
+   "https://www.jlpt.jp": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "japones.html"
+   },
+   "https://www.jlpt.jp/e/": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/jlpt-n3.html"
+   },
+   "https://www.ladante.it": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "italiano.html"
+   },
+   "https://www.osd.at": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "aleman.html"
+   },
+   "https://www.pushkin.institute": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "ruso.html"
+   },
+   "https://www.staatsexamensnt2.nl": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "neerlandes.html"
+   },
+   "https://www.telc.net": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "aleman.html"
+   },
+   "https://www.testdaf.de": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "aleman.html"
+   },
+   "https://www.topik.go.kr": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "coreano.html"
+   },
+   "https://www.topik.go.kr/": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/topik-ii.html"
+   },
+   "https://www.trinitycollege.com": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "ingles.html"
+   },
+   "https://www.unistrasi.it": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "italiano.html"
+   },
+   "https://www.yee.org.tr": {
+    "fecha": "2026-12-09",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "turco.html"
+   }
+  },
   "regla": "404, 410 y errores 5xx (salvo 503) o un nombre que no existe cuentan como roto; 401, 403, 405, 429 y 503 suelen ser bloqueo a robots y no se cuentan."
  }
 }

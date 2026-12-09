@@ -1,44 +1,44 @@
 {
  "motor": "paginas_verbos",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:21 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 20
+  "valor": 40
  },
  "detalle": {
   "nuevas_hoy": 20,
   "nuevas_en_esta_ejecucion": 20,
   "maximo_por_dia": 20,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "n": 20
   },
-  "pendientes_por_crear": 214,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 203,
+  "anadidas_al_sitemap": 20,
   "nuevas": [
-   "guias/verbos/ser-estar-en-ingles.html",
-   "guides/verbs/be-identity-origin-in-spanish.html",
-   "guides/verbs/be-in-french.html",
-   "guias/verbos/ser-estar-en-frances.html",
-   "guides/verbs/be-in-german.html",
-   "guias/verbos/ser-estar-en-aleman.html",
-   "guides/verbs/be-in-italian.html",
-   "guias/verbos/ser-estar-en-italiano.html",
-   "guides/verbs/be-permanent-in-portuguese.html",
-   "guias/verbos/ser-en-portugues.html",
-   "guides/verbs/be-identity-in-mandarin-chinese.html",
-   "guias/verbos/ser-en-chino-mandarin.html",
-   "guides/verbs/do-in-japanese.html",
-   "guias/verbos/hacer-en-japones.html",
-   "guides/verbs/do-in-korean.html",
-   "guias/verbos/hacer-en-coreano.html",
-   "guides/verbs/be-past-was-in-arabic-modern-standard.html",
-   "guias/verbos/ser-estar-en-pasado-era-estaba-en-arabe-estandar-moderno.html",
-   "guides/verbs/be-in-russian.html",
-   "guias/verbos/ser-estar-en-ruso.html"
+   "guides/verbs/be-in-hindi.html",
+   "guias/verbos/ser-estar-en-hindi.html",
+   "guides/verbs/be-to-become-in-turkish.html",
+   "guias/verbos/ser-estar-llegar-a-ser-en-turco.html",
+   "guides/verbs/be-in-dutch.html",
+   "guias/verbos/ser-estar-en-neerlandes.html",
+   "guides/verbs/be-in-greek.html",
+   "guias/verbos/ser-estar-en-griego.html",
+   "guias/verbos/tener-haber-en-ingles.html",
+   "guides/verbs/be-state-location-in-spanish.html",
+   "guides/verbs/have-in-french.html",
+   "guias/verbos/tener-haber-en-frances.html",
+   "guides/verbs/have-in-german.html",
+   "guias/verbos/tener-haber-en-aleman.html",
+   "guides/verbs/have-in-italian.html",
+   "guias/verbos/tener-haber-en-italiano.html",
+   "guides/verbs/be-temporary-in-portuguese.html",
+   "guias/verbos/estar-en-portugues.html",
+   "guides/verbs/have-there-is-in-mandarin-chinese.html",
+   "guias/verbos/tener-haber-en-chino-mandarin.html"
   ],
   "paginas": [
    {
@@ -139,6 +139,105 @@
     "es": "guias/verbos/ser-estar-en-ruso.html",
     "txt_en": "быть: to be",
     "txt_es": "быть: ser / estar"
+   },
+   {
+    "k": "hi:होना",
+    "lang": "hi",
+    "w": "होना",
+    "en": "guides/verbs/be-in-hindi.html",
+    "es": "guias/verbos/ser-estar-en-hindi.html",
+    "txt_en": "होना: to be",
+    "txt_es": "होना: ser / estar"
+   },
+   {
+    "k": "tr:olmak",
+    "lang": "tr",
+    "w": "olmak",
+    "en": "guides/verbs/be-to-become-in-turkish.html",
+    "es": "guias/verbos/ser-estar-llegar-a-ser-en-turco.html",
+    "txt_en": "olmak: to be / to become",
+    "txt_es": "olmak: ser / estar / llegar a ser"
+   },
+   {
+    "k": "nl:zijn",
+    "lang": "nl",
+    "w": "zijn",
+    "en": "guides/verbs/be-in-dutch.html",
+    "es": "guias/verbos/ser-estar-en-neerlandes.html",
+    "txt_en": "zijn: to be",
+    "txt_es": "zijn: ser / estar"
+   },
+   {
+    "k": "el:είμαι",
+    "lang": "el",
+    "w": "είμαι",
+    "en": "guides/verbs/be-in-greek.html",
+    "es": "guias/verbos/ser-estar-en-griego.html",
+    "txt_en": "είμαι: to be",
+    "txt_es": "είμαι: ser / estar"
+   },
+   {
+    "k": "en:have",
+    "lang": "en",
+    "w": "have",
+    "en": null,
+    "es": "guias/verbos/tener-haber-en-ingles.html",
+    "txt_en": "have: to have",
+    "txt_es": "have: tener / haber"
+   },
+   {
+    "k": "es:estar",
+    "lang": "es",
+    "w": "estar",
+    "en": "guides/verbs/be-state-location-in-spanish.html",
+    "es": null,
+    "txt_en": "estar: to be (state, location)",
+    "txt_es": "estar: estar (estado, lugar)"
+   },
+   {
+    "k": "fr:avoir",
+    "lang": "fr",
+    "w": "avoir",
+    "en": "guides/verbs/have-in-french.html",
+    "es": "guias/verbos/tener-haber-en-frances.html",
+    "txt_en": "avoir: to have",
+    "txt_es": "avoir: tener / haber"
+   },
+   {
+    "k": "de:haben",
+    "lang": "de",
+    "w": "haben",
+    "en": "guides/verbs/have-in-german.html",
+    "es": "guias/verbos/tener-haber-en-aleman.html",
+    "txt_en": "haben: to have",
+    "txt_es": "haben: tener / haber"
+   },
+   {
+    "k": "it:avere",
+    "lang": "it",
+    "w": "avere",
+    "en": "guides/verbs/have-in-italian.html",
+    "es": "guias/verbos/tener-haber-en-italiano.html",
+    "txt_en": "avere: to have",
+    "txt_es": "avere: tener / haber"
+   },
+   {
+    "k": "pt:estar",
+    "lang": "pt",
+    "w": "estar",
+    "en": "guides/verbs/be-temporary-in-portuguese.html",
+    "es": "guias/verbos/estar-en-portugues.html",
+    "txt_en": "estar: to be (temporary)",
+    "txt_es": "estar: estar"
+   },
+   {
+    "k": "zh:有",
+    "lang": "zh",
+    "w": "有",
+    "en": "guides/verbs/have-there-is-in-mandarin-chinese.html",
+    "es": "guias/verbos/tener-haber-en-chino-mandarin.html",
+    "txt_en": "有: to have; there is",
+    "txt_es": "有: tener; haber"
    }
   ],
   "indices": [

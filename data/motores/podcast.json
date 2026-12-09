@@ -1,31 +1,44 @@
 {
  "motor": "podcast",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 16:02 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:51 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "episodios_en_el_feed",
-  "valor": 1
+  "valor": 2
  },
  "detalle": {
   "episodio_de_hoy": {
-   "fecha": "2026-12-08",
-   "guid": "linguaturbo-daily-pill-2026-12-08",
-   "idioma": "hi",
+   "fecha": "2026-12-09",
+   "guid": "linguaturbo-daily-pill-2026-12-09",
+   "idioma": "tr",
    "tipo": "verbo",
-   "w": "रहना",
-   "titulo": "Daily Pill 2026-12-08 · Hindi verb: रहना = to live / to stay / vivir / quedarse",
-   "descripcion_en": "Hindi verb of the day: रहना (rahnaa) means \"to live / to stay\". Example: मैं दिल्ली में रहता हूँ। (I live in Delhi.)",
-   "descripcion_es": "Verbo del día en hindi: रहना (rahnaa) significa \"vivir / quedarse\". Ejemplo: मैं दिल्ली में रहता हूँ। (Vivo en Delhi.)",
-   "audio": "audios/hi/5ae9891524.mp3",
+   "w": "almak",
+   "titulo": "Daily Pill 2026-12-09 · Turkish verb: almak = to take / to buy / tomar / comprar",
+   "descripcion_en": "Turkish verb of the day: almak (almák) means \"to take / to buy\". Example: Ekmek aldım. (I bought bread.)",
+   "descripcion_es": "Verbo del día en turco: almak (almák) significa \"tomar / comprar\". Ejemplo: Ekmek aldım. (He comprado pan.)",
+   "audio": "audios/tr/23529f4943.mp3",
    "bytes": 11232,
-   "enlace": "https://linguaturbo.com/guides/learn-hindi.html"
+   "enlace": "https://linguaturbo.com/guides/learn-turkish.html"
   },
   "imagen": "https://linguaturbo.com/img/podcast-1400.png",
-  "imagen_1400": "creada",
+  "imagen_1400": "ya existe",
   "nota": null,
   "episodios": [
+   {
+    "fecha": "2026-12-09",
+    "guid": "linguaturbo-daily-pill-2026-12-09",
+    "idioma": "tr",
+    "tipo": "verbo",
+    "w": "almak",
+    "titulo": "Daily Pill 2026-12-09 · Turkish verb: almak = to take / to buy / tomar / comprar",
+    "descripcion_en": "Turkish verb of the day: almak (almák) means \"to take / to buy\". Example: Ekmek aldım. (I bought bread.)",
+    "descripcion_es": "Verbo del día en turco: almak (almák) significa \"tomar / comprar\". Ejemplo: Ekmek aldım. (He comprado pan.)",
+    "audio": "audios/tr/23529f4943.mp3",
+    "bytes": 11232,
+    "enlace": "https://linguaturbo.com/guides/learn-turkish.html"
+   },
    {
     "fecha": "2026-12-08",
     "guid": "linguaturbo-daily-pill-2026-12-08",

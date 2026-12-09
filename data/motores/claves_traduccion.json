@@ -1,7 +1,7 @@
 {
  "motor": "claves_traduccion",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 20:55 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,8 +9,8 @@
   "valor": 0
  },
  "detalle": {
-  "claves_es": 286,
-  "claves_en": 286,
+  "claves_es": 291,
+  "claves_en": 291,
   "faltan_en_ingles": [],
   "faltan_en_espanol": [],
   "por_archivo": {
@@ -21,16 +21,16 @@
     "claves_en": 170
    },
    "turbo.js": {
-    "trozos": 8,
+    "trozos": 10,
     "asignaciones_sueltas": 6,
-    "claves_es": 120,
-    "claves_en": 120
+    "claves_es": 125,
+    "claves_en": 125
    }
   },
   "node": {
    "disponible": true,
-   "trozos_evaluados": 10,
-   "trozos_totales": 10,
+   "trozos_evaluados": 12,
+   "trozos_totales": 12,
    "no_evaluables": [],
    "difieren_del_analisis_de_texto": []
   },

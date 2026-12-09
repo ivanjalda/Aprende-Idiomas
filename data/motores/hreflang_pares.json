@@ -1,32 +1,36 @@
 {
  "motor": "hreflang_pares",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:21 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "pares_correctos",
-  "valor": 87
+  "valor": 115
  },
  "detalle": {
-  "pares_en_total": 87,
-  "pares_correctos_antes": 87,
+  "pares_en_total": 115,
+  "pares_correctos_antes": 115,
   "pares_arreglados": 0,
   "paginas_modificadas": [],
   "paginas_con_pareja_rota": [],
-  "sin_pareja_total": 8,
+  "sin_pareja_total": 12,
   "sin_pareja": [
    "guides/numbers/numbers-in-spanish.html",
    "guides/patterns/quiero-infinitivo-in-spanish.html",
+   "guides/say/how-to-say-good-morning-in-spanish.html",
    "guides/say/how-to-say-hello-in-spanish.html",
    "guides/verbs/be-identity-origin-in-spanish.html",
+   "guides/verbs/be-state-location-in-spanish.html",
+   "guias/decir/como-se-dice-buenos-dias-en-ingles.html",
    "guias/decir/como-se-dice-hola-en-ingles.html",
    "guias/estructuras/i-want-to-verb-en-ingles.html",
    "guias/numeros/los-numeros-en-ingles.html",
-   "guias/verbos/ser-estar-en-ingles.html"
+   "guias/verbos/ser-estar-en-ingles.html",
+   "guias/verbos/tener-haber-en-ingles.html"
   ],
-  "paginas_en": 91,
-  "paginas_es": 76,
+  "paginas_en": 121,
+  "paginas_es": 106,
   "nota": "Sin pareja = esa página solo existe en un idioma (p. ej. una frase en inglés no tiene versión EN)."
  }
 }

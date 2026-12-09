@@ -1,7 +1,7 @@
 {
  "motor": "boletin",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 20:54 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,7 +10,7 @@
  },
  "detalle": {
   "semana": "2026-W50",
-  "creado_hoy": true,
+  "creado_hoy": false,
   "es_lunes": false,
   "archivos": [
    "data/boletin/2026-W50-es.html",

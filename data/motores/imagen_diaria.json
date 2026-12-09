@@ -1,29 +1,30 @@
 {
  "motor": "imagen_diaria",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 16:02 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:51 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "imagenes_guardadas",
-  "valor": 1
+  "valor": 2
  },
  "detalle": {
   "motor_grafico": "Pillow",
-  "fuente": "FreeSansBold.ttf",
+  "fuente": "DejaVuSans-Bold.ttf",
   "palabra_dibujada": true,
-  "imagen": "img/diaria/2026-12-08.png",
+  "imagen": "img/diaria/2026-12-09.png",
   "ancho": 1080,
   "alto": 1080,
-  "bytes": 61765,
-  "idioma": "hi",
-  "palabra": "रहना",
-  "pronunciacion": "rahnaa",
-  "es": "vivir / quedarse",
-  "en": "to live / to stay",
+  "bytes": 65625,
+  "idioma": "tr",
+  "palabra": "almak",
+  "pronunciacion": "almák",
+  "es": "tomar / comprar",
+  "en": "to take / to buy",
   "borradas": [],
   "conservadas": [
-   "2026-12-08.png"
+   "2026-12-08.png",
+   "2026-12-09.png"
   ]
  }
 }

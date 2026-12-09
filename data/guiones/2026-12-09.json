@@ -1,0 +1,144 @@
+{
+ "fecha": "2026-12-09",
+ "idioma": "tr",
+ "nombre": {
+  "es": "Turco",
+  "en": "Turkish"
+ },
+ "frase": {
+  "w": "Hesap, lütfen",
+  "pron": "hesáp, liútfen",
+  "es": "La cuenta, por favor",
+  "en": "The bill, please"
+ },
+ "verbo_de_apoyo": {
+  "w": "almak",
+  "pron": "almák",
+  "es": "tomar / comprar",
+  "en": "to take / to buy",
+  "ex": "Ekmek aldım.",
+  "ex_es": "He comprado pan.",
+  "ex_en": "I bought bread."
+ },
+ "audio": "audios/tr/a730788b2b.mp3",
+ "guiones": {
+  "es": {
+   "idioma_del_guion": "es",
+   "titulo": "Cómo se dice «La cuenta, por favor» en Turco",
+   "duracion_estimada_s": 24,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "¿Cómo se dice «La cuenta, por favor» en Turco?",
+     "pantalla": "La cuenta, por favor",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "Se dice: Hesap, lütfen.",
+     "pantalla": "Hesap, lütfen",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Se pronuncia así: hesáp, liútfen.",
+     "pantalla": "[hesáp, liútfen]",
+     "segundos": 4,
+     "desde_s": 9,
+     "hasta_s": 13
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "Y un verbo clave: almak significa tomar / comprar. Ejemplo: Ekmek aldım. Es decir: He comprado pan.",
+     "pantalla": "almak = tomar / comprar\nEkmek aldım.",
+     "segundos": 8,
+     "desde_s": 13,
+     "hasta_s": 21
+    },
+    {
+     "paso": "llamada",
+     "voz": "Más frases gratis en linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 21,
+     "hasta_s": 24
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#AprendeTurco",
+    "#AprenderIdiomas"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  },
+  "en": {
+   "idioma_del_guion": "en",
+   "titulo": "How to say \"The bill, please\" in Turkish",
+   "duracion_estimada_s": 25,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "How do you say \"The bill, please\" in Turkish?",
+     "pantalla": "The bill, please",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "It is: Hesap, lütfen.",
+     "pantalla": "Hesap, lütfen",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Say it like this: hesáp, liútfen.",
+     "pantalla": "[hesáp, liútfen]",
+     "segundos": 4,
+     "desde_s": 9,
+     "hasta_s": 13
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "And a key verb: almak means to take / to buy. Example: Ekmek aldım. That is: I bought bread.",
+     "pantalla": "almak = to take / to buy\nEkmek aldım.",
+     "segundos": 9,
+     "desde_s": 13,
+     "hasta_s": 22
+    },
+    {
+     "paso": "llamada",
+     "voz": "More free phrases at linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 22,
+     "hasta_s": 25
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#LearnTurkish",
+    "#LanguageLearning"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  }
+ },
+ "omitidos": {},
+ "nota": "Solo es el guion: no se publica nada. Los datos salen de lang_tr.json."
+}

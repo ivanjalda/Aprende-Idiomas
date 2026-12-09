@@ -1,34 +1,34 @@
 {
  "motor": "paginas_estructuras",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:21 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 10
+  "valor": 20
  },
  "detalle": {
   "nuevas_hoy": 10,
   "nuevas_en_esta_ejecucion": 10,
   "maximo_por_dia": 10,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "n": 10
   },
-  "pendientes_por_crear": 84,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 79,
+  "anadidas_al_sitemap": 10,
   "nuevas": [
-   "guias/estructuras/i-want-to-verb-en-ingles.html",
-   "guides/patterns/quiero-infinitivo-in-spanish.html",
-   "guides/patterns/je-voudrais-nom-infinitif-in-french.html",
-   "guias/estructuras/je-voudrais-nom-infinitif-en-frances.html",
-   "guides/patterns/ich-mochte-akkusativ-infinitiv-in-german.html",
-   "guias/estructuras/ich-mochte-akkusativ-infinitiv-en-aleman.html",
-   "guides/patterns/vorrei-nome-infinito-in-italian.html",
-   "guias/estructuras/vorrei-nome-infinito-en-italiano.html",
-   "guides/patterns/eu-sou-origen-profesion-in-portuguese.html",
-   "guias/estructuras/eu-sou-origen-profesion-en-portugues.html"
+   "guides/patterns/a-is-b-in-mandarin-chinese.html",
+   "guias/estructuras/a-es-b-en-chino-mandarin.html",
+   "guides/patterns/a-is-b-in-japanese.html",
+   "guias/estructuras/a-es-b-en-japones.html",
+   "guides/patterns/a-is-b-in-korean.html",
+   "guias/estructuras/a-es-b-en-coreano.html",
+   "guides/patterns/pronombre-sustantivo-adjetivo-in-arabic-modern-standard.html",
+   "guias/estructuras/pronombre-sustantivo-adjetivo-en-arabe-estandar-moderno.html",
+   "guides/patterns/i-have-literally-by-me-there-is-in-russian.html",
+   "guias/estructuras/tengo-literalmente-junto-a-mi-hay-en-ruso.html"
   ],
   "paginas": [
    {
@@ -84,6 +84,51 @@
     "es": "guias/estructuras/eu-sou-origen-profesion-en-portugues.html",
     "txt_en": "Eu sou + [origen/profesión]",
     "txt_es": "Eu sou + [origen/profesión]"
+   },
+   {
+    "k": "zh:A 是 B",
+    "lang": "zh",
+    "w": "A 是 B",
+    "en": "guides/patterns/a-is-b-in-mandarin-chinese.html",
+    "es": "guias/estructuras/a-es-b-en-chino-mandarin.html",
+    "txt_en": "A 是 B",
+    "txt_es": "A 是 B"
+   },
+   {
+    "k": "ja:A は B です",
+    "lang": "ja",
+    "w": "A は B です",
+    "en": "guides/patterns/a-is-b-in-japanese.html",
+    "es": "guias/estructuras/a-es-b-en-japones.html",
+    "txt_en": "A は B です",
+    "txt_es": "A は B です"
+   },
+   {
+    "k": "ko:[N]은/는 [N]이에요/예요",
+    "lang": "ko",
+    "w": "[N]은/는 [N]이에요/예요",
+    "en": "guides/patterns/a-is-b-in-korean.html",
+    "es": "guias/estructuras/a-es-b-en-coreano.html",
+    "txt_en": "[N]은/는 [N]이에요/예요",
+    "txt_es": "[N]은/는 [N]이에요/예요"
+   },
+   {
+    "k": "ar:[pronombre] + [sustantivo/adjetivo]",
+    "lang": "ar",
+    "w": "[pronombre] + [sustantivo/adjetivo]",
+    "en": "guides/patterns/pronombre-sustantivo-adjetivo-in-arabic-modern-standard.html",
+    "es": "guias/estructuras/pronombre-sustantivo-adjetivo-en-arabe-estandar-moderno.html",
+    "txt_en": "[pronombre] + [sustantivo/adjetivo]",
+    "txt_es": "[pronombre] + [sustantivo/adjetivo]"
+   },
+   {
+    "k": "ru:У меня есть …",
+    "lang": "ru",
+    "w": "У меня есть …",
+    "en": "guides/patterns/i-have-literally-by-me-there-is-in-russian.html",
+    "es": "guias/estructuras/tengo-literalmente-junto-a-mi-hay-en-ruso.html",
+    "txt_en": "У меня есть …",
+    "txt_es": "У меня есть …"
    }
   ],
   "indices": [

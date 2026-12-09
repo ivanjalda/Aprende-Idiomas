@@ -1,7 +1,7 @@
 {
  "motor": "quiz_semanal",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:53 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -38,7 +38,7 @@
    "zh",
    "ar"
   ],
-  "anadidas_al_sitemap": 4,
+  "anadidas_al_sitemap": 0,
   "problemas": [],
   "regla": "10 preguntas de opción múltiple con verbos y frases reales de 13 idiomas (sin inglés ni español, que son los de la interfaz)."
  }

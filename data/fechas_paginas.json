@@ -214,10 +214,20 @@
   "modificada": "2026-12-08",
   "huella": "9779c21ab330ebb7"
  },
+ "guias/palabra-del-dia/2026-12-08.html": {
+  "publicada": "2026-12-08",
+  "modificada": "2026-12-08",
+  "huella": "2b3ceea00db4c2a4"
+ },
  "guias/pensar-en-otro-idioma.html": {
   "publicada": "2026-12-06",
   "modificada": "2026-12-06",
   "huella": "4fee3e046200333d"
+ },
+ "guias/test/2026-W50.html": {
+  "publicada": "2026-12-08",
+  "modificada": "2026-12-08",
+  "huella": "8df591ca857fd202"
  },
  "guias/verbos/hacer-en-coreano.html": {
   "publicada": "2026-12-08",
@@ -439,6 +449,11 @@
   "modificada": "2026-12-08",
   "huella": "24f6df80f9412a5e"
  },
+ "guides/quiz/2026-W50.html": {
+  "publicada": "2026-12-08",
+  "modificada": "2026-12-08",
+  "huella": "2e90d477ef521344"
+ },
  "guides/say/how-to-say-hello-formal-in-russian.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-08",
@@ -538,5 +553,10 @@
   "publicada": "2026-12-08",
   "modificada": "2026-12-08",
   "huella": "1d46860ab3afe765"
+ },
+ "guides/word-of-the-day/2026-12-08.html": {
+  "publicada": "2026-12-08",
+  "modificada": "2026-12-08",
+  "huella": "3d2444b2c429baf3"
  }
 }

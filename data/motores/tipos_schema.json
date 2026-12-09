@@ -1,7 +1,7 @@
 {
  "motor": "tipos_schema",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:21 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,35 +9,36 @@
   "valor": 0
  },
  "detalle": {
-  "paginas_revisadas": 189,
-  "paginas_con_jsonld": 183,
-  "bloques_jsonld": 183,
+  "paginas_revisadas": 250,
+  "paginas_con_jsonld": 243,
+  "bloques_jsonld": 243,
   "tipos": {
-   "BreadcrumbList": 167,
-   "FAQPage": 155,
-   "Article": 108,
+   "BreadcrumbList": 227,
+   "FAQPage": 211,
+   "Article": 162,
    "Course": 61,
-   "CollectionPage": 14,
+   "CollectionPage": 20,
    "Organization": 1,
    "WebSite": 1,
    "EducationalOrganization": 1
   },
   "sin_jsonld": [
    "404.html",
+   "cookies.html",
    "googleca7daaefe3656615.html",
    "legal.html",
    "privacidad.html",
    "data/boletin/2026-W50-en.html",
    "data/boletin/2026-W50-es.html"
   ],
-  "sin_jsonld_total": 6,
+  "sin_jsonld_total": 7,
   "ilegibles": [],
   "ilegibles_total": 0,
   "campos_obligatorios_que_faltan": [],
   "campos_obligatorios_que_faltan_total": 0,
   "campos_recomendados_que_faltan": {
    "Course: offers": 16,
-   "Article: datePublished, author": 26
+   "Article: datePublished": 20
   },
   "obligatorios_que_se_comprueban": {
    "Article": [

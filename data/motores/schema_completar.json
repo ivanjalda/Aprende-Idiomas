@@ -1,35 +1,45 @@
 {
  "motor": "schema_completar",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:53 UTC",
- "ok": true,
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
+ "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "campos_completados",
-  "valor": 78
+  "valor": 0
  },
  "detalle": {
-  "articulos_revisados": 112,
-  "paginas_modificadas": 26,
+  "articulos_revisados": 164,
+  "paginas_modificadas": 0,
   "por_campo": {
-   "author": 26,
-   "datePublished": 26,
-   "dateModified": 26
+   "author": 0,
+   "datePublished": 0,
+   "dateModified": 0
   },
   "fechas_actualizadas": 0,
-  "sin_fecha_por_falta_de_git": [],
-  "ejemplos": [
-   "guides/easiest-languages-to-learn.html",
-   "guides/how-to-think-in-another-language.html",
-   "guides/ielts-vs-toefl.html",
-   "guides/say/how-to-say-hello-formal-in-russian.html",
-   "guides/say/how-to-say-hello-good-afternoon-in-japanese.html",
-   "guides/say/how-to-say-hello-good-morning-in-french.html",
-   "guides/say/how-to-say-hello-in-german.html",
-   "guides/say/how-to-say-hello-in-korean.html",
-   "guides/say/how-to-say-hello-in-mandarin-chinese.html",
-   "guides/say/how-to-say-hello-in-portuguese.html"
+  "sin_fecha_por_falta_de_git": [
+   "guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-frances.html",
+   "guias/decir/como-se-dice-buenos-dias-en-aleman.html",
+   "guias/decir/como-se-dice-buenos-dias-en-chino-mandarin.html",
+   "guias/decir/como-se-dice-buenos-dias-en-ingles.html",
+   "guias/decir/como-se-dice-buenos-dias-en-italiano.html",
+   "guias/decir/como-se-dice-buenos-dias-en-portugues.html",
+   "guias/decir/como-se-dice-hola-adios-en-hindi.html",
+   "guias/decir/como-se-dice-hola-adios-formal-o-a-varios-en-griego.html",
+   "guias/decir/como-se-dice-hola-en-neerlandes.html",
+   "guias/decir/como-se-dice-hola-en-turco.html",
+   "guides/say/how-to-say-good-evening-in-french.html",
+   "guides/say/how-to-say-good-morning-in-german.html",
+   "guides/say/how-to-say-good-morning-in-italian.html",
+   "guides/say/how-to-say-good-morning-in-mandarin-chinese.html",
+   "guides/say/how-to-say-good-morning-in-portuguese.html",
+   "guides/say/how-to-say-good-morning-in-spanish.html",
+   "guides/say/how-to-say-hello-goodbye-formal-or-plural-in-greek.html",
+   "guides/say/how-to-say-hello-goodbye-in-hindi.html",
+   "guides/say/how-to-say-hello-in-dutch.html",
+   "guides/say/how-to-say-hello-in-turkish.html"
   ],
+  "ejemplos": [],
   "registro": "data/fechas_paginas.json",
   "regla": "Solo se rellena lo que falta en los JSON-LD Article: author (Organization LinguaTurbo), datePublished (primer commit de la página en git) y dateModified (último commit; después, el día en que cambia el contenido). Course no recibe offers."
  }

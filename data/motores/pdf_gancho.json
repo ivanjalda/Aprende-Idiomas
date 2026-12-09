@@ -1,7 +1,7 @@
 {
  "motor": "pdf_gancho",
- "fecha": "2026-12-08",
- "generado": "2026-12-08 21:53 UTC",
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 01:52 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,37 +10,8 @@
  },
  "detalle": {
   "semana": "2026-W50",
-  "regenerados": [
-   "descargas/pdf/en-es.pdf",
-   "descargas/pdf/es-en.pdf",
-   "descargas/pdf/fr-es.pdf",
-   "descargas/pdf/fr-en.pdf",
-   "descargas/pdf/de-es.pdf",
-   "descargas/pdf/de-en.pdf",
-   "descargas/pdf/it-es.pdf",
-   "descargas/pdf/it-en.pdf",
-   "descargas/pdf/pt-es.pdf",
-   "descargas/pdf/pt-en.pdf",
-   "descargas/pdf/zh-es.pdf",
-   "descargas/pdf/zh-en.pdf",
-   "descargas/pdf/ja-es.pdf",
-   "descargas/pdf/ja-en.pdf",
-   "descargas/pdf/ko-es.pdf",
-   "descargas/pdf/ko-en.pdf",
-   "descargas/pdf/ar-es.pdf",
-   "descargas/pdf/ar-en.pdf",
-   "descargas/pdf/ru-es.pdf",
-   "descargas/pdf/ru-en.pdf",
-   "descargas/pdf/hi-es.pdf",
-   "descargas/pdf/hi-en.pdf",
-   "descargas/pdf/tr-es.pdf",
-   "descargas/pdf/tr-en.pdf",
-   "descargas/pdf/nl-es.pdf",
-   "descargas/pdf/nl-en.pdf",
-   "descargas/pdf/el-es.pdf",
-   "descargas/pdf/el-en.pdf"
-  ],
-  "sin_cambios": 0,
+  "regenerados": [],
+  "sin_cambios": 28,
   "huellas": {
    "en-es": "c34be57df952e0f2",
    "es-en": "ae43994f39e0b9b1",
@@ -245,7 +216,7 @@
   },
   "errores": {},
   "frases_sin_dibujar_en_pdf": {},
-  "fuente_latina": "DejaVu Sans",
+  "fuente_latina": null,
   "indices": [
    "guides/free-pdfs/index.html",
    "guias/pdf-gratis/index.html"
@@ -254,7 +225,7 @@
    "guides/free-pdfs/index.html",
    "guias/pdf-gratis/index.html"
   ],
-  "anadidas_al_sitemap": 2,
+  "anadidas_al_sitemap": 0,
   "regla": "Se revisa cada semana (el flujo es diario) y un PDF solo se vuelve a crear si cambian los datos de lang_XX.json o falta el archivo."
  }
 }

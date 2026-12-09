@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-09",
- "motores_sanos": 40,
+ "motores_sanos": 41,
  "motores_total": 42,
  "en_peligro": [
   "duplicados"
@@ -505,17 +505,17 @@
    }
   },
   "schema_completar": {
-   "estado": "con_aviso",
+   "estado": "sano",
    "ultima_ejecucion": "2026-12-09",
-   "ok_ultima": false,
-   "dias_ok_seguidos": 0,
-   "dias_fallo_seguidos": 1,
+   "ok_ultima": true,
+   "dias_ok_seguidos": 2,
+   "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
     "2026-12-08": true,
-    "2026-12-09": false
+    "2026-12-09": true
    }
   },
   "ortografia": {
@@ -590,15 +590,16 @@
   },
   "kit:mantenimiento": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-08",
+   "ultima_ejecucion": "2026-12-09",
    "ok_ultima": true,
-   "dias_ok_seguidos": 1,
+   "dias_ok_seguidos": 2,
    "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 1,
+   "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
-    "2026-12-08": true
+    "2026-12-08": true,
+    "2026-12-09": true
    }
   }
  }

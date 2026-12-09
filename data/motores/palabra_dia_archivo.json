@@ -1,7 +1,7 @@
 {
  "motor": "palabra_dia_archivo",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 01:52 UTC",
+ "generado": "2026-12-09 16:01 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,16 +10,13 @@
  },
  "detalle": {
   "hoy": "2026-12-09",
-  "creadas_hoy": [
-   "guides/word-of-the-day/2026-12-09.html",
-   "guias/palabra-del-dia/2026-12-09.html"
-  ],
+  "creadas_hoy": [],
   "paginas_de_indice": 1,
   "indices_reescritos": [
    "guides/word-of-the-day/index.html",
    "guias/palabra-del-dia/index.html"
   ],
-  "anadidas_al_sitemap": 2,
+  "anadidas_al_sitemap": 0,
   "nota": null,
   "fuente": "la misma que imagen_diaria (verbo del día de hoy.json) y frase_del_dia de pin_diario",
   "dias": [

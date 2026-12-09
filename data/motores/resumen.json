@@ -1,12 +1,12 @@
 {
  "motor": "resumen",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 01:54 UTC",
+ "generado": "2026-12-09 16:03 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "motores_que_funcionaron_hoy",
-  "valor": 40
+  "valor": 44
  },
  "detalle": {
   "motores_total": 70,
@@ -35,6 +35,9 @@
    "huecos",
    "imagen_diaria",
    "imagenes_optimizar",
+   "kit:competencia",
+   "kit:kit_mantenimiento",
+   "kit:viralidad",
    "og_idiomas",
    "ortografia",
    "paginas_estructuras",
@@ -48,6 +51,7 @@
    "precios_competencia",
    "quiz_semanal",
    "revision_tecnica",
+   "schema_completar",
    "seo",
    "sitemap_imagenes",
    "tamano_repo",
@@ -58,8 +62,7 @@
   ],
   "con_avisos_hoy": [
    "duplicados",
-   "salud_motores",
-   "schema_completar"
+   "salud_motores"
   ],
   "sin_ejecutar_hoy": [],
   "metricas_nuevos": {
@@ -89,7 +92,7 @@
    },
    "cobertura_audio": {
     "nombre": "pct_total_con_audio",
-    "valor": 99.6
+    "valor": 99.9
    },
    "como_se_dice": {
     "nombre": "paginas_totales",
@@ -105,7 +108,7 @@
    },
    "duplicados": {
     "nombre": "grupos_de_duplicados",
-    "valor": 4
+    "valor": 1
    },
    "embudo_cta": {
     "nombre": "pct_paginas_con_llamada",
@@ -113,7 +116,7 @@
    },
    "enlaces": {
     "nombre": "enlaces_revisados",
-    "valor": 5679
+    "valor": 6928
    },
    "enlaces_externos": {
     "nombre": "rotos",
@@ -133,7 +136,7 @@
    },
    "hreflang_pares": {
     "nombre": "pares_correctos",
-    "valor": 115
+    "valor": 116
    },
    "huecos": {
     "nombre": "huecos",
@@ -201,7 +204,7 @@
    },
    "salud_motores": {
     "nombre": "motores_sanos",
-    "valor": 40
+    "valor": 41
    },
    "schema_completar": {
     "nombre": "campos_completados",
@@ -209,7 +212,7 @@
    },
    "seo": {
     "nombre": "nota_media_0_100",
-    "valor": 92.9
+    "valor": 94.0
    },
    "sitemap_imagenes": {
     "nombre": "imagenes_listadas",
@@ -217,7 +220,7 @@
    },
    "tamano_repo": {
     "nombre": "mb_totales",
-    "valor": 18.36
+    "valor": 19.0
    },
    "tarjetas_repaso": {
     "nombre": "mazos_disponibles",
@@ -233,21 +236,21 @@
    },
    "vigilancia_examenes": {
     "nombre": "cambios_detectados",
-    "valor": 0
+    "valor": 1
    }
   },
   "kit": {
    "kit_mantenimiento": {
-    "fecha": "2026-12-08",
-    "hoy": false,
+    "fecha": "2026-12-09",
+    "hoy": true,
     "datos": {
      "json_correctos": 13,
      "urls_revisadas": 3
     }
    },
    "competencia": {
-    "fecha": "2026-12-08",
-    "hoy": false,
+    "fecha": "2026-12-09",
+    "hoy": true,
     "datos": {
      "fuentes": "solo paginas publicas"
     }
@@ -258,16 +261,23 @@
     "datos": {}
    },
    "viralidad": {
-    "fecha": "2026-12-08",
-    "hoy": false,
+    "fecha": "2026-12-09",
+    "hoy": true,
     "datos": {
      "fuente": "sin_datos",
      "publicaciones_medidas": 0
     }
+   },
+   "cola_redes": {
+    "fecha": null,
+    "hoy": false,
+    "datos": {
+     "elementos": 1
+    }
    }
   },
   "motor_diario": {
-   "ultima_ejecucion": "2026-12-09 01:49 UTC",
+   "ultima_ejecucion": "2026-12-09 10:26 UTC",
    "motores": [
     {
      "id": "contenido",
@@ -277,7 +287,7 @@
     {
      "id": "revisor",
      "ok": true,
-     "dato": "4 avisos"
+     "dato": "3 avisos"
     },
     {
      "id": "pildora",

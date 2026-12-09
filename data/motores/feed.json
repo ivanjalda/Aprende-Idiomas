@@ -1,7 +1,7 @@
 {
  "motor": "feed",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 01:52 UTC",
+ "generado": "2026-12-09 16:00 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,14 +9,14 @@
   "valor": 30
  },
  "detalle": {
-  "paginas_candidatas": 177,
+  "paginas_candidatas": 209,
   "origen_de_las_fechas": {
-   "git": 157,
+   "git": 209,
    "feed_anterior": 0,
-   "archivo": 20
+   "archivo": 0
   },
   "portadas_con_enlace_al_feed": 2,
-  "mas_reciente": "guides/say/how-to-say-hello-in-turkish.html",
-  "actualizado": "2026-12-09T01:52:14Z"
+  "mas_reciente": "guides/topik-ii.html",
+  "actualizado": "2026-12-09T10:26:58Z"
  }
 }

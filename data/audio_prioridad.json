@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-09",
- "pct_total": 99.6,
+ "pct_total": 99.9,
  "idiomas": [
   "el"
  ],
@@ -76,8 +76,8 @@
    "total": 50
   },
   "el": {
-   "pct": 94.0,
-   "faltan": 3,
+   "pct": 98.0,
+   "faltan": 1,
    "total": 50
   }
  },

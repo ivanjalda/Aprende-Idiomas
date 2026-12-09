@@ -1,7 +1,7 @@
 {
  "motor": "paginas_estructuras",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 01:52 UTC",
+ "generado": "2026-12-09 16:00 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,14 +10,14 @@
  },
  "detalle": {
   "nuevas_hoy": 10,
-  "nuevas_en_esta_ejecucion": 10,
+  "nuevas_en_esta_ejecucion": 0,
   "maximo_por_dia": 10,
   "creadas_en_el_dia": {
    "fecha": "2026-12-09",
    "n": 10
   },
   "pendientes_por_crear": 79,
-  "anadidas_al_sitemap": 10,
+  "anadidas_al_sitemap": 0,
   "nuevas": [
    "guides/patterns/a-is-b-in-mandarin-chinese.html",
    "guias/estructuras/a-es-b-en-chino-mandarin.html",

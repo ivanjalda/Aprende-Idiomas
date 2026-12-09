@@ -1,0 +1,38 @@
+{
+ "fallando": {
+  ".github/workflows/motores-extra.yml": [
+   5,
+   5
+  ]
+ },
+ "resumen": {
+  ".github/workflows/motores-extra.yml": [
+   5,
+   5
+  ],
+  "Asistente virtual (conocimiento)": [
+   1,
+   0
+  ],
+  "Director (informa a YARVIS)": [
+   5,
+   0
+  ],
+  "Kit de motores": [
+   12,
+   3
+  ],
+  "Motor diario": [
+   12,
+   0
+  ],
+  "Motores extra": [
+   5,
+   0
+  ],
+  "pages build and deployment": [
+   60,
+   0
+  ]
+ }
+}

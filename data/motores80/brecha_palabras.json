@@ -1,0 +1,126 @@
+{
+ "cubiertas": [
+  {
+   "idioma": "es",
+   "k": "examen TOEFL 2026",
+   "mejor": 1.0,
+   "pagina": "guias/toefl-ibt.html"
+  },
+  {
+   "idioma": "es",
+   "k": "examen DELE",
+   "mejor": 1.0,
+   "pagina": "guias/dele-b2.html"
+  },
+  {
+   "idioma": "es",
+   "k": "aprender japonés",
+   "mejor": 1.0,
+   "pagina": "japones.html"
+  },
+  {
+   "idioma": "es",
+   "k": "cómo pensar en otro idioma",
+   "mejor": 1.0,
+   "pagina": "guias/pensar-en-otro-idioma.html"
+  },
+  {
+   "idioma": "en",
+   "k": "learn spanish fast",
+   "mejor": 1.0,
+   "pagina": "guides/learn-spanish.html"
+  },
+  {
+   "idioma": "en",
+   "k": "how to learn a language",
+   "mejor": 1.0,
+   "pagina": "guides/index.html"
+  },
+  {
+   "idioma": "en",
+   "k": "TOEFL 2026 guide",
+   "mejor": 1.0,
+   "pagina": "guides/toefl-ibt.html"
+  },
+  {
+   "idioma": "en",
+   "k": "DELE exam",
+   "mejor": 1.0,
+   "pagina": "guides/dele-b2.html"
+  },
+  {
+   "idioma": "en",
+   "k": "most used spanish phrases",
+   "mejor": 0.75,
+   "pagina": "guides/free-pdfs/index.html"
+  },
+  {
+   "idioma": "en",
+   "k": "learn japanese",
+   "mejor": 1.0,
+   "pagina": "guides/learn-japanese.html"
+  },
+  {
+   "idioma": "en",
+   "k": "how to think in another language",
+   "mejor": 1.0,
+   "pagina": "guides/how-to-think-in-another-language.html"
+  }
+ ],
+ "gaps": [
+  {
+   "idioma": "es",
+   "k": "aprender inglés rápido",
+   "mejor": 0.6666666666666666,
+   "pagina": "ingles.html"
+  },
+  {
+   "idioma": "es",
+   "k": "cómo aprender idiomas",
+   "mejor": 0.6666666666666666,
+   "pagina": "turco.html"
+  },
+  {
+   "idioma": "es",
+   "k": "IELTS preparación",
+   "mejor": 0.5,
+   "pagina": "index.html"
+  },
+  {
+   "idioma": "es",
+   "k": "frases más usadas en inglés",
+   "mejor": 0.6666666666666666,
+   "pagina": "ingles.html"
+  },
+  {
+   "idioma": "es",
+   "k": "aprender francés desde cero",
+   "mejor": 0.5,
+   "pagina": "frances.html"
+  },
+  {
+   "idioma": "es",
+   "k": "aprender alemán para principiantes",
+   "mejor": 0.6666666666666666,
+   "pagina": "aleman.html"
+  },
+  {
+   "idioma": "en",
+   "k": "IELTS preparation",
+   "mejor": 0.5,
+   "pagina": "index.html"
+  },
+  {
+   "idioma": "en",
+   "k": "learn french from scratch",
+   "mejor": 0.6666666666666666,
+   "pagina": "guides/learn-french.html"
+  },
+  {
+   "idioma": "en",
+   "k": "learn german for beginners",
+   "mejor": 0.6666666666666666,
+   "pagina": "guides/learn-german.html"
+  }
+ ]
+}

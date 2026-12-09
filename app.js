@@ -5,7 +5,7 @@
 const CFG = {
   admin: ["community16jalda@gmail.com"],          // correo(s) que ven el panel del administrador
   empresa: "Community16 LLC",
-  contacto: "community16jalda@gmail.com",
+  contacto: "info@linguaturbo.com",
   direccion: "500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA",
   telegram: { es: "", en: "", premium: "" },       // ej. "https://t.me/aprendeidiomas"
   redes: { instagram: "", facebook: "", tiktok: "", pinterest: "", x: "", youtube: "" },

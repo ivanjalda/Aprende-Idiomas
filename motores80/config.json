@@ -1,0 +1,364 @@
+{
+ "aprendizaje_min_ejecuciones": 5,
+ "areas_minimo": {
+  "seo": 5,
+  "social": 4,
+  "email": 3,
+  "cro": 3,
+  "alianzas": 3,
+  "contenido": 3,
+  "fiabilidad": 4,
+  "seguridad": 2,
+  "rendimiento": 3
+ },
+ "excluir_dirs": [
+  "audios",
+  "video",
+  "descargas",
+  "premium",
+  "muestras",
+  "cloudflare"
+ ],
+ "desactivar": [
+  "q01_enlaces_internos_rotos",
+  "q02_imagenes_alt",
+  "q03_meta_descripcion",
+  "q04_titulos_duplicados",
+  "q05_estructura_h1",
+  "q06_canonical_hreflang",
+  "q07_jsonld_validez",
+  "q10_peso_paginas",
+  "q14_accesibilidad",
+  "q34_enlaces_externos",
+  "q37_ortografia_basica",
+  "q40_ping_indexnow",
+  "q11_imagenes_pesadas",
+  "v05_enlaces_sugeridos",
+  "v35_fragmento_destacado"
+ ],
+ "widgets": [
+  "asistente/asistente.js"
+ ],
+ "redes": [
+  "instagram",
+  "tiktok",
+  "pinterest",
+  "facebook",
+  "youtube",
+  "email"
+ ],
+ "correo_ignorar": [
+  "app.js"
+ ],
+ "repo": "Aprende-Idiomas",
+ "marca": "LinguaTurbo",
+ "equipo": "Babel",
+ "director": "ALTAIR",
+ "dominio": "linguaturbo.com",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "descripcion": "Plataforma para aprender 15 idiomas con retos diarios, audio propio y guías de exámenes oficiales.",
+ "cta_url": "/index.html#cuenta",
+ "cta_urls": [
+  "#cuenta",
+  "premium",
+  "#signup"
+ ],
+ "correo_marca": "info@linguaturbo.com",
+ "correos_prohibidos": [
+  [
+   "community16jalda",
+   "gmail.com"
+  ]
+ ],
+ "tablero": "Aprender idiomas",
+ "avisos_obligatorios": [
+  "oficial"
+ ],
+ "keywords_es": [
+  "aprender inglés rápido",
+  "cómo aprender idiomas",
+  "examen TOEFL 2026",
+  "IELTS preparación",
+  "examen DELE",
+  "frases más usadas en inglés",
+  "aprender francés desde cero",
+  "aprender alemán para principiantes",
+  "aprender japonés",
+  "cómo pensar en otro idioma"
+ ],
+ "keywords_en": [
+  "learn spanish fast",
+  "how to learn a language",
+  "TOEFL 2026 guide",
+  "IELTS preparation",
+  "DELE exam",
+  "most used spanish phrases",
+  "learn french from scratch",
+  "learn german for beginners",
+  "learn japanese",
+  "how to think in another language"
+ ],
+ "competidores": [
+  {
+   "nombre": "Duolingo",
+   "url": "https://www.duolingo.com"
+  },
+  {
+   "nombre": "Babbel",
+   "url": "https://www.babbel.com"
+  },
+  {
+   "nombre": "Busuu",
+   "url": "https://www.busuu.com"
+  }
+ ],
+ "marketplaces": [
+  "Gumroad",
+  "Hotmart",
+  "Amazon KDP",
+  "Udemy",
+  "Etsy"
+ ],
+ "foros": [
+  "r/languagelearning (leer normas)",
+  "r/Spanish",
+  "Quora (idiomas)",
+  "HelloTalk / Tandem (comunidad)"
+ ],
+ "alianzas": [
+  {
+   "tipo": "Profesores y tutores de idiomas",
+   "busqueda": "«tutor de idiomas» «colaboración»",
+   "oferta": "Guías y retos gratuitos para sus alumnos."
+  },
+  {
+   "tipo": "Blogs de viajes y expatriados",
+   "busqueda": "«blog expatriados» «aprender idioma»",
+   "oferta": "Frases útiles por país con enlace a la web."
+  },
+  {
+   "tipo": "Escuelas de idiomas pequeñas",
+   "busqueda": "academia idiomas local",
+   "oferta": "Recurso gratuito de práctica diaria."
+  }
+ ],
+ "b2b": [
+  {
+   "tipo": "Escuelas y academias",
+   "busqueda": "academias de idiomas de tu zona",
+   "propuesta": "Retos diarios y guías de exámenes oficiales para sus alumnos."
+  },
+  {
+   "tipo": "Empresas con equipos internacionales",
+   "busqueda": "empresas con oficinas en varios países",
+   "propuesta": "Plan de 30 días de idioma para equipos."
+  }
+ ],
+ "directorios": [
+  "Bing Webmaster Tools",
+  "Pinterest (cuenta de empresa)",
+  "Product Hunt",
+  "Alternativeto.net",
+  "Directorios de apps educativas",
+  "Medium (artículos con enlace canónico)",
+  "Comunidades de intercambio de idiomas (leer normas)"
+ ],
+ "eventos": [
+  [
+   "01-01",
+   "Propósito de año nuevo: aprender un idioma"
+  ],
+  [
+   "02-21",
+   "Día internacional de la lengua materna"
+  ],
+  [
+   "03-20",
+   "Día de la Francofonía"
+  ],
+  [
+   "05-05",
+   "Día de la lengua china y celebraciones"
+  ],
+  [
+   "09-26",
+   "Día europeo de las lenguas"
+  ],
+  [
+   "10-12",
+   "Día del español"
+  ],
+  [
+   "12-18",
+   "Día del idioma árabe"
+  ]
+ ],
+ "existentes": [
+  {
+   "nombre": "Motor 1 (Contenido de 15 idiomas)",
+   "que": "Contenido de 15 idiomas",
+   "archivo": "motor.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 2 (Revisor y autocorrección)",
+   "que": "Revisor y autocorrección",
+   "archivo": "motor.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 3 (Píldora y artículo del día)",
+   "que": "Píldora y artículo del día",
+   "archivo": "motor.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 4 (Publicaciones para redes)",
+   "que": "Publicaciones para redes",
+   "archivo": "motor.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 5 (Envío a Telegram)",
+   "que": "Envío a Telegram",
+   "archivo": "motor.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Motor 6 (Mantenimiento y autorreparación)",
+   "que": "Mantenimiento y autorreparación",
+   "archivo": "motor.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 7 (Reto del día)",
+   "que": "Reto del día",
+   "archivo": "motor.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 8 (Crecimiento de frases con Gemini)",
+   "que": "Crecimiento de frases con Gemini",
+   "archivo": "motor.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 9 (Artículo extra con IA)",
+   "que": "Artículo extra con IA",
+   "archivo": "motor.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 10 (Ideas de mejora)",
+   "que": "Ideas de mejora",
+   "archivo": "motor.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 11 (Páginas de idioma)",
+   "que": "Páginas de idioma",
+   "archivo": "motor.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 12 (Mapa del sitio)",
+   "que": "Mapa del sitio",
+   "archivo": "motor.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 13 (Aviso a Bing (IndexNow))",
+   "que": "Aviso a Bing (IndexNow)",
+   "archivo": "motor.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Motor 14 (Audios propios)",
+   "que": "Audios propios",
+   "archivo": "audio.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 15 (Guías de búsqueda)",
+   "que": "Guías de búsqueda",
+   "archivo": "guias_busqueda.py",
+   "cuando": "2 veces al día"
+  },
+  {
+   "nombre": "Motor 16 (Competencia)",
+   "que": "Competencia",
+   "archivo": "kit/motores.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Motor 17 (Mejora con la competencia)",
+   "que": "Mejora con la competencia",
+   "archivo": "mejora_competencia.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Motor 18 (Preparar publicación)",
+   "que": "Preparar publicación",
+   "archivo": "kit/motores.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Motor 19 (Salir (publicación con veto))",
+   "que": "Salir (publicación con veto)",
+   "archivo": "kit/motores.py",
+   "cuando": "cada hora"
+  },
+  {
+   "nombre": "Motor 20 (Viralidad)",
+   "que": "Viralidad",
+   "archivo": "kit/motores.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Motor 21 (Analítica)",
+   "que": "Analítica",
+   "archivo": "kit/motores.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Motor 22 (Suscriptores)",
+   "que": "Suscriptores",
+   "archivo": "kit/motores.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Motor 23 (Predicciones)",
+   "que": "Predicciones",
+   "archivo": "kit/motores.py",
+   "cuando": "lunes"
+  },
+  {
+   "nombre": "Motor 24 (Director para YARVIS)",
+   "que": "Director para YARVIS",
+   "archivo": "yarvis/director.py",
+   "cuando": "cada 3 h"
+  },
+  {
+   "nombre": "Motor 25 (Guías PDF Premium)",
+   "que": "Guías PDF Premium",
+   "archivo": "premium/generar_guias.py",
+   "cuando": "bajo demanda"
+  },
+  {
+   "nombre": "Motor 26 (Suscriptores y Telegram personal)",
+   "que": "Suscriptores y Telegram personal",
+   "archivo": "cloudflare/worker.js",
+   "cuando": "continuo"
+  },
+  {
+   "cuenta": 44,
+   "nombre": "Motores 27 a 70 (lotes 1-4)",
+   "que": "Catálogo completo de 44 motores en el MOTORES.md original (enlaces, SEO, peso, datos, accesibilidad, vigilancia de exámenes, páginas «cómo se dice», podcast, imagen y vídeo diarios, hreflang, schema, embudo, PDF gancho, quiz semanal, palabra del día, calendario, salud, ortografía, enlaces externos, audio, precios de la competencia, compartir, imágenes)",
+   "archivo": "motores_extra*.py",
+   "cuando": "diario"
+  }
+ ]
+}

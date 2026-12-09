@@ -17,6 +17,10 @@ on:
         description: "En seco (no usa internet y no guarda cambios)"
         type: boolean
         default: false
+  # GitHub se salta muchos horarios: ademas, al acabar el Motor diario (solo si hoy no se hizo)
+  workflow_run:
+    workflows: ["Motor diario"]
+    types: [completed]
   schedule:
     - cron: "25 7 * * *"
     - cron: "55 19 * * *"
@@ -43,7 +47,7 @@ jobs:
       - name: Comprobar si hoy ya se hizo (solo en la recuperacion)
         id: previo
         env:
-          EVENTO: ${{ github.event.schedule }}
+          EVENTO: ${{ github.event.schedule || (github.event_name == 'workflow_run' && '55 19 * * *') || '' }}
         run: |
           HOY=$(date -u +%F)
           if [ "$EVENTO" = "55 19 * * *" ] && grep -q "\"fecha\": \"$HOY\"" data/motores/resumen.json 2>/dev/null; then

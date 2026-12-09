@@ -16,6 +16,10 @@ on:
         description: "En seco (no envia nada a internet)"
         type: boolean
         default: true
+  # GitHub se salta muchos horarios: ademas se ejecuta cuando acaba el Motor diario o el Director
+  workflow_run:
+    workflows: ["Motor diario", "Director (informa a YARVIS)"]
+    types: [completed]
   schedule:
     - cron: "20 5 * * *"
     - cron: "5 8 * * *"
@@ -43,7 +47,7 @@ jobs:
           python3 test_mejora_competencia.py
       - name: Ejecutar motores
         env:
-          EVENTO: ${{ github.event.schedule }}
+          EVENTO: ${{ github.event.schedule || (github.event_name == 'workflow_run' && '35 * * * *') || '' }}
           MOTOR: ${{ inputs.motor }}
           SECO: ${{ inputs.seco }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}

@@ -1,15 +1,15 @@
 {
  "motor": "seo",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:08 UTC",
+ "generado": "2026-12-09 22:39 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "nota_media_0_100",
-  "valor": 95.2
+  "valor": 94.8
  },
  "detalle": {
-  "paginas": 251,
+  "paginas": 254,
   "peores_10": [
    {
     "pagina": "404.html",
@@ -347,7 +347,10 @@
    "guides/verbs/index.html": 100,
    "guides/word-of-the-day/2026-12-08.html": 100,
    "guides/word-of-the-day/2026-12-09.html": 100,
-   "guides/word-of-the-day/index.html": 100
+   "guides/word-of-the-day/index.html": 100,
+   "propuestas/landings/aprender-ingl-s-r-pido.html": 65,
+   "propuestas/landings/c-mo-aprender-idiomas.html": 65,
+   "propuestas/landings/ielts-preparaci-n.html": 65
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "motor": "tipos_schema",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:09 UTC",
+ "generado": "2026-12-09 22:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,7 +9,7 @@
   "valor": 0
  },
  "detalle": {
-  "paginas_revisadas": 252,
+  "paginas_revisadas": 255,
   "paginas_con_jsonld": 248,
   "bloques_jsonld": 249,
   "tipos": {
@@ -27,9 +27,12 @@
    "404.html",
    "googleca7daaefe3656615.html",
    "data/boletin/2026-W50-en.html",
-   "data/boletin/2026-W50-es.html"
+   "data/boletin/2026-W50-es.html",
+   "propuestas/landings/aprender-ingl-s-r-pido.html",
+   "propuestas/landings/c-mo-aprender-idiomas.html",
+   "propuestas/landings/ielts-preparaci-n.html"
   ],
-  "sin_jsonld_total": 4,
+  "sin_jsonld_total": 7,
   "ilegibles": [],
   "ilegibles_total": 0,
   "campos_obligatorios_que_faltan": [],

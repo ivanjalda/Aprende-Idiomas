@@ -1,7 +1,7 @@
 {
  "motor": "vigilancia_examenes",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:09 UTC",
+ "generado": "2026-12-09 22:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -54,9 +54,9 @@
     "id": "duolingo-english-test",
     "nombre": "Duolingo English Test (DET)",
     "url": "https://englishtest.duolingo.com/",
-    "hash": "72feeaeb7543e4d51e21904034e96be1f2412813ed524c46245eefe9ab2ba170",
-    "hash_estable": "4bae88a3b8debd0f5c9439eec62eeb877fc62735fac4a9ccfb658b0f9b134e89",
-    "longitud": 5238,
+    "hash": "a76eff0ea809efbd08ada69d5c59e3110f2b98cb619cfa056c29ce8b4ec79bcb",
+    "hash_estable": "d59fb6acfee1ea2fd36a797a50d591ae43ee49065158ea2f5cf5e1cb07b0b25f",
+    "longitud": 5400,
     "visto": "2026-12-09",
     "estado": "ok",
     "cambio": true
@@ -169,6 +169,13 @@
    }
   ],
   "historial_cambios": [
+   {
+    "fecha": "2026-12-09",
+    "id": "duolingo-english-test",
+    "url": "https://englishtest.duolingo.com/",
+    "visto_antes": "2026-12-09",
+    "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
+   },
    {
     "fecha": "2026-12-09",
     "id": "duolingo-english-test",

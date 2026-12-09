@@ -1,17 +1,33 @@
 {
  "motor": "enlaces",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:08 UTC",
- "ok": true,
+ "generado": "2026-12-09 22:39 UTC",
+ "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "enlaces_revisados",
-  "valor": 6928
+  "valor": 6987
  },
  "detalle": {
-  "paginas": 252,
-  "enlaces_rotos": 0,
-  "rotos": [],
-  "externos_sin_comprobar": 1110
+  "paginas": 255,
+  "enlaces_rotos": 3,
+  "rotos": [
+   {
+    "pagina": "propuestas/landings/aprender-ingl-s-r-pido.html",
+    "enlace": "https://linguaturbo.com/aprender-ingl-s-r-pido.html",
+    "busca": "aprender-ingl-s-r-pido.html"
+   },
+   {
+    "pagina": "propuestas/landings/c-mo-aprender-idiomas.html",
+    "enlace": "https://linguaturbo.com/c-mo-aprender-idiomas.html",
+    "busca": "c-mo-aprender-idiomas.html"
+   },
+   {
+    "pagina": "propuestas/landings/ielts-preparaci-n.html",
+    "enlace": "https://linguaturbo.com/ielts-preparaci-n.html",
+    "busca": "ielts-preparaci-n.html"
+   }
+  ],
+  "externos_sin_comprobar": 838
  }
 }

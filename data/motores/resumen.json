@@ -1,12 +1,12 @@
 {
  "motor": "resumen",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:11 UTC",
+ "generado": "2026-12-09 22:42 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "motores_que_funcionaron_hoy",
-  "valor": 46
+  "valor": 45
  },
  "detalle": {
   "motores_total": 70,
@@ -27,7 +27,6 @@
    "datos",
    "duplicados",
    "embudo_cta",
-   "enlaces",
    "enlaces_externos",
    "enlazado",
    "feed",
@@ -62,7 +61,9 @@
    "video_diario",
    "vigilancia_examenes"
   ],
-  "con_avisos_hoy": [],
+  "con_avisos_hoy": [
+   "enlaces"
+  ],
   "sin_ejecutar_hoy": [],
   "metricas_nuevos": {
    "accesibilidad": {
@@ -115,7 +116,7 @@
    },
    "enlaces": {
     "nombre": "enlaces_revisados",
-    "valor": 6928
+    "valor": 6987
    },
    "enlaces_externos": {
     "nombre": "rotos",
@@ -203,7 +204,7 @@
    },
    "salud_motores": {
     "nombre": "motores_sanos",
-    "valor": 42
+    "valor": 41
    },
    "schema_completar": {
     "nombre": "campos_completados",
@@ -211,7 +212,7 @@
    },
    "seo": {
     "nombre": "nota_media_0_100",
-    "valor": 95.2
+    "valor": 94.8
    },
    "sitemap_imagenes": {
     "nombre": "imagenes_listadas",
@@ -219,7 +220,7 @@
    },
    "tamano_repo": {
     "nombre": "mb_totales",
-    "valor": 18.99
+    "valor": 19.66
    },
    "tarjetas_repaso": {
     "nombre": "mazos_disponibles",
@@ -276,7 +277,7 @@
    }
   },
   "motor_diario": {
-   "ultima_ejecucion": "2026-12-09 10:26 UTC",
+   "ultima_ejecucion": "2026-12-09 20:46 UTC",
    "motores": [
     {
      "id": "contenido",

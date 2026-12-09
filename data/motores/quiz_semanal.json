@@ -1,7 +1,7 @@
 {
  "motor": "quiz_semanal",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:09 UTC",
+ "generado": "2026-12-09 22:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -13,8 +13,11 @@
   "semanas_publicadas": [
    "2026-W50"
   ],
-  "creadas_hoy": [],
-  "sin_cambios": 2,
+  "creadas_hoy": [
+   "guides/quiz/2026-W50.html",
+   "guias/test/2026-W50.html"
+  ],
+  "sin_cambios": 0,
   "indices_reescritos": [
    "guides/quiz/index.html",
    "guias/test/index.html"

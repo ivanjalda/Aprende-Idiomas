@@ -1,7 +1,7 @@
 {
  "motor": "palabra_dia_archivo",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:09 UTC",
+ "generado": "2026-12-09 22:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,7 +10,10 @@
  },
  "detalle": {
   "hoy": "2026-12-09",
-  "creadas_hoy": [],
+  "creadas_hoy": [
+   "guides/word-of-the-day/2026-12-09.html",
+   "guias/palabra-del-dia/2026-12-09.html"
+  ],
   "paginas_de_indice": 1,
   "indices_reescritos": [
    "guides/word-of-the-day/index.html",

@@ -1,7 +1,7 @@
 {
  "motor": "schema_completar",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:09 UTC",
+ "generado": "2026-12-09 22:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,15 +10,26 @@
  },
  "detalle": {
   "articulos_revisados": 164,
-  "paginas_modificadas": 0,
+  "paginas_modificadas": 104,
   "por_campo": {
    "author": 0,
    "datePublished": 0,
    "dateModified": 0
   },
-  "fechas_actualizadas": 0,
+  "fechas_actualizadas": 104,
   "sin_fecha_por_falta_de_git": [],
-  "ejemplos": [],
+  "ejemplos": [
+   "guides/compare/cambridge-b2-first-vs-cambridge-c1-advanced.html",
+   "guides/compare/cambridge-b2-first-vs-duolingo-english-test.html",
+   "guides/compare/cambridge-b2-first-vs-ielts-academic.html",
+   "guides/compare/cambridge-b2-first-vs-toefl-ibt.html",
+   "guides/compare/cambridge-c1-advanced-vs-duolingo-english-test.html",
+   "guides/compare/cambridge-c1-advanced-vs-ielts-academic.html",
+   "guides/compare/cambridge-c1-advanced-vs-toefl-ibt.html",
+   "guides/compare/dele-b2-vs-siele-global.html",
+   "guides/compare/eoi-certificado-vs-dele-b2.html",
+   "guides/compare/eoi-certificado-vs-siele-global.html"
+  ],
   "registro": "data/fechas_paginas.json",
   "regla": "Solo se rellena lo que falta en los JSON-LD Article: author (Organization LinguaTurbo), datePublished (primer commit de la página en git) y dateModified (último commit; después, el día en que cambia el contenido). Course no recibe offers."
  }

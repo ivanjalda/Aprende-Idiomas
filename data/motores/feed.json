@@ -1,7 +1,7 @@
 {
  "motor": "feed",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:09 UTC",
+ "generado": "2026-12-09 22:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -16,7 +16,7 @@
    "archivo": 0
   },
   "portadas_con_enlace_al_feed": 2,
-  "mas_reciente": "guides/learn-turkish.html",
-  "actualizado": "2026-12-09T16:05:48Z"
+  "mas_reciente": "guides/topik-ii.html",
+  "actualizado": "2026-12-09T20:46:00Z"
  }
 }

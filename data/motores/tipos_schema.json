@@ -1,7 +1,7 @@
 {
  "motor": "tipos_schema",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 10:19 UTC",
+ "generado": "2026-12-09 10:26 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -36,8 +36,7 @@
   "campos_obligatorios_que_faltan_total": 0,
   "campos_recomendados_que_faltan": {
    "Course: offers": 16,
-   "Organization: logo": 3,
-   "Article: datePublished": 20
+   "Organization: logo": 3
   },
   "obligatorios_que_se_comprueban": {
    "Article": [

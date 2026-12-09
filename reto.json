@@ -1,81 +1,55 @@
 {
- "fecha": "2026-12-08",
- "idioma": "de",
- "flag": "🇩🇪",
+ "fecha": "2026-12-09",
+ "idioma": "it",
+ "flag": "🇮🇹",
  "nombre": {
-  "es": "Alemán",
-  "en": "German"
+  "es": "Italiano",
+  "en": "Italian"
  },
  "preguntas": [
   {
-   "w": "Können Sie bitte langsamer sprechen?",
-   "pron": "kœnen si bíte lángsamer shpréjen",
+   "w": "Grazie",
+   "pron": "grátsie",
    "opciones": [
     {
-     "es": "¿Puede hablar más despacio, por favor?",
-     "en": "Could you speak more slowly, please?",
+     "es": "ser / estar",
+     "en": "to be",
+     "ok": false
+    },
+    {
+     "es": "Gracias",
+     "en": "Thank you",
      "ok": true
     },
     {
-     "es": "Por favor / De nada",
-     "en": "Please / You're welcome",
+     "es": "Sí / No",
+     "en": "Yes / No",
      "ok": false
     },
     {
-     "es": "encontrar / opinar",
-     "en": "to find",
-     "ok": false
-    },
-    {
-     "es": "decir",
-     "en": "to say",
+     "es": "Hasta luego",
+     "en": "See you later",
      "ok": false
     }
    ]
   },
   {
-   "w": "sprechen",
-   "pron": "shpréjen",
+   "w": "Mi chiamo...",
+   "pron": "mi kiámo",
    "opciones": [
     {
-     "es": "saber",
-     "en": "to know (facts)",
+     "es": "De nada",
+     "en": "You're welcome",
      "ok": false
     },
     {
-     "es": "Necesito ayuda",
-     "en": "I need help",
+     "es": "Lo siento",
+     "en": "I'm sorry",
      "ok": false
     },
     {
-     "es": "querer",
-     "en": "to want",
-     "ok": false
-    },
-    {
-     "es": "hablar",
-     "en": "to speak",
-     "ok": true
-    }
-   ]
-  },
-  {
-   "w": "Ich heiße...",
-   "pron": "ij jáise",
-   "opciones": [
-    {
-     "es": "La cuenta, por favor",
-     "en": "The bill, please",
-     "ok": false
-    },
-    {
-     "es": "poder / saber hacer",
-     "en": "can / to be able to",
-     "ok": false
-    },
-    {
-     "es": "Perdón / Disculpe",
-     "en": "Excuse me / Sorry",
+     "es": "deber / tener que",
+     "en": "must / to have to",
      "ok": false
     },
     {
@@ -86,53 +60,74 @@
    ]
   },
   {
-   "w": "Die Rechnung, bitte",
-   "pron": "di réjnung, bíte",
+   "w": "Non capisco",
+   "pron": "non capísco",
    "opciones": [
     {
-     "es": "La cuenta, por favor",
-     "en": "The bill, please",
-     "ok": true
+     "es": "Gracias",
+     "en": "Thank you",
+     "ok": false
     },
     {
-     "es": "encontrar / opinar",
-     "en": "to find",
+     "es": "De nada",
+     "en": "You're welcome",
      "ok": false
     },
     {
      "es": "No entiendo",
      "en": "I don't understand",
-     "ok": false
+     "ok": true
     },
     {
-     "es": "decir",
-     "en": "to say",
+     "es": "¿Cómo estás?",
+     "en": "How are you?",
      "ok": false
     }
    ]
   },
   {
-   "w": "Guten Morgen",
-   "pron": "gúten mórguen",
+   "w": "Buonasera",
+   "pron": "buonaséra",
    "opciones": [
     {
-     "es": "saber",
-     "en": "to know (facts)",
-     "ok": false
-    },
-    {
-     "es": "encontrar / opinar",
-     "en": "to find",
+     "es": "estar / quedarse",
+     "en": "to be / to stay",
      "ok": false
     },
     {
      "es": "Buenos días",
      "en": "Good morning",
+     "ok": false
+    },
+    {
+     "es": "saber",
+     "en": "to know",
+     "ok": false
+    },
+    {
+     "es": "Buenas tardes / Buenas noches",
+     "en": "Good evening",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "w": "sapere",
+   "pron": "sapére",
+   "opciones": [
+    {
+     "es": "ser / estar",
+     "en": "to be",
+     "ok": false
+    },
+    {
+     "es": "saber",
+     "en": "to know",
      "ok": true
     },
     {
-     "es": "Hasta luego",
-     "en": "See you later",
+     "es": "La cuenta, por favor",
+     "en": "The bill, please",
      "ok": false
     }
    ]

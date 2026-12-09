@@ -1,30 +1,30 @@
 {
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "pildora": {
-  "idioma": "hi",
-  "flag": "🇮🇳",
+  "idioma": "tr",
+  "flag": "🇹🇷",
   "nombre": {
-   "es": "Hindi",
-   "en": "Hindi"
+   "es": "Turco",
+   "en": "Turkish"
   },
   "verbo": {
-   "w": "रहना",
-   "pron": "rahnaa",
-   "es": "vivir / quedarse",
-   "en": "to live / to stay",
-   "ex": "मैं दिल्ली में रहता हूँ।",
-   "ex_es": "Vivo en Delhi.",
-   "ex_en": "I live in Delhi."
+   "w": "almak",
+   "pron": "almák",
+   "es": "tomar / comprar",
+   "en": "to take / to buy",
+   "ex": "Ekmek aldım.",
+   "ex_es": "He comprado pan.",
+   "ex_en": "I bought bread."
   },
   "frase": {
-   "w": "फिर मिलेंगे",
-   "pron": "phir milenge",
-   "es": "Hasta luego / Nos vemos",
-   "en": "See you again"
+   "w": "Hesap, lütfen",
+   "pron": "hesáp, liútfen",
+   "es": "La cuenta, por favor",
+   "en": "The bill, please"
   },
   "truco": {
-   "es": "Mira películas de Bollywood con subtítulos y repite las canciones: el hindi coloquial se aprende muy rápido así.",
-   "en": "Watch Bollywood films with subtitles and sing along: colloquial Hindi is picked up very quickly this way."
+   "es": "El turco se lee tal como se escribe. Aprende las letras nuevas: ç = ch, ş = sh, c = «y» fuerte (como «dj»), ı = una «i» con los labios relajados, ğ alarga la vocal anterior.",
+   "en": "Turkish is read exactly as written. Learn the new letters: ç = ch, ş = sh, c = j as in «jam», ı = an «i» with relaxed lips, ğ lengthens the previous vowel."
   },
   "tecnica": {
    "id": "shadowing",
@@ -40,10 +40,10 @@
  },
  "palabras": {
   "en": {
-   "w": "think",
-   "pron": "zink",
-   "es": "pensar / creer",
-   "en": "to think"
+   "w": "know",
+   "pron": "nóu",
+   "es": "saber / conocer",
+   "en": "to know"
   },
   "es": {
    "w": "llegar",
@@ -52,95 +52,95 @@
    "en": "to arrive"
   },
   "fr": {
-   "w": "Merci",
-   "pron": "mersí",
-   "es": "Gracias",
-   "en": "Thank you"
+   "w": "À bientôt",
+   "pron": "a bientó",
+   "es": "Hasta pronto",
+   "en": "See you soon"
   },
   "de": {
-   "w": "Ja / Nein",
-   "pron": "ya / nain",
-   "es": "Sí / No",
-   "en": "Yes / No"
+   "w": "Können Sie bitte langsamer sprechen?",
+   "pron": "kœnen si bíte lángsamer shpréjen",
+   "es": "¿Puede hablar más despacio, por favor?",
+   "en": "Could you speak more slowly, please?"
   },
   "it": {
-   "w": "stare",
-   "pron": "stáre",
-   "es": "estar / quedarse",
-   "en": "to be / to stay"
+   "w": "dovere",
+   "pron": "dovére",
+   "es": "deber / tener que",
+   "en": "must / to have to"
   },
   "pt": {
-   "w": "ter",
-   "pron": "ter",
-   "es": "tener",
-   "en": "to have"
+   "w": "Boa tarde",
+   "pron": "bóa tárde",
+   "es": "Buenas tardes",
+   "en": "Good afternoon"
   },
   "zh": {
-   "w": "多少钱？",
-   "pron": "duōshao qián?",
-   "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "w": "我听不懂",
+   "pron": "wǒ tīng bu dǒng",
+   "es": "No entiendo (lo que oigo)",
+   "en": "I don't understand (what I hear)"
   },
   "ja": {
-   "w": "ごめんなさい",
-   "pron": "gomen nasai",
-   "es": "Lo siento",
-   "en": "I'm sorry"
+   "w": "おはようございます",
+   "pron": "ohayō gozaimasu",
+   "es": "Buenos días",
+   "en": "Good morning"
   },
   "ko": {
-   "w": "알다",
-   "pron": "alda",
-   "es": "saber, conocer",
-   "en": "to know"
+   "w": "말하다",
+   "pron": "malhada",
+   "es": "hablar, decir",
+   "en": "to speak, to say"
   },
   "ar": {
-   "w": "فَعَلَ",
-   "pron": "fa'ala",
-   "es": "hacer",
-   "en": "to do"
+   "w": "عفوًا",
+   "pron": "'afwan",
+   "es": "De nada / Perdón",
+   "en": "You're welcome / Excuse me"
   },
   "ru": {
-   "w": "есть",
-   "pron": "iest",
-   "es": "comer",
-   "en": "to eat"
+   "w": "Меня зовут…",
+   "pron": "miniá zavút",
+   "es": "Me llamo…",
+   "en": "My name is…"
   },
   "hi": {
-   "w": "सकना",
-   "pron": "saknaa",
-   "es": "poder (auxiliar)",
-   "en": "can / to be able to"
+   "w": "हाँ",
+   "pron": "haan (nasal)",
+   "es": "Sí",
+   "en": "Yes"
   },
   "tr": {
-   "w": "demek",
-   "pron": "demék",
-   "es": "decir / significar",
-   "en": "to say / to mean"
+   "w": "Lütfen",
+   "pron": "liútfen",
+   "es": "Por favor",
+   "en": "Please"
   },
   "nl": {
-   "w": "spreken",
-   "pron": "spréken",
-   "es": "hablar",
-   "en": "to speak"
+   "w": "weten",
+   "pron": "wéten",
+   "es": "saber",
+   "en": "to know"
   },
   "el": {
-   "w": "είμαι",
-   "pron": "íme",
-   "es": "ser / estar",
-   "en": "to be"
+   "w": "Με λένε …",
+   "pron": "me léne",
+   "es": "Me llamo…",
+   "en": "My name is…"
   }
  },
  "articulo": {
-  "fecha": "2026-12-08",
-  "idioma": "hi",
-  "flag": "🇮🇳",
+  "fecha": "2026-12-09",
+  "idioma": "tr",
+  "flag": "🇹🇷",
   "titulo": {
-   "es": "Hindi en 3 velocidades: tu plan para empezar hoy",
-   "en": "Hindi at 3 speeds: your plan to start today"
+   "es": "Turco en 3 velocidades: tu plan para empezar hoy",
+   "en": "Turkish at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇮🇳 Hoy toca Hindi. El hindi es una de las lenguas más habladas del mundo y la lengua oficial del Gobierno de la India junto al inglés. Se escribe en devanagari, una escritura muy fonética: cada signo tiene un sonido fijo. Es la puerta de entrada a la cultura de Bollywood y a uno de los mercados que más crecen del planeta.\n\nEmpieza por los verbos que más se usan: होना, करना, जाना, आना, देना. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días: semanas 1-2, escritura devanagari y sonidos; semanas 3-4, las 15 palabras clave, las 20 frases y el orden de la frase (verbo al final). Al final podrás saludar, presentarte, pedir comida y preguntar precios.\n\nPlan medio (90 días): 90 días: 30-45 minutos al día con presente, pasado y futuro, posposiciones y 600 palabras frecuentes. Añade una conversación semanal con un nativo y series o películas con subtítulos.\n\nPlan tranquilo (6 meses): 6 meses: 20-30 minutos al día, leyendo textos sencillos en devanagari y construyendo 1.500 palabras. Al final podrás mantener conversaciones cotidianas y entender buena parte de las películas.\n\nExámenes oficiales: ACTFL OPI / OPIc (hindi).",
-   "en": "🇮🇳 Today's language is Hindi. Hindi is one of the most widely spoken languages in the world and, together with English, the official language of the Government of India. It is written in Devanagari, a very phonetic script where each sign has a fixed sound. It is the gateway to Bollywood culture and to one of the fastest-growing markets on the planet.\n\nStart with the most used verbs: होना, करना, जाना, आना, देना. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 days: weeks 1-2, Devanagari script and sounds; weeks 3-4, the 15 key verbs, the 20 phrases and sentence order (verb last). By the end you will greet, introduce yourself, order food and ask prices.\n\nMedium plan (90 days): 90 days: 30-45 minutes a day covering present, past and future, postpositions and 600 frequent words. Add a weekly conversation with a native speaker and series or films with subtitles.\n\nRelaxed plan (6 months): 6 months: 20-30 minutes a day, reading simple Devanagari texts and building 1,500 words. By the end you will hold everyday conversations and follow much of a film.\n\nOfficial exams: ACTFL OPI / OPIc (hindi)."
+   "es": "🇹🇷 Hoy toca Turco. El turco es la lengua oficial de Turquía y de Chipre, y lo hablan grandes comunidades en Alemania y el resto de Europa. Usa el alfabeto latino y se lee tal como se escribe, sin excepciones. Su gramática es muy regular: las palabras se forman añadiendo sufijos como piezas de construcción.\n\nEmpieza por los verbos que más se usan: olmak, yapmak, etmek, gitmek, gelmek. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días: semana 1, alfabeto y pronunciación; semanas 2-4, una hora diaria con las 15 palabras clave, las 20 frases y los sufijos básicos de presente. Al final podrás presentarte, pedir comida y moverte por la ciudad.\n\nPlan medio (90 días): 90 días: 30-45 minutos al día con armonía vocálica, casos (-de, -den, -e, -i), pasado y futuro, más 600 palabras frecuentes. Añade una conversación semanal con un nativo para llegar a un A2.\n\nPlan tranquilo (6 meses): 6 meses: 20-30 minutos al día, construyendo 1.500 palabras y frases subordinadas. Mira series turcas con subtítulos y prepárate para un nivel B1 (TYS o EOI).\n\nExámenes oficiales: TYS (Türkçe Yeterlik Sınavı), Certificado de turco de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc (turco).",
+   "en": "🇹🇷 Today's language is Turkish. Turkish is the official language of Turkey and Cyprus, and large communities speak it in Germany and the rest of Europe. It uses the Latin alphabet and is read exactly as it is written, with no exceptions. Its grammar is very regular: words are built by adding suffixes like building blocks.\n\nStart with the most used verbs: olmak, yapmak, etmek, gitmek, gelmek. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 days: week 1, alphabet and pronunciation; weeks 2-4, one hour a day with the 15 key verbs, the 20 phrases and basic present-tense suffixes. By the end you will introduce yourself, order food and get around town.\n\nMedium plan (90 days): 90 days: 30-45 minutes a day with vowel harmony, cases (-de, -den, -e, -i), past and future, plus 600 frequent words. Add a weekly conversation with a native speaker to reach A2.\n\nRelaxed plan (6 months): 6 months: 20-30 minutes a day, building 1,500 words and subordinate clauses. Watch Turkish series with subtitles and prepare for a B1 level (TYS or EOI).\n\nOfficial exams: TYS (Türkçe Yeterlik Sınavı), Certificado de turco de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc (turco)."
   }
  }
 }

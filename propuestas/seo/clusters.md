@@ -16,10 +16,10 @@ Eje sugerido: guias/verbos/estar-en-portugues.html
 ## pronunciación (20 páginas)
 Eje sugerido: guias/verbos/estar-en-portugues.html
 
-## pronunciation (20 páginas)
+## meaning (20 páginas)
 Eje sugerido: guides/verbs/be-identity-in-mandarin-chinese.html
 
-## meaning (20 páginas)
+## pronunciation (20 páginas)
 Eje sugerido: guides/verbs/be-identity-in-mandarin-chinese.html
 
 ## gratis (18 páginas)

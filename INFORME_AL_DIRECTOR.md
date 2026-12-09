@@ -10,10 +10,10 @@ Fecha: 2026-12-09 · Para: ALTAIR
 
 ## 2. Las 5 acciones principales para ALTAIR
 
-1. [VENTAS] 3 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
-2. [VENTAS] Crear página para «aprender inglés rápido» (es): hoy la mejor es ingles.html y solo cubre 66 %.
-3. [VENTAS] Crear página para «cómo aprender idiomas» (es): hoy la mejor es turco.html y solo cubre 66 %.
-4. [VENTAS] Crear página para «IELTS preparación» (es): hoy la mejor es index.html y solo cubre 50 %.
+1. [VENTAS] Crear página para «aprender inglés rápido» (es): hoy la mejor es ingles.html y solo cubre 66 %.
+2. [VENTAS] Crear página para «cómo aprender idiomas» (es): hoy la mejor es turco.html y solo cubre 66 %.
+3. [VENTAS] Crear página para «IELTS preparación» (es): hoy la mejor es index.html y solo cubre 50 %.
+4. [VENTAS] 3 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
 5. 1 automatizaciones fallan a menudo: .github/workflows/motores-extra.yml.
 
 ## 3. Lo que necesita al dueño
@@ -22,8 +22,7 @@ Fecha: 2026-12-09 · Para: ALTAIR
 
 ## 4. Estado de los motores nuevos
 
-- Ejecutados hoy: 62 · bien: 61 · con aviso: 1 · con error: 0
-- Con aviso: q36_cadena_ia
+- Ejecutados hoy: 62 · bien: 62 · con aviso: 0 · con error: 0
 - Cambios aplicados hoy en la web (seguros, sin tocar precios ni pagos): 0
 
 ## 5. Autoaprendizaje

@@ -537,6 +537,7 @@ Object.assign(T.en, { quieresT: "Which language do you want to learn?", quieresP
     const sel = `<div class="elige card"><h1 class="elige-t">${t("quieresT")}</h1><p class="muted" style="margin:0 0 14px">${t("quieresP")}</p>
      <div class="elige-g">${idi.map(i => `<a class="elige-i" href="#idioma/${i.code}"><span>${i.flag}</span><b>${esc(tx(i.name))}</b></a>`).join("")}</div>
      <div class="elige-cta"><a class="btn pri" href="#cuenta">${t("empiezaGratis")}</a><span class="muted">✓ ${t("sinTarjeta")}</span><a class="btn" href="#simulacro">🎯 ${t("examenFila")}</a></div></div>`;
-    return sel + _i();
+    // un solo título principal en la página: el del selector
+    return sel + _i().replace(/<h1(\s|>)/, '<h2 class="h1-como"$1').replace('</h1>', '</h2>');
   };
 })();

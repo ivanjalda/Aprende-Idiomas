@@ -56,6 +56,24 @@ jobs:
           else
             echo "hecho=no" >> "$GITHUB_OUTPUT"
           fi
+      # El Motor diario rehace las 15 páginas de idiomas y las guías y borra los bloques que ponen estos motores
+      # (botón «Crear mi cuenta gratis», compartir, enlaces internos, datos para Google). Si hoy ya se hicieron los
+      # 44 motores, al menos se reponen esos bloques (todo sin internet y sin repetir vídeo, podcast ni publicaciones).
+      - name: Reponer los bloques de las páginas (tras el Motor diario)
+        if: steps.previo.outputs.hecho == 'si' && inputs.seco != true
+        run: |
+          for m in enlazado hreflang_pares tipos_schema embudo_cta botones_compartir schema_completar; do
+            python3 -u motores_extra.py $m || echo "::warning::el motor $m termino con aviso"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for p in data/motores guides guias *.html; do
+            [ -e "$p" ] && git add -A "$p"
+          done
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Motores extra: bloques de las páginas repuestos tras el Motor diario"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 10; done
+          exit 1
       - name: Instalar ffmpeg (video diario)
         if: steps.previo.outputs.hecho == 'no'
         continue-on-error: true

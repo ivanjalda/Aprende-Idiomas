@@ -1,19 +1,17 @@
 {
  "motor": "salud_motores",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:03 UTC",
- "ok": false,
+ "generado": "2026-12-09 16:11 UTC",
+ "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "motores_sanos",
-  "valor": 41
+  "valor": 42
  },
  "detalle": {
   "motores_total": 42,
-  "pct_sanos": 97.6,
-  "en_peligro": [
-   "duplicados"
-  ],
+  "pct_sanos": 100.0,
+  "en_peligro": [],
   "con_aviso": [],
   "sin_datos": [],
   "archivo": "data/motores/salud.json",

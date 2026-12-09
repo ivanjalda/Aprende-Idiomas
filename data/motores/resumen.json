@@ -1,12 +1,12 @@
 {
  "motor": "resumen",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:03 UTC",
+ "generado": "2026-12-09 16:11 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "motores_que_funcionaron_hoy",
-  "valor": 44
+  "valor": 46
  },
  "detalle": {
   "motores_total": 70,
@@ -25,6 +25,7 @@
    "como_se_dice",
    "comparativas_examenes",
    "datos",
+   "duplicados",
    "embudo_cta",
    "enlaces",
    "enlaces_externos",
@@ -51,6 +52,7 @@
    "precios_competencia",
    "quiz_semanal",
    "revision_tecnica",
+   "salud_motores",
    "schema_completar",
    "seo",
    "sitemap_imagenes",
@@ -60,10 +62,7 @@
    "video_diario",
    "vigilancia_examenes"
   ],
-  "con_avisos_hoy": [
-   "duplicados",
-   "salud_motores"
-  ],
+  "con_avisos_hoy": [],
   "sin_ejecutar_hoy": [],
   "metricas_nuevos": {
    "accesibilidad": {
@@ -72,7 +71,7 @@
    },
    "aviso_fallos": {
     "nombre": "incidencias_abiertas",
-    "valor": 1
+    "valor": 0
    },
    "boletin": {
     "nombre": "boletines_listos",
@@ -108,7 +107,7 @@
    },
    "duplicados": {
     "nombre": "grupos_de_duplicados",
-    "valor": 1
+    "valor": 0
    },
    "embudo_cta": {
     "nombre": "pct_paginas_con_llamada",
@@ -204,7 +203,7 @@
    },
    "salud_motores": {
     "nombre": "motores_sanos",
-    "valor": 41
+    "valor": 42
    },
    "schema_completar": {
     "nombre": "campos_completados",
@@ -212,7 +211,7 @@
    },
    "seo": {
     "nombre": "nota_media_0_100",
-    "valor": 94.0
+    "valor": 95.2
    },
    "sitemap_imagenes": {
     "nombre": "imagenes_listadas",
@@ -220,7 +219,7 @@
    },
    "tamano_repo": {
     "nombre": "mb_totales",
-    "valor": 19.0
+    "valor": 18.99
    },
    "tarjetas_repaso": {
     "nombre": "mazos_disponibles",

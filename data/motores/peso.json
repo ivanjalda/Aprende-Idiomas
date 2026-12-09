@@ -1,7 +1,7 @@
 {
  "motor": "peso",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:00 UTC",
+ "generado": "2026-12-09 16:08 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -25,63 +25,63 @@
    },
    {
     "pagina": "guides/learn-spanish.html",
-    "kb": 33.3,
+    "kb": 33.1,
     "recursos": [
      "style.css"
     ]
    },
    {
     "pagina": "guides/learn-arabic-modern-standard.html",
-    "kb": 33.1,
-    "recursos": [
-     "style.css"
-    ]
-   },
-   {
-    "pagina": "guides/learn-french.html",
-    "kb": 33.1,
-    "recursos": [
-     "style.css"
-    ]
-   },
-   {
-    "pagina": "guides/learn-german.html",
-    "kb": 33.1,
-    "recursos": [
-     "style.css"
-    ]
-   },
-   {
-    "pagina": "guides/learn-italian.html",
     "kb": 33.0,
     "recursos": [
      "style.css"
     ]
    },
    {
-    "pagina": "guides/learn-mandarin-chinese.html",
+    "pagina": "guides/learn-french.html",
     "kb": 32.9,
     "recursos": [
      "style.css"
     ]
    },
    {
-    "pagina": "guides/learn-japanese.html",
-    "kb": 32.6,
+    "pagina": "guides/learn-german.html",
+    "kb": 32.9,
     "recursos": [
      "style.css"
     ]
    },
    {
-    "pagina": "guides/learn-greek.html",
-    "kb": 32.5,
+    "pagina": "guides/learn-italian.html",
+    "kb": 32.8,
+    "recursos": [
+     "style.css"
+    ]
+   },
+   {
+    "pagina": "guides/learn-mandarin-chinese.html",
+    "kb": 32.7,
+    "recursos": [
+     "style.css"
+    ]
+   },
+   {
+    "pagina": "guides/learn-japanese.html",
+    "kb": 32.4,
     "recursos": [
      "style.css"
     ]
    },
    {
     "pagina": "guides/learn-russian.html",
-    "kb": 32.5,
+    "kb": 32.4,
+    "recursos": [
+     "style.css"
+    ]
+   },
+   {
+    "pagina": "guides/learn-greek.html",
+    "kb": 32.3,
     "recursos": [
      "style.css"
     ]

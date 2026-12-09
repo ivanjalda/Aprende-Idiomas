@@ -1,12 +1,12 @@
 {
  "motor": "tamano_repo",
  "fecha": "2026-12-09",
- "generado": "2026-12-09 16:00 UTC",
+ "generado": "2026-12-09 16:09 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "mb_totales",
-  "valor": 19.0
+  "valor": 18.99
  },
  "detalle": {
   "carpetas_mb": {
@@ -19,7 +19,7 @@
   "presupuesto_mb": 800.0,
   "limite_github_pages_mb": 1024.0,
   "uso_del_presupuesto_pct": 2.4,
-  "crecimiento_mb_por_dia": 5.61,
+  "crecimiento_mb_por_dia": 5.6,
   "dias_hasta_el_limite": 139,
   "aviso": null,
   "historial": [
@@ -29,7 +29,7 @@
    },
    {
     "fecha": "2026-12-09",
-    "total_mb": 19.0
+    "total_mb": 18.99
    }
   ]
  }

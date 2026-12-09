@@ -1,10 +1,8 @@
 {
  "fecha": "2026-12-09",
- "motores_sanos": 41,
+ "motores_sanos": 42,
  "motores_total": 42,
- "en_peligro": [
-  "duplicados"
- ],
+ "en_peligro": [],
  "regla": "en peligro = 2 fallos seguidos o 2 días sin ejecutarse",
  "fuera_de_la_vigilancia": [
   "salud_motores",
@@ -237,19 +235,17 @@
    }
   },
   "duplicados": {
-   "estado": "en_peligro",
+   "estado": "sano",
    "ultima_ejecucion": "2026-12-09",
-   "ok_ultima": false,
-   "dias_ok_seguidos": 0,
-   "dias_fallo_seguidos": 2,
+   "ok_ultima": true,
+   "dias_ok_seguidos": 1,
+   "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
-   "motivos": [
-    "2 fallos seguidos"
-   ],
+   "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
     "2026-12-08": false,
-    "2026-12-09": false
+    "2026-12-09": true
    }
   },
   "claves_traduccion": {

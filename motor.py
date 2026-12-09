@@ -272,6 +272,16 @@ def alternas(c, d, url):
         return ""
 
 
+def enlace_ingles(d):
+    """Enlace visible a la guía en inglés (para quien llega desde EE. UU. a la página en español)."""
+    try:
+        import guias_busqueda
+        return ('<p style="margin:12px 0 0"><a style="color:#fff;font-weight:600;text-decoration:underline" href="guides/%s.html" hreflang="en" lang="en">🇺🇸 Read this page in English →</a></p>'
+                % guias_busqueda.slug_en(d))
+    except Exception:
+        return ""
+
+
 def pagina_idioma(c, d):
     n = d.get("name", {}).get("es", c)
     titulo = "Aprende %s gratis: verbos, frases y exámenes" % n
@@ -297,7 +307,7 @@ def pagina_idioma(c, d):
 <link rel="icon" type="image/svg+xml" href="logo.svg"><link rel="stylesheet" href="style.css?v=3"><script type="application/ld+json">%s</script></head>
 <body><header class="top"><div class="wrap top-in"><a class="brand" href="./"><img src="logo.svg" alt="LinguaTurbo"><span>LinguaTurbo<small>Aprende rápido, directo y sencillo</small></span></a>
 <nav class="menu"><a href="./">Inicio</a><a href="./#idioma/%s">Curso interactivo</a><a href="./#examenes">Exámenes</a><a href="./#entrenador/%s">Entrenador</a></nav></div></header>
-<main><div class="wrap"><div class="hero"><h1>%s Aprende %s gratis</h1><p>%s</p><a class="btn acc" href="./#idioma/%s">🎧 Abrir el curso con audio</a> <a class="btn" href="./#entrenador/%s">🧠 Entrenar ahora</a></div>
+<main><div class="wrap"><div class="hero"><h1>%s Aprende %s gratis</h1><p>%s</p><a class="btn acc" href="./#idioma/%s">🎧 Abrir el curso con audio</a> <a class="btn" href="./#entrenador/%s">🧠 Entrenar ahora</a>%s</div>
 <div class="grid2"><div>
 <div class="card"><h2>Por qué aprender %s</h2><p>%s</p></div>
 <div class="card"><h2>Los verbos clave de %s</h2><table class="t"><tr><th>Verbo</th><th>Pronunciación</th><th>Significado</th></tr>%s</table></div>
@@ -306,7 +316,7 @@ def pagina_idioma(c, d):
 </div><aside><div class="card"><h2>Exámenes oficiales</h2><ul>%s</ul></div><div class="card"><h2>Trucos</h2><ul>%s</ul></div>
 <div class="card"><h2>Más idiomas</h2>%s</div></aside></div></div></main>
 <footer><div class="wrap"><div class="copy">© Community16 LLC · <a href="privacidad.html">Privacidad</a> · <a href="legal.html">Aviso legal</a> · <a href="cookies.html">Cookies</a></div></div></footer></body></html>""" % (
-        h(titulo), h(desc), url, alternas(c, d, url), h(titulo), h(desc), og_url, url, ld, c, c, d.get("flag", ""), h(n), h(desc), c, c,
+        h(titulo), h(desc), url, alternas(c, d, url), h(titulo), h(desc), og_url, url, ld, c, c, d.get("flag", ""), h(n), h(desc), c, c, enlace_ingles(d),
         h(n), h((d.get("intro") or {}).get("es")), h(n), filas(d.get("verbs", [])), h(n), filas(d.get("phrases", [])),
         h((pl.get("rapido") or {}).get("es")), h((pl.get("medio") or {}).get("es")), h((pl.get("lento") or {}).get("es")), ex, trucos,
         " ".join('<a class="tag" href="%s.html">%s</a>' % (SLUG[k], h(v.get("name", {}).get("es"))) for k, v in sorted(IDIOMAS_ACT.items()) if k != c))

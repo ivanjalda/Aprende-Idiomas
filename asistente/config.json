@@ -1,0 +1,155 @@
+{
+ "idioma_defecto": "es",
+ "max_paginas_por_idioma": 120,
+ "excluir": [],
+ "no_kb": [
+  "data/*"
+ ],
+ "faq": [],
+ "ya_tiene": [
+  "turbo.js"
+ ],
+ "cfg": {
+  "name": "Turbo",
+  "brand": "LinguaTurbo",
+  "logo": "/logo.png",
+  "default_lang": "es",
+  "colors": {
+   "accent": "#4f46e5",
+   "accent2": "#0ea5a4",
+   "bg": "#ffffff",
+   "text": "#111827",
+   "muted": "#5b6474",
+   "onaccent": "#ffffff",
+   "line": "#e3e7ef",
+   "bubble": "#eef1f8"
+  },
+  "role": {
+   "es": "Asistente de LinguaTurbo",
+   "en": "LinguaTurbo assistant"
+  },
+  "fab_label": {
+   "es": "Pregunta a Turbo",
+   "en": "Ask Turbo"
+  },
+  "greet": {
+   "es": "Hola, soy Turbo, el asistente virtual de LinguaTurbo. Te ayudo a elegir idioma, preparar un examen oficial o empezar con tu primer reto.",
+   "en": "Hi, I'm Turbo, the virtual assistant of LinguaTurbo. I help you pick a language, prepare for an official exam or start your first challenge."
+  },
+  "disclaimer": {
+   "es": "LinguaTurbo no expide certificados oficiales ni promete aprobar.",
+   "en": "LinguaTurbo does not issue official certificates or promise a pass."
+  },
+  "cta": {
+   "plans": {
+    "t": {
+     "es": "Ver planes",
+     "en": "See plans"
+    },
+    "u": {
+     "es": "/#premium",
+     "en": "/#premium"
+    }
+   },
+   "telegram": {
+    "t": {
+     "es": "Telegram",
+     "en": "Telegram"
+    },
+    "u": "https://t.me/aprendeidiomas"
+   }
+  },
+  "human": {
+   "mail": "info@linguaturbo.com",
+   "telegram": "https://t.me/aprendeidiomas"
+  },
+  "chips": {
+   "es": [
+    {
+     "t": {
+      "es": "Premium y planes",
+      "en": "Premium and plans"
+     },
+     "intent": "plans"
+    },
+    {
+     "t": {
+      "es": "¿Por dónde empiezo?",
+      "en": "Where do I start?"
+     }
+    },
+    {
+     "t": {
+      "es": "Resúmenes de exámenes oficiales",
+      "en": "Official exam summaries"
+     }
+    },
+    {
+     "t": {
+      "es": "Aprender inglés",
+      "en": "Learn English"
+     }
+    }
+   ],
+   "en": [
+    {
+     "t": {
+      "es": "Premium y planes",
+      "en": "Premium and plans"
+     },
+     "intent": "plans"
+    },
+    {
+     "t": {
+      "es": "¿Por dónde empiezo?",
+      "en": "Where do I start?"
+     }
+    },
+    {
+     "t": {
+      "es": "Resúmenes de exámenes oficiales",
+      "en": "Official exam summaries"
+     }
+    },
+    {
+     "t": {
+      "es": "Aprender inglés",
+      "en": "Learn English"
+     }
+    }
+   ]
+  },
+  "intents": [
+   {
+    "id": "plans",
+    "re": "precio|plan|planes|premium|\\bpro\\b|suscri|subscri|cuesta|coste|price|pricing|\\bpay\\b|pagar|pago|payment|gratis|free|cancel|darme de baja",
+    "a": {
+     "es": "Los 15 idiomas son gratis (verbos, frases y estructuras con audio, retos diarios y test con reloj). Premium añade guías PDF, audios propios, planes de examen y Telegram personal; su precio lo ves en la página Premium. Pago seguro con Stripe, cancelas cuando quieras.",
+     "en": "All 15 languages are free (verbs, phrases and patterns with audio, daily challenges and a timed test). Premium adds PDF guides, own audio, exam plans and personal Telegram; you can see its price on the Premium page. Secure Stripe payment, cancel anytime."
+    },
+    "links": [
+     {
+      "t": {
+       "es": "Ver planes",
+       "en": "See plans"
+      },
+      "u": {
+       "es": "/#premium",
+       "en": "/#premium"
+      },
+      "main": true
+     }
+    ],
+    "cta": false
+   },
+   {
+    "id": "fallback",
+    "a": {
+     "es": "No tengo esa respuesta con seguridad y no quiero inventarla. Prueba con otras palabras, elige un tema de abajo o pregunta a una persona del equipo.",
+     "en": "I do not have that answer for sure and I do not want to make it up. Try other words, pick a topic below or ask a person from the team."
+    }
+   }
+  ],
+  "nudge": false
+ }
+}

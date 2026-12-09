@@ -68,8 +68,9 @@ def _idiomas():
 
 
 def _norm(texto):
-    s = unicodedata.normalize("NFKD", str(texto or "")).encode("ascii", "ignore").decode().lower()
-    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", s)).strip()
+    # quita acentos latinos pero conserva las letras de otros alfabetos (是 y 有 no son lo mismo)
+    s = "".join(ch for ch in unicodedata.normalize("NFKD", str(texto or "")) if not unicodedata.combining(ch)).lower()
+    return re.sub(r"\s+", " ", re.sub(r"[\W_]+", " ", s)).strip()
 
 
 def _carpetas_html(*carpetas):
@@ -795,6 +796,8 @@ def duplicados():
                 paginas_b = [p for k in ks for p in mapa[k]]
                 grupos.append({"tipo": tipo, "clase": "casi igual", "texto": informacion[paginas_b[0]][idx][:160],
                                "paginas": paginas_b, "parecido_minimo": 0.96})
+    # una pagina EN (guides/) y su traduccion ES (guias/) pueden compartir nombres de examen: no es duplicado
+    grupos = [g for g in grupos if not (len(g["paginas"]) == 2 and {p.split("/")[0] for p in g["paginas"]} == {"guides", "guias"})]
     resultado("duplicados", "grupos_de_duplicados", len(grupos),
               {"paginas_revisadas": len(paginas), "grupos": grupos[:150], "grupos_totales": len(grupos),
                "iguales": sum(1 for g in grupos if g["clase"] == "igual"),

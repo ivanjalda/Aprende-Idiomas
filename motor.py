@@ -305,7 +305,7 @@ def pagina_idioma(c, d):
 <div class="card"><h2>Plan de estudio</h2><p><b>⚡ Rápido (30 días):</b> %s</p><p><b>⚖️ Medio (90 días):</b> %s</p><p><b>🌱 Tranquilo (6 meses):</b> %s</p></div>
 </div><aside><div class="card"><h2>Exámenes oficiales</h2><ul>%s</ul></div><div class="card"><h2>Trucos</h2><ul>%s</ul></div>
 <div class="card"><h2>Más idiomas</h2>%s</div></aside></div></div></main>
-<footer><div class="wrap"><div class="copy">© Community16 LLC · <a href="privacidad.html">Privacidad</a> · <a href="legal.html">Aviso legal</a></div></div></footer></body></html>""" % (
+<footer><div class="wrap"><div class="copy">© Community16 LLC · <a href="privacidad.html">Privacidad</a> · <a href="legal.html">Aviso legal</a> · <a href="cookies.html">Cookies</a></div></div></footer></body></html>""" % (
         h(titulo), h(desc), url, alternas(c, d, url), h(titulo), h(desc), og_url, url, ld, c, c, d.get("flag", ""), h(n), h(desc), c, c,
         h(n), h((d.get("intro") or {}).get("es")), h(n), filas(d.get("verbs", [])), h(n), filas(d.get("phrases", [])),
         h((pl.get("rapido") or {}).get("es")), h((pl.get("medio") or {}).get("es")), h((pl.get("lento") or {}).get("es")), ex, trucos,
@@ -327,7 +327,7 @@ def generar_paginas(idiomas):
 # ------------------------------------------------------------------ MOTOR DE MANTENIMIENTO (busca errores y los arregla solo)
 import subprocess
 ARCHIVOS_WEB = ["index.html", "app.js", "style.css", "logo.svg", "logo.png", "favicon.png", "icon-192.png", "og.png",
-                "manifest.json", "robots.txt", "privacidad.html", "legal.html", "tecnicas.json", "biblioteca.json"]
+                "manifest.json", "robots.txt", "privacidad.html", "legal.html", "cookies.html", "tecnicas.json", "biblioteca.json"]
 
 
 def git(*a):
@@ -655,7 +655,7 @@ def main():
                 if os.path.isdir(ruta(carpeta, sub)):
                     paginas += ["%s/%s/%s" % (carpeta, sub, n) if n != "index.html" else "%s/%s/" % (carpeta, sub)
                                 for n in sorted(os.listdir(ruta(carpeta, sub))) if n.endswith(".html")]
-    for u in ["", "privacidad.html", "legal.html"] + paginas:
+    for u in ["", "privacidad.html", "legal.html", "cookies.html"] + paginas:
         sm.append("<url><loc>%s%s</loc><lastmod>%s</lastmod></url>" % (WEB, u, hoy))
     sm.append("</urlset>")
     with open(ruta("sitemap.xml"), "w", encoding="utf-8") as f:

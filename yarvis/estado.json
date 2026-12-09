@@ -3,7 +3,7 @@
  "repo": "Aprende-Idiomas",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-08T18:08:31+00:00",
+ "actualizado": "2026-12-09T03:41:36+00:00",
  "dominio": "linguaturbo.com",
  "web": {
   "responde": true,
@@ -52,23 +52,39 @@
   ]
  },
  "ejecuciones": {
+  "motores-extra.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T01:54:45Z",
+   "fallos_recientes": 5
+  },
   "kit-motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T16:47:00Z",
-   "fallos_recientes": 1
+   "fecha": "2026-12-09T01:50:11Z",
+   "fallos_recientes": 3
   },
   "motor.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T16:14:22Z",
+   "fecha": "2026-12-09T01:49:48Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T04:17:20Z",
+   "fecha": "2026-12-08T18:08:38Z",
    "fallos_recientes": 0
   }
  },
- "problemas": [],
+ "problemas": [
+  {
+   "gravedad": "medio",
+   "codigo": "inestable_motores-extra.yml",
+   "texto": "motores-extra.yml falló 5 de sus 10 últimas ejecuciones"
+  },
+  {
+   "gravedad": "medio",
+   "codigo": "inestable_kit-motores.yml",
+   "texto": "kit-motores.yml falló 3 de sus 10 últimas ejecuciones"
+  }
+ ],
  "pendientes": [
   {
    "codigo": "cobro",

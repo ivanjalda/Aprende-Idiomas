@@ -1,21 +1,44 @@
 {
  "motor": "ortografia",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:40 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "avisos",
-  "valor": 0
+  "valor": 4
  },
  "detalle": {
   "revisados": {
    "textos_js": 477,
-   "paginas": 244,
-   "textos_pagina": 4962
+   "paginas": 296,
+   "textos_pagina": 5954
   },
-  "por_tipo": {},
-  "lista": [],
+  "por_tipo": {
+   "signo ¿ ? sin cerrar": 4
+  },
+  "lista": [
+   {
+    "donde": "guias/estructuras/can-i-verb-en-ingles.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Para pedir permiso o algo con educación: § + verbo. Ejemplo en inglés:"
+   },
+   {
+    "donde": "guias/estructuras/can-i-verb-en-ingles.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Can I + verb...?"
+   },
+   {
+    "donde": "guias/estructuras/can-i-verb-en-ingles.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Para pedir permiso o algo con educación: § + verbo. Ejemplo: Can I pay"
+   },
+   {
+    "donde": "guias/estructuras/can-i-verb-en-ingles.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Can I pay by card?"
+   }
+  ],
   "lista_completa": true,
   "nota": "Solo informa: no cambia ningún texto. Revisa palabras repetidas, dobles espacios, espacio antes de signo, ¿ ¡ sin cerrar (español) y minúscula tras punto."
  }

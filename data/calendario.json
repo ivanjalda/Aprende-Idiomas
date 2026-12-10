@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09",
+ "generado": "2026-12-10",
  "dias_planificados": 30,
  "temas_de_la_semana": [
   "palabras",
@@ -13,42 +13,6 @@
  "fuente": "motor.py (contenido_del_dia y tema_del_dia): lo mismo que publicarán preparar, imagen_diaria y podcast",
  "red_principal": "la recomendación de data/viralidad.json si ya hay datos; si no, rotación por día de la semana",
  "dias": [
-  {
-   "fecha": "2026-12-09",
-   "dia_semana": "Wednesday",
-   "idioma": "tr",
-   "nombre": {
-    "es": "Turco",
-    "en": "Turkish"
-   },
-   "frase": {
-    "w": "Hesap, lütfen",
-    "pron": "hesáp, liútfen",
-    "es": "La cuenta, por favor",
-    "en": "The bill, please"
-   },
-   "verbo": {
-    "w": "almak",
-    "pron": "almák",
-    "es": "tomar / comprar",
-    "en": "to take / to buy"
-   },
-   "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇮🇹: ¿qué significa «Grazie» (grátsie)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇮🇹: what does «Grazie» (grátsie) mean? Answer in the comments; solution tomorrow.",
-   "enlace_es": "https://linguaturbo.com/?lang=es",
-   "enlace_en": "https://linguaturbo.com/?lang=en",
-   "red_principal": "pinterest",
-   "pieza_principal": "pin vertical (pin_diario)",
-   "tambien_sale": [
-    "píldora (Telegram)",
-    "imagen (imagen_diaria)",
-    "pin (pin_diario)",
-    "vídeo (video_diario)",
-    "podcast (podcast)",
-    "palabra del día (palabra_dia_archivo)"
-   ]
-  },
   {
    "fecha": "2026-12-10",
    "dia_semana": "Thursday",
@@ -286,8 +250,8 @@
     "en": "to come"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇮🇹: ¿qué significa «Grazie» (grátsie)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇮🇹: what does «Grazie» (grátsie) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇵🇹: ¿qué significa «ter» (ter)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇵🇹: what does «ter» (ter) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -538,8 +502,8 @@
     "en": "to do"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇮🇹: ¿qué significa «Grazie» (grátsie)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇮🇹: what does «Grazie» (grátsie) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇵🇹: ¿qué significa «ter» (ter)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇵🇹: what does «ter» (ter) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -790,8 +754,8 @@
     "en": "to have"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇮🇹: ¿qué significa «Grazie» (grátsie)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇮🇹: what does «Grazie» (grátsie) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇵🇹: ¿qué significa «ter» (ter)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇵🇹: what does «ter» (ter) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -1042,8 +1006,8 @@
     "en": "to speak / to say"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇮🇹: ¿qué significa «Grazie» (grátsie)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇮🇹: what does «Grazie» (grátsie) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇵🇹: ¿qué significa «ter» (ter)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇵🇹: what does «ter» (ter) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -1084,6 +1048,42 @@
    "enlace_en": "https://linguaturbo.com/guides/how-to-think-in-another-language.html",
    "red_principal": "facebook",
    "pieza_principal": "publicación del kit con veto de 2 horas (preparar y salir)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-08",
+   "dia_semana": "Friday",
+   "idioma": "tr",
+   "nombre": {
+    "es": "Turco",
+    "en": "Turkish"
+   },
+   "frase": {
+    "w": "Nasılsınız?",
+    "pron": "náselsenes",
+    "es": "¿Cómo está usted?",
+    "en": "How are you?"
+   },
+   "verbo": {
+    "w": "konuşmak",
+    "pron": "konushmák",
+    "es": "hablar",
+    "en": "to speak"
+   },
+   "tema": "falsos",
+   "tema_texto_es": "⚠️ Trampa en Turco: «kasa» parece «casa», pero significa caja registradora, caja fuerte.",
+   "tema_texto_en": "⚠️ Turkish trap: «kasa» looks like «casa», but it means cash register, safe.",
+   "enlace_es": "https://linguaturbo.com/guias/",
+   "enlace_en": "https://linguaturbo.com/guides/",
+   "red_principal": "x",
+   "pieza_principal": "texto corto de publicaciones.json",
    "tambien_sale": [
     "píldora (Telegram)",
     "imagen (imagen_diaria)",

@@ -1,34 +1,34 @@
 {
  "motor": "paginas_estructuras",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:40 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 20
+  "valor": 30
  },
  "detalle": {
   "nuevas_hoy": 10,
-  "nuevas_en_esta_ejecucion": 0,
+  "nuevas_en_esta_ejecucion": 10,
   "maximo_por_dia": 10,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-09",
+   "fecha": "2026-12-10",
    "n": 10
   },
-  "pendientes_por_crear": 79,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 73,
+  "anadidas_al_sitemap": 10,
   "nuevas": [
-   "guides/patterns/a-is-b-in-mandarin-chinese.html",
-   "guias/estructuras/a-es-b-en-chino-mandarin.html",
-   "guides/patterns/a-is-b-in-japanese.html",
-   "guias/estructuras/a-es-b-en-japones.html",
-   "guides/patterns/a-is-b-in-korean.html",
-   "guias/estructuras/a-es-b-en-coreano.html",
-   "guides/patterns/pronombre-sustantivo-adjetivo-in-arabic-modern-standard.html",
-   "guias/estructuras/pronombre-sustantivo-adjetivo-en-arabe-estandar-moderno.html",
-   "guides/patterns/i-have-literally-by-me-there-is-in-russian.html",
-   "guias/estructuras/tengo-literalmente-junto-a-mi-hay-en-ruso.html"
+   "guides/patterns/sujeto-objeto-verbo-in-hindi.html",
+   "guias/estructuras/sujeto-objeto-verbo-en-hindi.html",
+   "guides/patterns/var-yok-in-turkish.html",
+   "guias/estructuras/var-yok-en-turco.html",
+   "guides/patterns/verbo-en-segunda-posicion-in-dutch.html",
+   "guias/estructuras/verbo-en-segunda-posicion-en-neerlandes.html",
+   "guides/patterns/verbo-in-greek.html",
+   "guias/estructuras/verbo-en-griego.html",
+   "guias/estructuras/can-i-verb-en-ingles.html",
+   "guides/patterns/voy-a-infinitivo-in-spanish.html"
   ],
   "paginas": [
    {
@@ -129,6 +129,60 @@
     "es": "guias/estructuras/tengo-literalmente-junto-a-mi-hay-en-ruso.html",
     "txt_en": "У меня есть …",
     "txt_es": "У меня есть …"
+   },
+   {
+    "k": "hi:Sujeto + objeto + verbo",
+    "lang": "hi",
+    "w": "Sujeto + objeto + verbo",
+    "en": "guides/patterns/sujeto-objeto-verbo-in-hindi.html",
+    "es": "guias/estructuras/sujeto-objeto-verbo-en-hindi.html",
+    "txt_en": "Sujeto + objeto + verbo",
+    "txt_es": "Sujeto + objeto + verbo"
+   },
+   {
+    "k": "tr:… var / … yok",
+    "lang": "tr",
+    "w": "… var / … yok",
+    "en": "guides/patterns/var-yok-in-turkish.html",
+    "es": "guias/estructuras/var-yok-en-turco.html",
+    "txt_en": "… var / … yok",
+    "txt_es": "… var / … yok"
+   },
+   {
+    "k": "nl:Verbo en segunda posición",
+    "lang": "nl",
+    "w": "Verbo en segunda posición",
+    "en": "guides/patterns/verbo-en-segunda-posicion-in-dutch.html",
+    "es": "guias/estructuras/verbo-en-segunda-posicion-en-neerlandes.html",
+    "txt_en": "Verbo en segunda posición",
+    "txt_es": "Verbo en segunda posición"
+   },
+   {
+    "k": "el:Θέλω να + verbo",
+    "lang": "el",
+    "w": "Θέλω να + verbo",
+    "en": "guides/patterns/verbo-in-greek.html",
+    "es": "guias/estructuras/verbo-en-griego.html",
+    "txt_en": "Θέλω να + verbo",
+    "txt_es": "Θέλω να + verbo"
+   },
+   {
+    "k": "en:Can I + verb...?",
+    "lang": "en",
+    "w": "Can I + verb...?",
+    "en": null,
+    "es": "guias/estructuras/can-i-verb-en-ingles.html",
+    "txt_en": "Can I + verb...?",
+    "txt_es": "Can I + verb...?"
+   },
+   {
+    "k": "es:Voy a + infinitivo",
+    "lang": "es",
+    "w": "Voy a + infinitivo",
+    "en": "guides/patterns/voy-a-infinitivo-in-spanish.html",
+    "es": null,
+    "txt_en": "Voy a + infinitivo",
+    "txt_es": "Voy a + infinitivo"
    }
   ],
   "indices": [

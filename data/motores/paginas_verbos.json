@@ -1,44 +1,44 @@
 {
  "motor": "paginas_verbos",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:40 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 40
+  "valor": 60
  },
  "detalle": {
   "nuevas_hoy": 20,
-  "nuevas_en_esta_ejecucion": 0,
+  "nuevas_en_esta_ejecucion": 20,
   "maximo_por_dia": 20,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-09",
+   "fecha": "2026-12-10",
    "n": 20
   },
-  "pendientes_por_crear": 203,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 192,
+  "anadidas_al_sitemap": 20,
   "nuevas": [
-   "guides/verbs/be-in-hindi.html",
-   "guias/verbos/ser-estar-en-hindi.html",
-   "guides/verbs/be-to-become-in-turkish.html",
-   "guias/verbos/ser-estar-llegar-a-ser-en-turco.html",
-   "guides/verbs/be-in-dutch.html",
-   "guias/verbos/ser-estar-en-neerlandes.html",
-   "guides/verbs/be-in-greek.html",
-   "guias/verbos/ser-estar-en-griego.html",
-   "guias/verbos/tener-haber-en-ingles.html",
-   "guides/verbs/be-state-location-in-spanish.html",
-   "guides/verbs/have-in-french.html",
-   "guias/verbos/tener-haber-en-frances.html",
-   "guides/verbs/have-in-german.html",
-   "guias/verbos/tener-haber-en-aleman.html",
-   "guides/verbs/have-in-italian.html",
-   "guias/verbos/tener-haber-en-italiano.html",
-   "guides/verbs/be-temporary-in-portuguese.html",
-   "guias/verbos/estar-en-portugues.html",
-   "guides/verbs/have-there-is-in-mandarin-chinese.html",
-   "guias/verbos/tener-haber-en-chino-mandarin.html"
+   "guides/verbs/exist-there-is-things-in-japanese.html",
+   "guias/verbos/haber-existir-cosas-en-japones.html",
+   "guides/verbs/there-is-to-have-to-be-somewhere-in-korean.html",
+   "guias/verbos/haber-tener-estar-en-un-lugar-en-coreano.html",
+   "guides/verbs/say-in-arabic-modern-standard.html",
+   "guias/verbos/decir-en-arabe-estandar-moderno.html",
+   "guides/verbs/speak-to-say-in-russian.html",
+   "guias/verbos/hablar-decir-en-ruso.html",
+   "guides/verbs/do-in-hindi.html",
+   "guias/verbos/hacer-en-hindi.html",
+   "guides/verbs/do-to-make-in-turkish.html",
+   "guias/verbos/hacer-en-turco.html",
+   "guides/verbs/have-in-dutch.html",
+   "guias/verbos/tener-haber-en-neerlandes.html",
+   "guides/verbs/have-in-greek.html",
+   "guias/verbos/tener-en-griego.html",
+   "guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html",
+   "guides/verbs/have-in-spanish.html",
+   "guides/verbs/do-to-make-in-french.html",
+   "guias/verbos/hacer-en-frances.html"
   ],
   "paginas": [
    {
@@ -238,6 +238,105 @@
     "es": "guias/verbos/tener-haber-en-chino-mandarin.html",
     "txt_en": "有: to have; there is",
     "txt_es": "有: tener; haber"
+   },
+   {
+    "k": "ja:ある",
+    "lang": "ja",
+    "w": "ある",
+    "en": "guides/verbs/exist-there-is-things-in-japanese.html",
+    "es": "guias/verbos/haber-existir-cosas-en-japones.html",
+    "txt_en": "ある: to exist, there is (things)",
+    "txt_es": "ある: haber, existir (cosas)"
+   },
+   {
+    "k": "ko:있다",
+    "lang": "ko",
+    "w": "있다",
+    "en": "guides/verbs/there-is-to-have-to-be-somewhere-in-korean.html",
+    "es": "guias/verbos/haber-tener-estar-en-un-lugar-en-coreano.html",
+    "txt_en": "있다: there is; to have; to be (somewhere)",
+    "txt_es": "있다: haber; tener; estar (en un lugar)"
+   },
+   {
+    "k": "ar:قَالَ",
+    "lang": "ar",
+    "w": "قَالَ",
+    "en": "guides/verbs/say-in-arabic-modern-standard.html",
+    "es": "guias/verbos/decir-en-arabe-estandar-moderno.html",
+    "txt_en": "قَالَ: to say",
+    "txt_es": "قَالَ: decir"
+   },
+   {
+    "k": "ru:говорить",
+    "lang": "ru",
+    "w": "говорить",
+    "en": "guides/verbs/speak-to-say-in-russian.html",
+    "es": "guias/verbos/hablar-decir-en-ruso.html",
+    "txt_en": "говорить: to speak / to say",
+    "txt_es": "говорить: hablar / decir"
+   },
+   {
+    "k": "hi:करना",
+    "lang": "hi",
+    "w": "करना",
+    "en": "guides/verbs/do-in-hindi.html",
+    "es": "guias/verbos/hacer-en-hindi.html",
+    "txt_en": "करना: to do",
+    "txt_es": "करना: hacer"
+   },
+   {
+    "k": "tr:yapmak",
+    "lang": "tr",
+    "w": "yapmak",
+    "en": "guides/verbs/do-to-make-in-turkish.html",
+    "es": "guias/verbos/hacer-en-turco.html",
+    "txt_en": "yapmak: to do / to make",
+    "txt_es": "yapmak: hacer"
+   },
+   {
+    "k": "nl:hebben",
+    "lang": "nl",
+    "w": "hebben",
+    "en": "guides/verbs/have-in-dutch.html",
+    "es": "guias/verbos/tener-haber-en-neerlandes.html",
+    "txt_en": "hebben: to have",
+    "txt_es": "hebben: tener / haber"
+   },
+   {
+    "k": "el:έχω",
+    "lang": "el",
+    "w": "έχω",
+    "en": "guides/verbs/have-in-greek.html",
+    "es": "guias/verbos/tener-en-griego.html",
+    "txt_en": "έχω: to have",
+    "txt_es": "έχω: tener"
+   },
+   {
+    "k": "en:do",
+    "lang": "en",
+    "w": "do",
+    "en": null,
+    "es": "guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html",
+    "txt_en": "do: to do",
+    "txt_es": "do: hacer (y auxiliar de preguntas)"
+   },
+   {
+    "k": "es:tener",
+    "lang": "es",
+    "w": "tener",
+    "en": "guides/verbs/have-in-spanish.html",
+    "es": null,
+    "txt_en": "tener: to have",
+    "txt_es": "tener: tener"
+   },
+   {
+    "k": "fr:faire",
+    "lang": "fr",
+    "w": "faire",
+    "en": "guides/verbs/do-to-make-in-french.html",
+    "es": "guias/verbos/hacer-en-frances.html",
+    "txt_en": "faire: to do / to make",
+    "txt_es": "faire: hacer"
    }
   ],
   "indices": [

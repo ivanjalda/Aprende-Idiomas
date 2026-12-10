@@ -1,9 +1,7 @@
 {
- "fecha": "2026-12-09",
- "pct_total": 99.9,
- "idiomas": [
-  "el"
- ],
+ "fecha": "2026-12-10",
+ "pct_total": 100.0,
+ "idiomas": [],
  "cobertura": {
   "en": {
    "pct": 100.0,
@@ -76,8 +74,8 @@
    "total": 50
   },
   "el": {
-   "pct": 98.0,
-   "faltan": 1,
+   "pct": 100.0,
+   "faltan": 0,
    "total": 50
   }
  },

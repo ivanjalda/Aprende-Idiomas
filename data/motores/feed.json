@@ -1,7 +1,7 @@
 {
  "motor": "feed",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:40 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,14 +9,14 @@
   "valor": 30
  },
  "detalle": {
-  "paginas_candidatas": 209,
+  "paginas_candidatas": 229,
   "origen_de_las_fechas": {
    "git": 209,
    "feed_anterior": 0,
-   "archivo": 0
+   "archivo": 20
   },
   "portadas_con_enlace_al_feed": 2,
-  "mas_reciente": "guides/topik-ii.html",
-  "actualizado": "2026-12-09T20:46:00Z"
+  "mas_reciente": "guides/say/how-to-say-thank-you-in-korean.html",
+  "actualizado": "2026-12-10T07:58:45Z"
  }
 }

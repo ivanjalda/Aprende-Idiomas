@@ -1,44 +1,44 @@
 {
  "motor": "como_se_dice",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:39 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 40
+  "valor": 60
  },
  "detalle": {
   "nuevas_hoy": 20,
-  "nuevas_en_esta_ejecucion": 0,
+  "nuevas_en_esta_ejecucion": 20,
   "maximo_por_dia": 20,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-09",
+   "fecha": "2026-12-10",
    "n": 20
   },
-  "pendientes_por_crear": 278,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 267,
+  "anadidas_al_sitemap": 20,
   "nuevas": [
-   "guides/say/how-to-say-hello-goodbye-in-hindi.html",
-   "guias/decir/como-se-dice-hola-adios-en-hindi.html",
-   "guides/say/how-to-say-hello-in-turkish.html",
-   "guias/decir/como-se-dice-hola-en-turco.html",
-   "guides/say/how-to-say-hello-in-dutch.html",
-   "guias/decir/como-se-dice-hola-en-neerlandes.html",
-   "guides/say/how-to-say-hello-goodbye-formal-or-plural-in-greek.html",
-   "guias/decir/como-se-dice-hola-adios-formal-o-a-varios-en-griego.html",
-   "guias/decir/como-se-dice-buenos-dias-en-ingles.html",
-   "guides/say/how-to-say-good-morning-in-spanish.html",
-   "guides/say/how-to-say-good-evening-in-french.html",
-   "guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-frances.html",
-   "guides/say/how-to-say-good-morning-in-german.html",
-   "guias/decir/como-se-dice-buenos-dias-en-aleman.html",
-   "guides/say/how-to-say-good-morning-in-italian.html",
-   "guias/decir/como-se-dice-buenos-dias-en-italiano.html",
-   "guides/say/how-to-say-good-morning-in-portuguese.html",
-   "guias/decir/como-se-dice-buenos-dias-en-portugues.html",
-   "guides/say/how-to-say-good-morning-in-mandarin-chinese.html",
-   "guias/decir/como-se-dice-buenos-dias-en-chino-mandarin.html"
+   "guides/say/how-to-say-good-morning-in-japanese.html",
+   "guias/decir/como-se-dice-buenos-dias-en-japones.html",
+   "guides/say/how-to-say-thank-you-in-korean.html",
+   "guias/decir/como-se-dice-gracias-en-coreano.html",
+   "guides/say/how-to-say-reply-to-the-greeting-in-arabic-modern-standard.html",
+   "guias/decir/como-se-dice-respuesta-al-saludo-en-arabe-estandar-moderno.html",
+   "guides/say/how-to-say-hi-in-russian.html",
+   "guias/decir/como-se-dice-hola-informal-en-ruso.html",
+   "guides/say/how-to-say-thank-you-in-hindi.html",
+   "guias/decir/como-se-dice-gracias-en-hindi.html",
+   "guides/say/how-to-say-good-morning-in-turkish.html",
+   "guias/decir/como-se-dice-buenos-dias-en-turco.html",
+   "guides/say/how-to-say-good-morning-in-dutch.html",
+   "guias/decir/como-se-dice-buenos-dias-en-neerlandes.html",
+   "guides/say/how-to-say-hi-bye-informal-in-greek.html",
+   "guias/decir/como-se-dice-hola-adios-informal-en-griego.html",
+   "guias/decir/como-se-dice-adios-en-ingles.html",
+   "guides/say/how-to-say-good-afternoon-in-spanish.html",
+   "guides/say/how-to-say-hi-in-french.html",
+   "guias/decir/como-se-dice-hola-informal-en-frances.html"
   ],
   "paginas": [
    {
@@ -194,6 +194,83 @@
     "w": "早上好",
     "en": "guides/say/how-to-say-good-morning-in-mandarin-chinese.html",
     "es": "guias/decir/como-se-dice-buenos-dias-en-chino-mandarin.html"
+   },
+   {
+    "k": "ja:おはようございます",
+    "lang": "ja",
+    "w": "おはようございます",
+    "en": "guides/say/how-to-say-good-morning-in-japanese.html",
+    "es": "guias/decir/como-se-dice-buenos-dias-en-japones.html"
+   },
+   {
+    "k": "ko:감사합니다",
+    "lang": "ko",
+    "w": "감사합니다",
+    "en": "guides/say/how-to-say-thank-you-in-korean.html",
+    "es": "guias/decir/como-se-dice-gracias-en-coreano.html"
+   },
+   {
+    "k": "ar:وعليكم السلام",
+    "lang": "ar",
+    "w": "وعليكم السلام",
+    "en": "guides/say/how-to-say-reply-to-the-greeting-in-arabic-modern-standard.html",
+    "es": "guias/decir/como-se-dice-respuesta-al-saludo-en-arabe-estandar-moderno.html"
+   },
+   {
+    "k": "ru:Привет",
+    "lang": "ru",
+    "w": "Привет",
+    "en": "guides/say/how-to-say-hi-in-russian.html",
+    "es": "guias/decir/como-se-dice-hola-informal-en-ruso.html"
+   },
+   {
+    "k": "hi:धन्यवाद",
+    "lang": "hi",
+    "w": "धन्यवाद",
+    "en": "guides/say/how-to-say-thank-you-in-hindi.html",
+    "es": "guias/decir/como-se-dice-gracias-en-hindi.html"
+   },
+   {
+    "k": "tr:Günaydın",
+    "lang": "tr",
+    "w": "Günaydın",
+    "en": "guides/say/how-to-say-good-morning-in-turkish.html",
+    "es": "guias/decir/como-se-dice-buenos-dias-en-turco.html"
+   },
+   {
+    "k": "nl:Goedemorgen",
+    "lang": "nl",
+    "w": "Goedemorgen",
+    "en": "guides/say/how-to-say-good-morning-in-dutch.html",
+    "es": "guias/decir/como-se-dice-buenos-dias-en-neerlandes.html"
+   },
+   {
+    "k": "el:Γεια σου",
+    "lang": "el",
+    "w": "Γεια σου",
+    "en": "guides/say/how-to-say-hi-bye-informal-in-greek.html",
+    "es": "guias/decir/como-se-dice-hola-adios-informal-en-griego.html"
+   },
+   {
+    "k": "en:Goodbye",
+    "lang": "en",
+    "w": "Goodbye",
+    "en": null,
+    "es": "guias/decir/como-se-dice-adios-en-ingles.html"
+   },
+   {
+    "k": "es:Buenas tardes",
+    "lang": "es",
+    "w": "Buenas tardes",
+    "en": "guides/say/how-to-say-good-afternoon-in-spanish.html",
+    "es": null
+   },
+   {
+    "k": "fr:Salut",
+    "lang": "fr",
+    "w": "Salut",
+    "en": "guides/say/how-to-say-hi-in-french.html",
+    "es": "guias/decir/como-se-dice-hola-informal-en-frances.html"
    }
   ],
   "indices": [

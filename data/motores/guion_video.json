@@ -1,7 +1,7 @@
 {
  "motor": "guion_video",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:40 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,15 +9,15 @@
   "valor": 2
  },
  "detalle": {
-  "archivo": "data/guiones/2026-12-09.json",
-  "idioma": "tr",
-  "frase": "Hesap, lütfen",
+  "archivo": "data/guiones/2026-12-10.json",
+  "idioma": "nl",
+  "frase": "Ja",
   "duracion_estimada_s": {
-   "es": 24,
-   "en": 25
+   "es": 23,
+   "en": 23
   },
   "fuera_de_15_30_s": {},
   "omitidos": {},
-  "guiones_guardados": 2
+  "guiones_guardados": 3
  }
 }

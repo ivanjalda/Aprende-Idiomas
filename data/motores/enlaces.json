@@ -1,15 +1,15 @@
 {
  "motor": "enlaces",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:39 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "enlaces_revisados",
-  "valor": 6987
+  "valor": 7441
  },
  "detalle": {
-  "paginas": 255,
+  "paginas": 275,
   "enlaces_rotos": 3,
   "rotos": [
    {

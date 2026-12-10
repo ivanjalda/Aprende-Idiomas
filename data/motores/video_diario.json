@@ -1,35 +1,37 @@
 {
  "motor": "video_diario",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:40 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "videos_guardados",
-  "valor": 2
+  "valor": 3
  },
  "detalle": {
-  "video": "video/diario/2026-12-09.mp4",
+  "video": "video/diario/2026-12-10.mp4",
   "ancho": 1080,
   "alto": 1920,
-  "duracion_s": 7.64,
-  "bytes": 133527,
+  "duracion_s": 6.96,
+  "bytes": 113759,
   "codecs": "H.264 (-preset veryfast) + AAC",
-  "audio": "audios/tr/a730788b2b.mp3",
-  "audio_segundos": 2.21,
+  "audio": "audios/nl/283c735c89.mp3",
+  "audio_segundos": 1.87,
   "repeticiones_del_audio": 2,
   "imagen": "img/pin (lote 2)",
-  "idioma": "tr",
-  "frase": "Hesap, lütfen",
-  "pronunciacion": "hesáp, liútfen",
+  "idioma": "nl",
+  "frase": "Ja",
+  "pronunciacion": "ia",
   "conservados": [
    "2026-12-08.mp4",
-   "2026-12-09.mp4"
+   "2026-12-09.mp4",
+   "2026-12-10.mp4"
   ],
   "borrados": [],
   "pesos_bytes": {
    "2026-12-08.mp4": 134582,
-   "2026-12-09.mp4": 133527
+   "2026-12-09.mp4": 133527,
+   "2026-12-10.mp4": 113759
   },
   "limite_bytes": 2097152,
   "nota": "No publica nada: el video queda en el repositorio."

@@ -1,7 +1,7 @@
 {
  "motor": "accesibilidad",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:39 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -12,7 +12,7 @@
   "imagenes_sin_alt": 0,
   "botones_sin_texto": 0,
   "paginas_sin_lang": 0,
-  "paginas": 255,
+  "paginas": 275,
   "paginas_con_problemas": []
  }
 }

@@ -7,7 +7,7 @@
   <language>en-us</language>
   <copyright>© 2026 Community16 LLC</copyright>
   <description>A tiny daily language pill: one real verb or phrase from LinguaTurbo's 15 languages, spoken by a native-quality neural voice. Una píldora diaria de idiomas: un verbo o frase real de los 15 idiomas de LinguaTurbo, con voz neuronal.</description>
-  <lastBuildDate>Wed, 09 Dec 2026 22:39:47 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 07:58:25 +0000</lastBuildDate>
   <itunes:author>LinguaTurbo</itunes:author>
   <itunes:summary>A tiny daily language pill: one real verb or phrase from LinguaTurbo's 15 languages, spoken by a native-quality neural voice. Una píldora diaria de idiomas: un verbo o frase real de los 15 idiomas de LinguaTurbo, con voz neuronal.</itunes:summary>
   <itunes:subtitle>One verb or phrase a day / Un verbo o frase al día</itunes:subtitle>
@@ -17,6 +17,22 @@
   <itunes:image href="https://linguaturbo.com/img/podcast-1400.png"/>
   <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
   <image><url>https://linguaturbo.com/img/podcast-1400.png</url><title>LinguaTurbo Daily Pill</title><link>https://linguaturbo.com/</link></image>
+  <item>
+   <title>Daily Pill 2026-12-10 · Dutch verb: weten = to know / saber</title>
+   <link>https://linguaturbo.com/guides/learn-dutch.html</link>
+   <guid isPermaLink="false">linguaturbo-daily-pill-2026-12-10</guid>
+   <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+   <description>Dutch verb of the day: weten (wéten) means "to know". Example: Ik weet het niet. (I don't know.)
+
+Verbo del día en neerlandés: weten (wéten) significa "saber". Ejemplo: Ik weet het niet. (No lo sé.)</description>
+   <enclosure url="https://linguaturbo.com/audios/nl/3c42e16750.mp3" length="11232" type="audio/mpeg"/>
+   <itunes:title>Daily Pill 2026-12-10 · Dutch verb: weten = to know / saber</itunes:title>
+   <itunes:summary>Dutch verb of the day: weten (wéten) means "to know". Example: Ik weet het niet. (I don't know.)
+
+Verbo del día en neerlandés: weten (wéten) significa "saber". Ejemplo: Ik weet het niet. (No lo sé.)</itunes:summary>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Daily Pill 2026-12-09 · Turkish verb: almak = to take / to buy / tomar / comprar</title>
    <link>https://linguaturbo.com/guides/learn-turkish.html</link>

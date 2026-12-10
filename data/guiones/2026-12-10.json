@@ -1,0 +1,144 @@
+{
+ "fecha": "2026-12-10",
+ "idioma": "nl",
+ "nombre": {
+  "es": "Neerlandés",
+  "en": "Dutch"
+ },
+ "frase": {
+  "w": "Ja",
+  "pron": "ia",
+  "es": "Sí",
+  "en": "Yes"
+ },
+ "verbo_de_apoyo": {
+  "w": "weten",
+  "pron": "wéten",
+  "es": "saber",
+  "en": "to know",
+  "ex": "Ik weet het niet.",
+  "ex_es": "No lo sé.",
+  "ex_en": "I don't know."
+ },
+ "audio": "audios/nl/283c735c89.mp3",
+ "guiones": {
+  "es": {
+   "idioma_del_guion": "es",
+   "titulo": "Cómo se dice «Sí» en Neerlandés",
+   "duracion_estimada_s": 23,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "¿Cómo se dice «Sí» en Neerlandés?",
+     "pantalla": "Sí",
+     "segundos": 4,
+     "desde_s": 0,
+     "hasta_s": 4
+    },
+    {
+     "paso": "frase",
+     "voz": "Se dice: Ja.",
+     "pantalla": "Ja",
+     "segundos": 4,
+     "desde_s": 4,
+     "hasta_s": 8
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Se pronuncia así: ia.",
+     "pantalla": "[ia]",
+     "segundos": 4,
+     "desde_s": 8,
+     "hasta_s": 12
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "Y un verbo clave: weten significa saber. Ejemplo: Ik weet het niet. Es decir: No lo sé.",
+     "pantalla": "weten = saber\nIk weet het niet.",
+     "segundos": 8,
+     "desde_s": 12,
+     "hasta_s": 20
+    },
+    {
+     "paso": "llamada",
+     "voz": "Más frases gratis en linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 20,
+     "hasta_s": 23
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#AprendeNeerlandes",
+    "#AprenderIdiomas"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  },
+  "en": {
+   "idioma_del_guion": "en",
+   "titulo": "How to say \"Yes\" in Dutch",
+   "duracion_estimada_s": 23,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "How do you say \"Yes\" in Dutch?",
+     "pantalla": "Yes",
+     "segundos": 4,
+     "desde_s": 0,
+     "hasta_s": 4
+    },
+    {
+     "paso": "frase",
+     "voz": "It is: Ja.",
+     "pantalla": "Ja",
+     "segundos": 4,
+     "desde_s": 4,
+     "hasta_s": 8
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Say it like this: ia.",
+     "pantalla": "[ia]",
+     "segundos": 4,
+     "desde_s": 8,
+     "hasta_s": 12
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "And a key verb: weten means to know. Example: Ik weet het niet. That is: I don't know.",
+     "pantalla": "weten = to know\nIk weet het niet.",
+     "segundos": 8,
+     "desde_s": 12,
+     "hasta_s": 20
+    },
+    {
+     "paso": "llamada",
+     "voz": "More free phrases at linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 20,
+     "hasta_s": 23
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#LearnDutch",
+    "#LanguageLearning"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  }
+ },
+ "omitidos": {},
+ "nota": "Solo es el guion: no se publica nada. Los datos salen de lang_nl.json."
+}

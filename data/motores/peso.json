@@ -1,7 +1,7 @@
 {
  "motor": "peso",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:39 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,12 +10,12 @@
  },
  "detalle": {
   "presupuesto_kb": 300,
-  "paginas": 255,
+  "paginas": 275,
   "sobre_presupuesto": [],
   "mas_pesadas": [
    {
     "pagina": "index.html",
-    "kb": 142.6,
+    "kb": 144.7,
     "recursos": [
      "style.css",
      "app.js",
@@ -25,7 +25,7 @@
    },
    {
     "pagina": "guias/comparar/toefl-ibt-vs-duolingo-english-test.html",
-    "kb": 51.0,
+    "kb": 51.1,
     "recursos": [
      "style.css",
      "asistente/asistente.js"
@@ -33,6 +33,22 @@
    },
    {
     "pagina": "guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html",
+    "kb": 51.0,
+    "recursos": [
+     "style.css",
+     "asistente/asistente.js"
+    ]
+   },
+   {
+    "pagina": "guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html",
+    "kb": 50.9,
+    "recursos": [
+     "style.css",
+     "asistente/asistente.js"
+    ]
+   },
+   {
+    "pagina": "guias/comparar/ielts-academic-vs-duolingo-english-test.html",
     "kb": 50.9,
     "recursos": [
      "style.css",
@@ -64,15 +80,7 @@
     ]
    },
    {
-    "pagina": "guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html",
-    "kb": 50.8,
-    "recursos": [
-     "style.css",
-     "asistente/asistente.js"
-    ]
-   },
-   {
-    "pagina": "guias/comparar/ielts-academic-vs-duolingo-english-test.html",
+    "pagina": "guias/comparar/eoi-certificado-vs-siele-global.html",
     "kb": 50.8,
     "recursos": [
      "style.css",
@@ -86,16 +94,8 @@
      "style.css",
      "asistente/asistente.js"
     ]
-   },
-   {
-    "pagina": "guias/comparar/eoi-certificado-vs-siele-global.html",
-    "kb": 50.7,
-    "recursos": [
-     "style.css",
-     "asistente/asistente.js"
-    ]
    }
   ],
-  "media_kb": 42.0
+  "media_kb": 39.1
  }
 }

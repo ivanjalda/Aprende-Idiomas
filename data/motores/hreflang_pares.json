@@ -1,36 +1,42 @@
 {
  "motor": "hreflang_pares",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:40 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "pares_correctos",
-  "valor": 116
+  "valor": 138
  },
  "detalle": {
-  "pares_en_total": 116,
-  "pares_correctos_antes": 116,
+  "pares_en_total": 138,
+  "pares_correctos_antes": 138,
   "pares_arreglados": 0,
   "paginas_modificadas": [],
   "paginas_con_pareja_rota": [],
-  "sin_pareja_total": 12,
+  "sin_pareja_total": 18,
   "sin_pareja": [
    "guides/numbers/numbers-in-spanish.html",
    "guides/patterns/quiero-infinitivo-in-spanish.html",
+   "guides/patterns/voy-a-infinitivo-in-spanish.html",
+   "guides/say/how-to-say-good-afternoon-in-spanish.html",
    "guides/say/how-to-say-good-morning-in-spanish.html",
    "guides/say/how-to-say-hello-in-spanish.html",
    "guides/verbs/be-identity-origin-in-spanish.html",
    "guides/verbs/be-state-location-in-spanish.html",
+   "guides/verbs/have-in-spanish.html",
+   "guias/decir/como-se-dice-adios-en-ingles.html",
    "guias/decir/como-se-dice-buenos-dias-en-ingles.html",
    "guias/decir/como-se-dice-hola-en-ingles.html",
+   "guias/estructuras/can-i-verb-en-ingles.html",
    "guias/estructuras/i-want-to-verb-en-ingles.html",
    "guias/numeros/los-numeros-en-ingles.html",
+   "guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html",
    "guias/verbos/ser-estar-en-ingles.html",
    "guias/verbos/tener-haber-en-ingles.html"
   ],
-  "paginas_en": 122,
-  "paginas_es": 107,
+  "paginas_en": 147,
+  "paginas_es": 132,
   "nota": "Sin pareja = esa página solo existe en un idioma (p. ej. una frase en inglés no tiene versión EN)."
  }
 }

@@ -1,31 +1,44 @@
 {
  "motor": "podcast",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:39 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "episodios_en_el_feed",
-  "valor": 2
+  "valor": 3
  },
  "detalle": {
   "episodio_de_hoy": {
-   "fecha": "2026-12-09",
-   "guid": "linguaturbo-daily-pill-2026-12-09",
-   "idioma": "tr",
+   "fecha": "2026-12-10",
+   "guid": "linguaturbo-daily-pill-2026-12-10",
+   "idioma": "nl",
    "tipo": "verbo",
-   "w": "almak",
-   "titulo": "Daily Pill 2026-12-09 · Turkish verb: almak = to take / to buy / tomar / comprar",
-   "descripcion_en": "Turkish verb of the day: almak (almák) means \"to take / to buy\". Example: Ekmek aldım. (I bought bread.)",
-   "descripcion_es": "Verbo del día en turco: almak (almák) significa \"tomar / comprar\". Ejemplo: Ekmek aldım. (He comprado pan.)",
-   "audio": "audios/tr/23529f4943.mp3",
+   "w": "weten",
+   "titulo": "Daily Pill 2026-12-10 · Dutch verb: weten = to know / saber",
+   "descripcion_en": "Dutch verb of the day: weten (wéten) means \"to know\". Example: Ik weet het niet. (I don't know.)",
+   "descripcion_es": "Verbo del día en neerlandés: weten (wéten) significa \"saber\". Ejemplo: Ik weet het niet. (No lo sé.)",
+   "audio": "audios/nl/3c42e16750.mp3",
    "bytes": 11232,
-   "enlace": "https://linguaturbo.com/guides/learn-turkish.html"
+   "enlace": "https://linguaturbo.com/guides/learn-dutch.html"
   },
   "imagen": "https://linguaturbo.com/img/podcast-1400.png",
   "imagen_1400": "ya existe",
   "nota": null,
   "episodios": [
+   {
+    "fecha": "2026-12-10",
+    "guid": "linguaturbo-daily-pill-2026-12-10",
+    "idioma": "nl",
+    "tipo": "verbo",
+    "w": "weten",
+    "titulo": "Daily Pill 2026-12-10 · Dutch verb: weten = to know / saber",
+    "descripcion_en": "Dutch verb of the day: weten (wéten) means \"to know\". Example: Ik weet het niet. (I don't know.)",
+    "descripcion_es": "Verbo del día en neerlandés: weten (wéten) significa \"saber\". Ejemplo: Ik weet het niet. (No lo sé.)",
+    "audio": "audios/nl/3c42e16750.mp3",
+    "bytes": 11232,
+    "enlace": "https://linguaturbo.com/guides/learn-dutch.html"
+   },
    {
     "fecha": "2026-12-09",
     "guid": "linguaturbo-daily-pill-2026-12-09",

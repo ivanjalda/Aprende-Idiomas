@@ -1,7 +1,7 @@
 {
  "motor": "pin_diario",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:40 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -13,18 +13,19 @@
   "fuente": "DejaVuSans-Bold.ttf",
   "frase_dibujada": true,
   "logo": true,
-  "imagen": "img/pin/2026-12-09.png",
+  "imagen": "img/pin/2026-12-10.png",
   "ancho": 1000,
   "alto": 1500,
-  "bytes": 77070,
-  "idioma": "tr",
-  "frase": "Hesap, lütfen",
-  "pronunciacion": "hesáp, liútfen",
-  "es": "La cuenta, por favor",
-  "en": "The bill, please",
+  "bytes": 55485,
+  "idioma": "nl",
+  "frase": "Ja",
+  "pronunciacion": "ia",
+  "es": "Sí",
+  "en": "Yes",
   "conservadas": [
    "2026-12-08.png",
-   "2026-12-09.png"
+   "2026-12-09.png",
+   "2026-12-10.png"
   ],
   "borradas": []
  }

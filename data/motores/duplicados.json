@@ -1,19 +1,30 @@
 {
  "motor": "duplicados",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:40 UTC",
- "ok": true,
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
+ "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "grupos_de_duplicados",
-  "valor": 0
+  "valor": 1
  },
  "detalle": {
-  "paginas_revisadas": 255,
-  "grupos": [],
-  "grupos_totales": 0,
+  "paginas_revisadas": 275,
+  "grupos": [
+   {
+    "tipo": "titulo",
+    "clase": "casi igual",
+    "texto": "Cómo se dice «Hola (formal)» en ruso (con pronunciación)",
+    "paginas": [
+     "guias/decir/como-se-dice-hola-formal-en-ruso.html",
+     "guias/decir/como-se-dice-hola-informal-en-ruso.html"
+    ],
+    "parecido_minimo": 0.96
+   }
+  ],
+  "grupos_totales": 1,
   "iguales": 0,
-  "casi_iguales": 0,
+  "casi_iguales": 1,
   "nota": "Solo informa: no cambia ninguna página. Los casi iguales se agrupan en bloques (varias páginas con la misma plantilla)."
  }
 }

@@ -1,25 +1,25 @@
 {
  "motor": "palabra_dia_archivo",
- "fecha": "2026-12-09",
- "generado": "2026-12-09 22:40 UTC",
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 07:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "dias_archivados",
-  "valor": 2
+  "valor": 3
  },
  "detalle": {
-  "hoy": "2026-12-09",
+  "hoy": "2026-12-10",
   "creadas_hoy": [
-   "guides/word-of-the-day/2026-12-09.html",
-   "guias/palabra-del-dia/2026-12-09.html"
+   "guides/word-of-the-day/2026-12-10.html",
+   "guias/palabra-del-dia/2026-12-10.html"
   ],
   "paginas_de_indice": 1,
   "indices_reescritos": [
    "guides/word-of-the-day/index.html",
    "guias/palabra-del-dia/index.html"
   ],
-  "anadidas_al_sitemap": 0,
+  "anadidas_al_sitemap": 2,
   "nota": null,
   "fuente": "la misma que imagen_diaria (verbo del día de hoy.json) y frase_del_dia de pin_diario",
   "dias": [
@@ -38,6 +38,14 @@
     "pron": "almák",
     "es": "tomar / comprar",
     "en": "to take / to buy"
+   },
+   {
+    "fecha": "2026-12-10",
+    "idioma": "nl",
+    "w": "weten",
+    "pron": "wéten",
+    "es": "saber",
+    "en": "to know"
    }
   ]
  }

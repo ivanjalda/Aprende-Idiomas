@@ -17,6 +17,14 @@
     "babbel.com",
     "busuu.com"
    ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "mejora": "itemlist",
+   "motivo": "Lista de los 15 cursos marcada para Google, como babbel.com.",
+   "fuente": [
+    "babbel.com"
+   ]
   }
  ],
  "dias": [
@@ -42,6 +50,19 @@
    ],
    "mejora": "faq",
    "motivo": "Preguntas frecuentes en la portada (EN/ES), como babbel.com, busuu.com.",
+   "comprobada": true,
+   "detalle": "ok",
+   "resultado": "aplicada y comprobada"
+  },
+  {
+   "fecha": "2026-12-10",
+   "competidores": [
+    "www.babbel.com",
+    "www.busuu.com",
+    "www.duolingo.com"
+   ],
+   "mejora": "itemlist",
+   "motivo": "Lista de los 15 cursos marcada para Google, como babbel.com.",
    "comprobada": true,
    "detalle": "ok",
    "resultado": "aplicada y comprobada"

@@ -1,0 +1,97 @@
+# Resultados que nadie lee
+
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+
+> PROPUESTA: nada de esto se publica ni se envía solo. 
+
+Se cuentan como leídos si el informe, los scripts del director o las automatizaciones los nombran. Los demás los lee el director desde `propuestas/`: revisar si siguen aportando.
+
+- propuestas/accesibilidad/alt_calidad.md
+- propuestas/alianzas/afiliados.md
+- propuestas/alianzas/articulos_invitado.md
+- propuestas/alianzas/b2b.md
+- propuestas/alianzas/directorios.md
+- propuestas/alianzas/nota_prensa.md
+- propuestas/alianzas/paginas_recursos.md
+- propuestas/alianzas/podcasts.md
+- propuestas/comunidad/foros.md
+- propuestas/comunidad/grupos_facebook.md
+- propuestas/comunidad/quora.md
+- propuestas/contenido/cifras_desactualizadas.md
+- propuestas/contenido/examenes_sin_guia.md
+- propuestas/contenido/indices.md
+- propuestas/contenido/preguntas_lectores.md
+- propuestas/contenido/refrescar.md
+- propuestas/contenido/resumen_una_linea.md
+- propuestas/contenido/senales_confianza.md
+- propuestas/cro/botones_medibles.md
+- propuestas/cro/enlace_pago.md
+- propuestas/cro/exit_intent.md
+- propuestas/cro/formularios.md
+- propuestas/cro/garantia.md
+- propuestas/cro/movil.md
+- propuestas/cro/muestras_audio.md
+- propuestas/cro/objeciones.md
+- propuestas/cro/premium_inventario.md
+- propuestas/cro/prueba_social.md
+- propuestas/cro/resenas.md
+- propuestas/cro/siguiente_paso.md
+- propuestas/cro/texto_botones.md
+- propuestas/cro/titulares.md
+- propuestas/diseno/contraste.md
+- propuestas/email/asuntos_ab.md
+- propuestas/email/bienvenida.md
+- propuestas/email/boletin_semana.md
+- propuestas/email/entrega_correo.md
+- propuestas/email/lead_magnets.md
+- propuestas/email/paginas_sin_captura.md
+- propuestas/email/racha_reactivacion.md
+- propuestas/email/reactivacion.md
+- propuestas/email/referidos.md
+- propuestas/email/secuencia_premium.md
+- propuestas/email/segmentos.md
+- propuestas/fiabilidad/formularios_vivos.md
+- propuestas/fiabilidad/redirecciones.md
+- propuestas/geo/llms.md
+- propuestas/legal/afiliados_rel.md
+- propuestas/legal/cookies.md
+- propuestas/marketplace/gumroad_guia.md
+- propuestas/marketplace/mini_curso.md
+- propuestas/precios/ancla.md
+- propuestas/precios/planes.md
+- propuestas/rendimiento/imagenes_sin_tamano.md
+- propuestas/rendimiento/precarga.md
+- propuestas/seo/anclas.md
+- propuestas/seo/clusters.md
+- propuestas/seo/cola_larga.md
+- propuestas/seo/descripciones_frias.md
+- propuestas/seo/imagenes_discover.md
+- propuestas/seo/organizacion.md
+- propuestas/seo/paginas_dinero.md
+- propuestas/seo/paginas_pais.md
+- propuestas/seo/podcast_directorios.md
+- propuestas/seo/schema_oportunidades.md
+- propuestas/seo/slugs.md
+- propuestas/seo/verificaciones.md
+- propuestas/seo/x_default.md
+- propuestas/social/carruseles.md
+- propuestas/social/estacional.md
+- propuestas/social/hashtags_idiomas.md
+- propuestas/social/hilos_x.md
+- propuestas/social/mejor_hora.md
+- propuestas/social/perfiles.md
+- propuestas/social/reciclaje.md
+- propuestas/social/rich_pins.md
+- propuestas/social/tiktok_guiones.md
+- propuestas/titulos_ctr.md
+- data/motores80/ancho_completo.json
+- data/motores80/asuntos_ab.json
+- data/motores80/backlinks.json
+- data/motores80/brecha_palabras.json
+- data/motores80/calidad_borradores.json
+- data/motores80/evolucion.json
+- data/motores80/metricas_ventas.json
+- data/motores80/pruebas_titulares.json
+- data/motores80/reciclaje.json
+- data/motores80/terceros.json
+- data/motores80/workflows_salud.json

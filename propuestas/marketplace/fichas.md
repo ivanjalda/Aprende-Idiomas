@@ -1,41 +1,41 @@
 # Fichas para plataformas externas
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-09
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear la ficha solo con autorización del dueño y sin gastar nada.
 
-## Gumroad · 🇸🇦 Aprende Árabe (estándar moderno) gratis
-- Título: 🇸🇦 Aprende Árabe (estándar moderno) gratis — por LinguaTurbo
-- Descripción: Árabe (estándar moderno) desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales.
-- Capítulos: Por qué aprender Árabe (estándar moderno); Los verbos clave de Árabe (estándar moderno); Frases útiles en Árabe (estándar moderno); Plan de estudio; Exámenes oficiales; Trucos; Más idiomas
+## Gumroad · 有 en chino mandarín: significado, ejemplos y pronunciación
+- Título: 有 en chino mandarín: significado, ejemplos y pronunciación — por LinguaTurbo
+- Descripción: «有» es un verbo clave de chino mandarín: «tener; haber». Mira un ejemplo con traducción y más verbos de chino mandarín. Gratis con LinguaTurbo.
+- Capítulos: Significado; Ejemplo; Más verbos de chino mandarín; Preguntas frecuentes
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/arabe.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
 
-## Hotmart · 🇸🇦 Aprende Árabe (estándar moderno) gratis
-- Título: 🇸🇦 Aprende Árabe (estándar moderno) gratis — por LinguaTurbo
-- Descripción: Árabe (estándar moderno) desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales.
-- Capítulos: Por qué aprender Árabe (estándar moderno); Los verbos clave de Árabe (estándar moderno); Frases útiles en Árabe (estándar moderno); Plan de estudio; Exámenes oficiales; Trucos; Más idiomas
+## Hotmart · 有 en chino mandarín: significado, ejemplos y pronunciación
+- Título: 有 en chino mandarín: significado, ejemplos y pronunciación — por LinguaTurbo
+- Descripción: «有» es un verbo clave de chino mandarín: «tener; haber». Mira un ejemplo con traducción y más verbos de chino mandarín. Gratis con LinguaTurbo.
+- Capítulos: Significado; Ejemplo; Más verbos de chino mandarín; Preguntas frecuentes
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/arabe.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
 
-## Amazon KDP · 🇸🇦 Aprende Árabe (estándar moderno) gratis
-- Título: 🇸🇦 Aprende Árabe (estándar moderno) gratis — por LinguaTurbo
-- Descripción: Árabe (estándar moderno) desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales.
-- Capítulos: Por qué aprender Árabe (estándar moderno); Los verbos clave de Árabe (estándar moderno); Frases útiles en Árabe (estándar moderno); Plan de estudio; Exámenes oficiales; Trucos; Más idiomas
+## Amazon KDP · 有 en chino mandarín: significado, ejemplos y pronunciación
+- Título: 有 en chino mandarín: significado, ejemplos y pronunciación — por LinguaTurbo
+- Descripción: «有» es un verbo clave de chino mandarín: «tener; haber». Mira un ejemplo con traducción y más verbos de chino mandarín. Gratis con LinguaTurbo.
+- Capítulos: Significado; Ejemplo; Más verbos de chino mandarín; Preguntas frecuentes
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/arabe.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
 
-## Udemy · 🇸🇦 Aprende Árabe (estándar moderno) gratis
-- Título: 🇸🇦 Aprende Árabe (estándar moderno) gratis — por LinguaTurbo
-- Descripción: Árabe (estándar moderno) desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales.
-- Capítulos: Por qué aprender Árabe (estándar moderno); Los verbos clave de Árabe (estándar moderno); Frases útiles en Árabe (estándar moderno); Plan de estudio; Exámenes oficiales; Trucos; Más idiomas
+## Udemy · 有 en chino mandarín: significado, ejemplos y pronunciación
+- Título: 有 en chino mandarín: significado, ejemplos y pronunciación — por LinguaTurbo
+- Descripción: «有» es un verbo clave de chino mandarín: «tener; haber». Mira un ejemplo con traducción y más verbos de chino mandarín. Gratis con LinguaTurbo.
+- Capítulos: Significado; Ejemplo; Más verbos de chino mandarín; Preguntas frecuentes
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/arabe.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
 
-## Etsy · 🇸🇦 Aprende Árabe (estándar moderno) gratis
-- Título: 🇸🇦 Aprende Árabe (estándar moderno) gratis — por LinguaTurbo
-- Descripción: Árabe (estándar moderno) desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales.
-- Capítulos: Por qué aprender Árabe (estándar moderno); Los verbos clave de Árabe (estándar moderno); Frases útiles en Árabe (estándar moderno); Plan de estudio; Exámenes oficiales; Trucos; Más idiomas
+## Etsy · 有 en chino mandarín: significado, ejemplos y pronunciación
+- Título: 有 en chino mandarín: significado, ejemplos y pronunciación — por LinguaTurbo
+- Descripción: «有» es un verbo clave de chino mandarín: «tener; haber». Mira un ejemplo con traducción y más verbos de chino mandarín. Gratis con LinguaTurbo.
+- Capítulos: Significado; Ejemplo; Más verbos de chino mandarín; Preguntas frecuentes
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/arabe.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
 

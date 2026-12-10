@@ -1,0 +1,122 @@
+{
+ "dudosos": [
+  {
+   "cifras": [],
+   "f": "propuestas/comunidad/foros.md",
+   "promesas": [],
+   "puntos": 31,
+   "repeticiones": 14
+  },
+  {
+   "cifras": [],
+   "f": "propuestas/cro/movil.md",
+   "promesas": [],
+   "puntos": 51,
+   "repeticiones": 17
+  },
+  {
+   "cifras": [],
+   "f": "propuestas/email/bienvenida.md",
+   "promesas": [],
+   "puntos": 27,
+   "repeticiones": 8
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/aprender-alem-n-para-principiantes.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/aprender-franc-s-desde-cero.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/aprender-ingl-s-r-pido.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/c-mo-aprender-idiomas.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/frases-m-s-usadas-en-ingl-s.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/glosario-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/glosario-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/ielts-preparaci-n.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [],
+   "f": "propuestas/marketplace/fichas.md",
+   "promesas": [],
+   "puntos": 35,
+   "repeticiones": 28
+  }
+ ],
+ "fecha": "2026-12-10",
+ "revisados": 72
+}

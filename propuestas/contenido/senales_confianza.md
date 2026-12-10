@@ -1,0 +1,66 @@
+# Señales de confianza del contenido
+
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+
+> PROPUESTA: nada de esto se publica ni se envía solo. 
+
+- guias/cils-uno-b1.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guias/delf-b2.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guias/duolingo-english-test.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guias/goethe-b1.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guias/hsk-4-hsk30.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guias/jlpt-n3.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guias/topik-ii.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/cils-uno-b1.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/delf-b2.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/duolingo-english-test.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/goethe-b1.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/hsk-4-hsk30.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/jlpt-n3.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-arabic-modern-standard.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-dutch.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-english.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-french.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-german.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-greek.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-hindi.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-italian.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-japanese.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-korean.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-mandarin-chinese.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-portuguese.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-russian.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-spanish.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/learn-turkish.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/topik-ii.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- index.html (1/4): sin fecha en datos estructurados; sin enlace a fuente oficial; sin aviso legal o descargo
+- aleman.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- arabe.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- chino.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- cookies.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- coreano.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- espanol.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- frances.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- griego.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/cambridge-b2-first.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/cambridge-c1-advanced.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/celpe-bras.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/decir/como-se-dice-adios-en-ingles.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-buenos-dias-en-japones.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-buenos-dias-en-neerlandes.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-buenos-dias-en-turco.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-gracias-en-coreano.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-gracias-en-hindi.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-hola-adios-informal-en-griego.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-hola-informal-en-frances.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-hola-informal-en-ruso.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-respuesta-al-saludo-en-arabe-estandar-moderno.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/index.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/dele-b2.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/eoi-certificado.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/ielts-academic.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/index.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/siele-global.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/toefl-ibt.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guides/cambridge-b2-first.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guides/cambridge-c1-advanced.html (2/4): sin fecha en datos estructurados; sin autor u organización

@@ -1,0 +1,25 @@
+# LinguaTurbo
+
+> Plataforma para aprender 15 idiomas con retos diarios, audio propio y guías de exámenes oficiales.
+
+## Páginas clave
+- [Learn Spanish fast](https://linguaturbo.com/guides/learn-spanish.html): Learn Spanish fast: 15 key verbs and 20 phrases with pronunciation, about 600 FSI class hours, and the DELE exam.
+- [Learn French fast](https://linguaturbo.com/guides/learn-french.html): Learn French fast: 15 key verbs and 20 phrases with pronunciation, about 750 FSI class hours, and the DELF exam.
+- [Learn German fast](https://linguaturbo.com/guides/learn-german.html): Learn German fast: 15 key verbs and 20 phrases with pronunciation, about 900 FSI class hours, and the Goethe-Zertifikat exam.
+- [Learn Italian fast](https://linguaturbo.com/guides/learn-italian.html): Learn Italian fast: 15 key verbs and 20 phrases with pronunciation, about 600 FSI class hours, and the CILS exam.
+- [Learn English fast](https://linguaturbo.com/guides/learn-english.html): Learn English fast: 15 key verbs and 20 phrases with pronunciation, and the B1 Preliminary exam.
+- [Learn Mandarin Chinese fast](https://linguaturbo.com/guides/learn-mandarin-chinese.html): Learn Mandarin Chinese fast: 15 key verbs and 20 phrases with pronunciation, about 2200 FSI class hours, and the HSK exam.
+- [Learn Portuguese fast](https://linguaturbo.com/guides/learn-portuguese.html): Learn Portuguese fast: 15 key verbs and 20 phrases with pronunciation, about 600 FSI class hours, and the CAPLE exam.
+- [Learn Russian fast](https://linguaturbo.com/guides/learn-russian.html): Learn Russian fast: 15 key verbs and 20 phrases with pronunciation, about 1100 FSI class hours, and the TORFL / ТРКИ exam.
+- [Learn Arabic (Modern Standard) fast](https://linguaturbo.com/guides/learn-arabic-modern-standard.html): Learn Arabic (Modern Standard) fast: 15 key verbs and 20 phrases with pronunciation, about 2200 FSI class hours, and the Certificado de la E
+- [Learn Greek fast](https://linguaturbo.com/guides/learn-greek.html): Learn Greek fast: 15 key verbs and 20 phrases with pronunciation, about 1100 FSI class hours, and the Certificado de Griego exam.
+- [Learn Korean fast](https://linguaturbo.com/guides/learn-korean.html): Learn Korean fast: 15 key verbs and 20 phrases with pronunciation, about 2200 FSI class hours, and the TOPIK exam.
+- [Learn Dutch fast](https://linguaturbo.com/guides/learn-dutch.html): Learn Dutch fast: 15 key verbs and 20 phrases with pronunciation, about 600 FSI class hours, and the CNaVT exam.
+- [How to think in another language](https://linguaturbo.com/guides/how-to-think-in-another-language.html): Stop translating in your head: 8 practical techniques, a few minutes a day, to start thinking in the language you are learning.
+- [Learn Hindi fast](https://linguaturbo.com/guides/learn-hindi.html): Learn Hindi fast: 15 key verbs and 20 phrases with pronunciation, about 1100 FSI class hours, and the ACTFL OPI / OPIc exam.
+- [Learn Japanese fast](https://linguaturbo.com/guides/learn-japanese.html): Learn Japanese fast: 15 key verbs and 20 phrases with pronunciation, about 2200 FSI class hours, and the JLPT exam.
+- [Cómo pensar en otro idioma](https://linguaturbo.com/guias/pensar-en-otro-idioma.html): Deja de traducir en tu cabeza: 8 técnicas prácticas, unos minutos al día, para empezar a pensar en el idioma que aprendes.
+- [Learn Turkish fast](https://linguaturbo.com/guides/learn-turkish.html): Learn Turkish fast: 15 key verbs and 20 phrases with pronunciation, about 1100 FSI class hours, and the TYS exam.
+- [🇬🇧 Aprende Inglés gratis](https://linguaturbo.com/ingles.html): Inglés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (B1 Preliminary, B2 First, C1 Advance
+- [🇩🇪 Aprende Alemán gratis](https://linguaturbo.com/aleman.html): Alemán desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (Goethe-Zertifikat, TestDaF, telc Deu
+- [🇫🇷 Aprende Francés gratis](https://linguaturbo.com/frances.html): Francés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (DELF, DALF, TCF).

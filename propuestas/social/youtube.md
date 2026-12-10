@@ -1,68 +1,57 @@
 # YouTube
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-09
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## 🇸🇦 Aprende Árabe (estándar moderno) gratis
-Árabe (estándar moderno) desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales.
+## 有 en chino mandarín: significado, ejemplos y pronunciación
+«有» es un verbo clave de chino mandarín: «tener; haber». Mira un ejemplo con traducción y más verbos de chino mandarín. Gratis con LinguaTurbo.
 
 Capítulos:
-00:00 Por qué aprender Árabe (estándar moderno)
-02:00 Los verbos clave de Árabe (estándar moderno)
-04:00 Frases útiles en Árabe (estándar moderno)
-06:00 Plan de estudio
-08:00 Exámenes oficiales
-10:00 Trucos
+00:00 Significado
+02:00 Ejemplo
+04:00 Más verbos de chino mandarín
+06:00 Preguntas frecuentes
 
-Más: https://linguaturbo.com/arabe.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## 🇮🇳 Aprende Hindi gratis
-Hindi desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (ACTFL OPI / OPIc).
+## How to say "Hi / Bye" in Italian
+"Hi / Bye" in Italian is "Ciao" (chao). Hear how to say it, what it means and more everyday Italian phrases. Free with LinguaTurbo.
 
 Capítulos:
-00:00 Por qué aprender Hindi
-02:00 Los verbos clave de Hindi
-04:00 Frases útiles en Hindi
-06:00 Plan de estudio
-08:00 Exámenes oficiales
-10:00 Trucos
+00:00 The answer
+02:00 More everyday Italian phrases
+04:00 Frequently asked questions
 
-Más: https://linguaturbo.com/hindi.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://linguaturbo.com/guides/say/how-to-say-hi-bye-in-italian.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## 🇹🇷 Aprende Turco gratis
-Turco desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (TYS).
+## είμαι in Greek: meaning, examples and pronunciation
+"είμαι" is a key Greek verb: it means "to be". See its pronunciation (íme), an example with translation and more Greek verbs. Free with LinguaTurbo.
 
 Capítulos:
-00:00 Por qué aprender Turco
-02:00 Los verbos clave de Turco
-04:00 Frases útiles en Turco
-06:00 Plan de estudio
-08:00 Exámenes oficiales
-10:00 Trucos
+00:00 Meaning
+02:00 Example
+04:00 More Greek verbs
+06:00 Frequently asked questions
 
-Más: https://linguaturbo.com/turco.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://linguaturbo.com/guides/verbs/be-in-greek.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Certificado EOI (B1, B2, C1, C2): guía completa
-Todo sobre el Certificado EOI (B1, B2, C1, C2) de Escuelas Oficiales de Idiomas (España) – administración educativa de cada comunidad: cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 semanas para aprobar.
+## Cómo se dice «Buenos días» en japonés
+«Buenos días» en japonés se dice «おはようございます». Mira qué significa y aprende más frases de japonés de cada día. Gratis con LinguaTurbo.
 
 Capítulos:
-00:00 Partes del examen y peso oficial
-02:00 Consejos para aprobar
-04:00 Errores típicos
-06:00 Plan de estudio de 4 semanas
-08:00 Preguntas frecuentes
+00:00 La respuesta
+02:00 Más frases de japonés de cada día
+04:00 Preguntas frecuentes
 
-Más: https://linguaturbo.com/guias/eoi-certificado.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://linguaturbo.com/guias/decir/como-se-dice-buenos-dias-en-japones.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Spain's EOI Certificate (B1, B2, C1, C2): complete guide
-Everything about the Spain's EOI Certificate (B1, B2, C1, C2) by Spain's Official Language Schools (Escuelas Oficiales de Idiomas): each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass.
+## Cómo se dice «Gracias» en coreano
+«Gracias» en coreano se dice «감사합니다» (gamsahamnida). Escúchalo, mira qué significa y aprende más frases de coreano de cada día. Gratis con LinguaTurbo.
 
 Capítulos:
-00:00 Exam parts and official weight
-02:00 Tips to pass
-04:00 Common mistakes
-06:00 4-week study plan
-08:00 Frequently asked questions
+00:00 La respuesta
+02:00 Más frases de coreano de cada día
+04:00 Preguntas frecuentes
 
-Más: https://linguaturbo.com/guides/eoi-certificado.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://linguaturbo.com/guias/decir/como-se-dice-gracias-en-coreano.html?utm_source=youtube&utm_medium=social&utm_campaign=video

@@ -1,61 +1,61 @@
 # Instagram (7 días)
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-09
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Foto real con logo; sin renders.
 
-## Día 1 · 🇸🇦 Aprende Árabe (estándar moderno) gratis
-Lo que casi nadie te cuenta sobre 🇸🇦 Aprende Árabe (estándar moderno) gratis
+## Día 1 · 有 en chino mandarín: significado, ejemplos y pronunciación
+Lo que casi nadie te cuenta sobre 有 en chino mandarín: significado, ejemplos y pronunciación
 
-Carrusel: portada con logo + Por qué aprender Árabe (estándar moderno) | Los verbos clave de Árabe (estándar moderno) | Frases útiles en Árabe (estándar moderno) | Plan de estudio | Exámenes oficiales | llamada a la acción.
-Texto: Árabe (estándar moderno) desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales.
-#aprende #árabe #estándar #moderno #gratis #linguaturbo
-Link en bio: https://linguaturbo.com/arabe.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Significado | Ejemplo | Más verbos de chino mandarín | Preguntas frecuentes | llamada a la acción.
+Texto: «有» es un verbo clave de chino mandarín: «tener; haber». Mira un ejemplo con traducción y más verbos de chino mandarín. Gratis con LinguaTurbo.
+#chino #mandarín #significado #ejemplos #pronunciación #linguaturbo
+Link en bio: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 2 · 🇮🇳 Aprende Hindi gratis
-3 errores con 🇮🇳 Aprende Hindi gratis que te cuestan tiempo
+## Día 2 · How to say "Hi / Bye" in Italian
+3 mistakes with How to say "Hi / Bye" in Italian that cost you time
 
-Carrusel: portada con logo + Por qué aprender Hindi | Los verbos clave de Hindi | Frases útiles en Hindi | Plan de estudio | Exámenes oficiales | llamada a la acción.
-Texto: Hindi desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (ACTFL OPI / OPIc).
-#aprende #hindi #gratis #linguaturbo
-Link en bio: https://linguaturbo.com/hindi.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + The answer | More everyday Italian phrases | Frequently asked questions | llamada a la acción.
+Texto: "Hi / Bye" in Italian is "Ciao" (chao). Hear how to say it, what it means and more everyday Italian phrases. Free with LinguaTurbo.
+#italian #linguaturbo
+Link en bio: https://linguaturbo.com/guides/say/how-to-say-hi-bye-in-italian.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 3 · 🇹🇷 Aprende Turco gratis
-🇹🇷 Aprende Turco gratis: explicado en 30 segundos
+## Día 3 · είμαι in Greek: meaning, examples and pronunciation
+είμαι in Greek: meaning, examples and pronunciation: explained in 30 seconds
 
-Carrusel: portada con logo + Por qué aprender Turco | Los verbos clave de Turco | Frases útiles en Turco | Plan de estudio | Exámenes oficiales | llamada a la acción.
-Texto: Turco desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (TYS).
-#aprende #turco #gratis #linguaturbo
-Link en bio: https://linguaturbo.com/turco.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Meaning | Example | More Greek verbs | Frequently asked questions | llamada a la acción.
+Texto: "είμαι" is a key Greek verb: it means "to be". See its pronunciation (íme), an example with translation and more Greek verbs. Free with LinguaTurbo.
+#greek #meaning #examples #pronunciation #linguaturbo
+Link en bio: https://linguaturbo.com/guides/verbs/be-in-greek.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 4 · Certificado EOI (B1, B2, C1, C2): guía completa
-Si haces esto con Certificado EOI (B1, B2, C1, C2): guía completa, para ya
+## Día 4 · Cómo se dice «Buenos días» en japonés
+Si haces esto con Cómo se dice «Buenos días» en japonés, para ya
 
-Carrusel: portada con logo + Partes del examen y peso oficial | Consejos para aprobar | Errores típicos | Plan de estudio de 4 semanas | Preguntas frecuentes | llamada a la acción.
-Texto: Todo sobre el Certificado EOI (B1, B2, C1, C2) de Escuelas Oficiales de Idiomas (España) – administración educativa de cada comunidad: cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 sem
-#certificado #guía #completa #linguaturbo
-Link en bio: https://linguaturbo.com/guias/eoi-certificado.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + La respuesta | Más frases de japonés de cada día | Preguntas frecuentes | llamada a la acción.
+Texto: «Buenos días» en japonés se dice «おはようございます». Mira qué significa y aprende más frases de japonés de cada día. Gratis con LinguaTurbo.
+#cómo #dice #buenos #días #japonés #linguaturbo
+Link en bio: https://linguaturbo.com/guias/decir/como-se-dice-buenos-dias-en-japones.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 5 · Spain's EOI Certificate (B1, B2, C1, C2): complete guide
-The simplest way to understand Spain's EOI Certificate (B1, B2, C1, C2): complete guide
+## Día 5 · Cómo se dice «Gracias» en coreano
+La forma más sencilla de entender Cómo se dice «Gracias» en coreano
 
-Carrusel: portada con logo + Exam parts and official weight | Tips to pass | Common mistakes | 4-week study plan | Frequently asked questions | llamada a la acción.
-Texto: Everything about the Spain's EOI Certificate (B1, B2, C1, C2) by Spain's Official Language Schools (Escuelas Oficiales de Idiomas): each part and its official weight, timing, scoring, common mistakes and a 4-week plan to
-#spain #certificate #complete #guide #linguaturbo
-Link en bio: https://linguaturbo.com/guides/eoi-certificado.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + La respuesta | Más frases de coreano de cada día | Preguntas frecuentes | llamada a la acción.
+Texto: «Gracias» en coreano se dice «감사합니다» (gamsahamnida). Escúchalo, mira qué significa y aprende más frases de coreano de cada día. Gratis con LinguaTurbo.
+#cómo #dice #gracias #coreano #linguaturbo
+Link en bio: https://linguaturbo.com/guias/decir/como-se-dice-gracias-en-coreano.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 6 · TOEFL iBT (formato 2026): guía completa
-Lo que casi nadie te cuenta sobre TOEFL iBT (formato 2026): guía completa
+## Día 6 · essere in Italian: meaning, examples and pronunciation
+What almost nobody tells you about essere in Italian: meaning, examples and pronunciation
 
-Carrusel: portada con logo + Partes del examen y peso oficial | Consejos para aprobar | Errores típicos | Plan de estudio de 4 semanas | Preguntas frecuentes | llamada a la acción.
-Texto: Todo sobre el TOEFL iBT (formato 2026) de ETS: cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 semanas para aprobar.
-#toefl #formato #2026 #guía #completa #linguaturbo
-Link en bio: https://linguaturbo.com/guias/toefl-ibt.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Meaning | Example | More Italian verbs | Frequently asked questions | llamada a la acción.
+Texto: "essere" is a key Italian verb: it means "to be". See its pronunciation (ésere), an example with translation and more Italian verbs. Free with LinguaTurbo.
+#essere #italian #meaning #examples #pronunciation #linguaturbo
+Link en bio: https://linguaturbo.com/guides/verbs/be-in-italian.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 7 · B2 First (FCE): complete guide
-3 mistakes with B2 First (FCE): complete guide that cost you time
+## Día 7 · έχω in Greek: meaning, examples and pronunciation
+3 mistakes with έχω in Greek: meaning, examples and pronunciation that cost you time
 
-Carrusel: portada con logo + Exam parts and official weight | Tips to pass | Common mistakes | 4-week study plan | Frequently asked questions | llamada a la acción.
-Texto: Everything about the B2 First (FCE) by Cambridge University Press & Assessment: each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass.
-#first #complete #guide #linguaturbo
-Link en bio: https://linguaturbo.com/guides/cambridge-b2-first.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Meaning | Example | More Greek verbs | Frequently asked questions | llamada a la acción.
+Texto: "έχω" is a key Greek verb: it means "to have". See its pronunciation (éjo), an example with translation and more Greek verbs. Free with LinguaTurbo.
+#greek #meaning #examples #pronunciation #linguaturbo
+Link en bio: https://linguaturbo.com/guides/verbs/have-in-greek.html?utm_source=instagram&utm_medium=social&utm_campaign=post

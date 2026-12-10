@@ -1,0 +1,36 @@
+# Precarga de la imagen principal
+
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+
+> PROPUESTA: nada de esto se publica ni se envía solo. Solo en las páginas más visitadas: precargar de más empeora la carga.
+
+- guides/learn-spanish.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-french.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-german.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-italian.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-english.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-mandarin-chinese.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-portuguese.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-russian.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-arabic-modern-standard.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-greek.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-korean.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-dutch.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/how-to-think-in-another-language.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-hindi.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-japanese.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guias/pensar-en-otro-idioma.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-turkish.html: `<link rel="preload" as="image" href="../logo.svg">`
+- ingles.html: `<link rel="preload" as="image" href="logo.svg">`
+- aleman.html: `<link rel="preload" as="image" href="logo.svg">`
+- frances.html: `<link rel="preload" as="image" href="logo.svg">`
+- espanol.html: `<link rel="preload" as="image" href="logo.svg">`
+- italiano.html: `<link rel="preload" as="image" href="logo.svg">`
+- ruso.html: `<link rel="preload" as="image" href="logo.svg">`
+- chino.html: `<link rel="preload" as="image" href="logo.svg">`
+- coreano.html: `<link rel="preload" as="image" href="logo.svg">`
+- portugues.html: `<link rel="preload" as="image" href="logo.svg">`
+- griego.html: `<link rel="preload" as="image" href="logo.svg">`
+- japones.html: `<link rel="preload" as="image" href="logo.svg">`
+- neerlandes.html: `<link rel="preload" as="image" href="logo.svg">`
+- arabe.html: `<link rel="preload" as="image" href="logo.svg">`

@@ -1,0 +1,31 @@
+# Páginas de conversión con pocos enlaces
+
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+
+> PROPUESTA: nada de esto se publica ni se envía solo. 
+
+- guias/numeros/los-numeros-en-ingles.html: 1 enlaces entrantes → enlazar desde guias/verbos/tener-haber-en-ingles.html, guias/verbos/ser-estar-en-ingles.html, guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html
+- guides/numbers/numbers-in-spanish.html: 1 enlaces entrantes → enlazar desde guides/learn-spanish.html, guides/verbs/have-in-spanish.html, guides/verbs/be-state-location-in-spanish.html
+- guias/celpe-bras.html: 2 enlaces entrantes → enlazar desde guias/cambridge-b2-first.html, guias/eoi-certificado.html, guias/toefl-ibt.html
+- guias/cils-uno-b1.html: 2 enlaces entrantes → enlazar desde guias/cambridge-b2-first.html, guias/eoi-certificado.html, guias/toefl-ibt.html
+- guias/comparar/cambridge-b2-first-vs-cambridge-c1-advanced.html: 2 enlaces entrantes → enlazar desde guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html, guias/comparar/cambridge-c1-advanced-vs-ielts-academic.html, guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html
+- guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html: 2 enlaces entrantes → enlazar desde guias/comparar/toefl-ibt-vs-duolingo-english-test.html, guias/comparar/ielts-academic-vs-duolingo-english-test.html, guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html
+- guias/comparar/cambridge-b2-first-vs-ielts-academic.html: 2 enlaces entrantes → enlazar desde guias/comparar/ielts-academic-vs-duolingo-english-test.html, guias/comparar/cambridge-c1-advanced-vs-ielts-academic.html, guias/ielts-o-toefl.html
+- guias/comparar/cambridge-b2-first-vs-toefl-ibt.html: 2 enlaces entrantes → enlazar desde guias/comparar/toefl-ibt-vs-duolingo-english-test.html, guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html, guias/toefl-ibt.html
+- guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html: 2 enlaces entrantes → enlazar desde guias/comparar/toefl-ibt-vs-duolingo-english-test.html, guias/comparar/ielts-academic-vs-duolingo-english-test.html, guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html
+- guias/comparar/cambridge-c1-advanced-vs-ielts-academic.html: 2 enlaces entrantes → enlazar desde guias/comparar/ielts-academic-vs-duolingo-english-test.html, guias/comparar/cambridge-b2-first-vs-ielts-academic.html, guias/ielts-o-toefl.html
+- guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html: 2 enlaces entrantes → enlazar desde guias/comparar/toefl-ibt-vs-duolingo-english-test.html, guias/comparar/cambridge-b2-first-vs-toefl-ibt.html, guias/toefl-ibt.html
+- guias/comparar/dele-b2-vs-siele-global.html: 2 enlaces entrantes → enlazar desde guias/comparar/eoi-certificado-vs-siele-global.html, guias/siele-global.html, guias/comparar/eoi-certificado-vs-dele-b2.html
+- guias/comparar/eoi-certificado-vs-dele-b2.html: 2 enlaces entrantes → enlazar desde guias/comparar/eoi-certificado-vs-siele-global.html, guias/comparar/dele-b2-vs-siele-global.html, guias/eoi-certificado.html
+- guias/comparar/eoi-certificado-vs-siele-global.html: 2 enlaces entrantes → enlazar desde guias/comparar/dele-b2-vs-siele-global.html, guias/siele-global.html, guias/comparar/eoi-certificado-vs-dele-b2.html
+- guias/comparar/ielts-academic-vs-duolingo-english-test.html: 2 enlaces entrantes → enlazar desde guias/comparar/toefl-ibt-vs-duolingo-english-test.html, guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html, guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html
+- guias/comparar/toefl-ibt-vs-duolingo-english-test.html: 2 enlaces entrantes → enlazar desde guias/comparar/ielts-academic-vs-duolingo-english-test.html, guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html, guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html
+- guias/delf-b2.html: 2 enlaces entrantes → enlazar desde guias/cambridge-b2-first.html, guias/eoi-certificado.html, guias/toefl-ibt.html
+- guias/goethe-b1.html: 2 enlaces entrantes → enlazar desde guias/cambridge-b2-first.html, guias/eoi-certificado.html, guias/toefl-ibt.html
+- guias/hsk-4-hsk30.html: 2 enlaces entrantes → enlazar desde guias/toefl-ibt.html, guias/cambridge-b2-first.html, guias/eoi-certificado.html
+- guias/jlpt-n3.html: 2 enlaces entrantes → enlazar desde guias/cambridge-b2-first.html, guias/eoi-certificado.html, guias/toefl-ibt.html
+- guias/numeros/los-numeros-en-aleman.html: 2 enlaces entrantes → enlazar desde guias/verbos/ser-estar-en-aleman.html, guias/estructuras/ich-mochte-akkusativ-infinitiv-en-aleman.html, guias/decir/como-se-dice-hola-en-aleman.html
+- guias/numeros/los-numeros-en-arabe-estandar-moderno.html: 2 enlaces entrantes → enlazar desde guias/verbos/ser-estar-en-pasado-era-estaba-en-arabe-estandar-moderno.html, guias/verbos/decir-en-arabe-estandar-moderno.html, guias/estructuras/pronombre-sustantivo-adjetivo-en-arabe-estandar-moderno.html
+- guias/numeros/los-numeros-en-chino-mandarin.html: 2 enlaces entrantes → enlazar desde guias/verbos/tener-haber-en-chino-mandarin.html, guias/verbos/ser-en-chino-mandarin.html, guias/estructuras/a-es-b-en-chino-mandarin.html
+- guias/numeros/los-numeros-en-coreano.html: 2 enlaces entrantes → enlazar desde guias/verbos/haber-tener-estar-en-un-lugar-en-coreano.html, guias/estructuras/a-es-b-en-coreano.html, guias/decir/como-se-dice-hola-en-coreano.html
+- guias/numeros/los-numeros-en-frances.html: 2 enlaces entrantes → enlazar desde guias/verbos/tener-haber-en-frances.html, guias/verbos/ser-estar-en-frances.html, guias/verbos/hacer-en-frances.html

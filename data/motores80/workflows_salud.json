@@ -15,23 +15,27 @@
    0
   ],
   "Director (informa a YARVIS)": [
-   5,
+   4,
    0
   ],
   "Kit de motores": [
-   12,
-   3
+   16,
+   2
   ],
   "Motor diario": [
-   12,
+   10,
    0
   ],
   "Motores extra": [
-   5,
+   9,
+   2
+  ],
+  "Motores80 (LinguaTurbo) · 80 motores diarios con autoaprendizaje": [
+   1,
    0
   ],
   "pages build and deployment": [
-   60,
+   54,
    0
   ]
  }

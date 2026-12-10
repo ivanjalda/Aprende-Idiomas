@@ -1,47 +1,47 @@
 # Guiones cortos (TikTok, Reels, Shorts)
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-09
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Día 1 · 🇸🇦 Aprende Árabe (estándar moderno) gratis
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre 🇸🇦 Aprende Árabe (estándar moderno) gratis
-- Puntos: Por qué aprender Árabe (estándar moderno); Los verbos clave de Árabe (estándar moderno); Frases útiles en Árabe (estándar moderno)
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/arabe.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 1 · 有 en chino mandarín: significado, ejemplos y pronunciación
+- Gancho (0-3 s): Lo que casi nadie te cuenta sobre 有 en chino mandarín: significado, ejemplos y pronunciación
+- Puntos: Significado; Ejemplo; Más verbos de chino mandarín
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 2 · 🇮🇳 Aprende Hindi gratis
-- Gancho (0-3 s): 3 errores con 🇮🇳 Aprende Hindi gratis que te cuestan tiempo
-- Puntos: Por qué aprender Hindi; Los verbos clave de Hindi; Frases útiles en Hindi
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/hindi.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 2 · How to say "Hi / Bye" in Italian
+- Gancho (0-3 s): 3 mistakes with How to say "Hi / Bye" in Italian that cost you time
+- Puntos: The answer; More everyday Italian phrases; Frequently asked questions
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/say/how-to-say-hi-bye-in-italian.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 3 · 🇹🇷 Aprende Turco gratis
-- Gancho (0-3 s): 🇹🇷 Aprende Turco gratis: explicado en 30 segundos
-- Puntos: Por qué aprender Turco; Los verbos clave de Turco; Frases útiles en Turco
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/turco.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 3 · είμαι in Greek: meaning, examples and pronunciation
+- Gancho (0-3 s): είμαι in Greek: meaning, examples and pronunciation: explained in 30 seconds
+- Puntos: Meaning; Example; More Greek verbs
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/verbs/be-in-greek.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 4 · Certificado EOI (B1, B2, C1, C2): guía completa
-- Gancho (0-3 s): Si haces esto con Certificado EOI (B1, B2, C1, C2): guía completa, para ya
-- Puntos: Partes del examen y peso oficial; Consejos para aprobar; Errores típicos
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/eoi-certificado.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 4 · Cómo se dice «Buenos días» en japonés
+- Gancho (0-3 s): Si haces esto con Cómo se dice «Buenos días» en japonés, para ya
+- Puntos: La respuesta; Más frases de japonés de cada día; Preguntas frecuentes
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/decir/como-se-dice-buenos-dias-en-japones.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 5 · Spain's EOI Certificate (B1, B2, C1, C2): complete guide
-- Gancho (0-3 s): The simplest way to understand Spain's EOI Certificate (B1, B2, C1, C2): complete guide
-- Puntos: Exam parts and official weight; Tips to pass; Common mistakes
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/eoi-certificado.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 5 · Cómo se dice «Gracias» en coreano
+- Gancho (0-3 s): La forma más sencilla de entender Cómo se dice «Gracias» en coreano
+- Puntos: La respuesta; Más frases de coreano de cada día; Preguntas frecuentes
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/decir/como-se-dice-gracias-en-coreano.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 6 · TOEFL iBT (formato 2026): guía completa
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre TOEFL iBT (formato 2026): guía completa
-- Puntos: Partes del examen y peso oficial; Consejos para aprobar; Errores típicos
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/toefl-ibt.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 6 · essere in Italian: meaning, examples and pronunciation
+- Gancho (0-3 s): What almost nobody tells you about essere in Italian: meaning, examples and pronunciation
+- Puntos: Meaning; Example; More Italian verbs
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/verbs/be-in-italian.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 7 · B2 First (FCE): complete guide
-- Gancho (0-3 s): 3 mistakes with B2 First (FCE): complete guide that cost you time
-- Puntos: Exam parts and official weight; Tips to pass; Common mistakes
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/cambridge-b2-first.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 7 · έχω in Greek: meaning, examples and pronunciation
+- Gancho (0-3 s): 3 mistakes with έχω in Greek: meaning, examples and pronunciation that cost you time
+- Puntos: Meaning; Example; More Greek verbs
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/verbs/have-in-greek.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.

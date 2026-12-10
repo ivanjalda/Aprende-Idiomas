@@ -97,6 +97,8 @@ const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp
 const $ = s => document.querySelector(s);
 const HOY = new Date().toISOString().slice(0, 10);
 
+// Datos de exámenes: en inglés se usan name_en/body_en/levels_en si existen (lang_*.json).
+function exT(e, k) { return (L !== "es" && e[k + "_en"]) || e[k] || ""; }
 async function j(u, def) { try { const r = await fetch(u + "?v=" + HOY); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }
 async function idioma(c) { if (!DB.lang[c]) DB.lang[c] = await j("lang_" + c + ".json", null); return DB.lang[c]; }
 async function todos() { await Promise.all(CODES.map(idioma)); return CODES.map(c => DB.lang[c]).filter(Boolean); }
@@ -272,7 +274,7 @@ V.idioma = async (code, tab) => {
 
 function tablaExamenes(lista, conIdioma) {
   return `<div class="card" style="padding:0;overflow:auto"><table class="t"><thead><tr>${conIdioma ? `<th>${t("idioma")}</th>` : ""}<th>${t("nombre")}</th><th>${t("entidad")}</th><th>${t("niveles")}</th><th>${t("region")}</th><th></th></tr></thead><tbody>
-   ${lista.map(e => `<tr>${conIdioma ? `<td>${e.flag} ${esc(tx(e.lname))}</td>` : ""}<td><b>${esc(e.name)}</b><br><span class="muted">${esc(L === "es" ? e.es : e.en)}</span></td><td>${esc(e.body)}</td><td>${esc(e.levels)}</td><td>${regionTag(e.region)}</td><td><a class="btn sm" href="${esc(e.url)}" target="_blank" rel="noopener">${t("web")} ↗</a></td></tr>`).join("")}</tbody></table></div>`;
+   ${lista.map(e => `<tr>${conIdioma ? `<td>${e.flag} ${esc(tx(e.lname))}</td>` : ""}<td><b>${esc(exT(e, "name"))}</b><br><span class="muted">${esc(L === "es" ? e.es : e.en)}</span></td><td>${esc(exT(e, "body"))}</td><td>${esc(exT(e, "levels"))}</td><td>${regionTag(e.region)}</td><td><a class="btn sm" href="${esc(e.url)}" target="_blank" rel="noopener">${t("web")} ↗</a></td></tr>`).join("")}</tbody></table></div>`;
 }
 
 V.examenes = async () => {
@@ -446,7 +448,7 @@ async function bot(q) {
     if (r.length) return r.map(p => `${p.lg.flag} ${p.w}${p.pron ? " (" + p.pron + ")" : ""} = ${L === "es" ? p.es : p.en}`).join("\n") + `\n\n🔊 ${L === "es" ? "Puedes escucharlo en la página del idioma." : "You can listen to it on the language page."}`;
   }
   if (/examen|exam|certific|titulo|cambridge|eoi|dele|toefl|ielts/.test(n)) {
-    if (d) return `🎓 ${nm}:\n` + (d.exams || []).map(e => `• ${e.name} (${e.body}) · ${e.levels}`).join("\n") + `\n\n→ #idioma/${code}/examenes`;
+    if (d) return `🎓 ${nm}:\n` + (d.exams || []).map(e => `• ${exT(e, "name")} (${exT(e, "body")}) · ${exT(e, "levels")}`).join("\n") + `\n\n→ #idioma/${code}/examenes`;
     return (L === "es" ? "🎓 Tenemos los exámenes oficiales de los 15 idiomas, con filtro por España, EE. UU. e internacional. Dime el idioma, por ejemplo «exámenes de francés»." : "🎓 We list the official exams for all 15 languages, filtered by Spain, USA and international. Tell me the language, e.g. «French exams».");
   }
   if (/plan|rapido|rapida|lento|medio|fast|slow|medium|dias|days|empezar|start/.test(n) && d) {

@@ -356,7 +356,8 @@
    "url": "https://caple.letras.ulisboa.pt",
    "es": "Certificados oficiales de portugués europeo como lengua extranjera, reconocidos por Portugal.",
    "en": "Official certificates of European Portuguese as a foreign language, recognized by Portugal.",
-   "region": "INT"
+   "region": "INT",
+   "body_en": "CAPLE – Faculdade de Letras da Universidade de Lisboa (with Camões, I.P.)"
   },
   {
    "name": "Celpe-Bras",
@@ -365,7 +366,9 @@
    "url": "https://www.gov.br/inep",
    "es": "Único certificado oficial de portugués de Brasil como lengua extranjera; se exige para estudiar o ejercer ciertas profesiones en Brasil.",
    "en": "The only official certificate of Brazilian Portuguese as a foreign language; required to study or practice certain professions in Brazil.",
-   "region": "INT"
+   "region": "INT",
+   "body_en": "INEP – Brazilian Ministry of Education",
+   "levels_en": "Intermediate, Upper Intermediate, Advanced, Upper Advanced (Intermediário … Avançado Superior)"
   },
   {
    "name": "Certificado de la Escuela Oficial de Idiomas (EOI)",
@@ -374,7 +377,10 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial público en España, alineado con el Marco Común Europeo. El portugués se ofrece en muchas EOI, sobre todo en Galicia, Extremadura y Andalucía.",
    "en": "Official public certificate in Spain, aligned with the CEFR. Portuguese is offered at many EOIs, especially in Galicia, Extremadura and Andalusia.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate",
+   "body_en": "Spain's Official Language Schools (Ministry of Education and regional governments)",
+   "levels_en": "A2, B1, B2, C1, C2 (depending on language and school)"
   },
   {
    "name": "ACTFL OPI / OPIc / WPT",

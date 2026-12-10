@@ -354,7 +354,10 @@
    "url": "https://www.greek-language.gr",
    "es": "Certificado oficial del Estado griego para el griego moderno como lengua extranjera; se convoca en Grecia y en centros de todo el mundo.",
    "en": "Official Greek state certificate for Modern Greek as a foreign language; held in Greece and at centres worldwide.",
-   "region": "INT"
+   "region": "INT",
+   "name_en": "Certificate of Attainment in Greek (Πιστοποιητικό Ελληνομάθειας)",
+   "body_en": "Centre for the Greek Language (Κέντρο Ελληνικής Γλώσσας), Greek Ministry of Education",
+   "levels_en": "A1–C2 (CEFR)"
   },
   {
    "name": "Certificado de griego moderno de la Escuela Oficial de Idiomas (EOI)",
@@ -363,7 +366,10 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial español de griego moderno, disponible en varias EOI de España.",
    "en": "Official Spanish certificate in Modern Greek, available at several EOIs in Spain.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate - Modern Greek",
+   "body_en": "Spain's Official Language Schools (Ministry of Education, Vocational Training and Sports, and regional governments)",
+   "levels_en": "A2, B1, B2, C1 and C2 (depending on the school)"
   },
   {
    "name": "ACTFL OPI / OPIc (griego moderno)",

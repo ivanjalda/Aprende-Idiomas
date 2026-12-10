@@ -352,7 +352,9 @@
    "url": "https://www.cnavt.org",
    "es": "Certificado internacional de neerlandés como lengua extranjera; se puede hacer fuera de los Países Bajos y Bélgica.",
    "en": "International certificate of Dutch as a foreign language; it can be taken outside the Netherlands and Belgium.",
-   "region": "INT"
+   "region": "INT",
+   "body_en": "CNaVT (KU Leuven), on behalf of the Dutch Language Union (Nederlandse Taalunie)",
+   "levels_en": "A2–C1 (CEFR)"
   },
   {
    "name": "Staatsexamen NT2 (Nederlands als tweede taal)",
@@ -361,7 +363,9 @@
    "url": "https://www.staatsexamensnt2.nl",
    "es": "Examen estatal de neerlandés como segunda lengua, exigido para estudiar o trabajar en neerlandés en los Países Bajos.",
    "en": "State exam in Dutch as a second language, required to study or work in Dutch in the Netherlands.",
-   "region": "INT"
+   "region": "INT",
+   "body_en": "Government of the Netherlands (DUO and College voor Toetsen en Examens)",
+   "levels_en": "Programme I (B1) and Programme II (B2)"
   },
   {
    "name": "Certificado de neerlandés de la Escuela Oficial de Idiomas (EOI)",
@@ -370,7 +374,10 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial español de neerlandés, disponible en algunas EOI de España.",
    "en": "Official Spanish certificate in Dutch, available at some EOIs in Spain.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate - Dutch",
+   "body_en": "Spain's Official Language Schools (Ministry of Education, Vocational Training and Sports, and regional governments)",
+   "levels_en": "A2, B1, B2, C1 and C2 (depending on the school)"
   }
  ],
  "tips": [

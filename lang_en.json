@@ -392,7 +392,9 @@
    "url": "https://www.ielts.org",
    "es": "Examen internacional muy usado para estudiar, trabajar o emigrar a países de habla inglesa.",
    "en": "International test widely used to study, work or migrate to English-speaking countries.",
-   "region": "INT"
+   "region": "INT",
+   "body_en": "British Council, IDP IELTS and Cambridge University Press & Assessment",
+   "levels_en": "Bands 1-9"
   },
   {
    "name": "TOEFL iBT",
@@ -419,7 +421,9 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial y público de inglés en España, regulado por el Real Decreto 1041/2017 y alineado con el Marco Común Europeo de Referencia.",
    "en": "Official public English certificate in Spain, regulated by Royal Decree 1041/2017 and aligned with the Common European Framework of Reference.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate - English",
+   "body_en": "Spain's Official Language Schools (Ministry of Education, Vocational Training and Sports, and regional governments)"
   },
   {
    "name": "Aptis",

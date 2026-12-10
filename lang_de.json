@@ -388,7 +388,9 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial y público de alemán en España, regulado por el Real Decreto 1041/2017 y alineado con el Marco Común Europeo de Referencia.",
    "en": "Official public German certificate in Spain, regulated by Royal Decree 1041/2017 and aligned with the Common European Framework of Reference.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate - German",
+   "body_en": "Spain's Official Language Schools (Ministry of Education, Vocational Training and Sports, and regional governments)"
   },
   {
    "name": "AP German Language and Culture",
@@ -397,7 +399,8 @@
    "url": "https://www.collegeboard.org",
    "es": "Examen de nivel universitario para estudiantes de secundaria en EE. UU.; una buena nota puede dar créditos universitarios en alemán.",
    "en": "College-level exam for US high school students; a good score can earn college credit in German.",
-   "region": "US"
+   "region": "US",
+   "levels_en": "Score 1-5"
   },
   {
    "name": "ACTFL OPI (Oral Proficiency Interview) - German",

@@ -33,6 +33,7 @@ nav.menu{display:flex;gap:2px;flex-wrap:wrap;flex:1;justify-content:center}
 nav.menu a{padding:8px 11px;border-radius:9px;color:var(--text);font-weight:600;font-size:15px}
 nav.menu a:hover,nav.menu a.on{background:var(--soft);text-decoration:none;color:var(--pri)}
 .dd{position:relative}
+.dd>a{display:block}
 .dd-box{display:none;position:absolute;top:100%;left:0;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh);padding:8px;min-width:520px;grid-template-columns:repeat(3,1fr);gap:4px;z-index:60}
 .dd:hover .dd-box,.dd:focus-within .dd-box{display:grid}
 .dd-box a{font-weight:500;font-size:14px}

@@ -1,146 +1,146 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "pildora": {
-  "idioma": "tr",
-  "flag": "🇹🇷",
+  "idioma": "nl",
+  "flag": "🇳🇱",
   "nombre": {
-   "es": "Turco",
-   "en": "Turkish"
+   "es": "Neerlandés",
+   "en": "Dutch"
   },
   "verbo": {
-   "w": "almak",
-   "pron": "almák",
-   "es": "tomar / comprar",
-   "en": "to take / to buy",
-   "ex": "Ekmek aldım.",
-   "ex_es": "He comprado pan.",
-   "ex_en": "I bought bread."
+   "w": "weten",
+   "pron": "wéten",
+   "es": "saber",
+   "en": "to know",
+   "ex": "Ik weet het niet.",
+   "ex_es": "No lo sé.",
+   "ex_en": "I don't know."
   },
   "frase": {
-   "w": "Hesap, lütfen",
-   "pron": "hesáp, liútfen",
-   "es": "La cuenta, por favor",
-   "en": "The bill, please"
+   "w": "Ja",
+   "pron": "ia",
+   "es": "Sí",
+   "en": "Yes"
   },
   "truco": {
-   "es": "El turco se lee tal como se escribe. Aprende las letras nuevas: ç = ch, ş = sh, c = «y» fuerte (como «dj»), ı = una «i» con los labios relajados, ğ alarga la vocal anterior.",
-   "en": "Turkish is read exactly as written. Learn the new letters: ç = ch, ş = sh, c = j as in «jam», ı = an «i» with relaxed lips, ğ lengthens the previous vowel."
+   "es": "Muchos neerlandeses cambian al inglés al oír tu acento: pide con amabilidad «Kunnen we Nederlands spreken?» para practicar.",
+   "en": "Many Dutch speakers switch to English when they hear your accent: kindly ask «Kunnen we Nederlands spreken?» to keep practising."
   },
   "tecnica": {
-   "id": "shadowing",
+   "id": "palacio-memoria",
    "titulo": {
-    "es": "Shadowing (hablar como un eco)",
-    "en": "Shadowing"
+    "es": "Palacio de la memoria",
+    "en": "Memory palace"
    },
    "resumen": {
-    "es": "Pon un audio corto y repítelo a la vez, como un eco, copiando el ritmo y la entonación.",
-    "en": "Play a short audio and repeat it at the same time, like an echo, copying rhythm and intonation."
+    "es": "Coloca cada palabra nueva en un lugar de tu casa con una imagen exagerada. Luego recorre la casa con la mente y aparecen solas.",
+    "en": "Place each new word in a spot in your home with an exaggerated image. Then walk through the house in your mind and they pop up."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "know",
-   "pron": "nóu",
-   "es": "saber / conocer",
-   "en": "to know"
+   "w": "See you later",
+   "pron": "si iu léiter",
+   "es": "Hasta luego",
+   "en": "See you later"
   },
   "es": {
-   "w": "llegar",
-   "pron": "yeh-GAR",
-   "es": "llegar",
-   "en": "to arrive"
+   "w": "ser",
+   "pron": "sehr",
+   "es": "ser (identidad, origen)",
+   "en": "to be (identity, origin)"
   },
   "fr": {
-   "w": "À bientôt",
-   "pron": "a bientó",
-   "es": "Hasta pronto",
-   "en": "See you soon"
+   "w": "Vous parlez espagnol ?",
+   "pron": "vu parlé españól",
+   "es": "¿Habla usted español?",
+   "en": "Do you speak Spanish?"
   },
   "de": {
-   "w": "Können Sie bitte langsamer sprechen?",
-   "pron": "kœnen si bíte lángsamer shpréjen",
-   "es": "¿Puede hablar más despacio, por favor?",
-   "en": "Could you speak more slowly, please?"
+   "w": "haben",
+   "pron": "jáben",
+   "es": "tener / haber",
+   "en": "to have"
   },
   "it": {
-   "w": "dovere",
-   "pron": "dovére",
-   "es": "deber / tener que",
-   "en": "must / to have to"
+   "w": "Quanto costa?",
+   "pron": "cuánto cósta",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
   },
   "pt": {
-   "w": "Boa tarde",
-   "pron": "bóa tárde",
-   "es": "Buenas tardes",
-   "en": "Good afternoon"
-  },
-  "zh": {
-   "w": "我听不懂",
-   "pron": "wǒ tīng bu dǒng",
-   "es": "No entiendo (lo que oigo)",
-   "en": "I don't understand (what I hear)"
-  },
-  "ja": {
-   "w": "おはようございます",
-   "pron": "ohayō gozaimasu",
-   "es": "Buenos días",
-   "en": "Good morning"
-  },
-  "ko": {
-   "w": "말하다",
-   "pron": "malhada",
-   "es": "hablar, decir",
-   "en": "to speak, to say"
-  },
-  "ar": {
-   "w": "عفوًا",
-   "pron": "'afwan",
-   "es": "De nada / Perdón",
-   "en": "You're welcome / Excuse me"
-  },
-  "ru": {
-   "w": "Меня зовут…",
-   "pron": "miniá zavút",
-   "es": "Me llamo…",
-   "en": "My name is…"
-  },
-  "hi": {
-   "w": "हाँ",
-   "pron": "haan (nasal)",
-   "es": "Sí",
-   "en": "Yes"
-  },
-  "tr": {
-   "w": "Lütfen",
-   "pron": "liútfen",
+   "w": "Por favor",
+   "pron": "por favór",
    "es": "Por favor",
    "en": "Please"
   },
-  "nl": {
-   "w": "weten",
-   "pron": "wéten",
-   "es": "saber",
+  "zh": {
+   "w": "是 / 不是",
+   "pron": "shì / bú shì",
+   "es": "Sí (es así) / No (no es así)",
+   "en": "Yes (it is) / No (it isn't)"
+  },
+  "ja": {
+   "w": "できる",
+   "pron": "dekiru",
+   "es": "poder, saber hacer",
+   "en": "can, to be able to"
+  },
+  "ko": {
+   "w": "알다",
+   "pron": "alda",
+   "es": "saber, conocer",
    "en": "to know"
   },
+  "ar": {
+   "w": "هل تتكلم الإنجليزية؟",
+   "pron": "hal tatakallam al-injliiziyya?",
+   "es": "¿Habla inglés?",
+   "en": "Do you speak English?"
+  },
+  "ru": {
+   "w": "До свидания",
+   "pron": "da svidánia",
+   "es": "Adiós",
+   "en": "Goodbye"
+  },
+  "hi": {
+   "w": "समझना",
+   "pron": "samajhnaa",
+   "es": "entender",
+   "en": "to understand"
+  },
+  "tr": {
+   "w": "Evet",
+   "pron": "evét",
+   "es": "Sí",
+   "en": "Yes"
+  },
+  "nl": {
+   "w": "Waar is het toilet?",
+   "pron": "waar is et tualét",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the toilet?"
+  },
   "el": {
-   "w": "Με λένε …",
-   "pron": "me léne",
-   "es": "Me llamo…",
-   "en": "My name is…"
+   "w": "Καλά, ευχαριστώ",
+   "pron": "kalá, efjaristó",
+   "es": "Bien, gracias",
+   "en": "Fine, thanks"
   }
  },
  "articulo": {
-  "fecha": "2026-12-09",
-  "idioma": "tr",
-  "flag": "🇹🇷",
+  "fecha": "2026-12-10",
+  "idioma": "nl",
+  "flag": "🇳🇱",
   "titulo": {
-   "es": "Turco en 3 velocidades: tu plan para empezar hoy",
-   "en": "Turkish at 3 speeds: your plan to start today"
+   "es": "Neerlandés en 3 velocidades: tu plan para empezar hoy",
+   "en": "Dutch at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇹🇷 Hoy toca Turco. El turco es la lengua oficial de Turquía y de Chipre, y lo hablan grandes comunidades en Alemania y el resto de Europa. Usa el alfabeto latino y se lee tal como se escribe, sin excepciones. Su gramática es muy regular: las palabras se forman añadiendo sufijos como piezas de construcción.\n\nEmpieza por los verbos que más se usan: olmak, yapmak, etmek, gitmek, gelmek. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días: semana 1, alfabeto y pronunciación; semanas 2-4, una hora diaria con las 15 palabras clave, las 20 frases y los sufijos básicos de presente. Al final podrás presentarte, pedir comida y moverte por la ciudad.\n\nPlan medio (90 días): 90 días: 30-45 minutos al día con armonía vocálica, casos (-de, -den, -e, -i), pasado y futuro, más 600 palabras frecuentes. Añade una conversación semanal con un nativo para llegar a un A2.\n\nPlan tranquilo (6 meses): 6 meses: 20-30 minutos al día, construyendo 1.500 palabras y frases subordinadas. Mira series turcas con subtítulos y prepárate para un nivel B1 (TYS o EOI).\n\nExámenes oficiales: TYS (Türkçe Yeterlik Sınavı), Certificado de turco de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc (turco).",
-   "en": "🇹🇷 Today's language is Turkish. Turkish is the official language of Turkey and Cyprus, and large communities speak it in Germany and the rest of Europe. It uses the Latin alphabet and is read exactly as it is written, with no exceptions. Its grammar is very regular: words are built by adding suffixes like building blocks.\n\nStart with the most used verbs: olmak, yapmak, etmek, gitmek, gelmek. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 days: week 1, alphabet and pronunciation; weeks 2-4, one hour a day with the 15 key verbs, the 20 phrases and basic present-tense suffixes. By the end you will introduce yourself, order food and get around town.\n\nMedium plan (90 days): 90 days: 30-45 minutes a day with vowel harmony, cases (-de, -den, -e, -i), past and future, plus 600 frequent words. Add a weekly conversation with a native speaker to reach A2.\n\nRelaxed plan (6 months): 6 months: 20-30 minutes a day, building 1,500 words and subordinate clauses. Watch Turkish series with subtitles and prepare for a B1 level (TYS or EOI).\n\nOfficial exams: TYS (Türkçe Yeterlik Sınavı), Certificado de turco de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc (turco)."
+   "es": "🇳🇱 Hoy toca Neerlandés. El neerlandés (u holandés) es la lengua oficial de los Países Bajos, de Flandes en Bélgica y de Surinam. Está muy emparentado con el inglés y el alemán, así que si sabes algo de inglés reconocerás muchas palabras. Es una lengua clave para trabajar en el norte de Europa, en logística, tecnología y comercio internacional.\n\nEmpieza por los verbos que más se usan: zijn, hebben, worden, kunnen, zullen. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días: una hora diaria con pronunciación (g, ui, ij, oe), las 15 palabras clave, las 20 frases y el orden de la frase con el verbo en segunda posición. Al final podrás presentarte, comprar y orientarte en la ciudad.\n\nPlan medio (90 días): 90 días: 30-45 minutos al día con presente, pasado compuesto, artículos de/het y 800 palabras frecuentes. Añade podcasts y una conversación semanal para alcanzar un nivel A2.\n\nPlan tranquilo (6 meses): 6 meses: 20-30 minutos al día, practicando frases subordinadas, verbos separables y 2.000 palabras. Lee noticias sencillas y prepárate para el CNaVT o el Staatsexamen NT2 (B1).\n\nExámenes oficiales: CNaVT (Certificaat Nederlands als Vreemde Taal), Staatsexamen NT2 (Nederlands als tweede taal), Certificado de neerlandés de la Escuela Oficial de Idiomas (EOI).",
+   "en": "🇳🇱 Today's language is Dutch. Dutch is the official language of the Netherlands, Flanders in Belgium and Suriname. It is closely related to English and German, so if you know some English you will recognise many words. It is a key language for working in northern Europe, in logistics, technology and international trade.\n\nStart with the most used verbs: zijn, hebben, worden, kunnen, zullen. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 days: one hour a day on pronunciation (g, ui, ij, oe), the 15 key verbs, the 20 phrases and verb-second word order. By the end you will introduce yourself, shop and find your way around town.\n\nMedium plan (90 days): 90 days: 30-45 minutes a day with present tense, present perfect, de/het articles and 800 frequent words. Add podcasts and a weekly conversation to reach A2 level.\n\nRelaxed plan (6 months): 6 months: 20-30 minutes a day, practising subordinate clauses, separable verbs and 2,000 words. Read simple news and prepare for CNaVT or the Staatsexamen NT2 (B1).\n\nOfficial exams: CNaVT (Certificaat Nederlands als Vreemde Taal), Staatsexamen NT2 (Nederlands als tweede taal), Certificado de neerlandés de la Escuela Oficial de Idiomas (EOI)."
   }
  }
 }

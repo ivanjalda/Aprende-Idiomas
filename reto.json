@@ -1,97 +1,92 @@
 {
- "fecha": "2026-12-09",
- "idioma": "it",
- "flag": "🇮🇹",
+ "fecha": "2026-12-10",
+ "idioma": "pt",
+ "flag": "🇵🇹",
  "nombre": {
-  "es": "Italiano",
-  "en": "Italian"
+  "es": "Portugués",
+  "en": "Portuguese"
  },
  "preguntas": [
   {
-   "w": "Grazie",
-   "pron": "grátsie",
+   "w": "ter",
+   "pron": "ter",
    "opciones": [
     {
-     "es": "ser / estar",
-     "en": "to be",
-     "ok": false
-    },
-    {
-     "es": "Gracias",
-     "en": "Thank you",
+     "es": "tener",
+     "en": "to have",
      "ok": true
     },
     {
-     "es": "Sí / No",
-     "en": "Yes / No",
+     "es": "querer",
+     "en": "to want",
      "ok": false
     },
     {
-     "es": "Hasta luego",
-     "en": "See you later",
+     "es": "ser",
+     "en": "to be (permanent)",
      "ok": false
     }
    ]
   },
   {
-   "w": "Mi chiamo...",
-   "pron": "mi kiámo",
+   "w": "poder",
+   "pron": "podér",
    "opciones": [
     {
-     "es": "De nada",
-     "en": "You're welcome",
+     "es": "La cuenta, por favor",
+     "en": "The check, please",
      "ok": false
     },
     {
-     "es": "Lo siento",
-     "en": "I'm sorry",
-     "ok": false
-    },
-    {
-     "es": "deber / tener que",
-     "en": "must / to have to",
-     "ok": false
-    },
-    {
-     "es": "Me llamo...",
-     "en": "My name is...",
-     "ok": true
-    }
-   ]
-  },
-  {
-   "w": "Non capisco",
-   "pron": "non capísco",
-   "opciones": [
-    {
-     "es": "Gracias",
-     "en": "Thank you",
-     "ok": false
-    },
-    {
-     "es": "De nada",
-     "en": "You're welcome",
-     "ok": false
-    },
-    {
-     "es": "No entiendo",
-     "en": "I don't understand",
+     "es": "poder",
+     "en": "can, to be able to",
      "ok": true
     },
     {
-     "es": "¿Cómo estás?",
-     "en": "How are you?",
+     "es": "¿Dónde está el baño? (en Portugal: a casa de banho)",
+     "en": "Where is the bathroom? (in Portugal: a casa de banho)",
+     "ok": false
+    },
+    {
+     "es": "quedarse; estar situado; ponerse",
+     "en": "to stay; to be located; to become",
      "ok": false
     }
    ]
   },
   {
-   "w": "Buonasera",
-   "pron": "buonaséra",
+   "w": "saber",
+   "pron": "sabér",
    "opciones": [
     {
-     "es": "estar / quedarse",
-     "en": "to be / to stay",
+     "es": "haber",
+     "en": "there to be",
+     "ok": false
+    },
+    {
+     "es": "saber",
+     "en": "to know",
+     "ok": true
+    },
+    {
+     "es": "Por favor",
+     "en": "Please",
+     "ok": false
+    },
+    {
+     "es": "venir",
+     "en": "to come",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "Quanto custa?",
+   "pron": "kuántu kústa",
+   "opciones": [
+    {
+     "es": "hacer",
+     "en": "to do, to make",
      "ok": false
     },
     {
@@ -100,34 +95,39 @@
      "ok": false
     },
     {
-     "es": "saber",
-     "en": "to know",
-     "ok": false
+     "es": "¿Cuánto cuesta?",
+     "en": "How much is it?",
+     "ok": true
     },
     {
-     "es": "Buenas tardes / Buenas noches",
-     "en": "Good evening",
-     "ok": true
+     "es": "¿Puede repetir, por favor?",
+     "en": "Could you repeat, please?",
+     "ok": false
     }
    ]
   },
   {
-   "w": "sapere",
-   "pron": "sapére",
+   "w": "De nada",
+   "pron": "de náda",
    "opciones": [
     {
-     "es": "ser / estar",
-     "en": "to be",
-     "ok": false
-    },
-    {
-     "es": "saber",
-     "en": "to know",
+     "es": "De nada",
+     "en": "You're welcome",
      "ok": true
     },
     {
-     "es": "La cuenta, por favor",
-     "en": "The bill, please",
+     "es": "No entiendo",
+     "en": "I don't understand",
+     "ok": false
+    },
+    {
+     "es": "Buenas noches",
+     "en": "Good evening / Good night",
+     "ok": false
+    },
+    {
+     "es": "¿Dónde está el baño? (en Portugal: a casa de banho)",
+     "en": "Where is the bathroom? (in Portugal: a casa de banho)",
      "ok": false
     }
    ]

@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-12-10 07:54 UTC",
+ "ultima_ejecucion": "2026-12-10 13:22 UTC",
  "web": "https://linguaturbo.com/",
  "motores": [
   {
@@ -14,7 +14,7 @@
    "es": "Revisor y autocorrección",
    "en": "Checker and self-repair",
    "ok": true,
-   "dato": "4 avisos"
+   "dato": "3 avisos"
   },
   {
    "id": "pildora",
@@ -91,14 +91,14 @@
    "nivel": "pendiente",
    "idioma": "-",
    "texto": "enlace que no responde: https://www.unistrapg.it"
-  },
-  {
-   "nivel": "pendiente",
-   "idioma": "-",
-   "texto": "Telegram aun sin conectar (faltan las llaves del bot)"
   }
  ],
  "ejecuciones": [
+  {
+   "cuando": "2026-12-10 13:22 UTC",
+   "ok": true,
+   "avisos": 3
+  },
   {
    "cuando": "2026-12-10 07:54 UTC",
    "ok": true,
@@ -241,11 +241,6 @@
   },
   {
    "cuando": "2026-11-29 16:45 UTC",
-   "ok": true,
-   "avisos": 0
-  },
-  {
-   "cuando": "2026-11-29 15:28 UTC",
    "ok": true,
    "avisos": 0
   }

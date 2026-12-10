@@ -34,7 +34,11 @@
   "q40_ping_indexnow",
   "q11_imagenes_pesadas",
   "v05_enlaces_sugeridos",
-  "v35_fragmento_destacado"
+  "v35_fragmento_destacado",
+  "i30_imagenes_webp",
+  "r09_feed_rss_sindicacion",
+  "r23_404_util",
+  "r26_sitemap_urls_sobran"
  ],
  "widgets": [
   "asistente/asistente.js"
@@ -360,5 +364,9 @@
    "archivo": "motores_extra*.py",
    "cuando": "diario"
   }
- ]
+ ],
+ "plantilla_pais": {
+  "es": "Aprender el idioma de {pais}: guía y frases para viajar",
+  "en": "Learn the language of {pais}: guide and travel phrases"
+ }
 }

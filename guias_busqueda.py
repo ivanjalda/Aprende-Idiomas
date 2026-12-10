@@ -20,6 +20,57 @@ SLUG_ES = {"en": "ingles", "es": "espanol", "fr": "frances", "de": "aleman", "it
            "tr": "turco", "nl": "neerlandes", "el": "griego"}
 
 
+# Los datos de exámenes de lang_*.json están en español; en las guías en inglés se traducen aquí
+# (solo nombres de organismos y niveles, sin cambiar ningún dato).
+EXAMEN_EN = {
+    "Certificado de la Escuela Oficial de Idiomas (EOI)": "Spain's Official Language School (EOI) Certificate",
+    "Escuelas Oficiales de Idiomas (Ministerio de Educación y comunidades autónomas de España)": "Spain's Official Language Schools (Ministry of Education and regional governments)",
+    "Escuelas Oficiales de Idiomas (Ministerio de Educación, Formación Profesional y Deportes y comunidades autónomas)": "Spain's Official Language Schools (Ministry of Education, Vocational Training and Sports, and regional governments)",
+    "A2, B1, B2, C1, C2 (según idioma y escuela)": "A2, B1, B2, C1, C2 (depending on language and school)",
+    "A2, B1, B2, C1 y C2 (según la escuela)": "A2, B1, B2, C1 and C2 (depending on the school)",
+    "Puntuación 1-5 / Score 1-5": "Score 1-5",
+    "Bandas 1-9 / Bands 1-9": "Bands 1-9",
+    "Certificado de Griego (Πιστοποιητικό Ελληνομάθειας / Certificate of Attainment in Greek)": "Certificate of Attainment in Greek (Πιστοποιητικό Ελληνομάθειας)",
+    "Centro de la Lengua Griega (Κέντρο Ελληνικής Γλώσσας), Ministerio de Educación de Grecia": "Centre for the Greek Language (Κέντρο Ελληνικής Γλώσσας), Greek Ministry of Education",
+    "Certificado de griego moderno de la Escuela Oficial de Idiomas (EOI)": "Spain's Official Language School (EOI) Certificate - Modern Greek",
+    "British Council, IDP IELTS y Cambridge University Press & Assessment": "British Council, IDP IELTS and Cambridge University Press & Assessment",
+    "DELE (Diplomas de Español como Lengua Extranjera)": "DELE (Diplomas of Spanish as a Foreign Language)",
+    "Instituto Cervantes (en nombre del Ministerio de Educación, Formación Profesional y Deportes de España)": "Instituto Cervantes (on behalf of Spain's Ministry of Education, Vocational Training and Sports)",
+    "SIELE (Servicio Internacional de Evaluación de la Lengua Española)": "SIELE (International Spanish Language Assessment Service)",
+    "Instituto Cervantes, UNAM, Universidad de Salamanca y Universidad de Buenos Aires": "Instituto Cervantes, UNAM, University of Salamanca and University of Buenos Aires",
+    "France Éducation international (Ministerio de Educación de Francia)": "France Éducation international (French Ministry of Education)",
+    "The Japan Foundation y Japan Educational Exchanges and Services (JEES)": "The Japan Foundation and Japan Educational Exchanges and Services (JEES)",
+    "N5–N1 (N1 es el más alto)": "N5–N1 (N1 is the highest)",
+    "National Institute for International Education (NIIED), Ministerio de Educación de Corea": "National Institute for International Education (NIIED), Korean Ministry of Education",
+    "TOPIK I (niveles 1–2), TOPIK II (niveles 3–6)": "TOPIK I (levels 1–2), TOPIK II (levels 3–6)",
+    "CNaVT (KU Leuven), por encargo de la Unión de la Lengua Neerlandesa (Nederlandse Taalunie)": "CNaVT (KU Leuven), on behalf of the Dutch Language Union (Nederlandse Taalunie)",
+    "Gobierno de los Países Bajos (DUO y College voor Toetsen en Examens)": "Government of the Netherlands (DUO and College voor Toetsen en Examens)",
+    "Programa I (B1) y Programa II (B2)": "Programme I (B1) and Programme II (B2)",
+    "Certificado de neerlandés de la Escuela Oficial de Idiomas (EOI)": "Spain's Official Language School (EOI) Certificate - Dutch",
+    "CAPLE – Faculdade de Letras da Universidade de Lisboa (con Camões, I.P.)": "CAPLE – Faculdade de Letras da Universidade de Lisboa (with Camões, I.P.)",
+    "INEP – Ministério da Educação do Brasil": "INEP – Brazilian Ministry of Education",
+    "Intermediário, Intermediário Superior, Avançado, Avançado Superior": "Intermediate, Upper Intermediate, Advanced, Upper Advanced (Intermediário … Avançado Superior)",
+    "Sistema estatal de certificación de ruso de la Federación de Rusia, aplicado por universidades autorizadas como el Instituto Estatal Pushkin de la Lengua Rusa": "Russian Federation state certification system, run by authorized universities such as the Pushkin State Russian Language Institute",
+    "Certificado de ruso de la Escuela Oficial de Idiomas (EOI)": "Spain's Official Language School (EOI) Certificate - Russian",
+    "Instituto Yunus Emre (Yunus Emre Enstitüsü)": "Yunus Emre Institute (Yunus Emre Enstitüsü)",
+    "Niveles del MCER": "CEFR levels",
+    "Certificado de turco de la Escuela Oficial de Idiomas (EOI)": "Spain's Official Language School (EOI) Certificate - Turkish",
+    "HSK 1–6 (nuevo formato HSK 3.0: niveles 1–9)": "HSK 1–6 (new HSK 3.0 format: levels 1–9)",
+}
+EOI_IDIOMA_EN = {"Alemán": "German", "Inglés": "English", "Español para extranjeros": "Spanish for foreigners",
+                 "Francés": "French", "Italiano": "Italian"}
+
+def examen_en(t):
+    t = t or ""
+    if t in EXAMEN_EN:
+        return EXAMEN_EN[t]
+    pre = "Certificado de la Escuela Oficial de Idiomas (EOI) - "
+    if t.startswith(pre):
+        resto = t[len(pre):]
+        return EXAMEN_EN[pre[:-3]] + " - " + EOI_IDIOMA_EN.get(resto, resto)
+    return t.replace("(MCER)", "(CEFR)")
+
+
 def leer(n, d=None):
     try:
         return json.load(open(os.path.join(AQUI, n), encoding="utf-8"))
@@ -174,7 +225,7 @@ def paginas_idioma(langs, salida):
             cuerpo += '<div class="card"><h2>Tips to learn %s faster</h2><ul>%s</ul></div>' % (h(n), "".join("<li>%s</li>" % h(x.get("en", "")) for x in tips))
         ex = d.get("exams", [])
         if ex:
-            cuerpo += '<div class="card"><h2>Official %s exams</h2>%s</div>' % (h(n), tabla([(e.get("name"), e.get("body"), e.get("levels")) for e in ex], ["Exam", "Body", "Levels"]))
+            cuerpo += '<div class="card"><h2>Official %s exams</h2>%s</div>' % (h(n), tabla([(e.get("name_en") or examen_en(e.get("name")), e.get("body_en") or examen_en(e.get("body")), e.get("levels_en") or examen_en(e.get("levels"))) for e in ex], ["Exam", "Body", "Levels"]))
         faqs = []
         if fsi:
             faqs.append(("How long does it take to learn %s?" % n, "The US Foreign Service Institute estimates about %d class hours for an English speaker to reach professional working proficiency. With 15 minutes a day of the most frequent words you can hold basic conversations much sooner." % fsi))

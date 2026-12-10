@@ -356,7 +356,8 @@
    "url": "https://www.france-education-international.fr",
    "es": "Diplomas oficiales de francés del Ministerio de Educación francés, válidos de por vida.",
    "en": "Official French diplomas from the French Ministry of Education, valid for life.",
-   "region": "INT"
+   "region": "INT",
+   "body_en": "France Éducation international (French Ministry of Education)"
   },
   {
    "name": "DALF (Diplôme approfondi de langue française)",
@@ -365,7 +366,8 @@
    "url": "https://www.france-education-international.fr",
    "es": "Diplomas oficiales de francés de nivel avanzado, válidos de por vida.",
    "en": "Official advanced-level French diplomas, valid for life.",
-   "region": "INT"
+   "region": "INT",
+   "body_en": "France Éducation international (French Ministry of Education)"
   },
   {
    "name": "TCF (Test de connaissance du français)",
@@ -383,7 +385,9 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial y público de francés en España, regulado por el Real Decreto 1041/2017 y alineado con el Marco Común Europeo de Referencia.",
    "en": "Official public French certificate in Spain, regulated by Royal Decree 1041/2017 and aligned with the Common European Framework of Reference.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate - French",
+   "body_en": "Spain's Official Language Schools (Ministry of Education, Vocational Training and Sports, and regional governments)"
   },
   {
    "name": "AP French Language and Culture",
@@ -392,7 +396,8 @@
    "url": "https://www.collegeboard.org",
    "es": "Examen de nivel universitario para estudiantes de secundaria en EE. UU.; una buena nota puede dar créditos universitarios en francés.",
    "en": "College-level exam for US high school students; a good score can earn college credit in French.",
-   "region": "US"
+   "region": "US",
+   "levels_en": "Score 1-5"
   },
   {
    "name": "ACTFL OPI (Oral Proficiency Interview) - French",

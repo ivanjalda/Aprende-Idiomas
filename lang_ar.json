@@ -356,7 +356,10 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial público en España, alineado con el Marco Común Europeo. El árabe se ofrece en numerosas EOI de España.",
    "en": "Official public certificate in Spain, aligned with the CEFR. Arabic is offered at many EOIs in Spain.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate",
+   "body_en": "Spain's Official Language Schools (Ministry of Education and regional governments)",
+   "levels_en": "A2, B1, B2, C1, C2 (depending on language and school)"
   },
   {
    "name": "ACTFL OPI / OPIc / WPT",

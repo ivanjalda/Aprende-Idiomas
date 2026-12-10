@@ -356,7 +356,8 @@
    "url": "https://www.pushkin.institute",
    "es": "Certificado oficial de ruso como lengua extranjera reconocido por el Estado ruso; se usa para estudiar, trabajar u obtener la ciudadanía en Rusia.",
    "en": "Official Russian-as-a-foreign-language certificate recognised by the Russian state; used for study, work or citizenship in Russia.",
-   "region": "INT"
+   "region": "INT",
+   "body_en": "Russian Federation state certification system, run by authorized universities such as the Pushkin State Russian Language Institute"
   },
   {
    "name": "Certificado de ruso de la Escuela Oficial de Idiomas (EOI)",
@@ -365,7 +366,10 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial español de ruso, disponible en numerosas EOI de España, alineado con el MCER.",
    "en": "Official Spanish certificate in Russian, available at many EOIs in Spain, aligned with the CEFR.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate - Russian",
+   "body_en": "Spain's Official Language Schools (Ministry of Education, Vocational Training and Sports, and regional governments)",
+   "levels_en": "A2, B1, B2, C1 and C2 (depending on the school)"
   },
   {
    "name": "ACTFL OPI / OPIc (ruso)",

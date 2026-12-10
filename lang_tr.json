@@ -356,7 +356,9 @@
    "url": "https://www.yee.org.tr",
    "es": "Examen oficial de competencia en turco del Instituto Yunus Emre, organismo cultural del Estado turco.",
    "en": "Official Turkish proficiency exam of the Yunus Emre Institute, the Turkish state's cultural body.",
-   "region": "INT"
+   "region": "INT",
+   "body_en": "Yunus Emre Institute (Yunus Emre Enstitüsü)",
+   "levels_en": "CEFR levels"
   },
   {
    "name": "Certificado de turco de la Escuela Oficial de Idiomas (EOI)",
@@ -365,7 +367,10 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial español de turco, disponible en algunas EOI de España.",
    "en": "Official Spanish certificate in Turkish, available at some EOIs in Spain.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate - Turkish",
+   "body_en": "Spain's Official Language Schools (Ministry of Education, Vocational Training and Sports, and regional governments)",
+   "levels_en": "A2, B1, B2, C1 and C2 (depending on the school)"
   },
   {
    "name": "ACTFL OPI / OPIc (turco)",

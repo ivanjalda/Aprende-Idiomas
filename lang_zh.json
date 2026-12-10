@@ -348,7 +348,8 @@
    "url": "https://www.chinesetest.cn",
    "es": "Examen oficial de chino como lengua extranjera de China; es el más reconocido para estudiar y trabajar.",
    "en": "China's official test of Chinese as a foreign language; the most recognized for study and work.",
-   "region": "INT"
+   "region": "INT",
+   "levels_en": "HSK 1–6 (new HSK 3.0 format: levels 1–9)"
   },
   {
    "name": "HSKK (examen oral)",
@@ -366,7 +367,10 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial público en España, alineado con el Marco Común Europeo. El chino se ofrece en varias EOI de España.",
    "en": "Official public certificate in Spain, aligned with the CEFR. Chinese is offered at several EOIs in Spain.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate",
+   "body_en": "Spain's Official Language Schools (Ministry of Education and regional governments)",
+   "levels_en": "A2, B1, B2, C1, C2 (depending on language and school)"
   },
   {
    "name": "AP Chinese Language and Culture",

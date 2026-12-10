@@ -344,7 +344,9 @@
    "url": "https://www.topik.go.kr",
    "es": "El certificado oficial de coreano de Corea del Sur; se usa para estudiar, trabajar y en trámites de visado.",
    "en": "South Korea's official Korean certificate; used for study, work and visa procedures.",
-   "region": "INT"
+   "region": "INT",
+   "body_en": "National Institute for International Education (NIIED), Korean Ministry of Education",
+   "levels_en": "TOPIK I (levels 1–2), TOPIK II (levels 3–6)"
   },
   {
    "name": "Certificado de la Escuela Oficial de Idiomas (EOI)",
@@ -353,7 +355,10 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial público en España, alineado con el Marco Común Europeo. El coreano se ofrece solo en algunas EOI de España.",
    "en": "Official public certificate in Spain, aligned with the CEFR. Korean is offered only at some EOIs in Spain.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate",
+   "body_en": "Spain's Official Language Schools (Ministry of Education and regional governments)",
+   "levels_en": "A2, B1, B2, C1, C2 (depending on language and school)"
   },
   {
    "name": "ACTFL OPI / OPIc / WPT",

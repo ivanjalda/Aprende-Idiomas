@@ -342,7 +342,9 @@
    "url": "https://www.jlpt.jp",
    "es": "El certificado oficial de japonés más reconocido del mundo; se convoca en muchos países, incluida España.",
    "en": "The most widely recognized official Japanese certificate; held in many countries, including Spain and the US.",
-   "region": "INT"
+   "region": "INT",
+   "body_en": "The Japan Foundation and Japan Educational Exchanges and Services (JEES)",
+   "levels_en": "N5–N1 (N1 is the highest)"
   },
   {
    "name": "Certificado de la Escuela Oficial de Idiomas (EOI)",
@@ -351,7 +353,10 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial público en España, alineado con el Marco Común Europeo. El japonés se ofrece en varias EOI de España.",
    "en": "Official public certificate in Spain, aligned with the CEFR. Japanese is offered at several EOIs in Spain.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate",
+   "body_en": "Spain's Official Language Schools (Ministry of Education and regional governments)",
+   "levels_en": "A2, B1, B2, C1, C2 (depending on language and school)"
   },
   {
    "name": "AP Japanese Language and Culture",

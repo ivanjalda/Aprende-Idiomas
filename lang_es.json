@@ -356,7 +356,9 @@
    "url": "https://www.cervantes.es",
    "es": "Diplomas oficiales de español con validez indefinida, otorgados por el Instituto Cervantes.",
    "en": "Official Spanish diplomas with no expiry date, awarded by Instituto Cervantes.",
-   "region": "INT"
+   "region": "INT",
+   "name_en": "DELE (Diplomas of Spanish as a Foreign Language)",
+   "body_en": "Instituto Cervantes (on behalf of Spain's Ministry of Education, Vocational Training and Sports)"
   },
   {
    "name": "SIELE (Servicio Internacional de Evaluación de la Lengua Española)",
@@ -365,7 +367,9 @@
    "url": "https://siele.org",
    "es": "Certificado de español por ordenador con resultados rápidos y referencia al Marco Común Europeo.",
    "en": "Computer-based Spanish certificate with fast results, referenced to the CEFR.",
-   "region": "INT"
+   "region": "INT",
+   "name_en": "SIELE (International Spanish Language Assessment Service)",
+   "body_en": "Instituto Cervantes, UNAM, University of Salamanca and University of Buenos Aires"
   },
   {
    "name": "Certificado de la Escuela Oficial de Idiomas (EOI) - Español para extranjeros",
@@ -374,7 +378,9 @@
    "url": "https://www.educacionfpydeportes.gob.es",
    "es": "Certificado oficial y público de español para extranjeros en España, regulado por el Real Decreto 1041/2017 y alineado con el Marco Común Europeo de Referencia.",
    "en": "Official public Spanish as a foreign language certificate in Spain, regulated by Royal Decree 1041/2017 and aligned with the Common European Framework of Reference.",
-   "region": "ES"
+   "region": "ES",
+   "name_en": "Spain's Official Language School (EOI) Certificate - Spanish for foreigners",
+   "body_en": "Spain's Official Language Schools (Ministry of Education, Vocational Training and Sports, and regional governments)"
   },
   {
    "name": "AP Spanish Language and Culture",
@@ -383,7 +389,8 @@
    "url": "https://www.collegeboard.org",
    "es": "Examen de nivel universitario para estudiantes de secundaria en EE. UU.; una buena nota puede dar créditos universitarios en español.",
    "en": "College-level exam for US high school students; a good score can earn college credit in Spanish.",
-   "region": "US"
+   "region": "US",
+   "levels_en": "Score 1-5"
   },
   {
    "name": "ACTFL OPI (Oral Proficiency Interview) - Spanish",

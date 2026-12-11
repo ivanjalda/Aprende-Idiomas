@@ -1,134 +1,139 @@
 {
- "fecha": "2026-12-10",
- "idioma": "pt",
- "flag": "🇵🇹",
+ "fecha": "2026-12-11",
+ "idioma": "zh",
+ "flag": "🇨🇳",
  "nombre": {
-  "es": "Portugués",
-  "en": "Portuguese"
+  "es": "Chino mandarín",
+  "en": "Mandarin Chinese"
  },
  "preguntas": [
   {
-   "w": "ter",
-   "pron": "ter",
+   "w": "做",
+   "pron": "zuò",
    "opciones": [
-    {
-     "es": "tener",
-     "en": "to have",
-     "ok": true
-    },
-    {
-     "es": "querer",
-     "en": "to want",
-     "ok": false
-    },
-    {
-     "es": "ser",
-     "en": "to be (permanent)",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "poder",
-   "pron": "podér",
-   "opciones": [
-    {
-     "es": "La cuenta, por favor",
-     "en": "The check, please",
-     "ok": false
-    },
-    {
-     "es": "poder",
-     "en": "can, to be able to",
-     "ok": true
-    },
-    {
-     "es": "¿Dónde está el baño? (en Portugal: a casa de banho)",
-     "en": "Where is the bathroom? (in Portugal: a casa de banho)",
-     "ok": false
-    },
-    {
-     "es": "quedarse; estar situado; ponerse",
-     "en": "to stay; to be located; to become",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "saber",
-   "pron": "sabér",
-   "opciones": [
-    {
-     "es": "haber",
-     "en": "there to be",
-     "ok": false
-    },
-    {
-     "es": "saber",
-     "en": "to know",
-     "ok": true
-    },
-    {
-     "es": "Por favor",
-     "en": "Please",
-     "ok": false
-    },
     {
      "es": "venir",
      "en": "to come",
      "ok": false
-    }
-   ]
-  },
-  {
-   "w": "Quanto custa?",
-   "pron": "kuántu kústa",
-   "opciones": [
+    },
     {
      "es": "hacer",
      "en": "to do, to make",
-     "ok": false
-    },
-    {
-     "es": "Buenos días",
-     "en": "Good morning",
-     "ok": false
-    },
-    {
-     "es": "¿Cuánto cuesta?",
-     "en": "How much is it?",
      "ok": true
     },
     {
-     "es": "¿Puede repetir, por favor?",
-     "en": "Could you repeat, please?",
+     "es": "De nada",
+     "en": "You're welcome",
+     "ok": false
+    },
+    {
+     "es": "No entiendo (lo que oigo)",
+     "en": "I don't understand (what I hear)",
      "ok": false
     }
    ]
   },
   {
-   "w": "De nada",
-   "pron": "de náda",
+   "w": "喜欢",
+   "pron": "xǐhuan",
    "opciones": [
     {
-     "es": "De nada",
-     "en": "You're welcome",
+     "es": "estar en (un lugar)",
+     "en": "to be at/in",
+     "ok": false
+    },
+    {
+     "es": "gustar",
+     "en": "to like",
      "ok": true
     },
     {
-     "es": "No entiendo",
-     "en": "I don't understand",
+     "es": "Repita, por favor",
+     "en": "Please say it again",
      "ok": false
     },
     {
-     "es": "Buenas noches",
-     "en": "Good evening / Good night",
+     "es": "Adiós",
+     "en": "Goodbye",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "我叫…",
+   "pron": "wǒ jiào…",
+   "opciones": [
+    {
+     "es": "comer",
+     "en": "to eat",
      "ok": false
     },
     {
-     "es": "¿Dónde está el baño? (en Portugal: a casa de banho)",
-     "en": "Where is the bathroom? (in Portugal: a casa de banho)",
+     "es": "Sí (es así) / No (no es así)",
+     "en": "Yes (it is) / No (it isn't)",
      "ok": false
+    },
+    {
+     "es": "querer (hacer); pensar; echar de menos",
+     "en": "would like to; to think; to miss",
+     "ok": false
+    },
+    {
+     "es": "Me llamo...",
+     "en": "My name is...",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "w": "我是西班牙人",
+   "pron": "wǒ shì Xībānyá rén",
+   "opciones": [
+    {
+     "es": "¿Cuánto cuesta?",
+     "en": "How much is it?",
+     "ok": false
+    },
+    {
+     "es": "Sí (es así) / No (no es así)",
+     "en": "Yes (it is) / No (it isn't)",
+     "ok": false
+    },
+    {
+     "es": "Hola",
+     "en": "Hello",
+     "ok": false
+    },
+    {
+     "es": "Soy español / española",
+     "en": "I'm Spanish",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "w": "再见",
+   "pron": "zàijiàn",
+   "opciones": [
+    {
+     "es": "venir",
+     "en": "to come",
+     "ok": false
+    },
+    {
+     "es": "mirar; ver; leer",
+     "en": "to look; to watch; to read",
+     "ok": false
+    },
+    {
+     "es": "saber",
+     "en": "to know (a fact)",
+     "ok": false
+    },
+    {
+     "es": "Adiós",
+     "en": "Goodbye",
+     "ok": true
     }
    ]
   }

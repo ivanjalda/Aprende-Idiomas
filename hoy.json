@@ -1,146 +1,146 @@
 {
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "pildora": {
-  "idioma": "nl",
-  "flag": "🇳🇱",
+  "idioma": "el",
+  "flag": "🇬🇷",
   "nombre": {
-   "es": "Neerlandés",
-   "en": "Dutch"
+   "es": "Griego",
+   "en": "Greek"
   },
   "verbo": {
-   "w": "weten",
-   "pron": "wéten",
-   "es": "saber",
-   "en": "to know",
-   "ex": "Ik weet het niet.",
-   "ex_es": "No lo sé.",
-   "ex_en": "I don't know."
+   "w": "έχω",
+   "pron": "éjo",
+   "es": "tener",
+   "en": "to have",
+   "ex": "Έχω έναν αδερφό.",
+   "ex_es": "Tengo un hermano.",
+   "ex_en": "I have a brother."
   },
   "frase": {
-   "w": "Ja",
-   "pron": "ia",
-   "es": "Sí",
-   "en": "Yes"
+   "w": "Πού είναι η τουαλέτα;",
+   "pron": "pu íne i tualéta",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the toilet?"
   },
   "truco": {
-   "es": "Muchos neerlandeses cambian al inglés al oír tu acento: pide con amabilidad «Kunnen we Nederlands spreken?» para practicar.",
-   "en": "Many Dutch speakers switch to English when they hear your accent: kindly ask «Kunnen we Nederlands spreken?» to keep practising."
+   "es": "Ya conoces muchas letras por las matemáticas (α, β, π, Σ). Cuidado con las que engañan: ρ = r, η = i, υ = i, ν = n.",
+   "en": "You already know many letters from maths (α, β, π, Σ). Watch out for tricky ones: ρ = r, η = i, υ = i, ν = n."
   },
   "tecnica": {
-   "id": "palacio-memoria",
+   "id": "palabra-clave",
    "titulo": {
-    "es": "Palacio de la memoria",
-    "en": "Memory palace"
+    "es": "Palabra clave (asociación)",
+    "en": "Keyword method"
    },
    "resumen": {
-    "es": "Coloca cada palabra nueva en un lugar de tu casa con una imagen exagerada. Luego recorre la casa con la mente y aparecen solas.",
-    "en": "Place each new word in a spot in your home with an exaggerated image. Then walk through the house in your mind and they pop up."
+    "es": "Une la palabra extranjera con una palabra de tu idioma que suene parecido y crea una imagen con las dos.",
+    "en": "Link the foreign word to a word in your language that sounds similar and create an image with both."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "See you later",
-   "pron": "si iu léiter",
-   "es": "Hasta luego",
-   "en": "See you later"
+   "w": "get",
+   "pron": "guet",
+   "es": "conseguir / obtener / llegar",
+   "en": "to get"
   },
   "es": {
-   "w": "ser",
-   "pron": "sehr",
-   "es": "ser (identidad, origen)",
-   "en": "to be (identity, origin)"
+   "w": "hacer",
+   "pron": "ah-SEHR",
+   "es": "hacer",
+   "en": "to do / to make"
   },
   "fr": {
-   "w": "Vous parlez espagnol ?",
-   "pron": "vu parlé españól",
-   "es": "¿Habla usted español?",
-   "en": "Do you speak Spanish?"
+   "w": "Salut",
+   "pron": "salú",
+   "es": "Hola (informal)",
+   "en": "Hi"
   },
   "de": {
-   "w": "haben",
-   "pron": "jáben",
-   "es": "tener / haber",
-   "en": "to have"
+   "w": "Ich heiße...",
+   "pron": "ij jáise",
+   "es": "Me llamo...",
+   "en": "My name is..."
   },
   "it": {
-   "w": "Quanto costa?",
-   "pron": "cuánto cósta",
-   "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "w": "Come stai?",
+   "pron": "cóme stái",
+   "es": "¿Cómo estás?",
+   "en": "How are you?"
   },
   "pt": {
-   "w": "Por favor",
-   "pron": "por favór",
-   "es": "Por favor",
-   "en": "Please"
+   "w": "Olá",
+   "pron": "olá",
+   "es": "Hola",
+   "en": "Hello"
   },
   "zh": {
-   "w": "是 / 不是",
-   "pron": "shì / bú shì",
-   "es": "Sí (es así) / No (no es así)",
-   "en": "Yes (it is) / No (it isn't)"
+   "w": "我是西班牙人",
+   "pron": "wǒ shì Xībānyá rén",
+   "es": "Soy español / española",
+   "en": "I'm Spanish"
   },
   "ja": {
-   "w": "できる",
-   "pron": "dekiru",
-   "es": "poder, saber hacer",
-   "en": "can, to be able to"
+   "w": "食べる",
+   "pron": "taberu",
+   "es": "comer",
+   "en": "to eat"
   },
   "ko": {
-   "w": "알다",
-   "pron": "alda",
-   "es": "saber, conocer",
-   "en": "to know"
+   "w": "좋아하다",
+   "pron": "joahada",
+   "es": "gustar",
+   "en": "to like"
   },
   "ar": {
-   "w": "هل تتكلم الإنجليزية؟",
-   "pron": "hal tatakallam al-injliiziyya?",
-   "es": "¿Habla inglés?",
-   "en": "Do you speak English?"
+   "w": "وعليكم السلام",
+   "pron": "wa 'alaykum as-salaam",
+   "es": "Respuesta al saludo",
+   "en": "Reply to the greeting"
   },
   "ru": {
-   "w": "До свидания",
-   "pron": "da svidánia",
-   "es": "Adiós",
-   "en": "Goodbye"
+   "w": "Можно?",
+   "pron": "mózhna",
+   "es": "¿Se puede? / ¿Puedo?",
+   "en": "May I?"
   },
   "hi": {
-   "w": "समझना",
-   "pron": "samajhnaa",
-   "es": "entender",
-   "en": "to understand"
+   "w": "देखना",
+   "pron": "dekhnaa",
+   "es": "ver / mirar",
+   "en": "to see / to watch"
   },
   "tr": {
-   "w": "Evet",
-   "pron": "evét",
-   "es": "Sí",
-   "en": "Yes"
+   "w": "gelmek",
+   "pron": "guelmék",
+   "es": "venir",
+   "en": "to come"
   },
   "nl": {
-   "w": "Waar is het toilet?",
-   "pron": "waar is et tualét",
-   "es": "¿Dónde está el baño?",
-   "en": "Where is the toilet?"
+   "w": "willen",
+   "pron": "wílen",
+   "es": "querer",
+   "en": "to want"
   },
   "el": {
-   "w": "Καλά, ευχαριστώ",
-   "pron": "kalá, efjaristó",
-   "es": "Bien, gracias",
-   "en": "Fine, thanks"
+   "w": "θέλω",
+   "pron": "zélo (z española)",
+   "es": "querer",
+   "en": "to want"
   }
  },
  "articulo": {
-  "fecha": "2026-12-10",
-  "idioma": "nl",
-  "flag": "🇳🇱",
+  "fecha": "2026-12-11",
+  "idioma": "el",
+  "flag": "🇬🇷",
   "titulo": {
-   "es": "Neerlandés en 3 velocidades: tu plan para empezar hoy",
-   "en": "Dutch at 3 speeds: your plan to start today"
+   "es": "Griego en 3 velocidades: tu plan para empezar hoy",
+   "en": "Greek at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇳🇱 Hoy toca Neerlandés. El neerlandés (u holandés) es la lengua oficial de los Países Bajos, de Flandes en Bélgica y de Surinam. Está muy emparentado con el inglés y el alemán, así que si sabes algo de inglés reconocerás muchas palabras. Es una lengua clave para trabajar en el norte de Europa, en logística, tecnología y comercio internacional.\n\nEmpieza por los verbos que más se usan: zijn, hebben, worden, kunnen, zullen. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días: una hora diaria con pronunciación (g, ui, ij, oe), las 15 palabras clave, las 20 frases y el orden de la frase con el verbo en segunda posición. Al final podrás presentarte, comprar y orientarte en la ciudad.\n\nPlan medio (90 días): 90 días: 30-45 minutos al día con presente, pasado compuesto, artículos de/het y 800 palabras frecuentes. Añade podcasts y una conversación semanal para alcanzar un nivel A2.\n\nPlan tranquilo (6 meses): 6 meses: 20-30 minutos al día, practicando frases subordinadas, verbos separables y 2.000 palabras. Lee noticias sencillas y prepárate para el CNaVT o el Staatsexamen NT2 (B1).\n\nExámenes oficiales: CNaVT (Certificaat Nederlands als Vreemde Taal), Staatsexamen NT2 (Nederlands als tweede taal), Certificado de neerlandés de la Escuela Oficial de Idiomas (EOI).",
-   "en": "🇳🇱 Today's language is Dutch. Dutch is the official language of the Netherlands, Flanders in Belgium and Suriname. It is closely related to English and German, so if you know some English you will recognise many words. It is a key language for working in northern Europe, in logistics, technology and international trade.\n\nStart with the most used verbs: zijn, hebben, worden, kunnen, zullen. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 days: one hour a day on pronunciation (g, ui, ij, oe), the 15 key verbs, the 20 phrases and verb-second word order. By the end you will introduce yourself, shop and find your way around town.\n\nMedium plan (90 days): 90 days: 30-45 minutes a day with present tense, present perfect, de/het articles and 800 frequent words. Add podcasts and a weekly conversation to reach A2 level.\n\nRelaxed plan (6 months): 6 months: 20-30 minutes a day, practising subordinate clauses, separable verbs and 2,000 words. Read simple news and prepare for CNaVT or the Staatsexamen NT2 (B1).\n\nOfficial exams: CNaVT (Certificaat Nederlands als Vreemde Taal), Staatsexamen NT2 (Nederlands als tweede taal), Certificado de neerlandés de la Escuela Oficial de Idiomas (EOI)."
+   "es": "🇬🇷 Hoy toca Griego. El griego moderno es la lengua oficial de Grecia y Chipre, y una de las lenguas oficiales de la Unión Europea. Para un hispanohablante su pronunciación es muy fácil: tiene las mismas cinco vocales y sonidos como la «z» y la «j» españolas. Además, miles de palabras del español vienen del griego, como teléfono, democracia o música.\n\nEmpieza por los verbos que más se usan: είμαι, έχω, κάνω, θέλω, μπορώ. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días: semana 1, alfabeto y combinaciones de letras; semanas 2-4, una hora diaria con las 15 palabras clave, las 20 frases y el presente de los verbos. Al final podrás leer carteles, saludar, pedir en una taberna y preguntar direcciones.\n\nPlan medio (90 días): 90 días: 30-45 minutos al día con artículos y géneros, casos básicos, pasado y futuro, más 700 palabras frecuentes. Añade música griega y una conversación semanal para llegar a un A2.\n\nPlan tranquilo (6 meses): 6 meses: 20-30 minutos al día, consolidando el aspecto verbal y 1.500 palabras. Lee textos sencillos, mira series griegas con subtítulos y prepárate para el Certificado de Griego (B1) o el B1 de la EOI.\n\nExámenes oficiales: Certificado de Griego (Πιστοποιητικό Ελληνομάθειας / Certificate of Attainment in Greek), Certificado de griego moderno de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc (griego moderno).",
+   "en": "🇬🇷 Today's language is Greek. Modern Greek is the official language of Greece and Cyprus and one of the official languages of the European Union. For Spanish speakers its pronunciation is very easy: it has the same five vowels and sounds like the Spanish «z» and «j». Thousands of Spanish and English words come from Greek, such as telephone, democracy or music.\n\nStart with the most used verbs: είμαι, έχω, κάνω, θέλω, μπορώ. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 days: week 1, alphabet and letter combinations; weeks 2-4, one hour a day with the 15 key verbs, the 20 phrases and present-tense verbs. By the end you will read signs, greet people, order in a taverna and ask for directions.\n\nMedium plan (90 days): 90 days: 30-45 minutes a day with articles and genders, basic cases, past and future, plus 700 frequent words. Add Greek music and a weekly conversation to reach A2.\n\nRelaxed plan (6 months): 6 months: 20-30 minutes a day, consolidating verbal aspect and 1,500 words. Read simple texts, watch Greek series with subtitles and prepare for the Certificate of Attainment in Greek (B1) or the EOI B1.\n\nOfficial exams: Certificado de Griego (Πιστοποιητικό Ελληνομάθειας / Certificate of Attainment in Greek), Certificado de griego moderno de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc (griego moderno)."
   }
  }
 }

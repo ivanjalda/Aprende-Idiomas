@@ -281,7 +281,7 @@ def prueba_como_se_dice():
     assert res(r, "como_se_dice")["detalle"]["nuevas_hoy"] <= 4
     # el sitemap que reconstruye motor.py tambien incluye las subcarpetas
     sm0 = leer(r, "sitemap.xml")
-    assert sm0.count("<loc>https://linguaturbo.com/guides/say/how-to-say") == len([x for x in res(r, "como_se_dice")["detalle"]["paginas"] if x["en"]])
+    assert sm0.count("<loc>https://linguaturbo.com/guides/say/how-to-say") == len([x for x in res(r, "como_se_dice")["detalle"]["paginas"] if x.get("en", True)])
 
 
 def prueba_sitemap_motor():

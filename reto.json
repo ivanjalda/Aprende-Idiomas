@@ -1,139 +1,129 @@
 {
- "fecha": "2026-12-11",
- "idioma": "zh",
- "flag": "🇨🇳",
+ "fecha": "2026-12-12",
+ "idioma": "ja",
+ "flag": "🇯🇵",
  "nombre": {
-  "es": "Chino mandarín",
-  "en": "Mandarin Chinese"
+  "es": "Japonés",
+  "en": "Japanese"
  },
  "preguntas": [
   {
-   "w": "做",
-   "pron": "zuò",
+   "w": "食べる",
+   "pron": "taberu",
    "opciones": [
     {
-     "es": "venir",
-     "en": "to come",
+     "es": "Buenas noches (saludo)",
+     "en": "Good evening",
      "ok": false
     },
     {
-     "es": "hacer",
-     "en": "to do, to make",
+     "es": "Encantado (al conocer a alguien)",
+     "en": "Nice to meet you",
+     "ok": false
+    },
+    {
+     "es": "comer",
+     "en": "to eat",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "w": "お会計お願いします",
+   "pron": "okaikei onegai shimasu",
+   "opciones": [
+    {
+     "es": "Deme esto, por favor",
+     "en": "This one, please",
+     "ok": false
+    },
+    {
+     "es": "poder, saber hacer",
+     "en": "can, to be able to",
+     "ok": false
+    },
+    {
+     "es": "La cuenta, por favor",
+     "en": "The check, please",
      "ok": true
     },
     {
-     "es": "De nada",
-     "en": "You're welcome",
-     "ok": false
-    },
-    {
-     "es": "No entiendo (lo que oigo)",
-     "en": "I don't understand (what I hear)",
+     "es": "convertirse en, llegar a ser",
+     "en": "to become",
      "ok": false
     }
    ]
   },
   {
-   "w": "喜欢",
-   "pron": "xǐhuan",
+   "w": "これをください",
+   "pron": "kore o kudasai",
    "opciones": [
     {
-     "es": "estar en (un lugar)",
-     "en": "to be at/in",
+     "es": "Muchas gracias",
+     "en": "Thank you very much",
      "ok": false
     },
     {
-     "es": "gustar",
-     "en": "to like",
+     "es": "Deme esto, por favor",
+     "en": "This one, please",
      "ok": true
     },
     {
-     "es": "Repita, por favor",
-     "en": "Please say it again",
+     "es": "Hola / Buenas tardes",
+     "en": "Hello / Good afternoon",
      "ok": false
     },
-    {
-     "es": "Adiós",
-     "en": "Goodbye",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "我叫…",
-   "pron": "wǒ jiào…",
-   "opciones": [
     {
      "es": "comer",
      "en": "to eat",
      "ok": false
-    },
-    {
-     "es": "Sí (es así) / No (no es así)",
-     "en": "Yes (it is) / No (it isn't)",
-     "ok": false
-    },
-    {
-     "es": "querer (hacer); pensar; echar de menos",
-     "en": "would like to; to think; to miss",
-     "ok": false
-    },
-    {
-     "es": "Me llamo...",
-     "en": "My name is...",
-     "ok": true
     }
    ]
   },
   {
-   "w": "我是西班牙人",
-   "pron": "wǒ shì Xībānyá rén",
+   "w": "いる",
+   "pron": "iru",
    "opciones": [
     {
-     "es": "¿Cuánto cuesta?",
-     "en": "How much is it?",
-     "ok": false
-    },
-    {
-     "es": "Sí (es así) / No (no es así)",
-     "en": "Yes (it is) / No (it isn't)",
-     "ok": false
-    },
-    {
-     "es": "Hola",
-     "en": "Hello",
-     "ok": false
-    },
-    {
-     "es": "Soy español / española",
-     "en": "I'm Spanish",
+     "es": "haber, estar (personas y animales)",
+     "en": "to exist, to be (people and animals)",
      "ok": true
+    },
+    {
+     "es": "Sí / No",
+     "en": "Yes / No",
+     "ok": false
+    },
+    {
+     "es": "Un placer / Cuento con usted",
+     "en": "Pleased to meet you / I appreciate your help",
+     "ok": false
+    },
+    {
+     "es": "convertirse en, llegar a ser",
+     "en": "to become",
+     "ok": false
     }
    ]
   },
   {
-   "w": "再见",
-   "pron": "zàijiàn",
+   "w": "さようなら",
+   "pron": "sayōnara",
    "opciones": [
     {
-     "es": "venir",
-     "en": "to come",
-     "ok": false
-    },
-    {
-     "es": "mirar; ver; leer",
-     "en": "to look; to watch; to read",
-     "ok": false
-    },
-    {
-     "es": "saber",
-     "en": "to know (a fact)",
+     "es": "Perdone / Disculpe",
+     "en": "Excuse me / Sorry",
      "ok": false
     },
     {
      "es": "Adiós",
      "en": "Goodbye",
      "ok": true
+    },
+    {
+     "es": "Lo siento",
+     "en": "I'm sorry",
+     "ok": false
     }
    ]
   }

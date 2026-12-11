@@ -1,146 +1,146 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "pildora": {
-  "idioma": "el",
-  "flag": "🇬🇷",
+  "idioma": "en",
+  "flag": "🇬🇧",
   "nombre": {
-   "es": "Griego",
-   "en": "Greek"
+   "es": "Inglés",
+   "en": "English"
   },
   "verbo": {
-   "w": "έχω",
-   "pron": "éjo",
-   "es": "tener",
-   "en": "to have",
-   "ex": "Έχω έναν αδερφό.",
-   "ex_es": "Tengo un hermano.",
-   "ex_en": "I have a brother."
+   "w": "know",
+   "pron": "nóu",
+   "es": "saber / conocer",
+   "en": "to know",
+   "ex": "I don't know the answer.",
+   "ex_es": "No sé la respuesta.",
+   "ex_en": "I don't know the answer."
   },
   "frase": {
-   "w": "Πού είναι η τουαλέτα;",
-   "pron": "pu íne i tualéta",
-   "es": "¿Dónde está el baño?",
-   "en": "Where is the toilet?"
+   "w": "I don't understand",
+   "pron": "ai dóunt anderstánd",
+   "es": "No entiendo",
+   "en": "I don't understand"
   },
   "truco": {
-   "es": "Ya conoces muchas letras por las matemáticas (α, β, π, Σ). Cuidado con las que engañan: ρ = r, η = i, υ = i, ν = n.",
-   "en": "You already know many letters from maths (α, β, π, Σ). Watch out for tricky ones: ρ = r, η = i, υ = i, ν = n."
+   "es": "Usa los cognados: muchas palabras en -ción terminan en -tion (nación → nation) y en -dad en -ty (ciudad → city), pero se pronuncian distinto.",
+   "en": "Use cognates: many Spanish words in -ción end in -tion in English (nation) and -dad becomes -ty (city), but pronunciation differs."
   },
   "tecnica": {
-   "id": "palabra-clave",
+   "id": "hablar-dia-uno",
    "titulo": {
-    "es": "Palabra clave (asociación)",
-    "en": "Keyword method"
+    "es": "Habla desde el primer día",
+    "en": "Speak from day one"
    },
    "resumen": {
-    "es": "Une la palabra extranjera con una palabra de tu idioma que suene parecido y crea una imagen con las dos.",
-    "en": "Link the foreign word to a word in your language that sounds similar and create an image with both."
+    "es": "No esperes a 'saber suficiente'. Habla desde el primer día con frases hechas, aunque sea contigo mismo.",
+    "en": "Don't wait to 'know enough'. Speak from day one with set phrases, even to yourself."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "get",
-   "pron": "guet",
-   "es": "conseguir / obtener / llegar",
-   "en": "to get"
+   "w": "You're welcome",
+   "pron": "iur uélcam",
+   "es": "De nada",
+   "en": "You're welcome"
   },
   "es": {
-   "w": "hacer",
-   "pron": "ah-SEHR",
-   "es": "hacer",
-   "en": "to do / to make"
+   "w": "Por favor",
+   "pron": "por fah-BOR",
+   "es": "Por favor",
+   "en": "Please"
   },
   "fr": {
-   "w": "Salut",
-   "pron": "salú",
-   "es": "Hola (informal)",
-   "en": "Hi"
+   "w": "aller",
+   "pron": "alé",
+   "es": "ir",
+   "en": "to go"
   },
   "de": {
-   "w": "Ich heiße...",
-   "pron": "ij jáise",
-   "es": "Me llamo...",
-   "en": "My name is..."
+   "w": "Tschüss",
+   "pron": "chüs",
+   "es": "Adiós (informal)",
+   "en": "Bye"
   },
   "it": {
-   "w": "Come stai?",
-   "pron": "cóme stái",
-   "es": "¿Cómo estás?",
-   "en": "How are you?"
+   "w": "Sì / No",
+   "pron": "si / no",
+   "es": "Sí / No",
+   "en": "Yes / No"
   },
   "pt": {
-   "w": "Olá",
-   "pron": "olá",
-   "es": "Hola",
-   "en": "Hello"
+   "w": "Fala espanhol?",
+   "pron": "fála españól",
+   "es": "¿Habla español?",
+   "en": "Do you speak Spanish?"
   },
   "zh": {
-   "w": "我是西班牙人",
-   "pron": "wǒ shì Xībānyá rén",
-   "es": "Soy español / española",
-   "en": "I'm Spanish"
+   "w": "请再说一遍",
+   "pron": "qǐng zài shuō yí biàn",
+   "es": "Repita, por favor",
+   "en": "Please say it again"
   },
   "ja": {
-   "w": "食べる",
-   "pron": "taberu",
-   "es": "comer",
-   "en": "to eat"
+   "w": "ありがとうございます",
+   "pron": "arigatō gozaimasu",
+   "es": "Muchas gracias",
+   "en": "Thank you very much"
   },
   "ko": {
-   "w": "좋아하다",
-   "pron": "joahada",
-   "es": "gustar",
-   "en": "to like"
+   "w": "알다",
+   "pron": "alda",
+   "es": "saber, conocer",
+   "en": "to know"
   },
   "ar": {
-   "w": "وعليكم السلام",
-   "pron": "wa 'alaykum as-salaam",
-   "es": "Respuesta al saludo",
-   "en": "Reply to the greeting"
+   "w": "فَعَلَ",
+   "pron": "fa'ala",
+   "es": "hacer",
+   "en": "to do"
   },
   "ru": {
-   "w": "Можно?",
-   "pron": "mózhna",
-   "es": "¿Se puede? / ¿Puedo?",
-   "en": "May I?"
+   "w": "Нет",
+   "pron": "niet",
+   "es": "No",
+   "en": "No"
   },
   "hi": {
-   "w": "देखना",
-   "pron": "dekhnaa",
-   "es": "ver / mirar",
-   "en": "to see / to watch"
+   "w": "माफ़ कीजिए",
+   "pron": "maaf kíijie",
+   "es": "Perdone / Disculpe",
+   "en": "Excuse me / Sorry"
   },
   "tr": {
-   "w": "gelmek",
-   "pron": "guelmék",
-   "es": "venir",
-   "en": "to come"
+   "w": "almak",
+   "pron": "almák",
+   "es": "tomar / comprar",
+   "en": "to take / to buy"
   },
   "nl": {
-   "w": "willen",
-   "pron": "wílen",
-   "es": "querer",
-   "en": "to want"
+   "w": "Ik heet …",
+   "pron": "ik heet",
+   "es": "Me llamo…",
+   "en": "My name is…"
   },
   "el": {
-   "w": "θέλω",
-   "pron": "zélo (z española)",
-   "es": "querer",
-   "en": "to want"
+   "w": "Τι κάνετε;",
+   "pron": "ti kánete",
+   "es": "¿Cómo está usted?",
+   "en": "How are you? (formal)"
   }
  },
  "articulo": {
-  "fecha": "2026-12-11",
-  "idioma": "el",
-  "flag": "🇬🇷",
+  "fecha": "2026-12-12",
+  "idioma": "en",
+  "flag": "🇬🇧",
   "titulo": {
-   "es": "Griego en 3 velocidades: tu plan para empezar hoy",
-   "en": "Greek at 3 speeds: your plan to start today"
+   "es": "Inglés en 3 velocidades: tu plan para empezar hoy",
+   "en": "English at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇬🇷 Hoy toca Griego. El griego moderno es la lengua oficial de Grecia y Chipre, y una de las lenguas oficiales de la Unión Europea. Para un hispanohablante su pronunciación es muy fácil: tiene las mismas cinco vocales y sonidos como la «z» y la «j» españolas. Además, miles de palabras del español vienen del griego, como teléfono, democracia o música.\n\nEmpieza por los verbos que más se usan: είμαι, έχω, κάνω, θέλω, μπορώ. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días: semana 1, alfabeto y combinaciones de letras; semanas 2-4, una hora diaria con las 15 palabras clave, las 20 frases y el presente de los verbos. Al final podrás leer carteles, saludar, pedir en una taberna y preguntar direcciones.\n\nPlan medio (90 días): 90 días: 30-45 minutos al día con artículos y géneros, casos básicos, pasado y futuro, más 700 palabras frecuentes. Añade música griega y una conversación semanal para llegar a un A2.\n\nPlan tranquilo (6 meses): 6 meses: 20-30 minutos al día, consolidando el aspecto verbal y 1.500 palabras. Lee textos sencillos, mira series griegas con subtítulos y prepárate para el Certificado de Griego (B1) o el B1 de la EOI.\n\nExámenes oficiales: Certificado de Griego (Πιστοποιητικό Ελληνομάθειας / Certificate of Attainment in Greek), Certificado de griego moderno de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc (griego moderno).",
-   "en": "🇬🇷 Today's language is Greek. Modern Greek is the official language of Greece and Cyprus and one of the official languages of the European Union. For Spanish speakers its pronunciation is very easy: it has the same five vowels and sounds like the Spanish «z» and «j». Thousands of Spanish and English words come from Greek, such as telephone, democracy or music.\n\nStart with the most used verbs: είμαι, έχω, κάνω, θέλω, μπορώ. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 days: week 1, alphabet and letter combinations; weeks 2-4, one hour a day with the 15 key verbs, the 20 phrases and present-tense verbs. By the end you will read signs, greet people, order in a taverna and ask for directions.\n\nMedium plan (90 days): 90 days: 30-45 minutes a day with articles and genders, basic cases, past and future, plus 700 frequent words. Add Greek music and a weekly conversation to reach A2.\n\nRelaxed plan (6 months): 6 months: 20-30 minutes a day, consolidating verbal aspect and 1,500 words. Read simple texts, watch Greek series with subtitles and prepare for the Certificate of Attainment in Greek (B1) or the EOI B1.\n\nOfficial exams: Certificado de Griego (Πιστοποιητικό Ελληνομάθειας / Certificate of Attainment in Greek), Certificado de griego moderno de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc (griego moderno)."
+   "es": "🇬🇧 Hoy toca Inglés. El inglés es el idioma más usado del mundo en negocios, ciencia, internet y turismo. Lo hablan aproximadamente 1.500 millones de personas entre nativos y quienes lo usan como segunda lengua (cifra aproximada). Su gramática es sencilla para un hispanohablante, pero la pronunciación y la ortografía requieren práctica.\n\nEmpieza por los verbos que más se usan: be, have, do, say, go. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente simple y preguntas con do/does; semana 3: pasado simple y futuro con \"going to\" y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en inglés y repaso con tarjetas.\n\nPlan medio (90 días): Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y presente simple y preguntas con do/does); mes 2: pasado simple y futuro con \"going to\", podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en inglés.\n\nPlan tranquilo (6 meses): Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en inglés; en los meses 5 y 6, hablar al menos una vez por semana.\n\nExámenes oficiales: B1 Preliminary (PET), B2 First (FCE), C1 Advanced (CAE), C2 Proficiency (CPE).",
+   "en": "🇬🇧 Today's language is English. English is the world's most used language for business, science, the internet and tourism. It is spoken by approximately 1.5 billion people counting native and second-language speakers (approximate figure). Its grammar is simple for Spanish speakers, but pronunciation and spelling take practice.\n\nStart with the most used verbs: be, have, do, say, go. With them you can already build hundreds of sentences.\n\nFast plan (30 days): Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: present simple and questions with do/does; week 3: past simple and the future with \"going to\" and survival phrases; week 4: 15-20 minutes of daily conversation in English and flashcard review.\n\nMedium plan (90 days): 90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and present simple and questions with do/does); month 2: past simple and the future with \"going to\", podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with English subtitles.\n\nRelaxed plan (6 months): Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in English; in months 5 and 6, speak at least once a week.\n\nOfficial exams: B1 Preliminary (PET), B2 First (FCE), C1 Advanced (CAE), C2 Proficiency (CPE)."
   }
  }
 }

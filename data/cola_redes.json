@@ -26,5 +26,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "2026-12-10",
+  "origen": null,
+  "fecha": "2026-12-11",
+  "es": "🧠 Piensa en el idioma: Tu móvil en el idioma. Pon el móvil, tus apps y tus juegos en el idioma que aprendes. Verás cientos de palabras útiles sin buscarlas.\n\nhttps://linguaturbo.com/guias/pensar-en-otro-idioma.html?utm_source=redes&utm_campaign=2026-12-10",
+  "en": "🧠 Think in the language: Your phone in the language. Set your phone, apps and games to the language you're learning. You'll see hundreds of useful words without looking for them.\n\nhttps://linguaturbo.com/guides/how-to-think-in-another-language.html?utm_source=redes&utm_campaign=2026-12-10",
+  "gancho": "afirmacion",
+  "hora_utc": 3,
+  "salir_a": "2026-12-11T03:26+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]

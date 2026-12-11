@@ -1,19 +1,15 @@
 # Botones medibles
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Enlaces de conversión: 991; sin marca de medición: 991.
+Enlaces de conversión: 923; sin marca de medición: 923.
 
 Convención: `data-cta="<página>-<posición>"` (por ejemplo `resumen-usmle-cabecera`) y `utm_content` igual en los enlaces de correo.
 
 - guias/tarjetas/index.html: 5
 - guides/flashcards/index.html: 5
-- guias/cambridge-b2-first.html: 4
-- guias/cambridge-c1-advanced.html: 4
-- guias/celpe-bras.html: 4
-- guias/cils-uno-b1.html: 4
 - guias/comparar/index.html: 4
 - guias/decir/como-se-dice-adios-en-ingles.html: 4
 - guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-frances.html: 4
@@ -46,5 +42,9 @@ Convención: `data-cta="<página>-<posición>"` (por ejemplo `resumen-usmle-cabe
 - guias/decir/como-se-dice-hola-la-paz-sea-con-vosotros-en-arabe-estandar-moderno.html: 4
 - guias/decir/como-se-dice-respuesta-al-saludo-en-arabe-estandar-moderno.html: 4
 - guias/decir/index.html: 4
-- guias/dele-b2.html: 4
-- guias/delf-b2.html: 4
+- guias/estructuras/index.html: 4
+- guias/numeros/index.html: 4
+- guias/palabra-del-dia/index.html: 4
+- guias/pdf-gratis/index.html: 4
+- guias/test/index.html: 4
+- guias/verbos/index.html: 4

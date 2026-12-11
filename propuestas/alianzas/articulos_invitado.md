@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «"[pronombre] + [sustantivo/adjetivo]" in Arabic (Modern Standard): grammar patte» → enlazar a https://linguaturbo.com/guides/patterns/pronombre-sustantivo-adjetivo-in-arabic-modern-standard.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «How to say "Good morning" in Mandarin Chinese» → enlazar a https://linguaturbo.com/guides/say/how-to-say-good-morning-in-mandarin-chinese.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «"Voy a + infinitivo" in Spanish: grammar pattern and examples» → enlazar a https://linguaturbo.com/guides/patterns/voy-a-infinitivo-in-spanish.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «How to say "Hello / Goodbye" in Hindi» → enlazar a https://linguaturbo.com/guides/say/how-to-say-hello-goodbye-in-hindi.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «是 in Mandarin Chinese: meaning, examples and pronunciation» → enlazar a https://linguaturbo.com/guides/verbs/be-identity-in-mandarin-chinese.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «🇬🇷 Aprende Griego gratis» → enlazar a https://linguaturbo.com/griego.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «🇯🇵 Aprende Japonés gratis» → enlazar a https://linguaturbo.com/japones.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «🇳🇱 Aprende Neerlandés gratis» → enlazar a https://linguaturbo.com/neerlandes.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «🇸🇦 Aprende Árabe (estándar moderno) gratis» → enlazar a https://linguaturbo.com/arabe.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «🇮🇳 Aprende Hindi gratis» → enlazar a https://linguaturbo.com/hindi.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: aprender inglés rápido](https://www.google.com/search?q=%22escribe+para+nosotros%22+aprender+ingl%C3%A9s+r%C3%A1pido)

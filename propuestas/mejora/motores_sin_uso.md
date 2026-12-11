@@ -1,6 +1,6 @@
 # Resultados que nadie lee
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -10,7 +10,6 @@ Se cuentan como leídos si el informe, los scripts del director o las automatiza
 - propuestas/alianzas/afiliados.md
 - propuestas/alianzas/articulos_invitado.md
 - propuestas/alianzas/b2b.md
-- propuestas/alianzas/directorios.md
 - propuestas/alianzas/nota_prensa.md
 - propuestas/alianzas/paginas_recursos.md
 - propuestas/alianzas/podcasts.md
@@ -54,9 +53,9 @@ Se cuentan como leídos si el informe, los scripts del director o las automatiza
 - propuestas/fiabilidad/redirecciones.md
 - propuestas/geo/llms.md
 - propuestas/legal/afiliados_rel.md
-- propuestas/legal/cookies.md
 - propuestas/marketplace/gumroad_guia.md
 - propuestas/marketplace/mini_curso.md
+- propuestas/mejora/motores_sin_uso.md
 - propuestas/precios/ancla.md
 - propuestas/precios/planes.md
 - propuestas/rendimiento/imagenes_sin_tamano.md
@@ -69,7 +68,6 @@ Se cuentan como leídos si el informe, los scripts del director o las automatiza
 - propuestas/seo/organizacion.md
 - propuestas/seo/paginas_dinero.md
 - propuestas/seo/paginas_pais.md
-- propuestas/seo/podcast_directorios.md
 - propuestas/seo/schema_oportunidades.md
 - propuestas/seo/slugs.md
 - propuestas/seo/verificaciones.md
@@ -88,7 +86,6 @@ Se cuentan como leídos si el informe, los scripts del director o las automatiza
 - data/motores80/asuntos_ab.json
 - data/motores80/backlinks.json
 - data/motores80/brecha_palabras.json
-- data/motores80/calidad_borradores.json
 - data/motores80/evolucion.json
 - data/motores80/metricas_ventas.json
 - data/motores80/pruebas_titulares.json

@@ -1,9 +1,55 @@
 # Páginas sin captura de correo
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-
+- guides/how-to-think-in-another-language.html (940 palabras)
+- guias/pensar-en-otro-idioma.html (929 palabras)
+- ingles.html (828 palabras)
+- aleman.html (798 palabras)
+- frances.html (760 palabras)
+- espanol.html (759 palabras)
+- italiano.html (744 palabras)
+- ruso.html (695 palabras)
+- chino.html (685 palabras)
+- coreano.html (680 palabras)
+- portugues.html (680 palabras)
+- griego.html (668 palabras)
+- japones.html (653 palabras)
+- neerlandes.html (645 palabras)
+- arabe.html (642 palabras)
+- hindi.html (638 palabras)
+- turco.html (634 palabras)
+- guias/eoi-certificado.html (629 palabras)
+- guides/eoi-certificado.html (570 palabras)
+- guias/toefl-ibt.html (554 palabras)
+- guides/cambridge-b2-first.html (553 palabras)
+- guias/cambridge-b2-first.html (544 palabras)
+- guias/dele-b2.html (544 palabras)
+- guias/cambridge-c1-advanced.html (539 palabras)
+- guides/toefl-ibt.html (536 palabras)
+- guides/cambridge-c1-advanced.html (528 palabras)
+- guias/ielts-academic.html (526 palabras)
+- guias/siele-global.html (518 palabras)
+- guides/dele-b2.html (516 palabras)
+- guides/ielts-academic.html (505 palabras)
+- guias/hsk-4-hsk30.html (502 palabras)
+- guias/duolingo-english-test.html (497 palabras)
+- guides/hsk-4-hsk30.html (497 palabras)
+- guias/delf-b2.html (496 palabras)
+- guides/siele-global.html (489 palabras)
+- guides/duolingo-english-test.html (477 palabras)
+- guias/jlpt-n3.html (476 palabras)
+- guides/delf-b2.html (468 palabras)
+- guias/goethe-b1.html (467 palabras)
+- guias/celpe-bras.html (454 palabras)
+- guias/cils-uno-b1.html (453 palabras)
+- guides/jlpt-n3.html (446 palabras)
+- guides/goethe-b1.html (441 palabras)
+- guias/topik-ii.html (437 palabras)
+- guides/celpe-bras.html (432 palabras)
+- guides/cils-uno-b1.html (431 palabras)
+- guides/topik-ii.html (424 palabras)
 
 Colocar tras el segundo apartado una invitación con el imán gratis.

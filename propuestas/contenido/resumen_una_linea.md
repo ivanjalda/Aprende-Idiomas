@@ -1,6 +1,6 @@
 # Resumen de una línea
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -13,7 +13,6 @@
 - griego.html: `<p class="resumen"><strong>En una línea:</strong> Griego desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (Certificado de Griego).</p>`
 - guias/eoi-certificado.html: `<p class="resumen"><strong>En una línea:</strong> Todo sobre el Certificado EOI (B1, B2, C1, C2) de Escuelas Oficiales de Idiomas (España) – administración educativa de cada comunidad: cada parte y su peso oficial, tiemp</p>`
 - guias/pensar-en-otro-idioma.html: `<p class="resumen"><strong>En una línea:</strong> Deja de traducir en tu cabeza: 8 técnicas prácticas, unos minutos al día, para empezar a pensar en el idioma que aprendes.</p>`
-- guides/eoi-certificado.html: `<p class="resumen"><strong>In one line:</strong> Everything about the Spain&#x27;s EOI Certificate (B1, B2, C1, C2) by Spain&#x27;s Official Language Schools (Escuelas Oficiales de Idiomas): each part and its official weight, tim</p>`
 - guides/how-to-think-in-another-language.html: `<p class="resumen"><strong>In one line:</strong> Stop translating in your head: 8 practical techniques, a few minutes a day, to start thinking in the language you are learning.</p>`
 - guides/learn-arabic-modern-standard.html: `<p class="resumen"><strong>In one line:</strong> Learn Arabic (Modern Standard) fast: 15 key verbs and 20 phrases with pronunciation, about 2200 FSI class hours, and the Certificado de la Escuela Oficial…</p>`
 - guides/learn-dutch.html: `<p class="resumen"><strong>In one line:</strong> Learn Dutch fast: 15 key verbs and 20 phrases with pronunciation, about 600 FSI class hours, and the CNaVT exam.</p>`
@@ -34,3 +33,4 @@
 - ingles.html: `<p class="resumen"><strong>En una línea:</strong> Inglés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (B1 Preliminary, B2 First, C1 Advanced).</p>`
 - italiano.html: `<p class="resumen"><strong>En una línea:</strong> Italiano desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (CILS, CELI, PLIDA).</p>`
 - japones.html: `<p class="resumen"><strong>En una línea:</strong> Japonés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (JLPT, Certificado de la Escuela Oficial de Idiomas).</p>`
+- neerlandes.html: `<p class="resumen"><strong>En una línea:</strong> Neerlandés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (CNaVT, Staatsexamen NT2).</p>`

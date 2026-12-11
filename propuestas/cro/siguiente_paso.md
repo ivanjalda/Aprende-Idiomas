@@ -1,65 +1,65 @@
 # Bloque «siguiente paso»
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo enlaza a páginas de esta marca.
 
-## guias/verbos/hacer-en-turco.html
+## guias/test/2026-W50.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/verbos/ser-estar-llegar-a-ser-en-turco.html">olmak en turco: significado, ejemplos y pronunciación</a></li><li><a href="/guias/verbos/decir-en-arabe-estandar-moderno.html">قَالَ en árabe (estándar moderno): significado, ejemplos y pronunciación</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/comparar/toefl-ibt-vs-duolingo-english-test.html">TOEFL iBT (formato 2026) vs Duolingo English Test (DET)</a></li><li><a href="/guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html">B2 First (FCE) vs Duolingo English Test (DET)</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guides/say/how-to-say-hello-in-spanish.html
+## guides/ielts-academic.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-good-afternoon-in-spanish.html">How to say &quot;Good afternoon&quot; in Spanish</a></li><li><a href="/guides/say/how-to-say-good-morning-in-spanish.html">How to say &quot;Good morning&quot; in Spanish</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/cambridge-b2-first.html">B2 First (FCE): complete guide</a></li><li><a href="/guides/cambridge-c1-advanced.html">C1 Advanced (CAE): complete guide</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guias/verbos/hacer-en-frances.html
+## guides/compare/cambridge-b2-first-vs-toefl-ibt.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/verbos/ser-estar-en-frances.html">être en francés: significado, ejemplos y pronunciación</a></li><li><a href="/guias/verbos/tener-haber-en-frances.html">avoir en francés: significado, ejemplos y pronunciación</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/compare/cambridge-c1-advanced-vs-toefl-ibt.html">C1 Advanced (CAE) vs TOEFL iBT (2026 format)</a></li><li><a href="/guides/compare/toefl-ibt-vs-duolingo-english-test.html">TOEFL iBT (2026 format) vs Duolingo English Test (DET)</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/patterns/a-is-b-in-korean.html
+## guias/hsk-4-hsk30.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/patterns/a-is-b-in-japanese.html">&quot;A は B です&quot; in Japanese: grammar pattern and examples</a></li><li><a href="/guides/patterns/a-is-b-in-mandarin-chinese.html">&quot;A 是 B&quot; in Mandarin Chinese: grammar pattern and examples</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/toefl-ibt.html">TOEFL iBT (formato 2026): guía completa</a></li><li><a href="/guias/cambridge-b2-first.html">B2 First (FCE): guía completa</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guias/decir/como-se-dice-hola-en-ingles.html
+## guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/decir/como-se-dice-adios-en-ingles.html">Cómo se dice «Adiós» en inglés</a></li><li><a href="/guias/decir/como-se-dice-buenos-dias-en-ingles.html">Cómo se dice «Buenos días» en inglés</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/comparar/cambridge-b2-first-vs-toefl-ibt.html">B2 First (FCE) vs TOEFL iBT (formato 2026)</a></li><li><a href="/guias/comparar/toefl-ibt-vs-duolingo-english-test.html">TOEFL iBT (formato 2026) vs Duolingo English Test (DET)</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guias/decir/como-se-dice-hola-en-turco.html
+## guias/duolingo-english-test.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/decir/como-se-dice-buenos-dias-en-turco.html">Cómo se dice «Buenos días» en turco</a></li><li><a href="/guias/decir/como-se-dice-buenos-dias-hola-en-frances.html">Cómo se dice «Buenos días / Hola» en francés</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/cambridge-b2-first.html">B2 First (FCE): guía completa</a></li><li><a href="/guias/cambridge-c1-advanced.html">C1 Advanced (CAE): guía completa</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guias/verbos/ser-estar-en-griego.html
+## guides/compare/cambridge-c1-advanced-vs-toefl-ibt.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/verbos/tener-en-griego.html">έχω en griego: significado, ejemplos y pronunciación</a></li><li><a href="/guias/verbos/decir-en-arabe-estandar-moderno.html">قَالَ en árabe (estándar moderno): significado, ejemplos y pronunciación</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/compare/cambridge-b2-first-vs-toefl-ibt.html">B2 First (FCE) vs TOEFL iBT (2026 format)</a></li><li><a href="/guides/compare/toefl-ibt-vs-duolingo-english-test.html">TOEFL iBT (2026 format) vs Duolingo English Test (DET)</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guias/verbos/ser-estar-en-neerlandes.html
+## guides/compare/dele-b2-vs-siele-global.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/verbos/tener-haber-en-neerlandes.html">hebben en neerlandés: significado, ejemplos y pronunciación</a></li><li><a href="/guias/verbos/decir-en-arabe-estandar-moderno.html">قَالَ en árabe (estándar moderno): significado, ejemplos y pronunciación</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/compare/eoi-certificado-vs-siele-global.html">Spain&#x27;s EOI Certificate (B1, B2, C1, C2) vs SIELE Global</a></li><li><a href="/guides/compare/eoi-certificado-vs-dele-b2.html">Spain&#x27;s EOI Certificate (B1, B2, C1, C2) vs DELE B2</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## cookies.html
+## guides/hsk-4-hsk30.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html">B2 First (FCE) vs Duolingo English Test (DET)</a></li><li><a href="/guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html">C1 Advanced (CAE) vs Duolingo English Test (DET)</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/toefl-ibt.html">TOEFL iBT (2026 format): complete guide</a></li><li><a href="/guides/cambridge-b2-first.html">B2 First (FCE): complete guide</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guias/verbos/hablar-decir-en-ruso.html
+## guias/comparar/dele-b2-vs-siele-global.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/verbos/ser-estar-en-ruso.html">быть en ruso: significado, ejemplos y pronunciación</a></li><li><a href="/guias/verbos/decir-en-arabe-estandar-moderno.html">قَالَ en árabe (estándar moderno): significado, ejemplos y pronunciación</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/comparar/eoi-certificado-vs-siele-global.html">Certificado EOI (B1, B2, C1, C2) vs SIELE Global</a></li><li><a href="/guias/comparar/eoi-certificado-vs-dele-b2.html">Certificado EOI (B1, B2, C1, C2) vs DELE B2</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guides/say/how-to-say-hello-in-turkish.html
+## guias/delf-b2.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-good-morning-in-turkish.html">How to say &quot;Good morning&quot; in Turkish</a></li><li><a href="/guides/say/how-to-say-hello-formal-in-russian.html">How to say &quot;Hello (formal)&quot; in Russian</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/cambridge-b2-first.html">B2 First (FCE): guía completa</a></li><li><a href="/guias/cambridge-c1-advanced.html">C1 Advanced (CAE): guía completa</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guias/estructuras/a-es-b-en-coreano.html
+## guides/siele-global.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/estructuras/a-es-b-en-chino-mandarin.html">«A 是 B» en chino mandarín: estructura gramatical y ejemplos</a></li><li><a href="/guias/estructuras/a-es-b-en-japones.html">«A は B です» en japonés: estructura gramatical y ejemplos</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/cambridge-b2-first.html">B2 First (FCE): complete guide</a></li><li><a href="/guides/cambridge-c1-advanced.html">C1 Advanced (CAE): complete guide</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```

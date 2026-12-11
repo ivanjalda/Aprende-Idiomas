@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (en) how to learn a language common mistakes
-- (en) IELTS preparation free
-- (en) IELTS preparation step by step
-- (en) IELTS preparation for beginners
-- (en) IELTS preparation price
-- (en) IELTS preparation best
-- (en) IELTS preparation pdf
 - (en) IELTS preparation examples
 - (en) DELE exam free
 - (en) DELE exam step by step
@@ -44,3 +37,10 @@
 - (en) learn japanese price
 - (en) learn japanese best
 - (en) learn japanese pdf
+- (en) learn japanese examples
+- (en) learn japanese common mistakes
+- (en) how to think in another language common mistakes
+- (es) aprender inglés rápido paso a paso
+- (es) aprender inglés rápido para principiantes
+- (es) aprender inglés rápido precio
+- (es) aprender inglés rápido mejor

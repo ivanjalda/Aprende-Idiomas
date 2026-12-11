@@ -1,6 +1,6 @@
 # Grupos de contenido
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -10,10 +10,10 @@ Eje sugerido: guias/estructuras/a-es-b-en-chino-mandarin.html
 ## examples (45 páginas)
 Eje sugerido: guides/patterns/a-is-b-in-japanese.html
 
-## significado (30 páginas)
+## pronunciación (30 páginas)
 Eje sugerido: guias/verbos/decir-en-arabe-estandar-moderno.html
 
-## pronunciación (30 páginas)
+## significado (30 páginas)
 Eje sugerido: guias/verbos/decir-en-arabe-estandar-moderno.html
 
 ## pronunciation (30 páginas)

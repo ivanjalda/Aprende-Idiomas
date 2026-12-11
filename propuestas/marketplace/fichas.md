@@ -1,41 +1,41 @@
 # Fichas para plataformas externas
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear la ficha solo con autorización del dueño y sin gastar nada.
 
-## Gumroad · 有 en chino mandarín: significado, ejemplos y pronunciación
-- Título: 有 en chino mandarín: significado, ejemplos y pronunciación — por LinguaTurbo
-- Descripción: «有» es un verbo clave de chino mandarín: «tener; haber». Mira un ejemplo con traducción y más verbos de chino mandarín. Gratis con LinguaTurbo.
-- Capítulos: Significado; Ejemplo; Más verbos de chino mandarín; Preguntas frecuentes
+## Gumroad · essere in Italian: meaning, examples and pronunciation
+- Título: essere in Italian: meaning, examples and pronunciation — por LinguaTurbo
+- Descripción: "essere" is a key Italian verb: it means "to be". See its pronunciation (ésere), an example with translation and more Italian verbs. Free with LinguaTurbo.
+- Capítulos: Meaning; Example; More Italian verbs; Frequently asked questions
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guides/verbs/be-in-italian.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
 
-## Hotmart · 有 en chino mandarín: significado, ejemplos y pronunciación
-- Título: 有 en chino mandarín: significado, ejemplos y pronunciación — por LinguaTurbo
-- Descripción: «有» es un verbo clave de chino mandarín: «tener; haber». Mira un ejemplo con traducción y más verbos de chino mandarín. Gratis con LinguaTurbo.
-- Capítulos: Significado; Ejemplo; Más verbos de chino mandarín; Preguntas frecuentes
+## Hotmart · essere in Italian: meaning, examples and pronunciation
+- Título: essere in Italian: meaning, examples and pronunciation — por LinguaTurbo
+- Descripción: "essere" is a key Italian verb: it means "to be". See its pronunciation (ésere), an example with translation and more Italian verbs. Free with LinguaTurbo.
+- Capítulos: Meaning; Example; More Italian verbs; Frequently asked questions
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guides/verbs/be-in-italian.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
 
-## Amazon KDP · 有 en chino mandarín: significado, ejemplos y pronunciación
-- Título: 有 en chino mandarín: significado, ejemplos y pronunciación — por LinguaTurbo
-- Descripción: «有» es un verbo clave de chino mandarín: «tener; haber». Mira un ejemplo con traducción y más verbos de chino mandarín. Gratis con LinguaTurbo.
-- Capítulos: Significado; Ejemplo; Más verbos de chino mandarín; Preguntas frecuentes
+## Amazon KDP · essere in Italian: meaning, examples and pronunciation
+- Título: essere in Italian: meaning, examples and pronunciation — por LinguaTurbo
+- Descripción: "essere" is a key Italian verb: it means "to be". See its pronunciation (ésere), an example with translation and more Italian verbs. Free with LinguaTurbo.
+- Capítulos: Meaning; Example; More Italian verbs; Frequently asked questions
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guides/verbs/be-in-italian.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
 
-## Udemy · 有 en chino mandarín: significado, ejemplos y pronunciación
-- Título: 有 en chino mandarín: significado, ejemplos y pronunciación — por LinguaTurbo
-- Descripción: «有» es un verbo clave de chino mandarín: «tener; haber». Mira un ejemplo con traducción y más verbos de chino mandarín. Gratis con LinguaTurbo.
-- Capítulos: Significado; Ejemplo; Más verbos de chino mandarín; Preguntas frecuentes
+## Udemy · essere in Italian: meaning, examples and pronunciation
+- Título: essere in Italian: meaning, examples and pronunciation — por LinguaTurbo
+- Descripción: "essere" is a key Italian verb: it means "to be". See its pronunciation (ésere), an example with translation and more Italian verbs. Free with LinguaTurbo.
+- Capítulos: Meaning; Example; More Italian verbs; Frequently asked questions
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guides/verbs/be-in-italian.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
 
-## Etsy · 有 en chino mandarín: significado, ejemplos y pronunciación
-- Título: 有 en chino mandarín: significado, ejemplos y pronunciación — por LinguaTurbo
-- Descripción: «有» es un verbo clave de chino mandarín: «tener; haber». Mira un ejemplo con traducción y más verbos de chino mandarín. Gratis con LinguaTurbo.
-- Capítulos: Significado; Ejemplo; Más verbos de chino mandarín; Preguntas frecuentes
+## Etsy · essere in Italian: meaning, examples and pronunciation
+- Título: essere in Italian: meaning, examples and pronunciation — por LinguaTurbo
+- Descripción: "essere" is a key Italian verb: it means "to be". See its pronunciation (ésere), an example with translation and more Italian verbs. Free with LinguaTurbo.
+- Capítulos: Meaning; Example; More Italian verbs; Frequently asked questions
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/tener-haber-en-chino-mandarin.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guides/verbs/be-in-italian.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
 

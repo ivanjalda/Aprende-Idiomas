@@ -1,6 +1,6 @@
 # Precarga de la imagen principal
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-10
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo en las páginas más visitadas: precargar de más empeora la carga.
 
@@ -9,8 +9,8 @@
 - guides/learn-german.html: `<link rel="preload" as="image" href="../logo.svg">`
 - guides/learn-italian.html: `<link rel="preload" as="image" href="../logo.svg">`
 - guides/learn-english.html: `<link rel="preload" as="image" href="../logo.svg">`
-- guides/learn-mandarin-chinese.html: `<link rel="preload" as="image" href="../logo.svg">`
 - guides/learn-portuguese.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-mandarin-chinese.html: `<link rel="preload" as="image" href="../logo.svg">`
 - guides/learn-russian.html: `<link rel="preload" as="image" href="../logo.svg">`
 - guides/learn-arabic-modern-standard.html: `<link rel="preload" as="image" href="../logo.svg">`
 - guides/learn-greek.html: `<link rel="preload" as="image" href="../logo.svg">`
@@ -18,8 +18,8 @@
 - guides/learn-dutch.html: `<link rel="preload" as="image" href="../logo.svg">`
 - guides/how-to-think-in-another-language.html: `<link rel="preload" as="image" href="../logo.svg">`
 - guides/learn-hindi.html: `<link rel="preload" as="image" href="../logo.svg">`
-- guides/learn-japanese.html: `<link rel="preload" as="image" href="../logo.svg">`
 - guias/pensar-en-otro-idioma.html: `<link rel="preload" as="image" href="../logo.svg">`
+- guides/learn-japanese.html: `<link rel="preload" as="image" href="../logo.svg">`
 - guides/learn-turkish.html: `<link rel="preload" as="image" href="../logo.svg">`
 - ingles.html: `<link rel="preload" as="image" href="logo.svg">`
 - aleman.html: `<link rel="preload" as="image" href="logo.svg">`

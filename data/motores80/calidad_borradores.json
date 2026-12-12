@@ -36,8 +36,8 @@
    "cifras": [],
    "f": "propuestas/email/bienvenida.md",
    "promesas": [],
-   "puntos": 25,
-   "repeticiones": 8
+   "puntos": 26,
+   "repeticiones": 9
   },
   {
    "cifras": [
@@ -77,6 +77,50 @@
     "100%"
    ],
    "f": "propuestas/landings/c-mo-aprender-idiomas.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-en-de-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-en-de-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-en-ja-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-en-ja-es.html",
    "promesas": [
     "100%"
    ],
@@ -175,6 +219,50 @@
    "cifras": [
     "100%"
    ],
+   "f": "propuestas/landings/falsos-amigos-it-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/falsos-amigos-it-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/falsos-amigos-ja-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/falsos-amigos-ja-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
    "f": "propuestas/landings/frases-m-s-usadas-en-ingl-s.html",
    "promesas": [
     "100%"
@@ -198,6 +286,50 @@
     "100%"
    ],
    "f": "propuestas/landings/frases-viaje-en-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/frases-viaje-es-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/frases-viaje-es-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/frases-viaje-hi-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/frases-viaje-hi-es.html",
    "promesas": [
     "100%"
    ],
@@ -362,6 +494,50 @@
    "cifras": [
     "100%"
    ],
+   "f": "propuestas/landings/plan-it-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/plan-it-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/plan-ja-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 34,
+   "repeticiones": 1
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/plan-ja-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
    "f": "propuestas/landings/que-examen-en-en.html",
    "promesas": [
     "100%"
@@ -406,8 +582,8 @@
    "cifras": [],
    "f": "propuestas/marketplace/fichas.md",
    "promesas": [],
-   "puntos": 33,
-   "repeticiones": 24
+   "puntos": 35,
+   "repeticiones": 28
   },
   {
    "cifras": [],
@@ -417,6 +593,6 @@
    "repeticiones": 28
   }
  ],
- "fecha": "2026-12-11",
- "revisados": 125
+ "fecha": "2026-12-12",
+ "revisados": 141
 }

@@ -1,8 +1,13 @@
 {
- "fallando": {},
+ "fallando": {
+  "Motores extra": [
+   16,
+   11
+  ]
+ },
  "resumen": {
   "Asistente virtual (conocimiento)": [
-   2,
+   3,
    0
   ],
   "Director (informa a YARVIS)": [
@@ -10,23 +15,23 @@
    0
   ],
   "Kit de motores": [
-   19,
+   21,
    0
   ],
   "Motor diario": [
-   7,
+   5,
    0
   ],
   "Motores extra": [
-   14,
-   6
+   16,
+   11
   ],
   "Motores80 (LinguaTurbo) · 80 motores diarios con autoaprendizaje": [
-   2,
+   3,
    0
   ],
   "pages build and deployment": [
-   52,
+   48,
    0
   ]
  }

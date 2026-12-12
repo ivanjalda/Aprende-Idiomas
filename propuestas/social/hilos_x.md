@@ -1,32 +1,8 @@
 # Hilos para X y Threads
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
-
-## guides/patterns/je-voudrais-nom-infinitif-in-french.html
-- "Je voudrais + nom / infinitif" in French: grammar pattern and examples 🧵
-- 1/ The pattern: Je voudrais + nom / infinitif
-- 2/ Example: Je voudrais réserver une table.
-- 3/ More French patterns: Take the free timed test Learn French fast All patterns
-- 4/ Frequently asked questions: Polite way to ask for something or say what you'd like to do. Example: Je voudrais réserver une table.
-- Full details: https://linguaturbo.com/guides/patterns/je-voudrais-nom-infinitif-in-french.html?utm_source=x&utm_medium=social&utm_campaign=hilo
-
-## guides/patterns/pronombre-sustantivo-adjetivo-in-arabic-modern-standard.html
-- "[pronombre] + [sustantivo/adjetivo]" in Arabic (Modern Standard): grammar pattern and examples 🧵
-- 1/ The pattern: [pronombre] + [sustantivo/adjetivo]
-- 2/ Example: أنا طالب. (anaa taalib.) = Soy estudiante.
-- 3/ More Arabic (Modern Standard) patterns: Take the free timed test Learn Arabic (Modern Standard) fast All patterns
-- 4/ Frequently asked questions: In the present, no verb 'to be' is used Example: أنا طالب. (anaa taalib.) = Soy estudiante.
-- Full details: https://linguaturbo.com/guides/patterns/pronombre-sustantivo-adjetivo-in-arabic-modern-standard.html?utm_source=x&utm_medium=social&utm_campaign=hilo
-
-## guides/patterns/quiero-infinitivo-in-spanish.html
-- "Quiero + infinitivo" in Spanish: grammar pattern and examples 🧵
-- 1/ The pattern: Quiero + infinitivo
-- 2/ Example: Quiero aprender español.
-- 3/ More Spanish patterns: Take the free timed test Learn Spanish fast All patterns
-- 4/ Frequently asked questions: To say what you want to do: "quiero" + infinitive. Example: Quiero aprender español.
-- Full details: https://linguaturbo.com/guides/patterns/quiero-infinitivo-in-spanish.html?utm_source=x&utm_medium=social&utm_campaign=hilo
 
 ## guides/patterns/sujeto-objeto-verbo-in-hindi.html
 - "Sujeto + objeto + verbo" in Hindi: grammar pattern and examples 🧵
@@ -43,4 +19,28 @@
 - 3/ More Turkish patterns: Take the free timed test Learn Turkish fast All patterns
 - 4/ Frequently asked questions: «There is / there isn't…»; with a possessive it means «I have / I don't have». Example: Arabam var.
 - Full details: https://linguaturbo.com/guides/patterns/var-yok-in-turkish.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+
+## guides/patterns/verbo-en-segunda-posicion-in-dutch.html
+- "Verbo en segunda posición" in Dutch: grammar pattern and examples 🧵
+- 1/ The pattern: Verbo en segunda posición
+- 2/ Example: Morgen ga ik naar Amsterdam.
+- 3/ More Dutch patterns: Take the free timed test Learn Dutch fast All patterns
+- 4/ Frequently asked questions: In main clauses the conjugated verb always comes second, even if you start with time or place. Example: Morgen ga ik naar Amsterdam.
+- Full details: https://linguaturbo.com/guides/patterns/verbo-en-segunda-posicion-in-dutch.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+
+## guides/patterns/verbo-in-greek.html
+- "Θέλω να + verbo" in Greek: grammar pattern and examples 🧵
+- 1/ The pattern: Θέλω να + verbo
+- 2/ Example: Θέλω να πάω στην Αθήνα.
+- 3/ More Greek patterns: Take the free timed test Learn Greek fast All patterns
+- 4/ Frequently asked questions: «I want to + verb». Greek has no infinitive: it uses «να» + a conjugated verb. Example: Θέλω να πάω στην Αθήνα.
+- Full details: https://linguaturbo.com/guides/patterns/verbo-in-greek.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+
+## guides/patterns/vorrei-nome-infinito-in-italian.html
+- "Vorrei + nome / infinito" in Italian: grammar pattern and examples 🧵
+- 1/ The pattern: Vorrei + nome / infinito
+- 2/ Example: Vorrei un caffè, per favore.
+- 3/ More Italian patterns: Take the free timed test Learn Italian fast All patterns
+- 4/ Frequently asked questions: Polite way to ask for something ("I would like"). Example: Vorrei un caffè, per favore.
+- Full details: https://linguaturbo.com/guides/patterns/vorrei-nome-infinito-in-italian.html?utm_source=x&utm_medium=social&utm_campaign=hilo
 

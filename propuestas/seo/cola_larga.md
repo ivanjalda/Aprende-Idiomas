@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (en) IELTS preparation examples
-- (en) DELE exam free
-- (en) DELE exam step by step
-- (en) DELE exam for beginners
-- (en) DELE exam price
-- (en) DELE exam best
-- (en) DELE exam pdf
 - (en) DELE exam examples
 - (en) most used spanish phrases step by step
 - (en) most used spanish phrases for beginners
@@ -44,3 +37,10 @@
 - (es) aprender inglés rápido para principiantes
 - (es) aprender inglés rápido precio
 - (es) aprender inglés rápido mejor
+- (es) aprender inglés rápido pdf
+- (es) aprender inglés rápido ejemplos
+- (es) aprender inglés rápido errores comunes
+- (es) cómo aprender idiomas paso a paso
+- (es) cómo aprender idiomas para principiantes
+- (es) cómo aprender idiomas precio
+- (es) cómo aprender idiomas mejor

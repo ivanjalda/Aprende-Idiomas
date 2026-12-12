@@ -1,6 +1,6 @@
 # Muestra de audio en las páginas de idioma
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 

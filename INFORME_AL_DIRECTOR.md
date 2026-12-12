@@ -1,14 +1,14 @@
 # Informe diario al director · LinguaTurbo
 
 — Equipo Babel, LinguaTurbo (reporta a ALTAIR)
-Fecha: 2026-12-11 · Para: ALTAIR
+Fecha: 2026-12-12 · Para: ALTAIR
 
 **Motores en servicio: 209** (existentes 70 + nuevos 139; de ventas 90) · meta 150
 
 ## 1. Ventas y clientes nuevos
 
 - Todavía no hay cifras de altas leídas en los datos del repositorio.
-- Motores de ventas que hoy dejaron trabajo listo: 68 de 95 (propuestas en `propuestas/`).
+- Motores de ventas que hoy dejaron trabajo listo: 69 de 95 (propuestas en `propuestas/`).
 
 ## 2. Las 5 acciones principales para ALTAIR
 
@@ -16,13 +16,14 @@ Fecha: 2026-12-11 · Para: ALTAIR
 2. [VENTAS] Crear página para «cómo aprender idiomas» (es): hoy la mejor es turco.html y solo cubre 66 %.
 3. [VENTAS] Crear página para «IELTS preparación» (es): hoy la mejor es index.html y solo cubre 50 %.
 4. [VENTAS] 18 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
-5. [VENTAS] Reescribir 31 títulos (propuestas en propuestas/titulos_ctr.md).
+5. 1 automatizaciones fallan a menudo: Motores extra.
 
 ## 3. Lo que necesita al dueño
 
 - Verificar el dominio en: Pinterest, Meta (dominio).
 - Perfiles sin dirección en la configuración: instagram, facebook, tiktok, pinterest, youtube, telegram.
 - El podcast ya cumple el formato: darlo de alta en Apple Podcasts, Spotify y Amazon (propuestas/seo/podcast_directorios.md).
+- Correo del dominio sin: DMARC, DKIM (Brevo) (los correos podrían ir a spam).
 
 ## 4. Estado de los motores nuevos
 

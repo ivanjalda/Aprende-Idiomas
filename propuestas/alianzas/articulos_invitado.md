@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-11
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «🇬🇷 Aprende Griego gratis» → enlazar a https://linguaturbo.com/griego.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «🇯🇵 Aprende Japonés gratis» → enlazar a https://linguaturbo.com/japones.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 - Tema: «🇳🇱 Aprende Neerlandés gratis» → enlazar a https://linguaturbo.com/neerlandes.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 - Tema: «🇸🇦 Aprende Árabe (estándar moderno) gratis» → enlazar a https://linguaturbo.com/arabe.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 - Tema: «🇮🇳 Aprende Hindi gratis» → enlazar a https://linguaturbo.com/hindi.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «🇹🇷 Aprende Turco gratis» → enlazar a https://linguaturbo.com/turco.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Certificado EOI (B1, B2, C1, C2): guía completa» → enlazar a https://linguaturbo.com/guias/eoi-certificado.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: aprender inglés rápido](https://www.google.com/search?q=%22escribe+para+nosotros%22+aprender+ingl%C3%A9s+r%C3%A1pido)

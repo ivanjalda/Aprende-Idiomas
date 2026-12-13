@@ -1,41 +1,41 @@
 # Fichas para plataformas externas
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-12
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear la ficha solo con autorización del dueño y sin gastar nada.
 
-## Gumroad · كَانَ en árabe (estándar moderno): significado, ejemplos y pronunciación
-- Título: كَانَ en árabe (estándar moderno): significado, ejemplos y pronunciación — por LinguaTurbo
-- Descripción: «كَانَ» en árabe (estándar moderno): «ser, estar (en pasado: era, estaba)». Ejemplo y más verbos de árabe (estándar moderno), gratis.
-- Capítulos: Significado; Ejemplo; Más verbos de árabe (estándar moderno); Preguntas frecuentes
+## Gumroad · do en inglés: significado, ejemplos y pronunciación
+- Título: do en inglés: significado, ejemplos y pronunciación — por LinguaTurbo
+- Descripción: «do» es un verbo clave de inglés: «hacer (y auxiliar de preguntas)». Mira un ejemplo con traducción y más verbos de inglés. Gratis con LinguaTurbo.
+- Capítulos: Significado; Ejemplo; Más verbos de inglés; Preguntas frecuentes
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/ser-estar-en-pasado-era-estaba-en-arabe-estandar-moderno.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
 
-## Hotmart · كَانَ en árabe (estándar moderno): significado, ejemplos y pronunciación
-- Título: كَانَ en árabe (estándar moderno): significado, ejemplos y pronunciación — por LinguaTurbo
-- Descripción: «كَانَ» en árabe (estándar moderno): «ser, estar (en pasado: era, estaba)». Ejemplo y más verbos de árabe (estándar moderno), gratis.
-- Capítulos: Significado; Ejemplo; Más verbos de árabe (estándar moderno); Preguntas frecuentes
+## Hotmart · do en inglés: significado, ejemplos y pronunciación
+- Título: do en inglés: significado, ejemplos y pronunciación — por LinguaTurbo
+- Descripción: «do» es un verbo clave de inglés: «hacer (y auxiliar de preguntas)». Mira un ejemplo con traducción y más verbos de inglés. Gratis con LinguaTurbo.
+- Capítulos: Significado; Ejemplo; Más verbos de inglés; Preguntas frecuentes
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/ser-estar-en-pasado-era-estaba-en-arabe-estandar-moderno.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
 
-## Amazon KDP · كَانَ en árabe (estándar moderno): significado, ejemplos y pronunciación
-- Título: كَانَ en árabe (estándar moderno): significado, ejemplos y pronunciación — por LinguaTurbo
-- Descripción: «كَانَ» en árabe (estándar moderno): «ser, estar (en pasado: era, estaba)». Ejemplo y más verbos de árabe (estándar moderno), gratis.
-- Capítulos: Significado; Ejemplo; Más verbos de árabe (estándar moderno); Preguntas frecuentes
+## Amazon KDP · do en inglés: significado, ejemplos y pronunciación
+- Título: do en inglés: significado, ejemplos y pronunciación — por LinguaTurbo
+- Descripción: «do» es un verbo clave de inglés: «hacer (y auxiliar de preguntas)». Mira un ejemplo con traducción y más verbos de inglés. Gratis con LinguaTurbo.
+- Capítulos: Significado; Ejemplo; Más verbos de inglés; Preguntas frecuentes
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/ser-estar-en-pasado-era-estaba-en-arabe-estandar-moderno.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
 
-## Udemy · كَانَ en árabe (estándar moderno): significado, ejemplos y pronunciación
-- Título: كَانَ en árabe (estándar moderno): significado, ejemplos y pronunciación — por LinguaTurbo
-- Descripción: «كَانَ» en árabe (estándar moderno): «ser, estar (en pasado: era, estaba)». Ejemplo y más verbos de árabe (estándar moderno), gratis.
-- Capítulos: Significado; Ejemplo; Más verbos de árabe (estándar moderno); Preguntas frecuentes
+## Udemy · do en inglés: significado, ejemplos y pronunciación
+- Título: do en inglés: significado, ejemplos y pronunciación — por LinguaTurbo
+- Descripción: «do» es un verbo clave de inglés: «hacer (y auxiliar de preguntas)». Mira un ejemplo con traducción y más verbos de inglés. Gratis con LinguaTurbo.
+- Capítulos: Significado; Ejemplo; Más verbos de inglés; Preguntas frecuentes
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/ser-estar-en-pasado-era-estaba-en-arabe-estandar-moderno.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
 
-## Etsy · كَانَ en árabe (estándar moderno): significado, ejemplos y pronunciación
-- Título: كَانَ en árabe (estándar moderno): significado, ejemplos y pronunciación — por LinguaTurbo
-- Descripción: «كَانَ» en árabe (estándar moderno): «ser, estar (en pasado: era, estaba)». Ejemplo y más verbos de árabe (estándar moderno), gratis.
-- Capítulos: Significado; Ejemplo; Más verbos de árabe (estándar moderno); Preguntas frecuentes
+## Etsy · do en inglés: significado, ejemplos y pronunciación
+- Título: do en inglés: significado, ejemplos y pronunciación — por LinguaTurbo
+- Descripción: «do» es un verbo clave de inglés: «hacer (y auxiliar de preguntas)». Mira un ejemplo con traducción y más verbos de inglés. Gratis con LinguaTurbo.
+- Capítulos: Significado; Ejemplo; Más verbos de inglés; Preguntas frecuentes
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/ser-estar-en-pasado-era-estaba-en-arabe-estandar-moderno.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
 

@@ -1,8 +1,8 @@
 {
  "fallando": {
   "Motores extra": [
-   16,
-   11
+   18,
+   16
   ]
  },
  "resumen": {
@@ -15,23 +15,23 @@
    0
   ],
   "Kit de motores": [
-   21,
+   22,
    0
   ],
   "Motor diario": [
-   5,
+   6,
    0
   ],
   "Motores extra": [
-   16,
-   11
+   18,
+   16
   ],
   "Motores80 (LinguaTurbo) · 80 motores diarios con autoaprendizaje": [
    3,
    0
   ],
   "pages build and deployment": [
-   48,
+   44,
    0
   ]
  }

@@ -1,6 +1,6 @@
 # Segmentos por interés
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-12
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo con personas que dieron su permiso; baja visible en cada correo.
 

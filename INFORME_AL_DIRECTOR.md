@@ -1,14 +1,14 @@
 # Informe diario al director · LinguaTurbo
 
 — Equipo Babel, LinguaTurbo (reporta a ALTAIR)
-Fecha: 2026-12-12 · Para: ALTAIR
+Fecha: 2026-12-13 · Para: ALTAIR
 
 **Motores en servicio: 209** (existentes 70 + nuevos 139; de ventas 90) · meta 150
 
 ## 1. Ventas y clientes nuevos
 
 - Todavía no hay cifras de altas leídas en los datos del repositorio.
-- Motores de ventas que hoy dejaron trabajo listo: 69 de 95 (propuestas en `propuestas/`).
+- Motores de ventas que hoy dejaron trabajo listo: 68 de 95 (propuestas en `propuestas/`).
 
 ## 2. Las 5 acciones principales para ALTAIR
 
@@ -23,12 +23,11 @@ Fecha: 2026-12-12 · Para: ALTAIR
 - Verificar el dominio en: Pinterest, Meta (dominio).
 - Perfiles sin dirección en la configuración: instagram, facebook, tiktok, pinterest, youtube, telegram.
 - El podcast ya cumple el formato: darlo de alta en Apple Podcasts, Spotify y Amazon (propuestas/seo/podcast_directorios.md).
-- Correo del dominio sin: DMARC, DKIM (Brevo) (los correos podrían ir a spam).
 
 ## 4. Estado de los motores nuevos
 
-- Ejecutados hoy: 134 · bien: 132 · con aviso: 2 · con error: 0
-- Con aviso: i25_anual_vs_mensual, i36_calidad_borradores
+- Ejecutados hoy: 134 · bien: 131 · con aviso: 3 · con error: 0
+- Con aviso: i25_anual_vs_mensual, q35_velocidad_pagespeed, i36_calidad_borradores
 - Cambios aplicados hoy en la web (seguros, sin tocar precios ni pagos): 30
   - aleman.html: og:site_name para Rich Pins
   - arabe.html: og:site_name para Rich Pins
@@ -39,7 +38,7 @@ Fecha: 2026-12-12 · Para: ALTAIR
 
 ## 5. Autoaprendizaje
 
-- La puntuación empieza cuando cada motor acumula 5 ejecuciones.
-- Evolución: datos insuficientes: la puntuación necesita al menos 5 ejecuciones por motor (ver `propuestas/EVOLUCION.md`)
+- Nota media de utilidad: 62/100 · peores: v03_faq_schema, v15_embudo_mapa, v23_prueba_social
+- Evolución: 6 propuestas (ver `propuestas/EVOLUCION.md`)
 
 — Equipo Babel, LinguaTurbo (reporta a ALTAIR)

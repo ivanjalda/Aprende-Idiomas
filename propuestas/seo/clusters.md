@@ -1,6 +1,6 @@
 # Grupos de contenido
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-12
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -16,10 +16,10 @@ Eje sugerido: guias/verbos/decir-en-arabe-estandar-moderno.html
 ## pronunciación (30 páginas)
 Eje sugerido: guias/verbos/decir-en-arabe-estandar-moderno.html
 
-## meaning (30 páginas)
+## pronunciation (30 páginas)
 Eje sugerido: guides/verbs/be-identity-in-mandarin-chinese.html
 
-## pronunciation (30 páginas)
+## meaning (30 páginas)
 Eje sugerido: guides/verbs/be-identity-in-mandarin-chinese.html
 
 ## gratis (18 páginas)

@@ -1,6 +1,6 @@
 # Resultados que nadie lee
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-12
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -82,6 +82,7 @@ Se cuentan como leídos si el informe, los scripts del director o las automatiza
 - propuestas/social/reciclaje.md
 - propuestas/social/rich_pins.md
 - propuestas/social/tiktok_guiones.md
+- propuestas/titulos_ctr.md
 - data/motores80/ancho_completo.json
 - data/motores80/asuntos_ab.json
 - data/motores80/backlinks.json

@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-12
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (en) DELE exam examples
-- (en) most used spanish phrases step by step
-- (en) most used spanish phrases for beginners
-- (en) most used spanish phrases price
-- (en) most used spanish phrases best
-- (en) most used spanish phrases examples
-- (en) most used spanish phrases common mistakes
 - (en) learn french from scratch step by step
 - (en) learn french from scratch for beginners
 - (en) learn french from scratch price
@@ -44,3 +37,10 @@
 - (es) cómo aprender idiomas para principiantes
 - (es) cómo aprender idiomas precio
 - (es) cómo aprender idiomas mejor
+- (es) cómo aprender idiomas pdf
+- (es) cómo aprender idiomas errores comunes
+- (es) IELTS preparación gratis
+- (es) IELTS preparación paso a paso
+- (es) IELTS preparación para principiantes
+- (es) IELTS preparación precio
+- (es) IELTS preparación mejor

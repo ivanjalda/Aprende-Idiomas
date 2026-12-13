@@ -1,127 +1,127 @@
 {
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "pildora": {
-  "idioma": "en",
-  "flag": "🇬🇧",
+  "idioma": "es",
+  "flag": "🇪🇸",
   "nombre": {
-   "es": "Inglés",
-   "en": "English"
+   "es": "Español",
+   "en": "Spanish"
   },
   "verbo": {
-   "w": "know",
-   "pron": "nóu",
-   "es": "saber / conocer",
-   "en": "to know",
-   "ex": "I don't know the answer.",
-   "ex_es": "No sé la respuesta.",
-   "ex_en": "I don't know the answer."
+   "w": "ser",
+   "pron": "sehr",
+   "es": "ser (identidad, origen)",
+   "en": "to be (identity, origin)",
+   "ex": "Soy de Madrid.",
+   "ex_es": "Soy de Madrid.",
+   "ex_en": "I'm from Madrid."
   },
   "frase": {
-   "w": "I don't understand",
-   "pron": "ai dóunt anderstánd",
-   "es": "No entiendo",
-   "en": "I don't understand"
+   "w": "Me llamo...",
+   "pron": "meh YAH-moh",
+   "es": "Me llamo...",
+   "en": "My name is..."
   },
   "truco": {
-   "es": "Usa los cognados: muchas palabras en -ción terminan en -tion (nación → nation) y en -dad en -ty (ciudad → city), pero se pronuncian distinto.",
-   "en": "Use cognates: many Spanish words in -ción end in -tion in English (nation) and -dad becomes -ty (city), but pronunciation differs."
+   "es": "El sujeto casi siempre se omite porque la terminación del verbo ya indica quién es: \"hablo\" ya significa \"yo hablo\".",
+   "en": "The subject is usually dropped because the verb ending already shows who it is: \"hablo\" already means \"I speak\"."
   },
   "tecnica": {
-   "id": "hablar-dia-uno",
+   "id": "frecuencia",
    "titulo": {
-    "es": "Habla desde el primer día",
-    "en": "Speak from day one"
+    "es": "Lo más usado primero (80/20)",
+    "en": "Most frequent first (80/20)"
    },
    "resumen": {
-    "es": "No esperes a 'saber suficiente'. Habla desde el primer día con frases hechas, aunque sea contigo mismo.",
-    "en": "Don't wait to 'know enough'. Speak from day one with set phrases, even to yourself."
+    "es": "Unas pocas palabras forman la mayor parte de lo que se dice cada día. Apréndelas primero y entenderás mucho muy rápido.",
+    "en": "A few words make up most of what people say every day. Learn them first and you'll understand a lot very fast."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "You're welcome",
-   "pron": "iur uélcam",
-   "es": "De nada",
-   "en": "You're welcome"
+   "w": "Thank you",
+   "pron": "zénk iu",
+   "es": "Gracias",
+   "en": "Thank you"
   },
   "es": {
-   "w": "Por favor",
-   "pron": "por fah-BOR",
+   "w": "Gracias",
+   "pron": "GRAH-syahs",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  "fr": {
+   "w": "Bonsoir",
+   "pron": "bonsuár",
+   "es": "Buenas tardes / Buenas noches",
+   "en": "Good evening"
+  },
+  "de": {
+   "w": "Danke",
+   "pron": "dánke",
+   "es": "Gracias",
+   "en": "Thank you"
+  },
+  "it": {
+   "w": "Per favore",
+   "pron": "per favóre",
    "es": "Por favor",
    "en": "Please"
   },
-  "fr": {
-   "w": "aller",
-   "pron": "alé",
-   "es": "ir",
-   "en": "to go"
-  },
-  "de": {
-   "w": "Tschüss",
-   "pron": "chüs",
-   "es": "Adiós (informal)",
-   "en": "Bye"
-  },
-  "it": {
-   "w": "Sì / No",
-   "pron": "si / no",
-   "es": "Sí / No",
-   "en": "Yes / No"
-  },
   "pt": {
-   "w": "Fala espanhol?",
-   "pron": "fála españól",
-   "es": "¿Habla español?",
-   "en": "Do you speak Spanish?"
+   "w": "Bom dia",
+   "pron": "bon día (nasal)",
+   "es": "Buenos días",
+   "en": "Good morning"
   },
   "zh": {
-   "w": "请再说一遍",
-   "pron": "qǐng zài shuō yí biàn",
-   "es": "Repita, por favor",
-   "en": "Please say it again"
+   "w": "对不起",
+   "pron": "duìbuqǐ",
+   "es": "Lo siento / Perdón",
+   "en": "I'm sorry"
   },
   "ja": {
-   "w": "ありがとうございます",
-   "pron": "arigatō gozaimasu",
-   "es": "Muchas gracias",
-   "en": "Thank you very much"
+   "w": "英語を話せますか",
+   "pron": "eigo o hanasemasu ka",
+   "es": "¿Habla inglés?",
+   "en": "Do you speak English?"
   },
   "ko": {
-   "w": "알다",
-   "pron": "alda",
+   "w": "만나서 반갑습니다",
+   "pron": "mannaseo bangapseumnida",
+   "es": "Encantado de conocerle",
+   "en": "Pleased to meet you"
+  },
+  "ar": {
+   "w": "عَرَفَ",
+   "pron": "'arafa",
    "es": "saber, conocer",
    "en": "to know"
   },
-  "ar": {
-   "w": "فَعَلَ",
-   "pron": "fa'ala",
-   "es": "hacer",
-   "en": "to do"
-  },
   "ru": {
-   "w": "Нет",
-   "pron": "niet",
-   "es": "No",
-   "en": "No"
+   "w": "До свидания",
+   "pron": "da svidánia",
+   "es": "Adiós",
+   "en": "Goodbye"
   },
   "hi": {
-   "w": "माफ़ कीजिए",
-   "pron": "maaf kíijie",
-   "es": "Perdone / Disculpe",
-   "en": "Excuse me / Sorry"
+   "w": "मैं ठीक हूँ",
+   "pron": "main thiik huun",
+   "es": "Estoy bien",
+   "en": "I'm fine"
   },
   "tr": {
-   "w": "almak",
-   "pron": "almák",
-   "es": "tomar / comprar",
-   "en": "to take / to buy"
+   "w": "konuşmak",
+   "pron": "konushmák",
+   "es": "hablar",
+   "en": "to speak"
   },
   "nl": {
-   "w": "Ik heet …",
-   "pron": "ik heet",
-   "es": "Me llamo…",
-   "en": "My name is…"
+   "w": "zullen",
+   "pron": "zúlen",
+   "es": "futuro (auxiliar)",
+   "en": "shall / will"
   },
   "el": {
    "w": "Τι κάνετε;",
@@ -131,16 +131,16 @@
   }
  },
  "articulo": {
-  "fecha": "2026-12-12",
-  "idioma": "en",
-  "flag": "🇬🇧",
+  "fecha": "2026-12-13",
+  "idioma": "es",
+  "flag": "🇪🇸",
   "titulo": {
-   "es": "Inglés en 3 velocidades: tu plan para empezar hoy",
-   "en": "English at 3 speeds: your plan to start today"
+   "es": "Español en 3 velocidades: tu plan para empezar hoy",
+   "en": "Spanish at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇬🇧 Hoy toca Inglés. El inglés es el idioma más usado del mundo en negocios, ciencia, internet y turismo. Lo hablan aproximadamente 1.500 millones de personas entre nativos y quienes lo usan como segunda lengua (cifra aproximada). Su gramática es sencilla para un hispanohablante, pero la pronunciación y la ortografía requieren práctica.\n\nEmpieza por los verbos que más se usan: be, have, do, say, go. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente simple y preguntas con do/does; semana 3: pasado simple y futuro con \"going to\" y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en inglés y repaso con tarjetas.\n\nPlan medio (90 días): Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y presente simple y preguntas con do/does); mes 2: pasado simple y futuro con \"going to\", podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en inglés.\n\nPlan tranquilo (6 meses): Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en inglés; en los meses 5 y 6, hablar al menos una vez por semana.\n\nExámenes oficiales: B1 Preliminary (PET), B2 First (FCE), C1 Advanced (CAE), C2 Proficiency (CPE).",
-   "en": "🇬🇧 Today's language is English. English is the world's most used language for business, science, the internet and tourism. It is spoken by approximately 1.5 billion people counting native and second-language speakers (approximate figure). Its grammar is simple for Spanish speakers, but pronunciation and spelling take practice.\n\nStart with the most used verbs: be, have, do, say, go. With them you can already build hundreds of sentences.\n\nFast plan (30 days): Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: present simple and questions with do/does; week 3: past simple and the future with \"going to\" and survival phrases; week 4: 15-20 minutes of daily conversation in English and flashcard review.\n\nMedium plan (90 days): 90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and present simple and questions with do/does); month 2: past simple and the future with \"going to\", podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with English subtitles.\n\nRelaxed plan (6 months): Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in English; in months 5 and 6, speak at least once a week.\n\nOfficial exams: B1 Preliminary (PET), B2 First (FCE), C1 Advanced (CAE), C2 Proficiency (CPE)."
+   "es": "🇪🇸 Hoy toca Español. El español es una de las lenguas con más hablantes nativos del mundo y es lengua oficial en una veintena de países. Lo hablan aproximadamente 600 millones de personas (cifra aproximada). Se lee casi siempre como se escribe, lo que lo hace muy accesible para empezar a hablar pronto.\n\nEmpieza por los verbos que más se usan: ser, estar, tener, hacer, poder. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente de los verbos regulares y ser/estar; semana 3: pretérito indefinido y futuro con \"ir a\" y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en español y repaso con tarjetas.\n\nPlan medio (90 días): Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y presente de los verbos regulares y ser/estar); mes 2: pretérito indefinido y futuro con \"ir a\", podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en español.\n\nPlan tranquilo (6 meses): Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en español; en los meses 5 y 6, hablar al menos una vez por semana.\n\nExámenes oficiales: DELE (Diplomas de Español como Lengua Extranjera), SIELE (Servicio Internacional de Evaluación de la Lengua Española), Certificado de la Escuela Oficial de Idiomas (EOI) - Español para extranjeros, AP Spanish Language and Culture.",
+   "en": "🇪🇸 Today's language is Spanish. Spanish is one of the languages with the most native speakers in the world and is official in around twenty countries. It is spoken by approximately 600 million people (approximate figure). It is almost always read as it is written, which makes it very accessible for speaking early.\n\nStart with the most used verbs: ser, estar, tener, hacer, poder. With them you can already build hundreds of sentences.\n\nFast plan (30 days): Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: regular present tense and ser/estar; week 3: the preterite and the future with \"ir a\" and survival phrases; week 4: 15-20 minutes of daily conversation in Spanish and flashcard review.\n\nMedium plan (90 days): 90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and regular present tense and ser/estar); month 2: the preterite and the future with \"ir a\", podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with Spanish subtitles.\n\nRelaxed plan (6 months): Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in Spanish; in months 5 and 6, speak at least once a week.\n\nOfficial exams: DELE (Diplomas de Español como Lengua Extranjera), SIELE (Servicio Internacional de Evaluación de la Lengua Española), Certificado de la Escuela Oficial de Idiomas (EOI) - Español para extranjeros, AP Spanish Language and Culture."
   }
  }
 }

@@ -1,128 +1,138 @@
 {
- "fecha": "2026-12-12",
- "idioma": "ja",
- "flag": "🇯🇵",
+ "fecha": "2026-12-13",
+ "idioma": "ko",
+ "flag": "🇰🇷",
  "nombre": {
-  "es": "Japonés",
-  "en": "Japanese"
+  "es": "Coreano",
+  "en": "Korean"
  },
  "preguntas": [
   {
-   "w": "食べる",
-   "pron": "taberu",
+   "w": "없다",
+   "pron": "eopda",
    "opciones": [
     {
-     "es": "Buenas noches (saludo)",
-     "en": "Good evening",
+     "es": "Encantado (primera vez que nos vemos)",
+     "en": "Nice to meet you (first meeting)",
      "ok": false
     },
     {
-     "es": "Encantado (al conocer a alguien)",
-     "en": "Nice to meet you",
-     "ok": false
-    },
-    {
-     "es": "comer",
-     "en": "to eat",
-     "ok": true
-    }
-   ]
-  },
-  {
-   "w": "お会計お願いします",
-   "pron": "okaikei onegai shimasu",
-   "opciones": [
-    {
-     "es": "Deme esto, por favor",
-     "en": "This one, please",
-     "ok": false
-    },
-    {
-     "es": "poder, saber hacer",
-     "en": "can, to be able to",
-     "ok": false
-    },
-    {
-     "es": "La cuenta, por favor",
-     "en": "The check, please",
+     "es": "no haber; no tener",
+     "en": "there isn't; not to have",
      "ok": true
     },
     {
-     "es": "convertirse en, llegar a ser",
-     "en": "to become",
+     "es": "Adiós (a quien se queda)",
+     "en": "Goodbye (to someone staying)",
+     "ok": false
+    },
+    {
+     "es": "gustar",
+     "en": "to like",
      "ok": false
     }
    ]
   },
   {
-   "w": "これをください",
-   "pron": "kore o kudasai",
+   "w": "미안해요",
+   "pron": "mianhaeyo",
    "opciones": [
     {
-     "es": "Muchas gracias",
-     "en": "Thank you very much",
+     "es": "¿Cómo te llamas?",
+     "en": "What's your name?",
      "ok": false
     },
     {
-     "es": "Deme esto, por favor",
-     "en": "This one, please",
-     "ok": true
-    },
-    {
-     "es": "Hola / Buenas tardes",
-     "en": "Hello / Good afternoon",
-     "ok": false
-    },
-    {
-     "es": "comer",
-     "en": "to eat",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "いる",
-   "pron": "iru",
-   "opciones": [
-    {
-     "es": "haber, estar (personas y animales)",
-     "en": "to exist, to be (people and animals)",
-     "ok": true
-    },
-    {
-     "es": "Sí / No",
-     "en": "Yes / No",
-     "ok": false
-    },
-    {
-     "es": "Un placer / Cuento con usted",
-     "en": "Pleased to meet you / I appreciate your help",
+     "es": "beber",
+     "en": "to drink",
      "ok": false
     },
     {
      "es": "convertirse en, llegar a ser",
      "en": "to become",
      "ok": false
+    },
+    {
+     "es": "Perdón (menos formal)",
+     "en": "Sorry (less formal)",
+     "ok": true
     }
    ]
   },
   {
-   "w": "さようなら",
-   "pron": "sayōnara",
+   "w": "보다",
+   "pron": "boda",
    "opciones": [
     {
-     "es": "Perdone / Disculpe",
-     "en": "Excuse me / Sorry",
-     "ok": false
-    },
-    {
-     "es": "Adiós",
-     "en": "Goodbye",
+     "es": "ver, mirar",
+     "en": "to see, to watch",
      "ok": true
     },
     {
-     "es": "Lo siento",
-     "en": "I'm sorry",
+     "es": "no haber; no tener",
+     "en": "there isn't; not to have",
+     "ok": false
+    },
+    {
+     "es": "Adiós (a quien se queda)",
+     "en": "Goodbye (to someone staying)",
+     "ok": false
+    },
+    {
+     "es": "saber, conocer",
+     "en": "to know",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "하다",
+   "pron": "hada",
+   "opciones": [
+    {
+     "es": "Encantado (primera vez que nos vemos)",
+     "en": "Nice to meet you (first meeting)",
+     "ok": false
+    },
+    {
+     "es": "¿Cómo te llamas?",
+     "en": "What's your name?",
+     "ok": false
+    },
+    {
+     "es": "hacer",
+     "en": "to do",
+     "ok": true
+    },
+    {
+     "es": "gustar",
+     "en": "to like",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "먹다",
+   "pron": "meokda",
+   "opciones": [
+    {
+     "es": "comer",
+     "en": "to eat",
+     "ok": true
+    },
+    {
+     "es": "No he entendido",
+     "en": "I didn't understand",
+     "ok": false
+    },
+    {
+     "es": "Deme esto, por favor",
+     "en": "This one, please",
+     "ok": false
+    },
+    {
+     "es": "Yo soy...",
+     "en": "I am...",
      "ok": false
     }
    ]

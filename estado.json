@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-12-13 21:24 UTC",
+ "ultima_ejecucion": "2026-12-14 08:17 UTC",
  "web": "https://linguaturbo.com/",
  "motores": [
   {
@@ -14,14 +14,14 @@
    "es": "Revisor y autocorrección",
    "en": "Checker and self-repair",
    "ok": true,
-   "dato": "3 avisos"
+   "dato": "6 avisos"
   },
   {
    "id": "pildora",
    "es": "Píldora y artículo del día",
    "en": "Daily pill and article",
    "ok": true,
-   "dato": "2026-12-13"
+   "dato": "2026-12-14"
   },
   {
    "id": "redes",
@@ -68,10 +68,10 @@
   "idiomas": 15,
   "tecnicas": 12,
   "recursos": 16,
-  "articulos": 15
+  "articulos": 16
  },
  "telegram": {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "es": null,
   "en": null,
   "premium": null
@@ -85,15 +85,35 @@
   {
    "nivel": "pendiente",
    "idioma": "-",
+   "texto": "enlace que no responde: https://www.cervantes.es"
+  },
+  {
+   "nivel": "pendiente",
+   "idioma": "-",
    "texto": "enlace que no responde: https://www.cnavt.org"
   },
   {
    "nivel": "pendiente",
    "idioma": "-",
+   "texto": "enlace que no responde: https://www.trinitycollege.com"
+  },
+  {
+   "nivel": "pendiente",
+   "idioma": "-",
    "texto": "enlace que no responde: https://www.unistrapg.it"
+  },
+  {
+   "nivel": "pendiente",
+   "idioma": "-",
+   "texto": "Telegram aun sin conectar (faltan las llaves del bot)"
   }
  ],
  "ejecuciones": [
+  {
+   "cuando": "2026-12-14 08:17 UTC",
+   "ok": true,
+   "avisos": 6
+  },
   {
    "cuando": "2026-12-13 21:24 UTC",
    "ok": true,
@@ -238,11 +258,6 @@
    "cuando": "2026-12-04 14:43 UTC",
    "ok": true,
    "avisos": 6
-  },
-  {
-   "cuando": "2026-12-03 19:58 UTC",
-   "ok": true,
-   "avisos": 5
   }
  ]
 }

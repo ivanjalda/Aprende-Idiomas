@@ -1,121 +1,121 @@
 {
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "pildora": {
-  "idioma": "es",
-  "flag": "🇪🇸",
+  "idioma": "fr",
+  "flag": "🇫🇷",
   "nombre": {
-   "es": "Español",
-   "en": "Spanish"
+   "es": "Francés",
+   "en": "French"
   },
   "verbo": {
-   "w": "ser",
-   "pron": "sehr",
-   "es": "ser (identidad, origen)",
-   "en": "to be (identity, origin)",
-   "ex": "Soy de Madrid.",
-   "ex_es": "Soy de Madrid.",
-   "ex_en": "I'm from Madrid."
+   "w": "être",
+   "pron": "etr",
+   "es": "ser / estar",
+   "en": "to be",
+   "ex": "Je suis fatigué.",
+   "ex_es": "Estoy cansado.",
+   "ex_en": "I am tired."
   },
   "frase": {
-   "w": "Me llamo...",
-   "pron": "meh YAH-moh",
+   "w": "Je m'appelle...",
+   "pron": "ye mapél",
    "es": "Me llamo...",
    "en": "My name is..."
   },
   "truco": {
-   "es": "El sujeto casi siempre se omite porque la terminación del verbo ya indica quién es: \"hablo\" ya significa \"yo hablo\".",
-   "en": "The subject is usually dropped because the verb ending already shows who it is: \"hablo\" already means \"I speak\"."
+   "es": "Practica las vocales nasales (on, an, in) y la \"u\" francesa: di \"i\" poniendo los labios como para decir \"u\".",
+   "en": "Practise nasal vowels (on, an, in) and the French \"u\": say \"ee\" with your lips rounded as for \"oo\"."
   },
   "tecnica": {
-   "id": "frecuencia",
+   "id": "chunking",
    "titulo": {
-    "es": "Lo más usado primero (80/20)",
-    "en": "Most frequent first (80/20)"
+    "es": "Aprender en bloques (chunks)",
+    "en": "Learning in chunks"
    },
    "resumen": {
-    "es": "Unas pocas palabras forman la mayor parte de lo que se dice cada día. Apréndelas primero y entenderás mucho muy rápido.",
-    "en": "A few words make up most of what people say every day. Learn them first and you'll understand a lot very fast."
+    "es": "No aprendas palabras sueltas: aprende frases enteras listas para usar. El cerebro las guarda como una sola pieza.",
+    "en": "Don't learn isolated words: learn whole ready-to-use phrases. The brain stores them as one piece."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "Thank you",
-   "pron": "zénk iu",
-   "es": "Gracias",
-   "en": "Thank you"
+   "w": "What's your name?",
+   "pron": "uóts iur néim",
+   "es": "¿Cómo te llamas?",
+   "en": "What's your name?"
   },
   "es": {
-   "w": "Gracias",
-   "pron": "GRAH-syahs",
-   "es": "Gracias",
-   "en": "Thank you"
+   "w": "De nada",
+   "pron": "deh NAH-dah",
+   "es": "De nada",
+   "en": "You're welcome"
   },
   "fr": {
-   "w": "Bonsoir",
-   "pron": "bonsuár",
-   "es": "Buenas tardes / Buenas noches",
-   "en": "Good evening"
+   "w": "prendre",
+   "pron": "prandr",
+   "es": "tomar / coger",
+   "en": "to take"
   },
   "de": {
-   "w": "Danke",
-   "pron": "dánke",
-   "es": "Gracias",
-   "en": "Thank you"
+   "w": "Auf Wiedersehen",
+   "pron": "auf víderseen",
+   "es": "Adiós (formal)",
+   "en": "Goodbye"
   },
   "it": {
-   "w": "Per favore",
-   "pron": "per favóre",
-   "es": "Por favor",
-   "en": "Please"
+   "w": "fare",
+   "pron": "fáre",
+   "es": "hacer",
+   "en": "to do / to make"
   },
   "pt": {
-   "w": "Bom dia",
-   "pron": "bon día (nasal)",
+   "w": "Muito prazer",
+   "pron": "múintu prasér",
+   "es": "Mucho gusto",
+   "en": "Nice to meet you"
+  },
+  "zh": {
+   "w": "没关系",
+   "pron": "méi guānxi",
+   "es": "No pasa nada",
+   "en": "It's okay / No problem"
+  },
+  "ja": {
+   "w": "おはようございます",
+   "pron": "ohayō gozaimasu",
    "es": "Buenos días",
    "en": "Good morning"
   },
-  "zh": {
-   "w": "对不起",
-   "pron": "duìbuqǐ",
-   "es": "Lo siento / Perdón",
-   "en": "I'm sorry"
+  "ko": {
+   "w": "주다",
+   "pron": "juda",
+   "es": "dar",
+   "en": "to give"
   },
-  "ja": {
-   "w": "英語を話せますか",
-   "pron": "eigo o hanasemasu ka",
+  "ar": {
+   "w": "تَكَلَّمَ",
+   "pron": "takallama",
+   "es": "hablar",
+   "en": "to speak"
+  },
+  "ru": {
+   "w": "Вы говорите по-английски?",
+   "pron": "vi gavaríte pa-anglíiski",
    "es": "¿Habla inglés?",
    "en": "Do you speak English?"
   },
-  "ko": {
-   "w": "만나서 반갑습니다",
-   "pron": "mannaseo bangapseumnida",
-   "es": "Encantado de conocerle",
-   "en": "Pleased to meet you"
-  },
-  "ar": {
-   "w": "عَرَفَ",
-   "pron": "'arafa",
-   "es": "saber, conocer",
-   "en": "to know"
-  },
-  "ru": {
-   "w": "До свидания",
-   "pron": "da svidánia",
-   "es": "Adiós",
-   "en": "Goodbye"
-  },
   "hi": {
-   "w": "मैं ठीक हूँ",
-   "pron": "main thiik huun",
-   "es": "Estoy bien",
-   "en": "I'm fine"
+   "w": "आना",
+   "pron": "aanaa",
+   "es": "venir",
+   "en": "to come"
   },
   "tr": {
-   "w": "konuşmak",
-   "pron": "konushmák",
-   "es": "hablar",
-   "en": "to speak"
+   "w": "Hayır",
+   "pron": "háyer (h suave)",
+   "es": "No",
+   "en": "No"
   },
   "nl": {
    "w": "zullen",
@@ -124,23 +124,23 @@
    "en": "shall / will"
   },
   "el": {
-   "w": "Τι κάνετε;",
-   "pron": "ti kánete",
-   "es": "¿Cómo está usted?",
-   "en": "How are you? (formal)"
+   "w": "Πόσο κάνει;",
+   "pron": "póso káni",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much is it?"
   }
  },
  "articulo": {
-  "fecha": "2026-12-13",
-  "idioma": "es",
-  "flag": "🇪🇸",
+  "fecha": "2026-12-14",
+  "idioma": "fr",
+  "flag": "🇫🇷",
   "titulo": {
-   "es": "Español en 3 velocidades: tu plan para empezar hoy",
-   "en": "Spanish at 3 speeds: your plan to start today"
+   "es": "Francés en 3 velocidades: tu plan para empezar hoy",
+   "en": "French at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇪🇸 Hoy toca Español. El español es una de las lenguas con más hablantes nativos del mundo y es lengua oficial en una veintena de países. Lo hablan aproximadamente 600 millones de personas (cifra aproximada). Se lee casi siempre como se escribe, lo que lo hace muy accesible para empezar a hablar pronto.\n\nEmpieza por los verbos que más se usan: ser, estar, tener, hacer, poder. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente de los verbos regulares y ser/estar; semana 3: pretérito indefinido y futuro con \"ir a\" y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en español y repaso con tarjetas.\n\nPlan medio (90 días): Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y presente de los verbos regulares y ser/estar); mes 2: pretérito indefinido y futuro con \"ir a\", podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en español.\n\nPlan tranquilo (6 meses): Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en español; en los meses 5 y 6, hablar al menos una vez por semana.\n\nExámenes oficiales: DELE (Diplomas de Español como Lengua Extranjera), SIELE (Servicio Internacional de Evaluación de la Lengua Española), Certificado de la Escuela Oficial de Idiomas (EOI) - Español para extranjeros, AP Spanish Language and Culture.",
-   "en": "🇪🇸 Today's language is Spanish. Spanish is one of the languages with the most native speakers in the world and is official in around twenty countries. It is spoken by approximately 600 million people (approximate figure). It is almost always read as it is written, which makes it very accessible for speaking early.\n\nStart with the most used verbs: ser, estar, tener, hacer, poder. With them you can already build hundreds of sentences.\n\nFast plan (30 days): Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: regular present tense and ser/estar; week 3: the preterite and the future with \"ir a\" and survival phrases; week 4: 15-20 minutes of daily conversation in Spanish and flashcard review.\n\nMedium plan (90 days): 90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and regular present tense and ser/estar); month 2: the preterite and the future with \"ir a\", podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with Spanish subtitles.\n\nRelaxed plan (6 months): Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in Spanish; in months 5 and 6, speak at least once a week.\n\nOfficial exams: DELE (Diplomas de Español como Lengua Extranjera), SIELE (Servicio Internacional de Evaluación de la Lengua Española), Certificado de la Escuela Oficial de Idiomas (EOI) - Español para extranjeros, AP Spanish Language and Culture."
+   "es": "🇫🇷 Hoy toca Francés. El francés se habla en Europa, América y gran parte de África, y es lengua oficial de la ONU y de la Unión Europea. Lo hablan aproximadamente 320 millones de personas (cifra aproximada). Comparte mucho vocabulario con el español, aunque su pronunciación y ortografía requieren atención.\n\nEmpieza por los verbos que más se usan: être, avoir, faire, dire, aller. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente de être, avoir y los verbos en -er; semana 3: passé composé y futuro con \"aller\" y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en francés y repaso con tarjetas.\n\nPlan medio (90 días): Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y presente de être, avoir y los verbos en -er); mes 2: passé composé y futuro con \"aller\", podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en francés.\n\nPlan tranquilo (6 meses): Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en francés; en los meses 5 y 6, hablar al menos una vez por semana.\n\nExámenes oficiales: DELF (Diplôme d'études en langue française), DALF (Diplôme approfondi de langue française), TCF (Test de connaissance du français), Certificado de la Escuela Oficial de Idiomas (EOI) - Francés.",
+   "en": "🇫🇷 Today's language is French. French is spoken in Europe, the Americas and much of Africa, and is an official language of the UN and the European Union. It is spoken by approximately 320 million people (approximate figure). It shares a lot of vocabulary with Spanish, although its pronunciation and spelling need attention.\n\nStart with the most used verbs: être, avoir, faire, dire, aller. With them you can already build hundreds of sentences.\n\nFast plan (30 days): Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: present tense of être, avoir and -er verbs; week 3: the passé composé and the future with \"aller\" and survival phrases; week 4: 15-20 minutes of daily conversation in French and flashcard review.\n\nMedium plan (90 days): 90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and present tense of être, avoir and -er verbs); month 2: the passé composé and the future with \"aller\", podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with French subtitles.\n\nRelaxed plan (6 months): Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in French; in months 5 and 6, speak at least once a week.\n\nOfficial exams: DELF (Diplôme d'études en langue française), DALF (Diplôme approfondi de langue française), TCF (Test de connaissance du français), Certificado de la Escuela Oficial de Idiomas (EOI) - Francés."
   }
  }
 }

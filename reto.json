@@ -1,138 +1,133 @@
 {
- "fecha": "2026-12-13",
- "idioma": "ko",
- "flag": "🇰🇷",
+ "fecha": "2026-12-14",
+ "idioma": "ar",
+ "flag": "🇸🇦",
  "nombre": {
-  "es": "Coreano",
-  "en": "Korean"
+  "es": "Árabe (estándar moderno)",
+  "en": "Arabic (Modern Standard)"
  },
  "preguntas": [
   {
-   "w": "없다",
-   "pron": "eopda",
+   "w": "كَانَ",
+   "pron": "kaana",
    "opciones": [
     {
-     "es": "Encantado (primera vez que nos vemos)",
-     "en": "Nice to meet you (first meeting)",
-     "ok": false
-    },
-    {
-     "es": "no haber; no tener",
-     "en": "there isn't; not to have",
-     "ok": true
-    },
-    {
-     "es": "Adiós (a quien se queda)",
-     "en": "Goodbye (to someone staying)",
-     "ok": false
-    },
-    {
-     "es": "gustar",
-     "en": "to like",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "미안해요",
-   "pron": "mianhaeyo",
-   "opciones": [
-    {
-     "es": "¿Cómo te llamas?",
-     "en": "What's your name?",
-     "ok": false
-    },
-    {
-     "es": "beber",
-     "en": "to drink",
-     "ok": false
-    },
-    {
-     "es": "convertirse en, llegar a ser",
-     "en": "to become",
-     "ok": false
-    },
-    {
-     "es": "Perdón (menos formal)",
-     "en": "Sorry (less formal)",
-     "ok": true
-    }
-   ]
-  },
-  {
-   "w": "보다",
-   "pron": "boda",
-   "opciones": [
-    {
-     "es": "ver, mirar",
-     "en": "to see, to watch",
-     "ok": true
-    },
-    {
-     "es": "no haber; no tener",
-     "en": "there isn't; not to have",
-     "ok": false
-    },
-    {
-     "es": "Adiós (a quien se queda)",
-     "en": "Goodbye (to someone staying)",
-     "ok": false
-    },
-    {
-     "es": "saber, conocer",
-     "en": "to know",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "하다",
-   "pron": "hada",
-   "opciones": [
-    {
-     "es": "Encantado (primera vez que nos vemos)",
-     "en": "Nice to meet you (first meeting)",
-     "ok": false
-    },
-    {
-     "es": "¿Cómo te llamas?",
-     "en": "What's your name?",
+     "es": "Por favor",
+     "en": "Please",
      "ok": false
     },
     {
      "es": "hacer",
      "en": "to do",
+     "ok": false
+    },
+    {
+     "es": "ser, estar (en pasado: era, estaba)",
+     "en": "to be (past: was)",
      "ok": true
     },
     {
-     "es": "gustar",
-     "en": "to like",
+     "es": "hablar",
+     "en": "to speak",
      "ok": false
     }
    ]
   },
   {
-   "w": "먹다",
-   "pron": "meokda",
+   "w": "قَالَ",
+   "pron": "qaala",
    "opciones": [
+    {
+     "es": "decir",
+     "en": "to say",
+     "ok": true
+    },
+    {
+     "es": "Gracias",
+     "en": "Thank you",
+     "ok": false
+    },
+    {
+     "es": "ir",
+     "en": "to go",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "الحساب من فضلك",
+   "pron": "al-hisaab min fadlak",
+   "opciones": [
+    {
+     "es": "Por favor",
+     "en": "Please",
+     "ok": false
+    },
+    {
+     "es": "La cuenta, por favor",
+     "en": "The check, please",
+     "ok": true
+    },
+    {
+     "es": "De nada / Perdón",
+     "en": "You're welcome / Excuse me",
+     "ok": false
+    },
+    {
+     "es": "leer",
+     "en": "to read",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "تَكَلَّمَ",
+   "pron": "takallama",
+   "opciones": [
+    {
+     "es": "Por favor",
+     "en": "Please",
+     "ok": false
+    },
+    {
+     "es": "Hola (la paz sea con vosotros)",
+     "en": "Hello (peace be upon you)",
+     "ok": false
+    },
+    {
+     "es": "hablar",
+     "en": "to speak",
+     "ok": true
+    },
+    {
+     "es": "¿Dónde está el baño?",
+     "en": "Where is the bathroom?",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "أَكَلَ",
+   "pron": "akala",
+   "opciones": [
+    {
+     "es": "¿Cuánto cuesta?",
+     "en": "How much is it?",
+     "ok": false
+    },
     {
      "es": "comer",
      "en": "to eat",
      "ok": true
     },
     {
-     "es": "No he entendido",
-     "en": "I didn't understand",
+     "es": "leer",
+     "en": "to read",
      "ok": false
     },
     {
-     "es": "Deme esto, por favor",
-     "en": "This one, please",
-     "ok": false
-    },
-    {
-     "es": "Yo soy...",
-     "en": "I am...",
+     "es": "beber",
+     "en": "to drink",
      "ok": false
     }
    ]

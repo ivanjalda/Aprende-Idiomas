@@ -33,13 +33,6 @@
    "repeticiones": 17
   },
   {
-   "cifras": [],
-   "f": "propuestas/email/bienvenida.md",
-   "promesas": [],
-   "puntos": 27,
-   "repeticiones": 8
-  },
-  {
    "cifras": [
     "100%"
    ],
@@ -175,6 +168,28 @@
    "cifras": [
     "100%"
    ],
+   "f": "propuestas/landings/comparar-zh-ar-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-zh-ar-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
    "f": "propuestas/landings/comparar-zh-es-en.html",
    "promesas": [
     "100%"
@@ -187,6 +202,28 @@
     "100%"
    ],
    "f": "propuestas/landings/comparar-zh-es-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-zh-fr-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-zh-fr-es.html",
    "promesas": [
     "100%"
    ],
@@ -351,6 +388,50 @@
    "cifras": [
     "100%"
    ],
+   "f": "propuestas/landings/falsos-amigos-pt-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/falsos-amigos-pt-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/falsos-amigos-ru-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/falsos-amigos-ru-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
    "f": "propuestas/landings/frases-m-s-usadas-en-ingl-s.html",
    "promesas": [
     "100%"
@@ -462,6 +543,50 @@
     "100%"
    ],
    "f": "propuestas/landings/frases-viaje-hi-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/frases-viaje-pt-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/frases-viaje-pt-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/frases-viaje-ru-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/frases-viaje-ru-es.html",
    "promesas": [
     "100%"
    ],
@@ -714,6 +839,50 @@
    "cifras": [
     "100%"
    ],
+   "f": "propuestas/landings/plan-pt-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/plan-pt-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/plan-ru-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/plan-ru-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
    "f": "propuestas/landings/que-examen-en-en.html",
    "promesas": [
     "100%"
@@ -758,8 +927,8 @@
    "cifras": [],
    "f": "propuestas/marketplace/fichas.md",
    "promesas": [],
-   "puntos": 35,
-   "repeticiones": 28
+   "puntos": 37,
+   "repeticiones": 24
   },
   {
    "cifras": [],
@@ -769,6 +938,6 @@
    "repeticiones": 28
   }
  ],
- "fecha": "2026-12-13",
- "revisados": 157
+ "fecha": "2026-12-14",
+ "revisados": 173
 }

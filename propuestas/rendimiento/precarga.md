@@ -1,6 +1,6 @@
 # Precarga de la imagen principal
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-13
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo en las páginas más visitadas: precargar de más empeora la carga.
 

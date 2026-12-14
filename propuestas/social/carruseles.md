@@ -1,53 +1,8 @@
 # Carruseles listos
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-13
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo fotos de aspecto real y con el logo.
-
-## 🇫🇷 Aprende Francés gratis (tabla)
-Diapositiva 1: título «🇫🇷 Aprende Francés gratis» + logo logo.svg
-Diapositiva 2: être · etr · ser / estar
-Diapositiva 3: avoir · avuár · tener / haber
-Diapositiva 4: faire · fer · hacer
-Diapositiva 5: dire · dir · decir
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/frances.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
-Foto o fondo real con el logo; nada de renders planos.
-
-## 🇫🇷 Aprende Francés gratis (tabla)
-Diapositiva 1: título «🇫🇷 Aprende Francés gratis» + logo logo.svg
-Diapositiva 2: Bonjour · bonyúr · Buenos días / Hola
-Diapositiva 3: Bonsoir · bonsuár · Buenas tardes / Buenas noches
-Diapositiva 4: Salut · salú · Hola (informal)
-Diapositiva 5: Au revoir · o revuár · Adiós
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/frances.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
-Foto o fondo real con el logo; nada de renders planos.
-
-## 🇫🇷 Aprende Francés gratis (lista)
-Diapositiva 1: título «🇫🇷 Aprende Francés gratis» + logo logo.svg
-Diapositiva 2: DELF (Diplôme d'études en langue française) (France Éducation international (Ministerio de Educación de Franci
-Diapositiva 3: DALF (Diplôme approfondi de langue française) (France Éducation international (Ministerio de Educación de Fran
-Diapositiva 4: TCF (Test de connaissance du français) (France Éducation international) · A1-C2 · web oficial
-Diapositiva 5: Certificado de la Escuela Oficial de Idiomas (EOI) - Francés (Escuelas Oficiales de Idiomas (Ministerio de Edu
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/frances.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
-Foto o fondo real con el logo; nada de renders planos.
-
-## 🇫🇷 Aprende Francés gratis (lista)
-Diapositiva 1: título «🇫🇷 Aprende Francés gratis» + logo logo.svg
-Diapositiva 2: Muchas letras finales no se pronuncian: "Paris" suena "parí" y "ils parlent" suena "il parl".
-Diapositiva 3: Practica las vocales nasales (on, an, in) y la "u" francesa: di "i" poniendo los labios como para decir "u".
-Diapositiva 4: Pon siempre el sujeto (je, tu, il...): muchas formas del verbo suenan igual y el sujeto indica quién habla.
-Diapositiva 5: La negación tiene dos partes, "ne... pas"; en el habla informal se suele omitir el "ne": "je sais pas".
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/frances.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
-Foto o fondo real con el logo; nada de renders planos.
-
-## 🇬🇷 Aprende Griego gratis (tabla)
-Diapositiva 1: título «🇬🇷 Aprende Griego gratis» + logo logo.svg
-Diapositiva 2: είμαι · íme · ser / estar
-Diapositiva 3: έχω · éjo · tener
-Diapositiva 4: κάνω · káno · hacer
-Diapositiva 5: θέλω · zélo (z española) · querer
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/griego.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
-Foto o fondo real con el logo; nada de renders planos.
 
 ## 🇬🇷 Aprende Griego gratis (tabla)
 Diapositiva 1: título «🇬🇷 Aprende Griego gratis» + logo logo.svg
@@ -56,5 +11,50 @@ Diapositiva 3: Γεια σου · ia su · Hola / Adiós (informal)
 Diapositiva 4: Καλημέρα · kaliméra · Buenos días
 Diapositiva 5: Καλησπέρα · kalispéra · Buenas tardes
 Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/griego.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+Foto o fondo real con el logo; nada de renders planos.
+
+## 🇬🇷 Aprende Griego gratis (lista)
+Diapositiva 1: título «🇬🇷 Aprende Griego gratis» + logo logo.svg
+Diapositiva 2: El griego tiene tus mismas cinco vocales. Además, θ suena como la «z» de España, χ como la «j» y δ como la «d»
+Diapositiva 3: Ya conoces muchas letras por las matemáticas (α, β, π, Σ). Cuidado con las que engañan: ρ = r, η = i, υ = i, ν
+Diapositiva 4: Combinaciones clave: ου = u, αι = e, ει y οι = i, μπ = b, ντ = d, γκ = g.
+Diapositiva 5: Miles de palabras del español vienen del griego (teléfono, biología, democracia): úsalas para recordar vocabul
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/griego.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+Foto o fondo real con el logo; nada de renders planos.
+
+## B2 First (FCE): guía completa (tabla)
+Diapositiva 1: título «B2 First (FCE): guía completa» + logo logo.svg
+Diapositiva 2: Reading and Use of English · 40% · 75
+Diapositiva 3: Writing · 20% · 80
+Diapositiva 4: Listening · 20% · 40
+Diapositiva 5: Speaking · 20% · 14
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guias/cambridge-b2-first.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+Foto o fondo real con el logo; nada de renders planos.
+
+## B2 First (FCE): guía completa (lista)
+Diapositiva 1: título «B2 First (FCE): guía completa» + logo logo.svg
+Diapositiva 2: Practica la Parte 4 (transformaciones) a diario: da hasta 2 puntos por pregunta.
+Diapositiva 3: En Writing, planifica 5 minutos antes de escribir y respeta 140–190 palabras.
+Diapositiva 4: En Listening usa la primera escucha para elegir y la segunda para confirmar.
+Diapositiva 5: En Speaking habla con tu compañero, no solo con el examinador: pregúntale su opinión.
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guias/cambridge-b2-first.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+Foto o fondo real con el logo; nada de renders planos.
+
+## C1 Advanced (CAE): guía completa (tabla)
+Diapositiva 1: título «C1 Advanced (CAE): guía completa» + logo logo.svg
+Diapositiva 2: Reading and Use of English · 40% · 90
+Diapositiva 3: Writing · 20% · 90
+Diapositiva 4: Listening · 20% · 40
+Diapositiva 5: Speaking · 20% · 15
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guias/cambridge-c1-advanced.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+Foto o fondo real con el logo; nada de renders planos.
+
+## C1 Advanced (CAE): guía completa (lista)
+Diapositiva 1: título «C1 Advanced (CAE): guía completa» + logo logo.svg
+Diapositiva 2: Aprende colocaciones y expresiones fijas: son la base de la Parte 1 y 4 de Use of English.
+Diapositiva 3: En la Parte 7 de Reading busca palabras de enlace y referencias (this, such, however).
+Diapositiva 4: En el ensayo, elige cuál de los dos puntos es más importante y justifícalo claramente.
+Diapositiva 5: Lee prensa en inglés 20 minutos al día para ganar velocidad (3.000–3.500 palabras en el examen).
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guias/cambridge-c1-advanced.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 

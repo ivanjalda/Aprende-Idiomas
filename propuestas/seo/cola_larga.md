@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-13
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (en) learn french from scratch step by step
-- (en) learn french from scratch for beginners
-- (en) learn french from scratch price
-- (en) learn french from scratch best
-- (en) learn french from scratch pdf
-- (en) learn french from scratch examples
-- (en) learn french from scratch common mistakes
 - (en) learn german for beginners step by step
 - (en) learn german for beginners for beginners
 - (en) learn german for beginners price
@@ -44,3 +37,10 @@
 - (es) IELTS preparación para principiantes
 - (es) IELTS preparación precio
 - (es) IELTS preparación mejor
+- (es) IELTS preparación pdf
+- (es) IELTS preparación ejemplos
+- (es) IELTS preparación errores comunes
+- (es) examen DELE gratis
+- (es) examen DELE paso a paso
+- (es) examen DELE para principiantes
+- (es) examen DELE precio

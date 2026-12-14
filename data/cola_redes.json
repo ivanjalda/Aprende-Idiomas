@@ -68,5 +68,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "2026-12-14",
+  "origen": null,
+  "fecha": "2026-12-14",
+  "es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 What's your name? = ¿Cómo te llamas?\n🇪🇸 De nada = De nada\n🇫🇷 prendre = tomar / coger\n🇩🇪 Auf Wiedersehen = Adiós (formal)\n🇮🇹 fare = hacer\n🇵🇹 Muito prazer = Mucho gusto\n🇨🇳 没关系 = No pasa nada\n🇯🇵 おはようございます = Buenos días\n\nhttps://linguaturbo.com/guias/?utm_source=redes&utm_campaign=2026-12-14",
+  "en": "🌍 Word of the day in 8 languages:\n🇬🇧 What's your name? = What's your name?\n🇪🇸 De nada = You're welcome\n🇫🇷 prendre = to take\n🇩🇪 Auf Wiedersehen = Goodbye\n🇮🇹 fare = to do / to make\n🇵🇹 Muito prazer = Nice to meet you\n🇨🇳 没关系 = It's okay / No problem\n🇯🇵 おはようございます = Good morning\n\nhttps://linguaturbo.com/guides/?utm_source=redes&utm_campaign=2026-12-14",
+  "gancho": "numero",
+  "hora_utc": 10,
+  "salir_a": "2026-12-14T10:18+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]

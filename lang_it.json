@@ -39,7 +39,8 @@
    "en": "to be",
    "ex": "Sono stanco.",
    "ex_es": "Estoy cansado.",
-   "ex_en": "I am tired."
+   "ex_en": "I am tired.",
+   "pron_en": "ES-seh-reh"
   },
   {
    "w": "avere",
@@ -48,7 +49,8 @@
    "en": "to have",
    "ex": "Ho fame.",
    "ex_es": "Tengo hambre.",
-   "ex_en": "I am hungry."
+   "ex_en": "I am hungry.",
+   "pron_en": "ah-VEH-reh"
   },
   {
    "w": "fare",
@@ -57,7 +59,8 @@
    "en": "to do / to make",
    "ex": "Che cosa fai?",
    "ex_es": "¿Qué haces?",
-   "ex_en": "What are you doing?"
+   "ex_en": "What are you doing?",
+   "pron_en": "FAH-reh"
   },
   {
    "w": "dire",
@@ -66,7 +69,8 @@
    "en": "to say",
    "ex": "Che cosa dici?",
    "ex_es": "¿Qué dices?",
-   "ex_en": "What are you saying?"
+   "ex_en": "What are you saying?",
+   "pron_en": "DEE-reh"
   },
   {
    "w": "potere",
@@ -75,7 +79,8 @@
    "en": "can / to be able to",
    "ex": "Posso entrare?",
    "ex_es": "¿Puedo entrar?",
-   "ex_en": "May I come in?"
+   "ex_en": "May I come in?",
+   "pron_en": "po-TEH-reh"
   },
   {
    "w": "volere",
@@ -84,7 +89,8 @@
    "en": "to want",
    "ex": "Voglio un gelato.",
    "ex_es": "Quiero un helado.",
-   "ex_en": "I want an ice cream."
+   "ex_en": "I want an ice cream.",
+   "pron_en": "vo-LEH-reh"
   },
   {
    "w": "sapere",
@@ -93,7 +99,8 @@
    "en": "to know",
    "ex": "Non lo so.",
    "ex_es": "No lo sé.",
-   "ex_en": "I don't know."
+   "ex_en": "I don't know.",
+   "pron_en": "sah-PEH-reh"
   },
   {
    "w": "stare",
@@ -102,7 +109,8 @@
    "en": "to be / to stay",
    "ex": "Come stai?",
    "ex_es": "¿Cómo estás?",
-   "ex_en": "How are you?"
+   "ex_en": "How are you?",
+   "pron_en": "STAH-reh"
   },
   {
    "w": "dovere",
@@ -111,7 +119,8 @@
    "en": "must / to have to",
    "ex": "Devo andare.",
    "ex_es": "Tengo que irme.",
-   "ex_en": "I have to go."
+   "ex_en": "I have to go.",
+   "pron_en": "do-VEH-reh"
   },
   {
    "w": "vedere",
@@ -120,7 +129,8 @@
    "en": "to see",
    "ex": "Ci vediamo domani.",
    "ex_es": "Nos vemos mañana.",
-   "ex_en": "See you tomorrow."
+   "ex_en": "See you tomorrow.",
+   "pron_en": "veh-DEH-reh"
   },
   {
    "w": "andare",
@@ -129,7 +139,8 @@
    "en": "to go",
    "ex": "Andiamo al mare.",
    "ex_es": "Vamos al mar.",
-   "ex_en": "Let's go to the sea."
+   "ex_en": "Let's go to the sea.",
+   "pron_en": "ahn-DAH-reh"
   },
   {
    "w": "venire",
@@ -138,7 +149,8 @@
    "en": "to come",
    "ex": "Vieni con me?",
    "ex_es": "¿Vienes conmigo?",
-   "ex_en": "Are you coming with me?"
+   "ex_en": "Are you coming with me?",
+   "pron_en": "veh-NEE-reh"
   },
   {
    "w": "dare",
@@ -147,7 +159,8 @@
    "en": "to give",
    "ex": "Mi dai il sale?",
    "ex_es": "¿Me das la sal?",
-   "ex_en": "Can you pass me the salt?"
+   "ex_en": "Can you pass me the salt?",
+   "pron_en": "DAH-reh"
   },
   {
    "w": "parlare",
@@ -156,7 +169,8 @@
    "en": "to speak",
    "ex": "Parli spagnolo?",
    "ex_es": "¿Hablas español?",
-   "ex_en": "Do you speak Spanish?"
+   "ex_en": "Do you speak Spanish?",
+   "pron_en": "par-LAH-reh"
   },
   {
    "w": "prendere",
@@ -165,7 +179,8 @@
    "en": "to take",
    "ex": "Prendo un caffè.",
    "ex_es": "Tomo un café.",
-   "ex_en": "I'll have a coffee."
+   "ex_en": "I'll have a coffee.",
+   "pron_en": "PREN-deh-reh"
   }
  ],
  "phrases": [
@@ -173,121 +188,141 @@
    "w": "Ciao",
    "pron": "chao",
    "es": "Hola / Adiós (informal)",
-   "en": "Hi / Bye"
+   "en": "Hi / Bye",
+   "pron_en": "CHOW"
   },
   {
    "w": "Buongiorno",
    "pron": "buonyórno",
    "es": "Buenos días",
-   "en": "Good morning"
+   "en": "Good morning",
+   "pron_en": "bwon-JOR-no"
   },
   {
    "w": "Buonasera",
    "pron": "buonaséra",
    "es": "Buenas tardes / Buenas noches",
-   "en": "Good evening"
+   "en": "Good evening",
+   "pron_en": "bwoh-nah-SEH-rah"
   },
   {
    "w": "Arrivederci",
    "pron": "arrivedérchi",
    "es": "Adiós",
-   "en": "Goodbye"
+   "en": "Goodbye",
+   "pron_en": "ar-ree-veh-DEHR-chee"
   },
   {
    "w": "A dopo",
    "pron": "a dópo",
    "es": "Hasta luego",
-   "en": "See you later"
+   "en": "See you later",
+   "pron_en": "ah DOH-poh"
   },
   {
    "w": "Per favore",
    "pron": "per favóre",
    "es": "Por favor",
-   "en": "Please"
+   "en": "Please",
+   "pron_en": "per fah-VOH-reh"
   },
   {
    "w": "Grazie",
    "pron": "grátsie",
    "es": "Gracias",
-   "en": "Thank you"
+   "en": "Thank you",
+   "pron_en": "GRAH-tsyeh"
   },
   {
    "w": "Prego",
    "pron": "prégo",
    "es": "De nada",
-   "en": "You're welcome"
+   "en": "You're welcome",
+   "pron_en": "PREH-go"
   },
   {
    "w": "Scusi",
    "pron": "skúsi",
    "es": "Disculpe",
-   "en": "Excuse me"
+   "en": "Excuse me",
+   "pron_en": "SKOO-zee"
   },
   {
    "w": "Mi dispiace",
    "pron": "mi dispiáche",
    "es": "Lo siento",
-   "en": "I'm sorry"
+   "en": "I'm sorry",
+   "pron_en": "mee dis-PYAH-cheh"
   },
   {
    "w": "Sì / No",
    "pron": "si / no",
    "es": "Sí / No",
-   "en": "Yes / No"
+   "en": "Yes / No",
+   "pron_en": "SEE, NOH"
   },
   {
    "w": "Come stai?",
    "pron": "cóme stái",
    "es": "¿Cómo estás?",
-   "en": "How are you?"
+   "en": "How are you?",
+   "pron_en": "KOH-meh STAH-ee"
   },
   {
    "w": "Mi chiamo...",
    "pron": "mi kiámo",
    "es": "Me llamo...",
-   "en": "My name is..."
+   "en": "My name is...",
+   "pron_en": "mee KYAH-mo"
   },
   {
    "w": "Piacere",
    "pron": "piachére",
    "es": "Encantado",
-   "en": "Nice to meet you"
+   "en": "Nice to meet you",
+   "pron_en": "pyah-CHEH-reh"
   },
   {
    "w": "Parli spagnolo?",
    "pron": "párli spañólo",
    "es": "¿Hablas español?",
-   "en": "Do you speak Spanish?"
+   "en": "Do you speak Spanish?",
+   "pron_en": "PAR-lee spah-NYO-lo"
   },
   {
    "w": "Non capisco",
    "pron": "non capísco",
    "es": "No entiendo",
-   "en": "I don't understand"
+   "en": "I don't understand",
+   "pron_en": "non kah-PEES-ko"
   },
   {
    "w": "Può parlare più lentamente?",
    "pron": "puó parláre piú lentaménte",
    "es": "¿Puede hablar más despacio?",
-   "en": "Can you speak more slowly?"
+   "en": "Can you speak more slowly?",
+   "pron_en": "pwoh par-LAH-reh pyoo len-tah-MEN-teh"
   },
   {
    "w": "Quanto costa?",
    "pron": "cuánto cósta",
    "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "en": "How much is it?",
+   "pron_en": "KWAHN-to KOS-tah"
   },
   {
    "w": "Dov'è il bagno?",
    "pron": "dové il baño",
    "es": "¿Dónde está el baño?",
-   "en": "Where is the bathroom?"
+   "en": "Where is the bathroom?",
+   "pron_en": "doh-VEH eel BAH-nyo"
   },
   {
    "w": "Il conto, per favore",
    "pron": "il cónto, per favóre",
    "es": "La cuenta, por favor",
-   "en": "The bill, please"
+   "en": "The bill, please",
+   "pron_en": "eel KOHN-to, per fah-VOH-reh"
   }
  ],
  "patterns": [

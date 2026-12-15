@@ -47,7 +47,8 @@
    "en": "to be (past: was)",
    "ex": "كان الجو جميلًا. (kaana al-jawwu jamiilan.)",
    "ex_es": "Hacía buen tiempo.",
-   "ex_en": "The weather was nice."
+   "ex_en": "The weather was nice.",
+   "pron_en": "KAH-nah"
   },
   {
    "w": "قَالَ",
@@ -56,7 +57,8 @@
    "en": "to say",
    "ex": "قال إنه مشغول. (qaala innahu mashghuul.)",
    "ex_es": "Dijo que está ocupado.",
-   "ex_en": "He said he is busy."
+   "ex_en": "He said he is busy.",
+   "pron_en": "KAH-lah"
   },
   {
    "w": "ذَهَبَ",
@@ -65,7 +67,8 @@
    "en": "to go",
    "ex": "ذهبتُ إلى السوق. (dhahabtu ilaa as-suuq.)",
    "ex_es": "Fui al mercado.",
-   "ex_en": "I went to the market."
+   "ex_en": "I went to the market.",
+   "pron_en": "THAH-hah-bah"
   },
   {
    "w": "جَاءَ",
@@ -74,7 +77,8 @@
    "en": "to come",
    "ex": "جاء صديقي أمس. (jaa'a sadiiqii ams.)",
    "ex_es": "Mi amigo vino ayer.",
-   "ex_en": "My friend came yesterday."
+   "ex_en": "My friend came yesterday.",
+   "pron_en": "JAH-ah"
   },
   {
    "w": "أَرَادَ",
@@ -83,7 +87,8 @@
    "en": "to want",
    "ex": "أريد قهوة من فضلك. (uriidu qahwa min fadlak.)",
    "ex_es": "Quiero un café, por favor.",
-   "ex_en": "I'd like a coffee, please."
+   "ex_en": "I'd like a coffee, please.",
+   "pron_en": "ah-RAH-dah"
   },
   {
    "w": "عَرَفَ",
@@ -92,7 +97,8 @@
    "en": "to know",
    "ex": "لا أعرف. (laa a'rif.)",
    "ex_es": "No sé.",
-   "ex_en": "I don't know."
+   "ex_en": "I don't know.",
+   "pron_en": "AH-rah-fah"
   },
   {
    "w": "رَأَى",
@@ -101,7 +107,8 @@
    "en": "to see",
    "ex": "رأيتُ البحر. (ra'aytu al-bahr.)",
    "ex_es": "Vi el mar.",
-   "ex_en": "I saw the sea."
+   "ex_en": "I saw the sea.",
+   "pron_en": "RAH-ah"
   },
   {
    "w": "أَكَلَ",
@@ -110,7 +117,8 @@
    "en": "to eat",
    "ex": "نأكل الخبز. (na'kulu al-khubz.)",
    "ex_es": "Comemos pan.",
-   "ex_en": "We eat bread."
+   "ex_en": "We eat bread.",
+   "pron_en": "AH-kah-lah"
   },
   {
    "w": "شَرِبَ",
@@ -119,7 +127,8 @@
    "en": "to drink",
    "ex": "أشرب الماء. (ashrabu al-maa'.)",
    "ex_es": "Bebo agua.",
-   "ex_en": "I drink water."
+   "ex_en": "I drink water.",
+   "pron_en": "SHAH-ri-bah"
   },
   {
    "w": "كَتَبَ",
@@ -128,7 +137,8 @@
    "en": "to write",
    "ex": "أكتب رسالة. (aktubu risaala.)",
    "ex_es": "Escribo una carta.",
-   "ex_en": "I'm writing a letter."
+   "ex_en": "I'm writing a letter.",
+   "pron_en": "KAH-tah-bah"
   },
   {
    "w": "قَرَأَ",
@@ -137,7 +147,8 @@
    "en": "to read",
    "ex": "أقرأ كتابًا. (aqra'u kitaaban.)",
    "ex_es": "Leo un libro.",
-   "ex_en": "I'm reading a book."
+   "ex_en": "I'm reading a book.",
+   "pron_en": "KAH-rah-ah"
   },
   {
    "w": "فَعَلَ",
@@ -146,7 +157,8 @@
    "en": "to do",
    "ex": "ماذا تفعل؟ (maadhaa taf'al?)",
    "ex_es": "¿Qué haces?",
-   "ex_en": "What are you doing?"
+   "ex_en": "What are you doing?",
+   "pron_en": "FAH-ah-lah"
   },
   {
    "w": "عَمِلَ",
@@ -155,7 +167,8 @@
    "en": "to work",
    "ex": "أعمل في مستشفى. (a'malu fii mustashfaa.)",
    "ex_es": "Trabajo en un hospital.",
-   "ex_en": "I work in a hospital."
+   "ex_en": "I work in a hospital.",
+   "pron_en": "AH-mi-lah"
   },
   {
    "w": "تَكَلَّمَ",
@@ -164,7 +177,8 @@
    "en": "to speak",
    "ex": "هل تتكلم الإسبانية؟ (hal tatakallam al-isbaaniyya?)",
    "ex_es": "¿Hablas español?",
-   "ex_en": "Do you speak Spanish?"
+   "ex_en": "Do you speak Spanish?",
+   "pron_en": "tah-KAL-lah-mah"
   },
   {
    "w": "أَحَبَّ",
@@ -173,7 +187,8 @@
    "en": "to love, to like",
    "ex": "أحب القراءة. (uhibbu al-qiraa'a.)",
    "ex_es": "Me gusta leer.",
-   "ex_en": "I love reading."
+   "ex_en": "I love reading.",
+   "pron_en": "ah-HAB-bah"
   }
  ],
  "phrases": [
@@ -181,121 +196,141 @@
    "w": "السلام عليكم",
    "pron": "as-salaamu 'alaykum",
    "es": "Hola (la paz sea con vosotros)",
-   "en": "Hello (peace be upon you)"
+   "en": "Hello (peace be upon you)",
+   "pron_en": "as-sah-LAH-moo ah-LAY-koom"
   },
   {
    "w": "وعليكم السلام",
    "pron": "wa 'alaykum as-salaam",
    "es": "Respuesta al saludo",
-   "en": "Reply to the greeting"
+   "en": "Reply to the greeting",
+   "pron_en": "wah ah-LAY-koom as-sah-LAHM"
   },
   {
    "w": "مرحبًا",
    "pron": "marhaban",
    "es": "Hola",
-   "en": "Hi"
+   "en": "Hi",
+   "pron_en": "MAR-hah-bahn"
   },
   {
    "w": "صباح الخير",
    "pron": "sabaah al-khayr",
    "es": "Buenos días",
-   "en": "Good morning"
+   "en": "Good morning",
+   "pron_en": "sah-BAH al-KHAYR"
   },
   {
    "w": "مساء الخير",
    "pron": "masaa' al-khayr",
    "es": "Buenas tardes / noches",
-   "en": "Good evening"
+   "en": "Good evening",
+   "pron_en": "mah-SAH al-KHAYR"
   },
   {
    "w": "شكرًا",
    "pron": "shukran",
    "es": "Gracias",
-   "en": "Thank you"
+   "en": "Thank you",
+   "pron_en": "SHOOK-rahn"
   },
   {
    "w": "عفوًا",
    "pron": "'afwan",
    "es": "De nada / Perdón",
-   "en": "You're welcome / Excuse me"
+   "en": "You're welcome / Excuse me",
+   "pron_en": "AF-wahn"
   },
   {
    "w": "من فضلك",
    "pron": "min fadlak (a un hombre) / min fadlik (a una mujer)",
    "es": "Por favor",
-   "en": "Please"
+   "en": "Please",
+   "pron_en": "min FAHD-lak"
   },
   {
    "w": "نعم / لا",
    "pron": "na'am / laa",
    "es": "Sí / No",
-   "en": "Yes / No"
+   "en": "Yes / No",
+   "pron_en": "NAH-ahm, LAH"
   },
   {
    "w": "آسف / آسفة",
    "pron": "aasif / aasifa",
    "es": "Lo siento (dicho por hombre / mujer)",
-   "en": "I'm sorry (said by a man / a woman)"
+   "en": "I'm sorry (said by a man / a woman)",
+   "pron_en": "AH-sif, AH-si-fah"
   },
   {
    "w": "ما اسمك؟",
    "pron": "maa ismuk?",
    "es": "¿Cómo te llamas?",
-   "en": "What's your name?"
+   "en": "What's your name?",
+   "pron_en": "mah IS-mook"
   },
   {
    "w": "اسمي...",
    "pron": "ismii...",
    "es": "Me llamo...",
-   "en": "My name is..."
+   "en": "My name is...",
+   "pron_en": "IS-mee"
   },
   {
    "w": "تشرفنا",
    "pron": "tasharrafnaa",
    "es": "Encantado",
-   "en": "Nice to meet you"
+   "en": "Nice to meet you",
+   "pron_en": "tah-SHAR-rah-fnah"
   },
   {
    "w": "لا أفهم",
    "pron": "laa afham",
    "es": "No entiendo",
-   "en": "I don't understand"
+   "en": "I don't understand",
+   "pron_en": "lah AF-ham"
   },
   {
    "w": "هل تتكلم الإنجليزية؟",
    "pron": "hal tatakallam al-injliiziyya?",
    "es": "¿Habla inglés?",
-   "en": "Do you speak English?"
+   "en": "Do you speak English?",
+   "pron_en": "hal tah-tah-KAL-lahm al-in-glee-ZEE-yah"
   },
   {
    "w": "كم الثمن؟",
    "pron": "kam ath-thaman?",
    "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "en": "How much is it?",
+   "pron_en": "kam ath-THAH-man"
   },
   {
    "w": "أين الحمام؟",
    "pron": "ayna al-hammaam?",
    "es": "¿Dónde está el baño?",
-   "en": "Where is the bathroom?"
+   "en": "Where is the bathroom?",
+   "pron_en": "AY-nah al-ham-MAHM"
   },
   {
    "w": "الحساب من فضلك",
    "pron": "al-hisaab min fadlak",
    "es": "La cuenta, por favor",
-   "en": "The check, please"
+   "en": "The check, please",
+   "pron_en": "al-hi-SAHB min FAHD-lak"
   },
   {
    "w": "إن شاء الله",
    "pron": "in shaa' allaah",
    "es": "Si Dios quiere / Ojalá",
-   "en": "God willing / Hopefully"
+   "en": "God willing / Hopefully",
+   "pron_en": "in SHAH-ah-llah"
   },
   {
    "w": "مع السلامة",
    "pron": "ma'a as-salaama",
    "es": "Adiós",
-   "en": "Goodbye"
+   "en": "Goodbye",
+   "pron_en": "MAH-ah as-sah-LAH-mah"
   }
  ],
  "patterns": [

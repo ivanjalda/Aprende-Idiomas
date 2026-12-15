@@ -14,13 +14,15 @@
    "en": "to find",
    "ex": "Ich finde meinen Schlüssel nicht.",
    "ex_es": "No encuentro mi llave.",
-   "ex_en": "I can't find my key."
+   "ex_en": "I can't find my key.",
+   "pron_en": "FIN-den"
   },
   "frase": {
    "w": "Die Rechnung, bitte",
    "pron": "di réjnung, bíte",
    "es": "La cuenta, por favor",
-   "en": "The bill, please"
+   "en": "The bill, please",
+   "pron_en": "dee REKH-noong, BIT-teh"
   },
   "truco": {
    "es": "Divide las palabras largas en sus partes: \"Handschuh\" (guante) = Hand (mano) + Schuh (zapato).",

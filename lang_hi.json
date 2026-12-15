@@ -45,7 +45,8 @@
    "en": "to be",
    "ex": "मैं ठीक हूँ।",
    "ex_es": "Estoy bien.",
-   "ex_en": "I am fine."
+   "ex_en": "I am fine.",
+   "pron_en": "HO-nah"
   },
   {
    "w": "करना",
@@ -54,7 +55,8 @@
    "en": "to do",
    "ex": "आप क्या करते हैं?",
    "ex_es": "¿A qué se dedica usted?",
-   "ex_en": "What do you do?"
+   "ex_en": "What do you do?",
+   "pron_en": "KAR-nah"
   },
   {
    "w": "जाना",
@@ -63,7 +65,8 @@
    "en": "to go",
    "ex": "मैं घर जा रहा हूँ।",
    "ex_es": "Voy a casa.",
-   "ex_en": "I'm going home."
+   "ex_en": "I'm going home.",
+   "pron_en": "JAH-nah"
   },
   {
    "w": "आना",
@@ -72,7 +75,8 @@
    "en": "to come",
    "ex": "वह कल आएगा।",
    "ex_es": "Él vendrá mañana.",
-   "ex_en": "He will come tomorrow."
+   "ex_en": "He will come tomorrow.",
+   "pron_en": "AH-nah"
   },
   {
    "w": "देना",
@@ -81,7 +85,8 @@
    "en": "to give",
    "ex": "मुझे पानी दीजिए।",
    "ex_es": "Deme agua, por favor.",
-   "ex_en": "Please give me water."
+   "ex_en": "Please give me water.",
+   "pron_en": "DEH-nah"
   },
   {
    "w": "लेना",
@@ -90,7 +95,8 @@
    "en": "to take",
    "ex": "मैं चाय लूँगा।",
    "ex_es": "Tomaré té.",
-   "ex_en": "I'll have tea."
+   "ex_en": "I'll have tea.",
+   "pron_en": "LEH-nah"
   },
   {
    "w": "कहना",
@@ -99,7 +105,8 @@
    "en": "to say",
    "ex": "उसने क्या कहा?",
    "ex_es": "¿Qué dijo?",
-   "ex_en": "What did he/she say?"
+   "ex_en": "What did he/she say?",
+   "pron_en": "KEH-nah"
   },
   {
    "w": "देखना",
@@ -108,7 +115,8 @@
    "en": "to see / to watch",
    "ex": "मैं फ़िल्म देख रहा हूँ।",
    "ex_es": "Estoy viendo una película.",
-   "ex_en": "I'm watching a film."
+   "ex_en": "I'm watching a film.",
+   "pron_en": "DEKH-nah"
   },
   {
    "w": "खाना",
@@ -117,7 +125,8 @@
    "en": "to eat",
    "ex": "हम खाना खा रहे हैं।",
    "ex_es": "Estamos comiendo.",
-   "ex_en": "We are eating."
+   "ex_en": "We are eating.",
+   "pron_en": "KHAH-nah"
   },
   {
    "w": "पीना",
@@ -126,7 +135,8 @@
    "en": "to drink",
    "ex": "मैं पानी पीता हूँ।",
    "ex_es": "Bebo agua.",
-   "ex_en": "I drink water."
+   "ex_en": "I drink water.",
+   "pron_en": "PEE-nah"
   },
   {
    "w": "बोलना",
@@ -135,7 +145,8 @@
    "en": "to speak",
    "ex": "क्या आप अंग्रेज़ी बोलते हैं?",
    "ex_es": "¿Habla usted inglés?",
-   "ex_en": "Do you speak English?"
+   "ex_en": "Do you speak English?",
+   "pron_en": "BOL-nah"
   },
   {
    "w": "समझना",
@@ -144,7 +155,8 @@
    "en": "to understand",
    "ex": "मैं समझता हूँ।",
    "ex_es": "Entiendo.",
-   "ex_en": "I understand."
+   "ex_en": "I understand.",
+   "pron_en": "suh-MUJH-nah"
   },
   {
    "w": "चाहना",
@@ -153,7 +165,8 @@
    "en": "to want / to wish",
    "ex": "मैं चाय चाहता हूँ।",
    "ex_es": "Quiero té.",
-   "ex_en": "I want tea."
+   "ex_en": "I want tea.",
+   "pron_en": "CHAH-nah"
   },
   {
    "w": "सकना",
@@ -162,7 +175,8 @@
    "en": "can / to be able to",
    "ex": "मैं हिंदी बोल सकता हूँ।",
    "ex_es": "Puedo hablar hindi.",
-   "ex_en": "I can speak Hindi."
+   "ex_en": "I can speak Hindi.",
+   "pron_en": "SUHK-nah"
   },
   {
    "w": "रहना",
@@ -171,7 +185,8 @@
    "en": "to live / to stay",
    "ex": "मैं दिल्ली में रहता हूँ।",
    "ex_es": "Vivo en Delhi.",
-   "ex_en": "I live in Delhi."
+   "ex_en": "I live in Delhi.",
+   "pron_en": "REH-nah"
   }
  ],
  "phrases": [
@@ -179,121 +194,141 @@
    "w": "नमस्ते",
    "pron": "namasté",
    "es": "Hola / Adiós",
-   "en": "Hello / Goodbye"
+   "en": "Hello / Goodbye",
+   "pron_en": "nuh-mus-TEH"
   },
   {
    "w": "धन्यवाद",
    "pron": "dhanyavaad",
    "es": "Gracias",
-   "en": "Thank you"
+   "en": "Thank you",
+   "pron_en": "dhun-yuh-VAHD"
   },
   {
    "w": "शुक्रिया",
    "pron": "shukriyaa",
    "es": "Gracias (coloquial)",
-   "en": "Thanks"
+   "en": "Thanks",
+   "pron_en": "shook-REE-yah"
   },
   {
    "w": "हाँ",
    "pron": "haan (nasal)",
    "es": "Sí",
-   "en": "Yes"
+   "en": "Yes",
+   "pron_en": "HAHN"
   },
   {
    "w": "नहीं",
    "pron": "nahíin",
    "es": "No",
-   "en": "No"
+   "en": "No",
+   "pron_en": "nah-HEEN"
   },
   {
    "w": "माफ़ कीजिए",
    "pron": "maaf kíijie",
    "es": "Perdone / Disculpe",
-   "en": "Excuse me / Sorry"
+   "en": "Excuse me / Sorry",
+   "pron_en": "MAHF kee-JEE-yeh"
   },
   {
    "w": "आप कैसे हैं?",
    "pron": "aap kéise hain",
    "es": "¿Cómo está usted? (a un hombre; a una mujer: कैसी, kéisii)",
-   "en": "How are you? (to a man; to a woman: कैसी, kaisī)"
+   "en": "How are you? (to a man; to a woman: कैसी, kaisī)",
+   "pron_en": "AHP KAY-seh HAYN"
   },
   {
    "w": "मैं ठीक हूँ",
    "pron": "main thiik huun",
    "es": "Estoy bien",
-   "en": "I'm fine"
+   "en": "I'm fine",
+   "pron_en": "mayn TEEK hoon"
   },
   {
    "w": "मेरा नाम … है",
    "pron": "meraa naam … hai",
    "es": "Me llamo…",
-   "en": "My name is…"
+   "en": "My name is…",
+   "pron_en": "MEH-rah NAHM ... hay"
   },
   {
    "w": "आपका नाम क्या है?",
    "pron": "aapkaa naam kyaa hai",
    "es": "¿Cómo se llama usted?",
-   "en": "What is your name?"
+   "en": "What is your name?",
+   "pron_en": "AHP-kah NAHM kyah HAY"
   },
   {
    "w": "मुझे समझ नहीं आया",
    "pron": "mujhe samajh nahíin aayaa",
    "es": "No lo he entendido",
-   "en": "I didn't understand"
+   "en": "I didn't understand",
+   "pron_en": "moo-jheh suh-MUJ nah-HEEN AH-yah"
   },
   {
    "w": "यह कितने का है?",
    "pron": "yah kitne kaa hai",
    "es": "¿Cuánto cuesta esto?",
-   "en": "How much is this?"
+   "en": "How much is this?",
+   "pron_en": "yeh KIT-neh kah HAY"
   },
   {
    "w": "टॉयलेट कहाँ है?",
    "pron": "toilet kahaan hai",
    "es": "¿Dónde está el baño?",
-   "en": "Where is the toilet?"
+   "en": "Where is the toilet?",
+   "pron_en": "TOY-let kah-HAHN hay"
   },
   {
    "w": "मदद कीजिए!",
    "pron": "madad kíijie",
    "es": "¡Ayuda!",
-   "en": "Help!"
+   "en": "Help!",
+   "pron_en": "MAH-dad kee-JEE-yeh"
   },
   {
    "w": "मुझे पानी चाहिए",
    "pron": "mujhe paanii chaahie",
    "es": "Necesito agua",
-   "en": "I need water"
+   "en": "I need water",
+   "pron_en": "moo-jheh PAH-nee CHAH-hee-yeh"
   },
   {
    "w": "ठीक है",
    "pron": "thiik hai",
    "es": "Vale / De acuerdo",
-   "en": "OK"
+   "en": "OK",
+   "pron_en": "TEEK hay"
   },
   {
    "w": "फिर मिलेंगे",
    "pron": "phir milenge",
    "es": "Hasta luego / Nos vemos",
-   "en": "See you again"
+   "en": "See you again",
+   "pron_en": "fir mi-LEN-geh"
   },
   {
    "w": "बहुत अच्छा",
    "pron": "bahut achchhaa",
    "es": "Muy bien",
-   "en": "Very good"
+   "en": "Very good",
+   "pron_en": "bah-HOOT UCH-chah"
   },
   {
    "w": "कोई बात नहीं",
    "pron": "koii baat nahíin",
    "es": "No pasa nada / De nada",
-   "en": "No problem / Never mind"
+   "en": "No problem / Never mind",
+   "pron_en": "KO-ee BAHT nah-HEEN"
   },
   {
    "w": "मुझे थोड़ी हिंदी आती है",
    "pron": "mujhe thorii hindii aatii hai",
    "es": "Sé un poco de hindi",
-   "en": "I know a little Hindi"
+   "en": "I know a little Hindi",
+   "pron_en": "moo-jheh TOH-ree HIN-dee AH-tee hay"
   }
  ],
  "patterns": [

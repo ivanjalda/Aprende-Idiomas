@@ -39,7 +39,8 @@
    "en": "to be (identity)",
    "ex": "我是老师。(Wǒ shì lǎoshī.)",
    "ex_es": "Soy profesor.",
-   "ex_en": "I am a teacher."
+   "ex_en": "I am a teacher.",
+   "pron_en": "shr"
   },
   {
    "w": "有",
@@ -48,7 +49,8 @@
    "en": "to have; there is",
    "ex": "我有两个哥哥。(Wǒ yǒu liǎng ge gēge.)",
    "ex_es": "Tengo dos hermanos mayores.",
-   "ex_en": "I have two older brothers."
+   "ex_en": "I have two older brothers.",
+   "pron_en": "yoh"
   },
   {
    "w": "在",
@@ -57,7 +59,8 @@
    "en": "to be at/in",
    "ex": "我在家。(Wǒ zài jiā.)",
    "ex_es": "Estoy en casa.",
-   "ex_en": "I'm at home."
+   "ex_en": "I'm at home.",
+   "pron_en": "dzai"
   },
   {
    "w": "去",
@@ -66,7 +69,8 @@
    "en": "to go",
    "ex": "我去北京。(Wǒ qù Běijīng.)",
    "ex_es": "Voy a Pekín.",
-   "ex_en": "I'm going to Beijing."
+   "ex_en": "I'm going to Beijing.",
+   "pron_en": "chyoo"
   },
   {
    "w": "来",
@@ -75,7 +79,8 @@
    "en": "to come",
    "ex": "他明天来。(Tā míngtiān lái.)",
    "ex_es": "Él viene mañana.",
-   "ex_en": "He's coming tomorrow."
+   "ex_en": "He's coming tomorrow.",
+   "pron_en": "lai"
   },
   {
    "w": "说",
@@ -84,7 +89,8 @@
    "en": "to speak; to say",
    "ex": "我说一点儿中文。(Wǒ shuō yìdiǎnr Zhōngwén.)",
    "ex_es": "Hablo un poco de chino.",
-   "ex_en": "I speak a little Chinese."
+   "ex_en": "I speak a little Chinese.",
+   "pron_en": "shwoh"
   },
   {
    "w": "要",
@@ -93,7 +99,8 @@
    "en": "to want; to need",
    "ex": "我要一杯咖啡。(Wǒ yào yì bēi kāfēi.)",
    "ex_es": "Quiero un café.",
-   "ex_en": "I want a coffee."
+   "ex_en": "I want a coffee.",
+   "pron_en": "yow"
   },
   {
    "w": "想",
@@ -102,7 +109,8 @@
    "en": "would like to; to think; to miss",
    "ex": "我想去中国。(Wǒ xiǎng qù Zhōngguó.)",
    "ex_es": "Me gustaría ir a China.",
-   "ex_en": "I'd like to go to China."
+   "ex_en": "I'd like to go to China.",
+   "pron_en": "shyahng"
   },
   {
    "w": "看",
@@ -111,7 +119,8 @@
    "en": "to look; to watch; to read",
    "ex": "我们看电影吧。(Wǒmen kàn diànyǐng ba.)",
    "ex_es": "Veamos una película.",
-   "ex_en": "Let's watch a movie."
+   "ex_en": "Let's watch a movie.",
+   "pron_en": "kahn"
   },
   {
    "w": "做",
@@ -120,7 +129,8 @@
    "en": "to do, to make",
    "ex": "你做什么工作？(Nǐ zuò shénme gōngzuò?)",
    "ex_es": "¿En qué trabajas?",
-   "ex_en": "What do you do for work?"
+   "ex_en": "What do you do for work?",
+   "pron_en": "dzwoh"
   },
   {
    "w": "吃",
@@ -129,7 +139,8 @@
    "en": "to eat",
    "ex": "我们吃饭吧。(Wǒmen chī fàn ba.)",
    "ex_es": "Vamos a comer.",
-   "ex_en": "Let's eat."
+   "ex_en": "Let's eat.",
+   "pron_en": "chr"
   },
   {
    "w": "知道",
@@ -138,7 +149,8 @@
    "en": "to know (a fact)",
    "ex": "我不知道。(Wǒ bù zhīdào.)",
    "ex_es": "No lo sé.",
-   "ex_en": "I don't know."
+   "ex_en": "I don't know.",
+   "pron_en": "jr-dow"
   },
   {
    "w": "会",
@@ -147,7 +159,8 @@
    "en": "can (learned skill); will",
    "ex": "你会说英语吗？(Nǐ huì shuō Yīngyǔ ma?)",
    "ex_es": "¿Sabes hablar inglés?",
-   "ex_en": "Can you speak English?"
+   "ex_en": "Can you speak English?",
+   "pron_en": "hway"
   },
   {
    "w": "能",
@@ -156,7 +169,8 @@
    "en": "can, to be able to",
    "ex": "我能进来吗？(Wǒ néng jìnlái ma?)",
    "ex_es": "¿Puedo entrar?",
-   "ex_en": "May I come in?"
+   "ex_en": "May I come in?",
+   "pron_en": "nung"
   },
   {
    "w": "喜欢",
@@ -165,7 +179,8 @@
    "en": "to like",
    "ex": "我喜欢中国菜。(Wǒ xǐhuan Zhōngguó cài.)",
    "ex_es": "Me gusta la comida china.",
-   "ex_en": "I like Chinese food."
+   "ex_en": "I like Chinese food.",
+   "pron_en": "shee-hwahn"
   }
  ],
  "phrases": [
@@ -173,121 +188,141 @@
    "w": "你好",
    "pron": "nǐ hǎo",
    "es": "Hola",
-   "en": "Hello"
+   "en": "Hello",
+   "pron_en": "nee how"
   },
   {
    "w": "早上好",
    "pron": "zǎoshang hǎo",
    "es": "Buenos días",
-   "en": "Good morning"
+   "en": "Good morning",
+   "pron_en": "dzow-shahng how"
   },
   {
    "w": "谢谢",
    "pron": "xièxie",
    "es": "Gracias",
-   "en": "Thank you"
+   "en": "Thank you",
+   "pron_en": "shyeh-shyeh"
   },
   {
    "w": "不客气",
    "pron": "bú kèqi",
    "es": "De nada",
-   "en": "You're welcome"
+   "en": "You're welcome",
+   "pron_en": "boo kuh-chee"
   },
   {
    "w": "对不起",
    "pron": "duìbuqǐ",
    "es": "Lo siento / Perdón",
-   "en": "I'm sorry"
+   "en": "I'm sorry",
+   "pron_en": "dway-boo-chee"
   },
   {
    "w": "没关系",
    "pron": "méi guānxi",
    "es": "No pasa nada",
-   "en": "It's okay / No problem"
+   "en": "It's okay / No problem",
+   "pron_en": "may gwahn-shee"
   },
   {
    "w": "请",
    "pron": "qǐng",
    "es": "Por favor (invitando a hacer algo)",
-   "en": "Please (inviting someone to do something)"
+   "en": "Please (inviting someone to do something)",
+   "pron_en": "ching"
   },
   {
    "w": "是 / 不是",
    "pron": "shì / bú shì",
    "es": "Sí (es así) / No (no es así)",
-   "en": "Yes (it is) / No (it isn't)"
+   "en": "Yes (it is) / No (it isn't)",
+   "pron_en": "shr, boo shr"
   },
   {
    "w": "你叫什么名字？",
    "pron": "nǐ jiào shénme míngzi?",
    "es": "¿Cómo te llamas?",
-   "en": "What's your name?"
+   "en": "What's your name?",
+   "pron_en": "nee jyow shen-muh meeng-dzuh"
   },
   {
    "w": "我叫…",
    "pron": "wǒ jiào…",
    "es": "Me llamo...",
-   "en": "My name is..."
+   "en": "My name is...",
+   "pron_en": "woh jyow"
   },
   {
    "w": "很高兴认识你",
    "pron": "hěn gāoxìng rènshi nǐ",
    "es": "Encantado de conocerte",
-   "en": "Nice to meet you"
+   "en": "Nice to meet you",
+   "pron_en": "hen gow-shing run-shr nee"
   },
   {
    "w": "我是西班牙人",
    "pron": "wǒ shì Xībānyá rén",
    "es": "Soy español / española",
-   "en": "I'm Spanish"
+   "en": "I'm Spanish",
+   "pron_en": "woh shr shee-bahn-yah run"
   },
   {
    "w": "我听不懂",
    "pron": "wǒ tīng bu dǒng",
    "es": "No entiendo (lo que oigo)",
-   "en": "I don't understand (what I hear)"
+   "en": "I don't understand (what I hear)",
+   "pron_en": "woh ting boo dohng"
   },
   {
    "w": "请再说一遍",
    "pron": "qǐng zài shuō yí biàn",
    "es": "Repita, por favor",
-   "en": "Please say it again"
+   "en": "Please say it again",
+   "pron_en": "ching dzai shwoh ee byen"
   },
   {
    "w": "你会说西班牙语吗？",
    "pron": "nǐ huì shuō Xībānyáyǔ ma?",
    "es": "¿Hablas español?",
-   "en": "Do you speak Spanish?"
+   "en": "Do you speak Spanish?",
+   "pron_en": "nee hway shwoh shee-bahn-yah-yoo mah"
   },
   {
    "w": "多少钱？",
    "pron": "duōshao qián?",
    "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "en": "How much is it?",
+   "pron_en": "dwoh-shao chyen"
   },
   {
    "w": "太贵了",
    "pron": "tài guì le",
    "es": "Es demasiado caro",
-   "en": "It's too expensive"
+   "en": "It's too expensive",
+   "pron_en": "tai gway luh"
   },
   {
    "w": "洗手间在哪儿？",
    "pron": "xǐshǒujiān zài nǎr?",
    "es": "¿Dónde está el baño?",
-   "en": "Where is the restroom?"
+   "en": "Where is the restroom?",
+   "pron_en": "shee-show-jyen dzai nar"
   },
   {
    "w": "买单",
    "pron": "mǎidān",
    "es": "La cuenta, por favor",
-   "en": "The check, please"
+   "en": "The check, please",
+   "pron_en": "my-dahn"
   },
   {
    "w": "再见",
    "pron": "zàijiàn",
    "es": "Adiós",
-   "en": "Goodbye"
+   "en": "Goodbye",
+   "pron_en": "dzai-jyen"
   }
  ],
  "patterns": [

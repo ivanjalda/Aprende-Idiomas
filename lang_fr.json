@@ -47,7 +47,8 @@
    "en": "to be",
    "ex": "Je suis fatigué.",
    "ex_es": "Estoy cansado.",
-   "ex_en": "I am tired."
+   "ex_en": "I am tired.",
+   "pron_en": "EH-truh"
   },
   {
    "w": "avoir",
@@ -56,7 +57,8 @@
    "en": "to have",
    "ex": "J'ai vingt ans.",
    "ex_es": "Tengo veinte años.",
-   "ex_en": "I am twenty years old."
+   "ex_en": "I am twenty years old.",
+   "pron_en": "ah-VWAHR"
   },
   {
    "w": "faire",
@@ -65,7 +67,8 @@
    "en": "to do / to make",
    "ex": "Il fait beau aujourd'hui.",
    "ex_es": "Hoy hace buen tiempo.",
-   "ex_en": "The weather is nice today."
+   "ex_en": "The weather is nice today.",
+   "pron_en": "FEHR"
   },
   {
    "w": "dire",
@@ -74,7 +77,8 @@
    "en": "to say",
    "ex": "Qu'est-ce que tu dis ?",
    "ex_es": "¿Qué dices?",
-   "ex_en": "What are you saying?"
+   "ex_en": "What are you saying?",
+   "pron_en": "DEER"
   },
   {
    "w": "aller",
@@ -83,7 +87,8 @@
    "en": "to go",
    "ex": "Je vais à Paris.",
    "ex_es": "Voy a París.",
-   "ex_en": "I'm going to Paris."
+   "ex_en": "I'm going to Paris.",
+   "pron_en": "ah-LAY"
   },
   {
    "w": "pouvoir",
@@ -92,7 +97,8 @@
    "en": "can / to be able to",
    "ex": "Je peux entrer ?",
    "ex_es": "¿Puedo entrar?",
-   "ex_en": "May I come in?"
+   "ex_en": "May I come in?",
+   "pron_en": "poo-VWAHR"
   },
   {
    "w": "vouloir",
@@ -101,7 +107,8 @@
    "en": "to want",
    "ex": "Je voudrais un café.",
    "ex_es": "Quisiera un café.",
-   "ex_en": "I would like a coffee."
+   "ex_en": "I would like a coffee.",
+   "pron_en": "voo-LWAHR"
   },
   {
    "w": "savoir",
@@ -110,7 +117,8 @@
    "en": "to know",
    "ex": "Je ne sais pas.",
    "ex_es": "No sé.",
-   "ex_en": "I don't know."
+   "ex_en": "I don't know.",
+   "pron_en": "sah-VWAHR"
   },
   {
    "w": "voir",
@@ -119,7 +127,8 @@
    "en": "to see",
    "ex": "On se voit demain.",
    "ex_es": "Nos vemos mañana.",
-   "ex_en": "See you tomorrow."
+   "ex_en": "See you tomorrow.",
+   "pron_en": "VWAHR"
   },
   {
    "w": "venir",
@@ -128,7 +137,8 @@
    "en": "to come",
    "ex": "Tu viens avec nous ?",
    "ex_es": "¿Vienes con nosotros?",
-   "ex_en": "Are you coming with us?"
+   "ex_en": "Are you coming with us?",
+   "pron_en": "vuh-NEER"
   },
   {
    "w": "devoir",
@@ -137,7 +147,8 @@
    "en": "must / to have to",
    "ex": "Je dois partir.",
    "ex_es": "Tengo que irme.",
-   "ex_en": "I have to leave."
+   "ex_en": "I have to leave.",
+   "pron_en": "duh-VWAHR"
   },
   {
    "w": "prendre",
@@ -146,7 +157,8 @@
    "en": "to take",
    "ex": "Je prends le métro.",
    "ex_es": "Tomo el metro.",
-   "ex_en": "I take the metro."
+   "ex_en": "I take the metro.",
+   "pron_en": "PRAHN-druh"
   },
   {
    "w": "donner",
@@ -155,7 +167,8 @@
    "en": "to give",
    "ex": "Donne-moi la main.",
    "ex_es": "Dame la mano.",
-   "ex_en": "Give me your hand."
+   "ex_en": "Give me your hand.",
+   "pron_en": "doh-NAY"
   },
   {
    "w": "parler",
@@ -164,7 +177,8 @@
    "en": "to speak",
    "ex": "Vous parlez espagnol ?",
    "ex_es": "¿Habla usted español?",
-   "ex_en": "Do you speak Spanish?"
+   "ex_en": "Do you speak Spanish?",
+   "pron_en": "par-LAY"
   },
   {
    "w": "mettre",
@@ -173,7 +187,8 @@
    "en": "to put",
    "ex": "Je mets la table.",
    "ex_es": "Pongo la mesa.",
-   "ex_en": "I set the table."
+   "ex_en": "I set the table.",
+   "pron_en": "MEH-truh"
   }
  ],
  "phrases": [
@@ -181,121 +196,141 @@
    "w": "Bonjour",
    "pron": "bonyúr",
    "es": "Buenos días / Hola",
-   "en": "Hello / Good morning"
+   "en": "Hello / Good morning",
+   "pron_en": "bohn-ZHOOR"
   },
   {
    "w": "Bonsoir",
    "pron": "bonsuár",
    "es": "Buenas tardes / Buenas noches",
-   "en": "Good evening"
+   "en": "Good evening",
+   "pron_en": "bohn-SWAHR"
   },
   {
    "w": "Salut",
    "pron": "salú",
    "es": "Hola (informal)",
-   "en": "Hi"
+   "en": "Hi",
+   "pron_en": "sah-LEW (u: say 'ee' with rounded lips)"
   },
   {
    "w": "Au revoir",
    "pron": "o revuár",
    "es": "Adiós",
-   "en": "Goodbye"
+   "en": "Goodbye",
+   "pron_en": "oh ruh-VWAHR"
   },
   {
    "w": "À bientôt",
    "pron": "a bientó",
    "es": "Hasta pronto",
-   "en": "See you soon"
+   "en": "See you soon",
+   "pron_en": "ah byan-TOH"
   },
   {
    "w": "S'il vous plaît",
    "pron": "sil vu plé",
    "es": "Por favor",
-   "en": "Please"
+   "en": "Please",
+   "pron_en": "seel voo PLAY"
   },
   {
    "w": "Merci",
    "pron": "mersí",
    "es": "Gracias",
-   "en": "Thank you"
+   "en": "Thank you",
+   "pron_en": "mehr-SEE"
   },
   {
    "w": "De rien",
    "pron": "de rián",
    "es": "De nada",
-   "en": "You're welcome"
+   "en": "You're welcome",
+   "pron_en": "duh RYAN"
   },
   {
    "w": "Excusez-moi",
    "pron": "ekskusé muá",
    "es": "Disculpe",
-   "en": "Excuse me"
+   "en": "Excuse me",
+   "pron_en": "ek-skew-ZAY MWAH (u: say 'ee' with rounded lips)"
   },
   {
    "w": "Oui / Non",
    "pron": "uí / non",
    "es": "Sí / No",
-   "en": "Yes / No"
+   "en": "Yes / No",
+   "pron_en": "WEE, NOHN"
   },
   {
    "w": "Comment ça va ?",
    "pron": "comán sa va",
    "es": "¿Qué tal?",
-   "en": "How are you?"
+   "en": "How are you?",
+   "pron_en": "koh-mahn sah-VAH"
   },
   {
    "w": "Je m'appelle...",
    "pron": "ye mapél",
    "es": "Me llamo...",
-   "en": "My name is..."
+   "en": "My name is...",
+   "pron_en": "zhuh mah-PEL"
   },
   {
    "w": "Enchanté",
    "pron": "anshanté",
    "es": "Encantado",
-   "en": "Nice to meet you"
+   "en": "Nice to meet you",
+   "pron_en": "ahn-shahn-TAY"
   },
   {
    "w": "Vous parlez espagnol ?",
    "pron": "vu parlé españól",
    "es": "¿Habla usted español?",
-   "en": "Do you speak Spanish?"
+   "en": "Do you speak Spanish?",
+   "pron_en": "voo par-LAY es-pah-NYOL"
   },
   {
    "w": "Je ne comprends pas",
    "pron": "ye ne comprán pa",
    "es": "No entiendo",
-   "en": "I don't understand"
+   "en": "I don't understand",
+   "pron_en": "zhuh nuh kohm-prahn PAH"
   },
   {
    "w": "Pouvez-vous parler plus lentement ?",
    "pron": "puvé vu parlé plü lantmán",
    "es": "¿Puede hablar más despacio?",
-   "en": "Can you speak more slowly?"
+   "en": "Can you speak more slowly?",
+   "pron_en": "poo-VAY-voo par-LAY plew lahnt-MAHN (u: say 'ee' with rounded lips)"
   },
   {
    "w": "C'est combien ?",
    "pron": "se combián",
    "es": "¿Cuánto es?",
-   "en": "How much is it?"
+   "en": "How much is it?",
+   "pron_en": "say kohm-BYAN"
   },
   {
    "w": "Où sont les toilettes ?",
    "pron": "u son le tualét",
    "es": "¿Dónde están los servicios?",
-   "en": "Where is the toilet?"
+   "en": "Where is the toilet?",
+   "pron_en": "oo sohn lay twah-LET"
   },
   {
    "w": "L'addition, s'il vous plaît",
    "pron": "ladisión, sil vu plé",
    "es": "La cuenta, por favor",
-   "en": "The bill, please"
+   "en": "The bill, please",
+   "pron_en": "lah-dee-SYOHN, seel voo PLAY"
   },
   {
    "w": "J'ai besoin d'aide",
    "pron": "yé besuán ded",
    "es": "Necesito ayuda",
-   "en": "I need help"
+   "en": "I need help",
+   "pron_en": "zhay buh-ZWAHN DEHD"
   }
  ],
  "patterns": [

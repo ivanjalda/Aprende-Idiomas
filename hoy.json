@@ -1,146 +1,146 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "pildora": {
-  "idioma": "fr",
-  "flag": "🇫🇷",
+  "idioma": "de",
+  "flag": "🇩🇪",
   "nombre": {
-   "es": "Francés",
-   "en": "French"
+   "es": "Alemán",
+   "en": "German"
   },
   "verbo": {
-   "w": "être",
-   "pron": "etr",
-   "es": "ser / estar",
-   "en": "to be",
-   "ex": "Je suis fatigué.",
-   "ex_es": "Estoy cansado.",
-   "ex_en": "I am tired."
+   "w": "finden",
+   "pron": "fínden",
+   "es": "encontrar / opinar",
+   "en": "to find",
+   "ex": "Ich finde meinen Schlüssel nicht.",
+   "ex_es": "No encuentro mi llave.",
+   "ex_en": "I can't find my key."
   },
   "frase": {
-   "w": "Je m'appelle...",
-   "pron": "ye mapél",
-   "es": "Me llamo...",
-   "en": "My name is..."
+   "w": "Die Rechnung, bitte",
+   "pron": "di réjnung, bíte",
+   "es": "La cuenta, por favor",
+   "en": "The bill, please"
   },
   "truco": {
-   "es": "Practica las vocales nasales (on, an, in) y la \"u\" francesa: di \"i\" poniendo los labios como para decir \"u\".",
-   "en": "Practise nasal vowels (on, an, in) and the French \"u\": say \"ee\" with your lips rounded as for \"oo\"."
+   "es": "Divide las palabras largas en sus partes: \"Handschuh\" (guante) = Hand (mano) + Schuh (zapato).",
+   "en": "Break long compound words into parts: \"Handschuh\" (glove) = Hand (hand) + Schuh (shoe)."
   },
   "tecnica": {
-   "id": "chunking",
+   "id": "pomodoro",
    "titulo": {
-    "es": "Aprender en bloques (chunks)",
-    "en": "Learning in chunks"
+    "es": "Pomodoro de idiomas",
+    "en": "Language Pomodoro"
    },
    "resumen": {
-    "es": "No aprendas palabras sueltas: aprende frases enteras listas para usar. El cerebro las guarda como una sola pieza.",
-    "en": "Don't learn isolated words: learn whole ready-to-use phrases. The brain stores them as one piece."
+    "es": "25 minutos de estudio con el móvil lejos y 5 de descanso. Tras 4 rondas, descanso largo.",
+    "en": "25 minutes of study with your phone away and 5 minutes of rest. After 4 rounds, a long break."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "What's your name?",
-   "pron": "uóts iur néim",
+   "w": "have",
+   "pron": "jav",
+   "es": "tener / haber",
+   "en": "to have"
+  },
+  "es": {
+   "w": "Perdón",
+   "pron": "pehr-DOHN",
+   "es": "Perdón / Disculpe",
+   "en": "Excuse me / Sorry"
+  },
+  "fr": {
+   "w": "aller",
+   "pron": "alé",
+   "es": "ir",
+   "en": "to go"
+  },
+  "de": {
+   "w": "sagen",
+   "pron": "ságuen",
+   "es": "decir",
+   "en": "to say"
+  },
+  "it": {
+   "w": "Mi dispiace",
+   "pron": "mi dispiáche",
+   "es": "Lo siento",
+   "en": "I'm sorry"
+  },
+  "pt": {
+   "w": "Tudo bem?",
+   "pron": "túdu bein",
+   "es": "¿Qué tal? / ¿Todo bien?",
+   "en": "How are you? / All good?"
+  },
+  "zh": {
+   "w": "我听不懂",
+   "pron": "wǒ tīng bu dǒng",
+   "es": "No entiendo (lo que oigo)",
+   "en": "I don't understand (what I hear)"
+  },
+  "ja": {
+   "w": "いる",
+   "pron": "iru",
+   "es": "haber, estar (personas y animales)",
+   "en": "to exist, to be (people and animals)"
+  },
+  "ko": {
+   "w": "이름이 뭐예요?",
+   "pron": "ireumi mwoyeyo?",
    "es": "¿Cómo te llamas?",
    "en": "What's your name?"
   },
-  "es": {
-   "w": "De nada",
-   "pron": "deh NAH-dah",
-   "es": "De nada",
-   "en": "You're welcome"
-  },
-  "fr": {
-   "w": "prendre",
-   "pron": "prandr",
-   "es": "tomar / coger",
-   "en": "to take"
-  },
-  "de": {
-   "w": "Auf Wiedersehen",
-   "pron": "auf víderseen",
-   "es": "Adiós (formal)",
-   "en": "Goodbye"
-  },
-  "it": {
-   "w": "fare",
-   "pron": "fáre",
-   "es": "hacer",
-   "en": "to do / to make"
-  },
-  "pt": {
-   "w": "Muito prazer",
-   "pron": "múintu prasér",
-   "es": "Mucho gusto",
-   "en": "Nice to meet you"
-  },
-  "zh": {
-   "w": "没关系",
-   "pron": "méi guānxi",
-   "es": "No pasa nada",
-   "en": "It's okay / No problem"
-  },
-  "ja": {
-   "w": "おはようございます",
-   "pron": "ohayō gozaimasu",
-   "es": "Buenos días",
-   "en": "Good morning"
-  },
-  "ko": {
-   "w": "주다",
-   "pron": "juda",
-   "es": "dar",
-   "en": "to give"
-  },
   "ar": {
-   "w": "تَكَلَّمَ",
-   "pron": "takallama",
+   "w": "فَعَلَ",
+   "pron": "fa'ala",
+   "es": "hacer",
+   "en": "to do"
+  },
+  "ru": {
+   "w": "Можно?",
+   "pron": "mózhna",
+   "es": "¿Se puede? / ¿Puedo?",
+   "en": "May I?"
+  },
+  "hi": {
+   "w": "नमस्ते",
+   "pron": "namasté",
+   "es": "Hola / Adiós",
+   "en": "Hello / Goodbye"
+  },
+  "tr": {
+   "w": "konuşmak",
+   "pron": "konushmák",
    "es": "hablar",
    "en": "to speak"
   },
-  "ru": {
-   "w": "Вы говорите по-английски?",
-   "pron": "vi gavaríte pa-anglíiski",
-   "es": "¿Habla inglés?",
-   "en": "Do you speak English?"
-  },
-  "hi": {
-   "w": "आना",
-   "pron": "aanaa",
-   "es": "venir",
-   "en": "to come"
-  },
-  "tr": {
-   "w": "Hayır",
-   "pron": "háyer (h suave)",
-   "es": "No",
-   "en": "No"
-  },
   "nl": {
-   "w": "zullen",
-   "pron": "zúlen",
-   "es": "futuro (auxiliar)",
-   "en": "shall / will"
+   "w": "moeten",
+   "pron": "múten",
+   "es": "tener que / deber",
+   "en": "must / to have to"
   },
   "el": {
-   "w": "Πόσο κάνει;",
-   "pron": "póso káni",
-   "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "w": "Εντάξει",
+   "pron": "endáksi",
+   "es": "Vale / De acuerdo",
+   "en": "OK"
   }
  },
  "articulo": {
-  "fecha": "2026-12-14",
-  "idioma": "fr",
-  "flag": "🇫🇷",
+  "fecha": "2026-12-15",
+  "idioma": "de",
+  "flag": "🇩🇪",
   "titulo": {
-   "es": "Francés en 3 velocidades: tu plan para empezar hoy",
-   "en": "French at 3 speeds: your plan to start today"
+   "es": "Alemán en 3 velocidades: tu plan para empezar hoy",
+   "en": "German at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇫🇷 Hoy toca Francés. El francés se habla en Europa, América y gran parte de África, y es lengua oficial de la ONU y de la Unión Europea. Lo hablan aproximadamente 320 millones de personas (cifra aproximada). Comparte mucho vocabulario con el español, aunque su pronunciación y ortografía requieren atención.\n\nEmpieza por los verbos que más se usan: être, avoir, faire, dire, aller. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente de être, avoir y los verbos en -er; semana 3: passé composé y futuro con \"aller\" y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en francés y repaso con tarjetas.\n\nPlan medio (90 días): Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y presente de être, avoir y los verbos en -er); mes 2: passé composé y futuro con \"aller\", podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en francés.\n\nPlan tranquilo (6 meses): Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en francés; en los meses 5 y 6, hablar al menos una vez por semana.\n\nExámenes oficiales: DELF (Diplôme d'études en langue française), DALF (Diplôme approfondi de langue française), TCF (Test de connaissance du français), Certificado de la Escuela Oficial de Idiomas (EOI) - Francés.",
-   "en": "🇫🇷 Today's language is French. French is spoken in Europe, the Americas and much of Africa, and is an official language of the UN and the European Union. It is spoken by approximately 320 million people (approximate figure). It shares a lot of vocabulary with Spanish, although its pronunciation and spelling need attention.\n\nStart with the most used verbs: être, avoir, faire, dire, aller. With them you can already build hundreds of sentences.\n\nFast plan (30 days): Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: present tense of être, avoir and -er verbs; week 3: the passé composé and the future with \"aller\" and survival phrases; week 4: 15-20 minutes of daily conversation in French and flashcard review.\n\nMedium plan (90 days): 90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and present tense of être, avoir and -er verbs); month 2: the passé composé and the future with \"aller\", podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with French subtitles.\n\nRelaxed plan (6 months): Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in French; in months 5 and 6, speak at least once a week.\n\nOfficial exams: DELF (Diplôme d'études en langue française), DALF (Diplôme approfondi de langue française), TCF (Test de connaissance du français), Certificado de la Escuela Oficial de Idiomas (EOI) - Francés."
+   "es": "🇩🇪 Hoy toca Alemán. El alemán es la lengua materna más hablada de la Unión Europea y un idioma clave en industria, ingeniería y ciencia. Lo hablan aproximadamente 130 millones de personas (cifra aproximada). Su pronunciación es bastante regular, y lo más exigente para un hispanohablante son los casos y el orden de las palabras.\n\nEmpieza por los verbos que más se usan: sein, haben, werden, können, müssen. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: artículos der/die/das y el verbo en segunda posición; semana 3: el Perfekt (pasado hablado) y los verbos modales y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en alemán y repaso con tarjetas.\n\nPlan medio (90 días): Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y artículos der/die/das y el verbo en segunda posición); mes 2: el Perfekt (pasado hablado) y los verbos modales, podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en alemán.\n\nPlan tranquilo (6 meses): Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en alemán; en los meses 5 y 6, hablar al menos una vez por semana.\n\nExámenes oficiales: Goethe-Zertifikat, TestDaF, telc Deutsch, ÖSD (Österreichisches Sprachdiplom Deutsch).",
+   "en": "🇩🇪 Today's language is German. German is the most widely spoken native language in the European Union and a key language in industry, engineering and science. It is spoken by approximately 130 million people (approximate figure). Its pronunciation is fairly regular; the hardest parts for Spanish speakers are cases and word order.\n\nStart with the most used verbs: sein, haben, werden, können, müssen. With them you can already build hundreds of sentences.\n\nFast plan (30 days): Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: der/die/das articles and verb-second word order; week 3: the Perfekt (spoken past) and modal verbs and survival phrases; week 4: 15-20 minutes of daily conversation in German and flashcard review.\n\nMedium plan (90 days): 90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and der/die/das articles and verb-second word order); month 2: the Perfekt (spoken past) and modal verbs, podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with German subtitles.\n\nRelaxed plan (6 months): Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in German; in months 5 and 6, speak at least once a week.\n\nOfficial exams: Goethe-Zertifikat, TestDaF, telc Deutsch, ÖSD (Österreichisches Sprachdiplom Deutsch)."
   }
  }
 }

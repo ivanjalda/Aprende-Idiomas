@@ -1,46 +1,25 @@
 {
- "fecha": "2026-12-14",
- "idioma": "ar",
- "flag": "🇸🇦",
+ "fecha": "2026-12-15",
+ "idioma": "ru",
+ "flag": "🇷🇺",
  "nombre": {
-  "es": "Árabe (estándar moderno)",
-  "en": "Arabic (Modern Standard)"
+  "es": "Ruso",
+  "en": "Russian"
  },
  "preguntas": [
   {
-   "w": "كَانَ",
-   "pron": "kaana",
+   "w": "Помогите!",
+   "pron": "pamaguíte",
    "opciones": [
     {
-     "es": "Por favor",
-     "en": "Please",
+     "es": "¿Cuánto cuesta esto?",
+     "en": "How much does this cost?",
      "ok": false
     },
     {
-     "es": "hacer",
-     "en": "to do",
+     "es": "ir (a pie)",
+     "en": "to go (on foot)",
      "ok": false
-    },
-    {
-     "es": "ser, estar (en pasado: era, estaba)",
-     "en": "to be (past: was)",
-     "ok": true
-    },
-    {
-     "es": "hablar",
-     "en": "to speak",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "قَالَ",
-   "pron": "qaala",
-   "opciones": [
-    {
-     "es": "decir",
-     "en": "to say",
-     "ok": true
     },
     {
      "es": "Gracias",
@@ -48,86 +27,112 @@
      "ok": false
     },
     {
-     "es": "ir",
-     "en": "to go",
+     "es": "¡Ayuda!",
+     "en": "Help!",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "w": "давать",
+   "pron": "davát",
+   "opciones": [
+    {
+     "es": "dar",
+     "en": "to give",
+     "ok": true
+    },
+    {
+     "es": "poder",
+     "en": "can / to be able to",
+     "ok": false
+    },
+    {
+     "es": "Me llamo…",
+     "en": "My name is…",
+     "ok": false
+    },
+    {
+     "es": "Por favor / De nada",
+     "en": "Please / You're welcome",
      "ok": false
     }
    ]
   },
   {
-   "w": "الحساب من فضلك",
-   "pron": "al-hisaab min fadlak",
+   "w": "До свидания",
+   "pron": "da svidánia",
    "opciones": [
-    {
-     "es": "Por favor",
-     "en": "Please",
-     "ok": false
-    },
     {
      "es": "La cuenta, por favor",
-     "en": "The check, please",
-     "ok": true
-    },
-    {
-     "es": "De nada / Perdón",
-     "en": "You're welcome / Excuse me",
+     "en": "The bill, please",
      "ok": false
     },
     {
-     "es": "leer",
-     "en": "to read",
+     "es": "poder",
+     "en": "can / to be able to",
+     "ok": false
+    },
+    {
+     "es": "Adiós",
+     "en": "Goodbye",
+     "ok": true
+    },
+    {
+     "es": "¿Qué tal?",
+     "en": "How are you?",
      "ok": false
     }
    ]
   },
   {
-   "w": "تَكَلَّمَ",
-   "pron": "takallama",
+   "w": "мочь",
+   "pron": "moch",
    "opciones": [
     {
-     "es": "Por favor",
-     "en": "Please",
+     "es": "¿Cuánto cuesta esto?",
+     "en": "How much does this cost?",
      "ok": false
     },
     {
-     "es": "Hola (la paz sea con vosotros)",
-     "en": "Hello (peace be upon you)",
+     "es": "hablar / decir",
+     "en": "to speak / to say",
      "ok": false
     },
     {
-     "es": "hablar",
-     "en": "to speak",
+     "es": "poder",
+     "en": "can / to be able to",
      "ok": true
     },
     {
-     "es": "¿Dónde está el baño?",
-     "en": "Where is the bathroom?",
+     "es": "¡Ayuda!",
+     "en": "Help!",
      "ok": false
     }
    ]
   },
   {
-   "w": "أَكَلَ",
-   "pron": "akala",
+   "w": "мочь",
+   "pron": "moch",
    "opciones": [
     {
-     "es": "¿Cuánto cuesta?",
-     "en": "How much is it?",
+     "es": "pensar / creer",
+     "en": "to think",
      "ok": false
     },
     {
      "es": "comer",
      "en": "to eat",
-     "ok": true
-    },
-    {
-     "es": "leer",
-     "en": "to read",
      "ok": false
     },
     {
-     "es": "beber",
-     "en": "to drink",
+     "es": "poder",
+     "en": "can / to be able to",
+     "ok": true
+    },
+    {
+     "es": "Sí",
+     "en": "Yes",
      "ok": false
     }
    ]

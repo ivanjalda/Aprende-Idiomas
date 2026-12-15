@@ -82,5 +82,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "2026-12-15",
+  "origen": null,
+  "fecha": "2026-12-15",
+  "es": "🎓 Así es el Duolingo English Test (DET) (60 min). Peso oficial: Speaking (subpuntuación) 25%, Writing (subpuntuación) 25%, Reading (subpuntuación) 25%, Listening (subpuntuación) 25%.\nGuía completa gratis 👇\n\nhttps://linguaturbo.com/guias/duolingo-english-test.html?utm_source=redes&utm_campaign=2026-12-15",
+  "en": "🎓 This is the Duolingo English Test (DET) (60 min). Official weight: Speaking (subscore) 25%, Writing (subscore) 25%, Reading (subscore) 25%, Listening (subscore) 25%.\nFree full guide 👇\n\nhttps://linguaturbo.com/guides/duolingo-english-test.html?utm_source=redes&utm_campaign=2026-12-15",
+  "gancho": "numero",
+  "hora_utc": 6,
+  "salir_a": "2026-12-15T06:57+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]

@@ -684,7 +684,7 @@ def pagina_frase(gb, ui, c, d, p, otras, ruta_pag, ruta_alt):
         faqs = [('How do you say "%s" in %s?' % (q, nombre_t), '"%s" in %s is "%s"%s.' % (q, nombre_t, w, (" (pronounced %s)" % pron) if pron else ""))]
         if pron:
             faqs.append(('How do you pronounce "%s" in %s?' % (w, nombre_t), "An approximate pronunciation is: %s." % pron))
-        faqs.append(('What does "%s" mean?' % w, 'It means "%s"%s.' % (q, (' (in Spanish: "%s")' % otro_sig) if otro_sig and otro_sig not in (q, w) else "")))
+        faqs.append(('What does "%s" mean?' % w, 'It means "%s"%s.' % (q, (' (in Spanish: "%s)"' % otro_sig) if otro_sig and otro_sig not in (q, w) else "")))
     else:
         faqs = [("¿Cómo se dice «%s» en %s?" % (q, nombre_t), "«%s» en %s se dice «%s»%s." % (q, nombre_t, w, (" (se pronuncia %s)" % pron) if pron else ""))]
         if pron:
@@ -732,7 +732,13 @@ def actualizar_sitemap(urls):
     nuevas = 0
     add = []
     for u in urls:
-        loc = WEB + u
+        # Asegurarse de incluir las entradas <loc> con la estructura https://linguaturbo.com/guides/say/how-to-say... para todas las páginas generadas en inglés
+        if u.startswith("guides/say/") and not u.startswith("https://"):
+            loc = WEB + u
+        elif not u.startswith("http://") and not u.startswith("https://"):
+            loc = WEB + u
+        else:
+            loc = u
         if ("<loc>%s</loc>" % loc) not in xml:
             add.append("<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (loc, hoy()))
             nuevas += 1
@@ -953,7 +959,7 @@ GENERAL = [("DejaVuSans-Bold.ttf", 0), ("LiberationSans-Bold.ttf", 0), ("FreeSan
 
 
 def _tofu(fuente, texto):
-    nada = bytes(fuente.getmask("￿"))
+    nada = bytes(fuente.getmask(""))
     for ch in texto:
         if ch.isspace() or ch in "‌‍":
             continue

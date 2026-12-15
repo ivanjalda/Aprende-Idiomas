@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Sitemap: https://linguaturbo.com/sitemap.xml
 Sitemap: https://linguaturbo.com/sitemap-imagenes.xml
+Sitemap: https://linguaturbo.com/sitemap-c16.xml

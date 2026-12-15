@@ -1,0 +1,51 @@
+# LinguaTurbo
+
+> Learn Spanish, English and 13 more languages with daily streaks, audio, a timed level test and official exam guides (TOEFL 2026, IELTS, DELE). Free to start.
+
+LinguaTurbo (https://linguaturbo.com/) is a website of Community16 LLC, available in Spanish and English.
+
+## Main pages
+- [LinguaTurbo · Learn 15 Languages & Pass TOEFL, IELTS, DELE](https://linguaturbo.com/)
+- [Aprende Alemán gratis: verbos, frases y exámenes](https://linguaturbo.com/aleman.html)
+- [Aprende Árabe (estándar moderno) gratis: verbos, frases y exámenes](https://linguaturbo.com/arabe.html)
+- [Aprende Chino mandarín gratis: verbos, frases y exámenes](https://linguaturbo.com/chino.html)
+- [Aprende Coreano gratis: verbos, frases y exámenes](https://linguaturbo.com/coreano.html)
+- [Aprende Español gratis: verbos, frases y exámenes](https://linguaturbo.com/espanol.html)
+- [Aprende Francés gratis: verbos, frases y exámenes](https://linguaturbo.com/frances.html)
+- [Aprende Griego gratis: verbos, frases y exámenes](https://linguaturbo.com/griego.html)
+- [Guías gratis de idiomas y exámenes oficiales](https://linguaturbo.com/guias/)
+- [Free language and exam guides](https://linguaturbo.com/guides/)
+- [Aprende Hindi gratis: verbos, frases y exámenes](https://linguaturbo.com/hindi.html)
+- [Aprende Inglés gratis: verbos, frases y exámenes](https://linguaturbo.com/ingles.html)
+- [Aprende Italiano gratis: verbos, frases y exámenes](https://linguaturbo.com/italiano.html)
+- [Aprende Japonés gratis: verbos, frases y exámenes](https://linguaturbo.com/japones.html)
+- [Aprende Neerlandés gratis: verbos, frases y exámenes](https://linguaturbo.com/neerlandes.html)
+- [Aprende Portugués gratis: verbos, frases y exámenes](https://linguaturbo.com/portugues.html)
+- [Aprende Ruso gratis: verbos, frases y exámenes](https://linguaturbo.com/ruso.html)
+- [Aprende Turco gratis: verbos, frases y exámenes](https://linguaturbo.com/turco.html)
+- [Comparativas de exámenes oficiales: ¿cuál te conviene?](https://linguaturbo.com/guias/comparar/)
+- [Cómo se dice en 14 idiomas: frases de cada día (gratis)](https://linguaturbo.com/guias/decir/)
+- [Estructuras gramaticales en 15 idiomas: cómo se usan y ejemplos](https://linguaturbo.com/guias/estructuras/)
+- [Los números en 15 idiomas: del 1 al 10 con pronunciación](https://linguaturbo.com/guias/numeros/)
+- [Archivo de la palabra del día: todas las palabras](https://linguaturbo.com/guias/palabra-del-dia/)
+- [PDF gratis: las 20 frases más usadas en 14 idiomas](https://linguaturbo.com/guias/pdf-gratis/)
+- [Tarjetas Anki gratis: verbos, frases y estructuras en 15 idiomas](https://linguaturbo.com/guias/tarjetas/)
+- [Test semanal de idiomas: preguntas de opción múltiple gratis](https://linguaturbo.com/guias/test/)
+- [Verbos clave en 15 idiomas: significado, ejemplos y pronunciación](https://linguaturbo.com/guias/verbos/)
+- [Official Exam Comparisons: Which One Should You Take?](https://linguaturbo.com/guides/compare/)
+- [Free Anki Flashcards: Verbs, Phrases & Grammar in 15 Languages](https://linguaturbo.com/guides/flashcards/)
+- [Free PDF: the 20 most used phrases in 14 languages](https://linguaturbo.com/guides/free-pdfs/)
+- [Numbers in 15 Languages: 1 to 10 with Pronunciation](https://linguaturbo.com/guides/numbers/)
+- [Grammar Patterns in 15 Languages: Structures and Examples](https://linguaturbo.com/guides/patterns/)
+- [Weekly language quiz: free multiple-choice tests](https://linguaturbo.com/guides/quiz/)
+- [How to Say It in 14 Languages: Everyday Phrases (Free)](https://linguaturbo.com/guides/say/)
+- [Key Verbs in 15 Languages: Meaning, Examples & Pronunciation](https://linguaturbo.com/guides/verbs/)
+- [Word of the day archive: every daily word](https://linguaturbo.com/guides/word-of-the-day/)
+
+## Site map
+- [Mapa del sitio · Site map](https://linguaturbo.com/mapa-web.html)
+- [XML sitemap](https://linguaturbo.com/sitemap.xml)
+
+## Optional
+- [Privacidad · LinguaTurbo](https://linguaturbo.com/privacidad.html)
+- [Aviso legal · LinguaTurbo](https://linguaturbo.com/legal.html)

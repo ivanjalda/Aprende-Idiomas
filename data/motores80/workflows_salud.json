@@ -1,8 +1,8 @@
 {
  "fallando": {
   "Motores extra": [
-   18,
-   17
+   19,
+   19
   ]
  },
  "resumen": {
@@ -11,7 +11,7 @@
    0
   ],
   "Director (informa a YARVIS)": [
-   5,
+   4,
    0
   ],
   "Kit de motores": [
@@ -19,19 +19,19 @@
    0
   ],
   "Motor diario": [
-   5,
+   6,
    0
   ],
   "Motores extra": [
-   18,
-   17
+   19,
+   19
   ],
   "Motores80 (LinguaTurbo) · 80 motores diarios con autoaprendizaje": [
    3,
    0
   ],
   "pages build and deployment": [
-   43,
+   42,
    0
   ]
  }

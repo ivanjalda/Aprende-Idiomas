@@ -1,10 +1,10 @@
 # Evolución de los motores
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-14
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Propone, no ejecuta: ningún motor se borra ni se apaga solo. El director decide.
 
-Estado: 13 propuestas
+Estado: 14 propuestas
 
 ## Reemplazar `i04_migas_pan` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
@@ -55,6 +55,10 @@ Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sustituto propuesto: **Mensajes de error útiles** — Revisa los textos de error del alta y propone mensajes que ayuden a seguir.
 
 ## Reemplazar `q16_contenido_fresco` (nota 40.0)
+Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
+Sin sustituto en la lista de ideas: pedir a la IA o al director.
+
+## Reemplazar `q17_contenido_delgado` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 

@@ -1,20 +1,8 @@
 # Preguntas de Quora
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-14
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Leer las normas de cada espacio; respuesta útil primero, enlace después.
-
-## TOEFL 2026 guide
-Buscar: https://www.quora.com/search?q=TOEFL+2026+guide
-Respuesta: Everything about the TOEFL iBT (2026 format) by ETS: each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass. … Más detalle en https://linguaturbo.com/guides/toefl-ibt.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
-
-## IELTS preparation
-Buscar: https://www.quora.com/search?q=IELTS+preparation
-Respuesta: Yes. All 15 languages, daily challenges with streaks, the review trainer, the timed test and the official exam summaries are free. Premium adds PDF guides, our own audio, exam plans and a personal Telegram. … Más detalle en https://linguaturbo.com/?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
-
-## DELE exam
-Buscar: https://www.quora.com/search?q=DELE+exam
-Respuesta: Everything about the DELE B2 by Instituto Cervantes: each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass. … Más detalle en https://linguaturbo.com/guides/dele-b2.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
 
 ## most used spanish phrases
 Buscar: https://www.quora.com/search?q=most+used+spanish+phrases
@@ -23,3 +11,15 @@ Respuesta: Create your free account to save your progress, keep your streak and 
 ## learn french from scratch
 Buscar: https://www.quora.com/search?q=learn+french+from+scratch
 Respuesta: French is spoken in Europe, the Americas and much of Africa, and is an official language of the UN and the European Union. It is spoken by approximately 320 million people (approximate figure). It shares a lot of vocabulary with Spanish, although its pronunciation and spelling need attention. … Más detalle en https://linguaturbo.com/guides/learn-french.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
+
+## learn german for beginners
+Buscar: https://www.quora.com/search?q=learn+german+for+beginners
+Respuesta: German is the most widely spoken native language in the European Union and a key language in industry, engineering and science. It is spoken by approximately 130 million people (approximate figure). Its pronunciation is fairly regular; the hardest parts for Spanish speakers are cases and word order. … Más detalle en https://linguaturbo.com/guides/learn-german.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
+
+## learn japanese
+Buscar: https://www.quora.com/search?q=learn+japanese
+Respuesta: Japanese is the language of Japan and the gateway to anime, manga, technology and an ancient culture. Its pronunciation is easy for Spanish speakers, since it has the same five vowels. The challenge lies in the writing system and in word order, with the verb at the end. … Más detalle en https://linguaturbo.com/guides/learn-japanese.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
+
+## how to think in another language
+Buscar: https://www.quora.com/search?q=how+to+think+in+another+language
+Respuesta: Switch the voice in your head to the new language for short moments each day. Start with simple sentences and build up. … Más detalle en https://linguaturbo.com/guides/how-to-think-in-another-language.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).

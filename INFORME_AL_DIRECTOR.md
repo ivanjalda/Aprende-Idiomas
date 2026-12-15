@@ -1,7 +1,7 @@
 # Informe diario al director · LinguaTurbo
 
 — Equipo Babel, LinguaTurbo (reporta a ALTAIR)
-Fecha: 2026-12-14 · Para: ALTAIR
+Fecha: 2026-12-15 · Para: ALTAIR
 
 **Motores en servicio: 209** (existentes 70 + nuevos 139; de ventas 90) · meta 150
 
@@ -26,7 +26,7 @@ Fecha: 2026-12-14 · Para: ALTAIR
 
 ## 4. Estado de los motores nuevos
 
-- Ejecutados hoy: 133 · bien: 131 · con aviso: 2 · con error: 0
+- Ejecutados hoy: 134 · bien: 132 · con aviso: 2 · con error: 0
 - Con aviso: i25_anual_vs_mensual, i36_calidad_borradores
 - Cambios aplicados hoy en la web (seguros, sin tocar precios ni pagos): 30
   - aleman.html: og:site_name para Rich Pins
@@ -39,6 +39,6 @@ Fecha: 2026-12-14 · Para: ALTAIR
 ## 5. Autoaprendizaje
 
 - Nota media de utilidad: 66/100 · peores: v03_faq_schema, v15_embudo_mapa, v23_prueba_social
-- Evolución: 13 propuestas (ver `propuestas/EVOLUCION.md`)
+- Evolución: 14 propuestas (ver `propuestas/EVOLUCION.md`)
 
 — Equipo Babel, LinguaTurbo (reporta a ALTAIR)

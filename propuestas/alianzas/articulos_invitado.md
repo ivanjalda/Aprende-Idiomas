@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-14
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «Certificado EOI (B1, B2, C1, C2): guía completa» → enlazar a https://linguaturbo.com/guias/eoi-certificado.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Spain's EOI Certificate (B1, B2, C1, C2): complete guide» → enlazar a https://linguaturbo.com/guides/eoi-certificado.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 - Tema: «Weekly quiz 2026-W50: 10 questions in 10 languages» → enlazar a https://linguaturbo.com/guides/quiz/2026-W50.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 - Tema: «TOEFL iBT (formato 2026): guía completa» → enlazar a https://linguaturbo.com/guias/toefl-ibt.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 - Tema: «B2 First (FCE): complete guide» → enlazar a https://linguaturbo.com/guides/cambridge-b2-first.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Certificado EOI (B1, B2, C1, C2) vs SIELE Global» → enlazar a https://linguaturbo.com/guias/comparar/eoi-certificado-vs-siele-global.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «B2 First (FCE): guía completa» → enlazar a https://linguaturbo.com/guias/cambridge-b2-first.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: aprender inglés rápido](https://www.google.com/search?q=%22escribe+para+nosotros%22+aprender+ingl%C3%A9s+r%C3%A1pido)

@@ -1,7 +1,7 @@
 {
  "aceptadas": [],
- "estado": "13 propuestas",
- "fecha": "2026-12-14",
+ "estado": "14 propuestas",
+ "fecha": "2026-12-15",
  "huecos": [],
  "propuestas": [
   {
@@ -152,6 +152,13 @@
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
    "motor": "q16_contenido_fresco",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q17_contenido_delgado",
    "nota": 40.0,
    "tipo": "reemplazo"
   }

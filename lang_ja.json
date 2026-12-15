@@ -33,7 +33,8 @@
    "en": "to do",
    "ex": "毎日勉強します。(Mainichi benkyō shimasu.)",
    "ex_es": "Estudio todos los días.",
-   "ex_en": "I study every day."
+   "ex_en": "I study every day.",
+   "pron_en": "su-ru"
   },
   {
    "w": "ある",
@@ -42,7 +43,8 @@
    "en": "to exist, there is (things)",
    "ex": "近くに駅があります。(Chikaku ni eki ga arimasu.)",
    "ex_es": "Hay una estación cerca.",
-   "ex_en": "There is a station nearby."
+   "ex_en": "There is a station nearby.",
+   "pron_en": "a-ru"
   },
   {
    "w": "いる",
@@ -51,7 +53,8 @@
    "en": "to exist, to be (people and animals)",
    "ex": "公園に子どもがいます。(Kōen ni kodomo ga imasu.)",
    "ex_es": "Hay niños en el parque.",
-   "ex_en": "There are children in the park."
+   "ex_en": "There are children in the park.",
+   "pron_en": "i-ru"
   },
   {
    "w": "なる",
@@ -60,7 +63,8 @@
    "en": "to become",
    "ex": "医者になりたいです。(Isha ni naritai desu.)",
    "ex_es": "Quiero ser médico.",
-   "ex_en": "I want to become a doctor."
+   "ex_en": "I want to become a doctor.",
+   "pron_en": "na-ru"
   },
   {
    "w": "行く",
@@ -69,7 +73,8 @@
    "en": "to go",
    "ex": "明日東京に行きます。(Ashita Tōkyō ni ikimasu.)",
    "ex_es": "Mañana voy a Tokio.",
-   "ex_en": "I'm going to Tokyo tomorrow."
+   "ex_en": "I'm going to Tokyo tomorrow.",
+   "pron_en": "i-ku"
   },
   {
    "w": "来る",
@@ -78,7 +83,8 @@
    "en": "to come",
    "ex": "友だちが来ます。(Tomodachi ga kimasu.)",
    "ex_es": "Viene un amigo.",
-   "ex_en": "A friend is coming."
+   "ex_en": "A friend is coming.",
+   "pron_en": "ku-ru"
   },
   {
    "w": "言う",
@@ -87,7 +93,8 @@
    "en": "to say",
    "ex": "もう一度言ってください。(Mō ichido itte kudasai.)",
    "ex_es": "Dígalo otra vez, por favor.",
-   "ex_en": "Please say it again."
+   "ex_en": "Please say it again.",
+   "pron_en": "yoo"
   },
   {
    "w": "見る",
@@ -96,7 +103,8 @@
    "en": "to see, to watch",
    "ex": "テレビを見ます。(Terebi o mimasu.)",
    "ex_es": "Veo la televisión.",
-   "ex_en": "I watch TV."
+   "ex_en": "I watch TV.",
+   "pron_en": "mi-ru"
   },
   {
    "w": "食べる",
@@ -105,7 +113,8 @@
    "en": "to eat",
    "ex": "すしを食べます。(Sushi o tabemasu.)",
    "ex_es": "Como sushi.",
-   "ex_en": "I eat sushi."
+   "ex_en": "I eat sushi.",
+   "pron_en": "ta-be-ru"
   },
   {
    "w": "飲む",
@@ -114,7 +123,8 @@
    "en": "to drink",
    "ex": "水を飲みます。(Mizu o nomimasu.)",
    "ex_es": "Bebo agua.",
-   "ex_en": "I drink water."
+   "ex_en": "I drink water.",
+   "pron_en": "no-mu"
   },
   {
    "w": "分かる",
@@ -123,7 +133,8 @@
    "en": "to understand",
    "ex": "分かりません。(Wakarimasen.)",
    "ex_es": "No entiendo.",
-   "ex_en": "I don't understand."
+   "ex_en": "I don't understand.",
+   "pron_en": "wa-ka-ru"
   },
   {
    "w": "思う",
@@ -132,7 +143,8 @@
    "en": "to think",
    "ex": "いいと思います。(Ii to omoimasu.)",
    "ex_es": "Creo que está bien.",
-   "ex_en": "I think it's good."
+   "ex_en": "I think it's good.",
+   "pron_en": "oh-moh"
   },
   {
    "w": "知る",
@@ -141,7 +153,8 @@
    "en": "to know",
    "ex": "彼を知っています。(Kare o shitte imasu.)",
    "ex_es": "Lo conozco.",
-   "ex_en": "I know him."
+   "ex_en": "I know him.",
+   "pron_en": "shi-ru"
   },
   {
    "w": "できる",
@@ -150,7 +163,8 @@
    "en": "can, to be able to",
    "ex": "日本語ができます。(Nihongo ga dekimasu.)",
    "ex_es": "Sé japonés.",
-   "ex_en": "I can speak Japanese."
+   "ex_en": "I can speak Japanese.",
+   "pron_en": "de-ki-ru"
   },
   {
    "w": "話す",
@@ -159,7 +173,8 @@
    "en": "to speak",
    "ex": "少し日本語を話します。(Sukoshi Nihongo o hanashimasu.)",
    "ex_es": "Hablo un poco de japonés.",
-   "ex_en": "I speak a little Japanese."
+   "ex_en": "I speak a little Japanese.",
+   "pron_en": "ha-na-su"
   }
  ],
  "phrases": [
@@ -167,121 +182,141 @@
    "w": "こんにちは",
    "pron": "konnichiwa",
    "es": "Hola / Buenas tardes",
-   "en": "Hello / Good afternoon"
+   "en": "Hello / Good afternoon",
+   "pron_en": "kon-nee-chee-wah"
   },
   {
    "w": "おはようございます",
    "pron": "ohayō gozaimasu",
    "es": "Buenos días",
-   "en": "Good morning"
+   "en": "Good morning",
+   "pron_en": "oh-hah-yoh goh-zah-ee-mahss"
   },
   {
    "w": "こんばんは",
    "pron": "konbanwa",
    "es": "Buenas noches (saludo)",
-   "en": "Good evening"
+   "en": "Good evening",
+   "pron_en": "kon-bahn-wah"
   },
   {
    "w": "ありがとうございます",
    "pron": "arigatō gozaimasu",
    "es": "Muchas gracias",
-   "en": "Thank you very much"
+   "en": "Thank you very much",
+   "pron_en": "ah-ree-gah-toh goh-zah-ee-mahss"
   },
   {
    "w": "すみません",
    "pron": "sumimasen",
    "es": "Perdone / Disculpe",
-   "en": "Excuse me / Sorry"
+   "en": "Excuse me / Sorry",
+   "pron_en": "soo-mee-mah-sen"
   },
   {
    "w": "ごめんなさい",
    "pron": "gomen nasai",
    "es": "Lo siento",
-   "en": "I'm sorry"
+   "en": "I'm sorry",
+   "pron_en": "goh-men nah-sah-ee"
   },
   {
    "w": "はい / いいえ",
    "pron": "hai / iie",
    "es": "Sí / No",
-   "en": "Yes / No"
+   "en": "Yes / No",
+   "pron_en": "hah-ee, ee-ee-eh"
   },
   {
    "w": "お願いします",
    "pron": "onegai shimasu",
    "es": "Por favor",
-   "en": "Please"
+   "en": "Please",
+   "pron_en": "oh-neh-gah-ee shee-mahss"
   },
   {
    "w": "はじめまして",
    "pron": "hajimemashite",
    "es": "Encantado (al conocer a alguien)",
-   "en": "Nice to meet you"
+   "en": "Nice to meet you",
+   "pron_en": "hah-jee-meh-mah-shee-teh"
   },
   {
    "w": "よろしくお願いします",
    "pron": "yoroshiku onegai shimasu",
    "es": "Un placer / Cuento con usted",
-   "en": "Pleased to meet you / I appreciate your help"
+   "en": "Pleased to meet you / I appreciate your help",
+   "pron_en": "yoh-roh-shee-koo oh-neh-gah-ee shee-mahss"
   },
   {
    "w": "私は…です",
    "pron": "watashi wa … desu",
    "es": "Yo soy...",
-   "en": "I am..."
+   "en": "I am...",
+   "pron_en": "wah-tah-shee wah ... dess"
   },
   {
    "w": "分かりません",
    "pron": "wakarimasen",
    "es": "No entiendo",
-   "en": "I don't understand"
+   "en": "I don't understand",
+   "pron_en": "wah-kah-ree-mah-sen"
   },
   {
    "w": "もう一度お願いします",
    "pron": "mō ichido onegai shimasu",
    "es": "Otra vez, por favor",
-   "en": "Once more, please"
+   "en": "Once more, please",
+   "pron_en": "moh ee-chee-doh oh-neh-gah-ee shee-mahss"
   },
   {
    "w": "英語を話せますか",
    "pron": "eigo o hanasemasu ka",
    "es": "¿Habla inglés?",
-   "en": "Do you speak English?"
+   "en": "Do you speak English?",
+   "pron_en": "eh-ee-goh oh hah-nah-seh-mahss kah"
   },
   {
    "w": "いくらですか",
    "pron": "ikura desu ka",
    "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "en": "How much is it?",
+   "pron_en": "ee-koo-rah dess kah"
   },
   {
    "w": "これをください",
    "pron": "kore o kudasai",
    "es": "Deme esto, por favor",
-   "en": "This one, please"
+   "en": "This one, please",
+   "pron_en": "koh-reh oh koo-dah-sah-ee"
   },
   {
    "w": "トイレはどこですか",
    "pron": "toire wa doko desu ka",
    "es": "¿Dónde está el baño?",
-   "en": "Where is the restroom?"
+   "en": "Where is the restroom?",
+   "pron_en": "toh-ee-reh wah doh-koh dess kah"
   },
   {
    "w": "お会計お願いします",
    "pron": "okaikei onegai shimasu",
    "es": "La cuenta, por favor",
-   "en": "The check, please"
+   "en": "The check, please",
+   "pron_en": "oh-kah-ee-keh-ee oh-neh-gah-ee shee-mahss"
   },
   {
    "w": "いただきます",
    "pron": "itadakimasu",
    "es": "Se dice antes de comer (≈ ¡que aproveche!)",
-   "en": "Said before eating"
+   "en": "Said before eating",
+   "pron_en": "ee-tah-dah-kee-mahss"
   },
   {
    "w": "さようなら",
    "pron": "sayōnara",
    "es": "Adiós",
-   "en": "Goodbye"
+   "en": "Goodbye",
+   "pron_en": "sah-yoh-nah-rah"
   }
  ],
  "patterns": [

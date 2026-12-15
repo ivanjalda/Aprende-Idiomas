@@ -635,7 +635,8 @@ def pagina_frase(gb, ui, c, d, p, otras, ruta_pag, ruta_alt):
     raiz = "../../"
     nombre_t = d["name"]["en"] if en_ui else d["name"]["es"].lower()
     q = p["en"] if en_ui else p["es"]            # lo que la persona quiere decir
-    w, pron = p["w"], (p.get("pron") or "").strip()
+    # en inglés, la pronunciación escrita para angloparlantes (pron_en); en español, la de siempre
+    w, pron = p["w"], ((p.get("pron_en") if en_ui else None) or p.get("pron") or "").strip()
     otro_sig = p["es"] if en_ui else p["en"]
     if en_ui:
         titulo = ajustar(['How to Say "{q}" in {n} (with Pronunciation)', 'How to Say "{q}" in {n}', '"{q}" in {n}: How to Say It',
@@ -668,7 +669,7 @@ def pagina_frase(gb, ui, c, d, p, otras, ruta_pag, ruta_alt):
     if otro_sig and otro_sig not in (q, w):
         cuerpo += '<p class="muted">%s: %s</p>' % ("In Spanish" if en_ui else "En inglés", h(otro_sig))
     cuerpo += "</div>"
-    filas = [(o["w"], o.get("pron") or "", o["en"] if en_ui else o["es"]) for o in otras]
+    filas = [(o["w"], (o.get("pron_en") if en_ui else None) or o.get("pron") or "", o["en"] if en_ui else o["es"]) for o in otras]
     cuerpo += '<div class="card"><h2>%s</h2>%s</div>' % (etq["mas"], gb.tabla(filas, [etq["frase"], etq["say"], etq["sigt"]]))
     # enlaces a la guia del idioma (solo si la pagina existe)
     enl = []
@@ -759,6 +760,15 @@ def como_se_dice():
     nuevas, pendientes = [], 0
     guardado = dict(gb.LATERAL)
     try:
+        # las páginas en inglés ya creadas se rehacen con los datos de hoy (p. ej. la pronunciación para angloparlantes)
+        for r in registro:
+            d = idiomas.get(r.get("lang"))
+            p = next((x for x in (d or {}).get("phrases", []) if x.get("w") == r.get("w")), None)
+            pe = (p or {}).get("pron_en") or ""
+            if p and pe and r.get("en") and os.path.isfile(ruta(r["en"])) and h(pe.strip()) not in open(ruta(r["en"]), encoding="utf-8").read():
+                ini = d["phrases"].index(p)
+                otras = [o for o in (d["phrases"][ini + 1:] + d["phrases"][:ini]) if o.get("w") and o.get("es") and o.get("en")][:8]
+                escribir(r["en"], pagina_frase(gb, "en", r["lang"], d, p, otras, r["en"], r.get("es") if r.get("es") else None))
         for c, p in candidatos(idiomas):
             k = "%s:%s" % (c, p["w"])
             if k in hechas:

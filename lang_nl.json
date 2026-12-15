@@ -43,7 +43,8 @@
    "en": "to be",
    "ex": "Ik ben moe.",
    "ex_es": "Estoy cansado.",
-   "ex_en": "I'm tired."
+   "ex_en": "I'm tired.",
+   "pron_en": "ZAYN"
   },
   {
    "w": "hebben",
@@ -52,7 +53,8 @@
    "en": "to have",
    "ex": "Ik heb een vraag.",
    "ex_es": "Tengo una pregunta.",
-   "ex_en": "I have a question."
+   "ex_en": "I have a question.",
+   "pron_en": "HEB-ben"
   },
   {
    "w": "worden",
@@ -61,7 +63,8 @@
    "en": "to become",
    "ex": "Het wordt koud.",
    "ex_es": "Empieza a hacer frío.",
-   "ex_en": "It's getting cold."
+   "ex_en": "It's getting cold.",
+   "pron_en": "VOR-den"
   },
   {
    "w": "kunnen",
@@ -70,7 +73,8 @@
    "en": "can / to be able to",
    "ex": "Kun je me helpen?",
    "ex_es": "¿Puedes ayudarme?",
-   "ex_en": "Can you help me?"
+   "ex_en": "Can you help me?",
+   "pron_en": "KUN-nen"
   },
   {
    "w": "zullen",
@@ -79,7 +83,8 @@
    "en": "shall / will",
    "ex": "Ik zal het doen.",
    "ex_es": "Lo haré.",
-   "ex_en": "I will do it."
+   "ex_en": "I will do it.",
+   "pron_en": "ZUL-len"
   },
   {
    "w": "moeten",
@@ -88,7 +93,8 @@
    "en": "must / to have to",
    "ex": "Ik moet werken.",
    "ex_es": "Tengo que trabajar.",
-   "ex_en": "I have to work."
+   "ex_en": "I have to work.",
+   "pron_en": "MOO-ten"
   },
   {
    "w": "willen",
@@ -97,7 +103,8 @@
    "en": "to want",
    "ex": "Ik wil koffie.",
    "ex_es": "Quiero café.",
-   "ex_en": "I want coffee."
+   "ex_en": "I want coffee.",
+   "pron_en": "VIL-len"
   },
   {
    "w": "gaan",
@@ -106,7 +113,8 @@
    "en": "to go",
    "ex": "Ik ga naar huis.",
    "ex_es": "Me voy a casa.",
-   "ex_en": "I'm going home."
+   "ex_en": "I'm going home.",
+   "pron_en": "KHAHN"
   },
   {
    "w": "komen",
@@ -115,7 +123,8 @@
    "en": "to come",
    "ex": "Ik kom uit Spanje.",
    "ex_es": "Soy de España.",
-   "ex_en": "I'm from Spain."
+   "ex_en": "I'm from Spain.",
+   "pron_en": "KOH-men"
   },
   {
    "w": "doen",
@@ -124,7 +133,8 @@
    "en": "to do",
    "ex": "Wat doe je?",
    "ex_es": "¿Qué haces?",
-   "ex_en": "What are you doing?"
+   "ex_en": "What are you doing?",
+   "pron_en": "DOON"
   },
   {
    "w": "zeggen",
@@ -133,7 +143,8 @@
    "en": "to say",
    "ex": "Wat zeg je?",
    "ex_es": "¿Qué dices?",
-   "ex_en": "What are you saying?"
+   "ex_en": "What are you saying?",
+   "pron_en": "ZEKH-en"
   },
   {
    "w": "weten",
@@ -142,7 +153,8 @@
    "en": "to know",
    "ex": "Ik weet het niet.",
    "ex_es": "No lo sé.",
-   "ex_en": "I don't know."
+   "ex_en": "I don't know.",
+   "pron_en": "VAY-ten"
   },
   {
    "w": "zien",
@@ -151,7 +163,8 @@
    "en": "to see",
    "ex": "Ik zie je morgen.",
    "ex_es": "Te veo mañana.",
-   "ex_en": "See you tomorrow."
+   "ex_en": "See you tomorrow.",
+   "pron_en": "ZEEN"
   },
   {
    "w": "maken",
@@ -160,7 +173,8 @@
    "en": "to make",
    "ex": "Ik maak het eten.",
    "ex_es": "Preparo la comida.",
-   "ex_en": "I'm making dinner."
+   "ex_en": "I'm making dinner.",
+   "pron_en": "MAH-ken"
   },
   {
    "w": "spreken",
@@ -169,7 +183,8 @@
    "en": "to speak",
    "ex": "Spreekt u Engels?",
    "ex_es": "¿Habla usted inglés?",
-   "ex_en": "Do you speak English?"
+   "ex_en": "Do you speak English?",
+   "pron_en": "SPRAY-ken"
   }
  ],
  "phrases": [
@@ -177,121 +192,141 @@
    "w": "Hallo",
    "pron": "hálo",
    "es": "Hola",
-   "en": "Hello"
+   "en": "Hello",
+   "pron_en": "hah-LOH"
   },
   {
    "w": "Goedemorgen",
    "pron": "judemórjen",
    "es": "Buenos días",
-   "en": "Good morning"
+   "en": "Good morning",
+   "pron_en": "KHOO-duh-MOR-khen"
   },
   {
    "w": "Dank u wel",
    "pron": "dank ü wel",
    "es": "Muchas gracias",
-   "en": "Thank you very much"
+   "en": "Thank you very much",
+   "pron_en": "DAHNK ew VEL (ew: say 'ee' with rounded lips)"
   },
   {
    "w": "Alsjeblieft",
    "pron": "álsheblift",
    "es": "Por favor / Aquí tienes",
-   "en": "Please / Here you are"
+   "en": "Please / Here you are",
+   "pron_en": "AHL-suh-bleeft"
   },
   {
    "w": "Ja",
    "pron": "ia",
    "es": "Sí",
-   "en": "Yes"
+   "en": "Yes",
+   "pron_en": "YAH"
   },
   {
    "w": "Nee",
    "pron": "ne",
    "es": "No",
-   "en": "No"
+   "en": "No",
+   "pron_en": "NAY"
   },
   {
    "w": "Pardon",
    "pron": "pardón",
    "es": "Perdón / Disculpe",
-   "en": "Excuse me / Sorry"
+   "en": "Excuse me / Sorry",
+   "pron_en": "par-DON"
   },
   {
    "w": "Hoe gaat het?",
    "pron": "hu jaat et",
    "es": "¿Qué tal?",
-   "en": "How are you?"
+   "en": "How are you?",
+   "pron_en": "hoo KHAHT uht"
   },
   {
    "w": "Goed, dank je",
    "pron": "jut, dank ye",
    "es": "Bien, gracias",
-   "en": "Fine, thanks"
+   "en": "Fine, thanks",
+   "pron_en": "KHOOT, dahnk yuh"
   },
   {
    "w": "Ik heet …",
    "pron": "ik heet",
    "es": "Me llamo…",
-   "en": "My name is…"
+   "en": "My name is…",
+   "pron_en": "ik HAYT"
   },
   {
    "w": "Ik begrijp het niet",
    "pron": "ik bejréip et nit",
    "es": "No lo entiendo",
-   "en": "I don't understand"
+   "en": "I don't understand",
+   "pron_en": "ik buh-KHRAYP uht neet"
   },
   {
    "w": "Kunt u dat herhalen?",
    "pron": "kunt ü dat herhálen",
    "es": "¿Puede repetirlo?",
-   "en": "Could you repeat that?"
+   "en": "Could you repeat that?",
+   "pron_en": "kunt ew daht her-HAH-len (ew: say 'ee' with rounded lips)"
   },
   {
    "w": "Hoeveel kost het?",
    "pron": "huvél kost et",
    "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "en": "How much is it?",
+   "pron_en": "hoo-VAYL kost uht"
   },
   {
    "w": "Waar is het toilet?",
    "pron": "waar is et tualét",
    "es": "¿Dónde está el baño?",
-   "en": "Where is the toilet?"
+   "en": "Where is the toilet?",
+   "pron_en": "vahr is uht too-ah-LET"
   },
   {
    "w": "Help!",
    "pron": "help",
    "es": "¡Ayuda!",
-   "en": "Help!"
+   "en": "Help!",
+   "pron_en": "HELP"
   },
   {
    "w": "De rekening, alstublieft",
    "pron": "de rékening, álstüblift",
    "es": "La cuenta, por favor",
-   "en": "The bill, please"
+   "en": "The bill, please",
+   "pron_en": "duh RAY-kuh-ning, ahl-stew-BLEEFT (ew: say 'ee' with rounded lips)"
   },
   {
    "w": "Aangenaam",
    "pron": "áanjenaam",
    "es": "Encantado / Encantada",
-   "en": "Nice to meet you"
+   "en": "Nice to meet you",
+   "pron_en": "AHN-khuh-nahm"
   },
   {
    "w": "Tot ziens",
    "pron": "tot zins",
    "es": "Adiós",
-   "en": "Goodbye"
+   "en": "Goodbye",
+   "pron_en": "tot ZEENS"
   },
   {
    "w": "Doei",
    "pron": "dui",
    "es": "Chao (informal)",
-   "en": "Bye (informal)"
+   "en": "Bye (informal)",
+   "pron_en": "DOOY"
   },
   {
    "w": "Eet smakelijk",
    "pron": "eet smákelek",
    "es": "¡Que aproveche!",
-   "en": "Enjoy your meal"
+   "en": "Enjoy your meal",
+   "pron_en": "ayt SMAH-kuh-luk"
   }
  ],
  "patterns": [

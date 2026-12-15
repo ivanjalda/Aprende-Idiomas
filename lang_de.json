@@ -43,7 +43,8 @@
    "en": "to be",
    "ex": "Ich bin müde.",
    "ex_es": "Estoy cansado.",
-   "ex_en": "I am tired."
+   "ex_en": "I am tired.",
+   "pron_en": "ZAIN"
   },
   {
    "w": "haben",
@@ -52,7 +53,8 @@
    "en": "to have",
    "ex": "Ich habe Hunger.",
    "ex_es": "Tengo hambre.",
-   "ex_en": "I am hungry."
+   "ex_en": "I am hungry.",
+   "pron_en": "HAH-ben"
   },
   {
    "w": "werden",
@@ -61,7 +63,8 @@
    "en": "to become (and future auxiliary)",
    "ex": "Es wird kalt.",
    "ex_es": "Se está poniendo frío.",
-   "ex_en": "It's getting cold."
+   "ex_en": "It's getting cold.",
+   "pron_en": "VEHR-den"
   },
   {
    "w": "können",
@@ -70,7 +73,8 @@
    "en": "can / to be able to",
    "ex": "Kannst du mir helfen?",
    "ex_es": "¿Puedes ayudarme?",
-   "ex_en": "Can you help me?"
+   "ex_en": "Can you help me?",
+   "pron_en": "KUH-nen (o-umlaut: say 'eh' with rounded lips)"
   },
   {
    "w": "müssen",
@@ -79,7 +83,8 @@
    "en": "must / to have to",
    "ex": "Ich muss arbeiten.",
    "ex_es": "Tengo que trabajar.",
-   "ex_en": "I have to work."
+   "ex_en": "I have to work.",
+   "pron_en": "MEW-sen (u-umlaut: say 'ee' with rounded lips)"
   },
   {
    "w": "sagen",
@@ -88,7 +93,8 @@
    "en": "to say",
    "ex": "Was sagst du?",
    "ex_es": "¿Qué dices?",
-   "ex_en": "What are you saying?"
+   "ex_en": "What are you saying?",
+   "pron_en": "ZAH-gen"
   },
   {
    "w": "machen",
@@ -97,7 +103,8 @@
    "en": "to do / to make",
    "ex": "Was machst du?",
    "ex_es": "¿Qué haces?",
-   "ex_en": "What are you doing?"
+   "ex_en": "What are you doing?",
+   "pron_en": "MAH-khen"
   },
   {
    "w": "geben",
@@ -106,7 +113,8 @@
    "en": "to give",
    "ex": "Gib mir das Buch.",
    "ex_es": "Dame el libro.",
-   "ex_en": "Give me the book."
+   "ex_en": "Give me the book.",
+   "pron_en": "GAY-ben"
   },
   {
    "w": "kommen",
@@ -115,7 +123,8 @@
    "en": "to come",
    "ex": "Woher kommst du?",
    "ex_es": "¿De dónde eres?",
-   "ex_en": "Where are you from?"
+   "ex_en": "Where are you from?",
+   "pron_en": "KOH-men"
   },
   {
    "w": "gehen",
@@ -124,7 +133,8 @@
    "en": "to go",
    "ex": "Wir gehen nach Hause.",
    "ex_es": "Nos vamos a casa.",
-   "ex_en": "We're going home."
+   "ex_en": "We're going home.",
+   "pron_en": "GAY-en"
   },
   {
    "w": "wissen",
@@ -133,7 +143,8 @@
    "en": "to know (facts)",
    "ex": "Ich weiß es nicht.",
    "ex_es": "No lo sé.",
-   "ex_en": "I don't know."
+   "ex_en": "I don't know.",
+   "pron_en": "VIH-sen"
   },
   {
    "w": "sehen",
@@ -142,7 +153,8 @@
    "en": "to see",
    "ex": "Siehst du das Haus?",
    "ex_es": "¿Ves la casa?",
-   "ex_en": "Do you see the house?"
+   "ex_en": "Do you see the house?",
+   "pron_en": "ZAY-en"
   },
   {
    "w": "wollen",
@@ -151,7 +163,8 @@
    "en": "to want",
    "ex": "Ich will Deutsch lernen.",
    "ex_es": "Quiero aprender alemán.",
-   "ex_en": "I want to learn German."
+   "ex_en": "I want to learn German.",
+   "pron_en": "VOH-len"
   },
   {
    "w": "finden",
@@ -160,7 +173,8 @@
    "en": "to find",
    "ex": "Ich finde meinen Schlüssel nicht.",
    "ex_es": "No encuentro mi llave.",
-   "ex_en": "I can't find my key."
+   "ex_en": "I can't find my key.",
+   "pron_en": "FIN-den"
   },
   {
    "w": "sprechen",
@@ -169,7 +183,8 @@
    "en": "to speak",
    "ex": "Sprechen Sie Spanisch?",
    "ex_es": "¿Habla usted español?",
-   "ex_en": "Do you speak Spanish?"
+   "ex_en": "Do you speak Spanish?",
+   "pron_en": "SHPREH-khen"
   }
  ],
  "phrases": [
@@ -177,121 +192,141 @@
    "w": "Hallo",
    "pron": "jálo",
    "es": "Hola",
-   "en": "Hello"
+   "en": "Hello",
+   "pron_en": "HAH-loh"
   },
   {
    "w": "Guten Morgen",
    "pron": "gúten mórguen",
    "es": "Buenos días",
-   "en": "Good morning"
+   "en": "Good morning",
+   "pron_en": "GOO-ten MOR-gen"
   },
   {
    "w": "Guten Tag",
    "pron": "gúten tak",
    "es": "Buenos días / Buenas tardes",
-   "en": "Good day / Hello"
+   "en": "Good day / Hello",
+   "pron_en": "GOO-ten TAHK"
   },
   {
    "w": "Tschüss",
    "pron": "chüs",
    "es": "Adiós (informal)",
-   "en": "Bye"
+   "en": "Bye",
+   "pron_en": "CHEWSS (u-umlaut: say 'ee' with rounded lips)"
   },
   {
    "w": "Auf Wiedersehen",
    "pron": "auf víderseen",
    "es": "Adiós (formal)",
-   "en": "Goodbye"
+   "en": "Goodbye",
+   "pron_en": "owf VEE-der-zay-en"
   },
   {
    "w": "Bis später",
    "pron": "bis shpéter",
    "es": "Hasta luego",
-   "en": "See you later"
+   "en": "See you later",
+   "pron_en": "bis SHPAY-ter"
   },
   {
    "w": "Bitte",
    "pron": "bíte",
    "es": "Por favor / De nada",
-   "en": "Please / You're welcome"
+   "en": "Please / You're welcome",
+   "pron_en": "BIT-teh"
   },
   {
    "w": "Danke",
    "pron": "dánke",
    "es": "Gracias",
-   "en": "Thank you"
+   "en": "Thank you",
+   "pron_en": "DAHN-keh"
   },
   {
    "w": "Entschuldigung",
    "pron": "entshúldigung",
    "es": "Perdón / Disculpe",
-   "en": "Excuse me / Sorry"
+   "en": "Excuse me / Sorry",
+   "pron_en": "ent-SHUL-dee-goong"
   },
   {
    "w": "Ja / Nein",
    "pron": "ya / nain",
    "es": "Sí / No",
-   "en": "Yes / No"
+   "en": "Yes / No",
+   "pron_en": "YAH, NINE"
   },
   {
    "w": "Wie geht's?",
    "pron": "vi guets",
    "es": "¿Qué tal?",
-   "en": "How are you?"
+   "en": "How are you?",
+   "pron_en": "vee GAYTS"
   },
   {
    "w": "Ich heiße...",
    "pron": "ij jáise",
    "es": "Me llamo...",
-   "en": "My name is..."
+   "en": "My name is...",
+   "pron_en": "ikh HY-seh"
   },
   {
    "w": "Freut mich",
    "pron": "froit mij",
    "es": "Encantado",
-   "en": "Nice to meet you"
+   "en": "Nice to meet you",
+   "pron_en": "FROYT mikh"
   },
   {
    "w": "Sprechen Sie Spanisch?",
    "pron": "shpréjen si shpánish",
    "es": "¿Habla usted español?",
-   "en": "Do you speak Spanish?"
+   "en": "Do you speak Spanish?",
+   "pron_en": "SHPREH-khen zee SHPAH-nish"
   },
   {
    "w": "Ich verstehe nicht",
    "pron": "ij fershtée nijt",
    "es": "No entiendo",
-   "en": "I don't understand"
+   "en": "I don't understand",
+   "pron_en": "ikh fer-SHTAY-eh nikht"
   },
   {
    "w": "Können Sie bitte langsamer sprechen?",
    "pron": "kœnen si bíte lángsamer shpréjen",
    "es": "¿Puede hablar más despacio, por favor?",
-   "en": "Could you speak more slowly, please?"
+   "en": "Could you speak more slowly, please?",
+   "pron_en": "KUH-nen zee BIT-teh LAHNG-zah-mer SHPREH-khen (o-umlaut: say 'eh' with rounded lips)"
   },
   {
    "w": "Was kostet das?",
    "pron": "vas kóstet das",
    "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "en": "How much is it?",
+   "pron_en": "vahs KOS-tet dahs"
   },
   {
    "w": "Wo ist die Toilette?",
    "pron": "vo ist di toaléte",
    "es": "¿Dónde está el baño?",
-   "en": "Where is the toilet?"
+   "en": "Where is the toilet?",
+   "pron_en": "voh ist dee toh-ah-LET-teh"
   },
   {
    "w": "Die Rechnung, bitte",
    "pron": "di réjnung, bíte",
    "es": "La cuenta, por favor",
-   "en": "The bill, please"
+   "en": "The bill, please",
+   "pron_en": "dee REKH-noong, BIT-teh"
   },
   {
    "w": "Ich brauche Hilfe",
    "pron": "ij bráuje jílfe",
    "es": "Necesito ayuda",
-   "en": "I need help"
+   "en": "I need help",
+   "pron_en": "ikh BROW-kheh HIL-feh"
   }
  ],
  "patterns": [

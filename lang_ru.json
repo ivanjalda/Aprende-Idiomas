@@ -47,7 +47,8 @@
    "en": "to be",
    "ex": "Я буду дома вечером.",
    "ex_es": "Estaré en casa por la tarde.",
-   "ex_en": "I will be at home in the evening."
+   "ex_en": "I will be at home in the evening.",
+   "pron_en": "BYIT"
   },
   {
    "w": "говорить",
@@ -56,7 +57,8 @@
    "en": "to speak / to say",
    "ex": "Я говорю по-испански.",
    "ex_es": "Hablo español.",
-   "ex_en": "I speak Spanish."
+   "ex_en": "I speak Spanish.",
+   "pron_en": "gah-vah-REET"
   },
   {
    "w": "знать",
@@ -65,7 +67,8 @@
    "en": "to know",
    "ex": "Я не знаю.",
    "ex_es": "No lo sé.",
-   "ex_en": "I don't know."
+   "ex_en": "I don't know.",
+   "pron_en": "ZNAHT"
   },
   {
    "w": "мочь",
@@ -74,7 +77,8 @@
    "en": "can / to be able to",
    "ex": "Я могу помочь.",
    "ex_es": "Puedo ayudar.",
-   "ex_en": "I can help."
+   "ex_en": "I can help.",
+   "pron_en": "MOHCH"
   },
   {
    "w": "хотеть",
@@ -83,7 +87,8 @@
    "en": "to want",
    "ex": "Я хочу кофе.",
    "ex_es": "Quiero café.",
-   "ex_en": "I want coffee."
+   "ex_en": "I want coffee.",
+   "pron_en": "khah-TYET"
   },
   {
    "w": "делать",
@@ -92,7 +97,8 @@
    "en": "to do / to make",
    "ex": "Что ты делаешь?",
    "ex_es": "¿Qué haces?",
-   "ex_en": "What are you doing?"
+   "ex_en": "What are you doing?",
+   "pron_en": "DYEH-lat"
   },
   {
    "w": "идти",
@@ -101,7 +107,8 @@
    "en": "to go (on foot)",
    "ex": "Я иду домой.",
    "ex_es": "Voy a casa.",
-   "ex_en": "I'm going home."
+   "ex_en": "I'm going home.",
+   "pron_en": "ee-TEE"
   },
   {
    "w": "видеть",
@@ -110,7 +117,8 @@
    "en": "to see",
    "ex": "Я тебя вижу.",
    "ex_es": "Te veo.",
-   "ex_en": "I see you."
+   "ex_en": "I see you.",
+   "pron_en": "VEE-dyet"
   },
   {
    "w": "жить",
@@ -119,7 +127,8 @@
    "en": "to live",
    "ex": "Я живу в Москве.",
    "ex_es": "Vivo en Moscú.",
-   "ex_en": "I live in Moscow."
+   "ex_en": "I live in Moscow.",
+   "pron_en": "ZHEET"
   },
   {
    "w": "работать",
@@ -128,7 +137,8 @@
    "en": "to work",
    "ex": "Она работает в банке.",
    "ex_es": "Ella trabaja en un banco.",
-   "ex_en": "She works at a bank."
+   "ex_en": "She works at a bank.",
+   "pron_en": "rah-BOH-tat"
   },
   {
    "w": "понимать",
@@ -137,7 +147,8 @@
    "en": "to understand",
    "ex": "Я не понимаю.",
    "ex_es": "No entiendo.",
-   "ex_en": "I don't understand."
+   "ex_en": "I don't understand.",
+   "pron_en": "pah-nee-MAHT"
   },
   {
    "w": "любить",
@@ -146,7 +157,8 @@
    "en": "to love / to like",
    "ex": "Я люблю музыку.",
    "ex_es": "Me encanta la música.",
-   "ex_en": "I love music."
+   "ex_en": "I love music.",
+   "pron_en": "lyoo-BEET"
   },
   {
    "w": "давать",
@@ -155,7 +167,8 @@
    "en": "to give",
    "ex": "Он даёт мне книгу.",
    "ex_es": "Él me da un libro.",
-   "ex_en": "He gives me a book."
+   "ex_en": "He gives me a book.",
+   "pron_en": "dah-VAHT"
   },
   {
    "w": "есть",
@@ -164,7 +177,8 @@
    "en": "to eat",
    "ex": "Мы едим в семь.",
    "ex_es": "Comemos a las siete.",
-   "ex_en": "We eat at seven."
+   "ex_en": "We eat at seven.",
+   "pron_en": "YEST"
   },
   {
    "w": "думать",
@@ -173,7 +187,8 @@
    "en": "to think",
    "ex": "Я думаю, что это хорошо.",
    "ex_es": "Creo que está bien.",
-   "ex_en": "I think it's good."
+   "ex_en": "I think it's good.",
+   "pron_en": "DOO-mat"
   }
  ],
  "phrases": [
@@ -181,121 +196,141 @@
    "w": "Здравствуйте",
    "pron": "zdrástvuitie",
    "es": "Hola (formal)",
-   "en": "Hello (formal)"
+   "en": "Hello (formal)",
+   "pron_en": "ZDRAHST-vooy-tyeh"
   },
   {
    "w": "Привет",
    "pron": "priviét",
    "es": "Hola (informal)",
-   "en": "Hi"
+   "en": "Hi",
+   "pron_en": "pree-VYET"
   },
   {
    "w": "Доброе утро",
    "pron": "dóbraie útra",
    "es": "Buenos días",
-   "en": "Good morning"
+   "en": "Good morning",
+   "pron_en": "DOH-brah-yeh OO-trah"
   },
   {
    "w": "Спасибо",
    "pron": "spasíba",
    "es": "Gracias",
-   "en": "Thank you"
+   "en": "Thank you",
+   "pron_en": "spah-SEE-bah"
   },
   {
    "w": "Пожалуйста",
    "pron": "pazhálsta",
    "es": "Por favor / De nada",
-   "en": "Please / You're welcome"
+   "en": "Please / You're welcome",
+   "pron_en": "pah-ZHAHL-stah"
   },
   {
    "w": "Да",
    "pron": "da",
    "es": "Sí",
-   "en": "Yes"
+   "en": "Yes",
+   "pron_en": "DAH"
   },
   {
    "w": "Нет",
    "pron": "niet",
    "es": "No",
-   "en": "No"
+   "en": "No",
+   "pron_en": "NYET"
   },
   {
    "w": "Извините",
    "pron": "izviníte",
    "es": "Perdón / Disculpe",
-   "en": "Excuse me / Sorry"
+   "en": "Excuse me / Sorry",
+   "pron_en": "eez-vee-NEE-tyeh"
   },
   {
    "w": "До свидания",
    "pron": "da svidánia",
    "es": "Adiós",
-   "en": "Goodbye"
+   "en": "Goodbye",
+   "pron_en": "dah svee-DAH-nyah"
   },
   {
    "w": "Как дела?",
    "pron": "kak dielá",
    "es": "¿Qué tal?",
-   "en": "How are you?"
+   "en": "How are you?",
+   "pron_en": "kahk dee-LAH"
   },
   {
    "w": "Хорошо",
    "pron": "jarashó",
    "es": "Bien / Vale",
-   "en": "Good / OK"
+   "en": "Good / OK",
+   "pron_en": "khah-rah-SHOH"
   },
   {
    "w": "Меня зовут…",
    "pron": "miniá zavút",
    "es": "Me llamo…",
-   "en": "My name is…"
+   "en": "My name is…",
+   "pron_en": "mee-NYAH zah-VOOT"
   },
   {
    "w": "Я не понимаю",
    "pron": "ia nie panimáiu",
    "es": "No entiendo",
-   "en": "I don't understand"
+   "en": "I don't understand",
+   "pron_en": "yah nyeh pah-nee-MAH-yoo"
   },
   {
    "w": "Вы говорите по-английски?",
    "pron": "vi gavaríte pa-anglíiski",
    "es": "¿Habla inglés?",
-   "en": "Do you speak English?"
+   "en": "Do you speak English?",
+   "pron_en": "vih gah-vah-REE-tyeh pah-ahn-GLEE-skee"
   },
   {
    "w": "Сколько это стоит?",
    "pron": "skólka eta stóit",
    "es": "¿Cuánto cuesta esto?",
-   "en": "How much does this cost?"
+   "en": "How much does this cost?",
+   "pron_en": "SKOHL-kah EH-tah STOH-eet"
   },
   {
    "w": "Где туалет?",
    "pron": "gdie tualiét",
    "es": "¿Dónde está el baño?",
-   "en": "Where is the toilet?"
+   "en": "Where is the toilet?",
+   "pron_en": "gdyeh too-ah-LYET"
   },
   {
    "w": "Помогите!",
    "pron": "pamaguíte",
    "es": "¡Ayuda!",
-   "en": "Help!"
+   "en": "Help!",
+   "pron_en": "pah-mah-GEE-tyeh"
   },
   {
    "w": "Счёт, пожалуйста",
    "pron": "shchot, pazhálsta",
    "es": "La cuenta, por favor",
-   "en": "The bill, please"
+   "en": "The bill, please",
+   "pron_en": "SHCHOHT, pah-ZHAHL-stah"
   },
   {
    "w": "Очень приятно",
    "pron": "óchin priiátna",
    "es": "Encantado / Encantada",
-   "en": "Nice to meet you"
+   "en": "Nice to meet you",
+   "pron_en": "OH-cheen pree-YAHT-nah"
   },
   {
    "w": "Можно?",
    "pron": "mózhna",
    "es": "¿Se puede? / ¿Puedo?",
-   "en": "May I?"
+   "en": "May I?",
+   "pron_en": "MOHZH-nah"
   }
  ],
  "patterns": [

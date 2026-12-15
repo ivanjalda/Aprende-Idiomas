@@ -89,6 +89,8 @@ const T = {
 
 /* ====== ESTADO ====== */
 let L = (new URLSearchParams(location.search).get("lang")) || localStorage.getItem("ai:ui") || ((navigator.language || "es").startsWith("es") ? "es" : "en");
+// Pronunciación según el idioma de la web: en inglés, la escrita para angloparlantes (pron_en) si existe
+const pr = x => ((L !== "es" && x && x.pron_en) || (x && x.pron) || "");
 if (!T[L]) L = "es";
 const DB = { lang: {} };
 const t = k => (T[L][k] !== undefined ? T[L][k] : (T.es[k] || k));
@@ -194,8 +196,8 @@ V.inicio = () => {
   <aside class="left">
    <div class="card"><h3>💊 ${t("pildora")} ${p.flag || ""}</h3>
     <div class="muted" style="font-size:13px">${esc(tx(p.nombre))} · ${esc(h.fecha || "")}</div>
-    <p><b>${t("verbo")}:</b> <span class="pill-big">${esc(v.w || "")}</span> <span class="pron">${esc(v.pron || "")}</span><br>= ${esc(L === "es" ? v.es : v.en)}</p>
-    <p><b>${t("frase")}:</b> ${esc(f.w || "")} <span class="pron">${esc(f.pron || "")}</span><br>= ${esc(L === "es" ? f.es : f.en)}</p>
+    <p><b>${t("verbo")}:</b> <span class="pill-big">${esc(v.w || "")}</span> <span class="pron">${esc(pr(v))}</span><br>= ${esc(L === "es" ? v.es : v.en)}</p>
+    <p><b>${t("frase")}:</b> ${esc(f.w || "")} <span class="pron">${esc(pr(f))}</span><br>= ${esc(L === "es" ? f.es : f.en)}</p>
     ${tr ? `<p><b>💡 ${t("truco")}:</b> ${esc(tx(tr))}</p>` : ""}
     ${p.idioma ? `<button class="btn sm" onclick="hablar('${esc((v.w || "").replace(/'/g, ""))}','${p.idioma}')">🔊 ${t("escuchar")}</button> <a class="btn sm" href="#idioma/${p.idioma}">${t("abrir")} →</a>` : ""}
    </div>
@@ -246,15 +248,15 @@ V.idioma = async (code, tab) => {
      <h2 class="sec">🎯 ${t("directo")}</h2><div class="card"><ol>${t("directoPasos").map(x => `<li>${x}</li>`).join("")}</ol><a class="btn pri" href="#entrenador/${code}">🧠 ${t("entrenar")}</a></div>
      <h2 class="sec">🚀 ${t("velocidad")}</h2><div class="items">
       <div class="item"><b>⚡ ${t("planRapido")}</b><p>${esc(tx(pl.rapido))}</p></div><div class="item"><b>⚖️ ${t("planMedio")}</b><p>${esc(tx(pl.medio))}</p></div><div class="item"><b>🌱 ${t("planLento")}</b><p>${esc(tx(pl.lento))}</p></div></div></div>
-     <aside><div class="card"><h3>🔑 ${t("tVerbos")}</h3><div class="word-list">${(d.verbs || []).slice(0, 8).map(v => `<div><span><b>${esc(v.w)}</b> <span class="pron">${esc(v.pron || "")}</span></span><span class="muted">${esc(L === "es" ? v.es : v.en)}</span></div>`).join("")}</div><a href="#idioma/${code}/verbos">${t("leerMas")} →</a></div>
+     <aside><div class="card"><h3>🔑 ${t("tVerbos")}</h3><div class="word-list">${(d.verbs || []).slice(0, 8).map(v => `<div><span><b>${esc(v.w)}</b> <span class="pron">${esc(pr(v))}</span></span><span class="muted">${esc(L === "es" ? v.es : v.en)}</span></div>`).join("")}</div><a href="#idioma/${code}/verbos">${t("leerMas")} →</a></div>
       <div class="card"><h3>🌍 ${L === "es" ? "Dónde se habla" : "Where it's spoken"}</h3>${((d.countries || {})[L] || []).map(c => `<span class="tag">${esc(c)}</span>`).join("")}</div></aside></div>`;
   } else if (tab === "verbos") {
-    body = `<div class="items">${(d.verbs || []).map((v, n) => `<div class="item">${acts(v.w, code + ":v:" + n, { key: code + ":v:" + n, lang: code, w: v.w, pron: v.pron, es: v.es, en: v.en })}
-      <div class="w">${esc(v.w)}</div><div class="pron">${esc(v.pron || "")}</div><div>= ${esc(L === "es" ? v.es : v.en)}</div>
+    body = `<div class="items">${(d.verbs || []).map((v, n) => `<div class="item">${acts(v.w, code + ":v:" + n, { key: code + ":v:" + n, lang: code, w: v.w, pron: pr(v), es: v.es, en: v.en })}
+      <div class="w">${esc(v.w)}</div><div class="pron">${esc(pr(v))}</div><div>= ${esc(L === "es" ? v.es : v.en)}</div>
       ${v.ex ? `<div class="ex"><b>${esc(v.ex)}</b><br><span class="muted">${esc(L === "es" ? v.ex_es : v.ex_en)}</span></div>` : ""}</div>`).join("")}</div>`;
   } else if (tab === "frases") {
-    body = `<div class="items">${(d.phrases || []).map((v, n) => `<div class="item">${acts(v.w, code + ":f:" + n, { key: code + ":f:" + n, lang: code, w: v.w, pron: v.pron, es: v.es, en: v.en })}
-      <div class="w">${esc(v.w)}</div><div class="pron">${esc(v.pron || "")}</div><div>= ${esc(L === "es" ? v.es : v.en)}</div></div>`).join("")}</div>`;
+    body = `<div class="items">${(d.phrases || []).map((v, n) => `<div class="item">${acts(v.w, code + ":f:" + n, { key: code + ":f:" + n, lang: code, w: v.w, pron: pr(v), es: v.es, en: v.en })}
+      <div class="w">${esc(v.w)}</div><div class="pron">${esc(pr(v))}</div><div>= ${esc(L === "es" ? v.es : v.en)}</div></div>`).join("")}</div>`;
   } else if (tab === "estructuras") {
     body = `<div class="items">${(d.patterns || []).map(p => `<div class="item"><div class="w" style="padding:0">${esc(p.pattern)}</div><p>${esc(L === "es" ? p.es : p.en)}</p><div class="ex"><b>${esc(p.ex || "")}</b> <button class="ic" onclick="hablar(this.dataset.w,'${code}')" data-w="${esc(p.ex || "")}">🔊</button></div></div>`).join("")}</div>`;
   } else if (tab === "numeros") {
@@ -341,7 +343,7 @@ V.entrenador = async (code, mazo) => {
   const d = await idioma(code); if (!d) return "";
   let cartas;
   if (mazo === "favs") cartas = P.get("favs", []).filter(f => f.lang === code).map(f => ({ key: f.key, w: f.w, pron: f.pron, es: f.es, en: f.en }));
-  else cartas = (mazo === "frases" ? d.phrases : d.verbs || []).map((v, n) => ({ key: code + (mazo === "frases" ? ":f:" : ":v:") + n, w: v.w, pron: v.pron, es: v.es, en: v.en }));
+  else cartas = (mazo === "frases" ? d.phrases : d.verbs || []).map((v, n) => ({ key: code + (mazo === "frases" ? ":f:" : ":v:") + n, w: v.w, pron: pr(v), es: v.es, en: v.en }));
   const srs = P.get("srs", {}); const hoy = HOY;
   const toca = cartas.filter(c => !srs[c.key] || srs[c.key].due <= hoy);
   const cajas = [0, 0, 0, 0, 0, 0]; cartas.forEach(c => cajas[(srs[c.key] || { box: 0 }).box]++);
@@ -402,7 +404,7 @@ V.cuenta = async () => {
    <div class="hero" style="padding:26px"><h1 style="font-size:30px">👋 ${esc(a.nombre || "")}</h1><p style="margin:0">${esc(a.email)} · ${t("cuentaT")}</p>
     <div class="stats" style="grid-template-columns:repeat(4,1fr)"><div class="stat"><b>🔥 ${st.racha || 0}</b><span>${t("racha")}</span></div><div class="stat"><b>${st.repasos || 0}</b><span>${t("repasos")}</span></div><div class="stat"><b>${dom}</b><span>${t("dominadas")}</span></div><div class="stat"><b>${favs.length}</b><span>${t("misFavs")}</span></div></div></div>
    <div class="card"><h3>🎯 ${t("miPlan")} · ${obj.flag || ""} ${esc(tx(obj.name))}</h3><ol>${t("directoPasos").map(x => `<li>${x}</li>`).join("")}</ol><a class="btn pri" href="#entrenador/${pf.objetivo}">🧠 ${t("entrenar")}</a> <a class="btn" href="#idioma/${pf.objetivo}">${t("abrir")} →</a></div>
-   <h2 class="sec">⭐ ${t("misFavs")}</h2>${favs.length ? `<div class="items">${favs.map(f => `<div class="item"><div class="acts"><button class="ic" onclick="hablar(this.dataset.w,'${f.lang}')" data-w="${esc(f.w)}">🔊</button><button class="ic" title="${t("quitar")}" onclick="togFav({key:'${esc(f.key)}'});ruta()">✖</button></div><span class="tag">${(DB.idx.idiomas.find(i => i.code === f.lang) || {}).flag || ""}</span><div class="w">${esc(f.w)}</div><div class="pron">${esc(f.pron || "")}</div><div>= ${esc(L === "es" ? f.es : f.en)}</div></div>`).join("")}</div>` : `<div class="card muted">${t("sinFavs")}</div>`}
+   <h2 class="sec">⭐ ${t("misFavs")}</h2>${favs.length ? `<div class="items">${favs.map(f => `<div class="item"><div class="acts"><button class="ic" onclick="hablar(this.dataset.w,'${f.lang}')" data-w="${esc(f.w)}">🔊</button><button class="ic" title="${t("quitar")}" onclick="togFav({key:'${esc(f.key)}'});ruta()">✖</button></div><span class="tag">${(DB.idx.idiomas.find(i => i.code === f.lang) || {}).flag || ""}</span><div class="w">${esc(f.w)}</div><div class="pron">${esc(pr(f))}</div><div>= ${esc(L === "es" ? f.es : f.en)}</div></div>`).join("")}</div>` : `<div class="card muted">${t("sinFavs")}</div>`}
   </div><aside><div class="card"><h3>⚙️ ${t("cuentaT")}</h3>
    <form onsubmit="event.preventDefault();P.set('perfil',{objetivo:this.o.value,vel:this.v.value});toast(t('guardado'));ruta()">
     <p>${t("idiomaObj")}<br><select name="o" style="width:100%">${DB.idx.idiomas.map(i => `<option value="${i.code}" ${i.code === pf.objetivo ? "selected" : ""}>${i.flag} ${esc(tx(i.name))}</option>`).join("")}</select></p>
@@ -445,7 +447,7 @@ async function bot(q) {
     const palabra = m ? m[1].trim() : n.replace(/.*(se dice|say)/, "").trim();
     const pool = (d ? [d] : ls).flatMap(x => (x.phrases || []).concat(x.verbs || []).map(p => Object.assign({ lg: x }, p)));
     const r = pool.filter(p => norm(p.es).includes(palabra) || norm(p.en).includes(palabra)).slice(0, 5);
-    if (r.length) return r.map(p => `${p.lg.flag} ${p.w}${p.pron ? " (" + p.pron + ")" : ""} = ${L === "es" ? p.es : p.en}`).join("\n") + `\n\n🔊 ${L === "es" ? "Puedes escucharlo en la página del idioma." : "You can listen to it on the language page."}`;
+    if (r.length) return r.map(p => `${p.lg.flag} ${p.w}${pr(p) ? " (" + pr(p) + ")" : ""} = ${L === "es" ? p.es : p.en}`).join("\n") + `\n\n🔊 ${L === "es" ? "Puedes escucharlo en la página del idioma." : "You can listen to it on the language page."}`;
   }
   if (/examen|exam|certific|titulo|cambridge|eoi|dele|toefl|ielts/.test(n)) {
     if (d) return `🎓 ${nm}:\n` + (d.exams || []).map(e => `• ${exT(e, "name")} (${exT(e, "body")}) · ${exT(e, "levels")}`).join("\n") + `\n\n→ #idioma/${code}/examenes`;
@@ -456,8 +458,8 @@ async function bot(q) {
     const pl = d.plans || {};
     return k ? `${nm} · ${t(k)}\n${tx(pl[k])}` : `${nm}\n⚡ ${tx(pl.rapido)}\n\n⚖️ ${tx(pl.medio)}\n\n🌱 ${tx(pl.lento)}`;
   }
-  if (/verbo|verb/.test(n) && d) return `🔑 ${nm}:\n` + (d.verbs || []).slice(0, 10).map(v => `• ${v.w}${v.pron ? " (" + v.pron + ")" : ""} = ${L === "es" ? v.es : v.en}`).join("\n");
-  if (/frase|phrase|saludo|greet/.test(n) && d) return `💬 ${nm}:\n` + (d.phrases || []).slice(0, 10).map(v => `• ${v.w}${v.pron ? " (" + v.pron + ")" : ""} = ${L === "es" ? v.es : v.en}`).join("\n");
+  if (/verbo|verb/.test(n) && d) return `🔑 ${nm}:\n` + (d.verbs || []).slice(0, 10).map(v => `• ${v.w}${pr(v) ? " (" + pr(v) + ")" : ""} = ${L === "es" ? v.es : v.en}`).join("\n");
+  if (/frase|phrase|saludo|greet/.test(n) && d) return `💬 ${nm}:\n` + (d.phrases || []).slice(0, 10).map(v => `• ${v.w}${pr(v) ? " (" + pr(v) + ")" : ""} = ${L === "es" ? v.es : v.en}`).join("\n");
   if (/numero|number|contar|count/.test(n) && d) return `🔢 ${nm}: ` + (d.numbers || []).join(" · ");
   if (/facil|easy|dificil|difficult|hard/.test(n)) {
     const o = ls.slice().sort((a, b) => (a.difficulty || 9) - (b.difficulty || 9));

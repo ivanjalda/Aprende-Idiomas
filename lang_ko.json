@@ -35,7 +35,8 @@
    "en": "to do",
    "ex": "저는 매일 운동해요. (Jeoneun maeil undonghaeyo.)",
    "ex_es": "Hago ejercicio todos los días.",
-   "ex_en": "I exercise every day."
+   "ex_en": "I exercise every day.",
+   "pron_en": "hah-dah"
   },
   {
    "w": "있다",
@@ -44,7 +45,8 @@
    "en": "there is; to have; to be (somewhere)",
    "ex": "시간 있어요? (Sigan isseoyo?)",
    "ex_es": "¿Tienes tiempo?",
-   "ex_en": "Do you have time?"
+   "ex_en": "Do you have time?",
+   "pron_en": "it-dah"
   },
   {
    "w": "없다",
@@ -53,7 +55,8 @@
    "en": "there isn't; not to have",
    "ex": "돈이 없어요. (Doni eopseoyo.)",
    "ex_es": "No tengo dinero.",
-   "ex_en": "I don't have money."
+   "ex_en": "I don't have money.",
+   "pron_en": "uhp-dah"
   },
   {
    "w": "이다",
@@ -62,7 +65,8 @@
    "en": "to be (identity)",
    "ex": "저는 학생이에요. (Jeoneun haksaengieyo.)",
    "ex_es": "Soy estudiante.",
-   "ex_en": "I am a student."
+   "ex_en": "I am a student.",
+   "pron_en": "ee-dah"
   },
   {
    "w": "가다",
@@ -71,7 +75,8 @@
    "en": "to go",
    "ex": "학교에 가요. (Hakgyoe gayo.)",
    "ex_es": "Voy a la escuela.",
-   "ex_en": "I'm going to school."
+   "ex_en": "I'm going to school.",
+   "pron_en": "gah-dah"
   },
   {
    "w": "오다",
@@ -80,7 +85,8 @@
    "en": "to come",
    "ex": "친구가 와요. (Chinguga wayo.)",
    "ex_es": "Viene un amigo.",
-   "ex_en": "A friend is coming."
+   "ex_en": "A friend is coming.",
+   "pron_en": "oh-dah"
   },
   {
    "w": "보다",
@@ -89,7 +95,8 @@
    "en": "to see, to watch",
    "ex": "영화를 봐요. (Yeonghwareul bwayo.)",
    "ex_es": "Veo una película.",
-   "ex_en": "I watch a movie."
+   "ex_en": "I watch a movie.",
+   "pron_en": "boh-dah"
   },
   {
    "w": "먹다",
@@ -98,7 +105,8 @@
    "en": "to eat",
    "ex": "김치를 먹어요. (Gimchireul meogeoyo.)",
    "ex_es": "Como kimchi.",
-   "ex_en": "I eat kimchi."
+   "ex_en": "I eat kimchi.",
+   "pron_en": "muhk-dah"
   },
   {
    "w": "마시다",
@@ -107,7 +115,8 @@
    "en": "to drink",
    "ex": "커피를 마셔요. (Keopireul masyeoyo.)",
    "ex_es": "Bebo café.",
-   "ex_en": "I drink coffee."
+   "ex_en": "I drink coffee.",
+   "pron_en": "mah-shee-dah"
   },
   {
    "w": "알다",
@@ -116,7 +125,8 @@
    "en": "to know",
    "ex": "알아요. (Arayo.)",
    "ex_es": "Lo sé.",
-   "ex_en": "I know."
+   "ex_en": "I know.",
+   "pron_en": "al-dah"
   },
   {
    "w": "모르다",
@@ -125,7 +135,8 @@
    "en": "not to know",
    "ex": "잘 몰라요. (Jal mollayo.)",
    "ex_es": "No lo sé bien.",
-   "ex_en": "I don't really know."
+   "ex_en": "I don't really know.",
+   "pron_en": "moh-reu-dah"
   },
   {
    "w": "주다",
@@ -134,7 +145,8 @@
    "en": "to give",
    "ex": "물 좀 주세요. (Mul jom juseyo.)",
    "ex_es": "Deme agua, por favor.",
-   "ex_en": "Some water, please."
+   "ex_en": "Some water, please.",
+   "pron_en": "joo-dah"
   },
   {
    "w": "말하다",
@@ -143,7 +155,8 @@
    "en": "to speak, to say",
    "ex": "천천히 말해 주세요. (Cheoncheonhi malhae juseyo.)",
    "ex_es": "Hable despacio, por favor.",
-   "ex_en": "Please speak slowly."
+   "ex_en": "Please speak slowly.",
+   "pron_en": "mal-hah-dah"
   },
   {
    "w": "좋아하다",
@@ -152,7 +165,8 @@
    "en": "to like",
    "ex": "한국 음식을 좋아해요. (Hanguk eumsigeul joahaeyo.)",
    "ex_es": "Me gusta la comida coreana.",
-   "ex_en": "I like Korean food."
+   "ex_en": "I like Korean food.",
+   "pron_en": "joh-ah-hah-dah"
   },
   {
    "w": "되다",
@@ -161,7 +175,8 @@
    "en": "to become",
    "ex": "의사가 되고 싶어요. (Uisaga doego sipeoyo.)",
    "ex_es": "Quiero ser médico.",
-   "ex_en": "I want to become a doctor."
+   "ex_en": "I want to become a doctor.",
+   "pron_en": "dweh-dah"
   }
  ],
  "phrases": [
@@ -169,121 +184,141 @@
    "w": "안녕하세요",
    "pron": "annyeonghaseyo",
    "es": "Hola",
-   "en": "Hello"
+   "en": "Hello",
+   "pron_en": "ahn-nyuhng-hah-seh-yoh"
   },
   {
    "w": "감사합니다",
    "pron": "gamsahamnida",
    "es": "Gracias",
-   "en": "Thank you"
+   "en": "Thank you",
+   "pron_en": "gahm-sah-hahm-nee-dah"
   },
   {
    "w": "죄송합니다",
    "pron": "joesonghamnida",
    "es": "Lo siento (formal)",
-   "en": "I'm sorry (formal)"
+   "en": "I'm sorry (formal)",
+   "pron_en": "jweh-song-hahm-nee-dah"
   },
   {
    "w": "미안해요",
    "pron": "mianhaeyo",
    "es": "Perdón (menos formal)",
-   "en": "Sorry (less formal)"
+   "en": "Sorry (less formal)",
+   "pron_en": "mee-ahn-heh-yoh"
   },
   {
    "w": "네 / 아니요",
    "pron": "ne / aniyo",
    "es": "Sí / No",
-   "en": "Yes / No"
+   "en": "Yes / No",
+   "pron_en": "neh, ah-nee-yoh"
   },
   {
    "w": "괜찮아요",
    "pron": "gwaenchanayo",
    "es": "Está bien / No pasa nada",
-   "en": "It's okay"
+   "en": "It's okay",
+   "pron_en": "gwen-chah-nah-yoh"
   },
   {
    "w": "처음 뵙겠습니다",
    "pron": "cheoeum boepgetseumnida",
    "es": "Encantado (primera vez que nos vemos)",
-   "en": "Nice to meet you (first meeting)"
+   "en": "Nice to meet you (first meeting)",
+   "pron_en": "chuh-eum bweh-get-seum-nee-dah"
   },
   {
    "w": "만나서 반갑습니다",
    "pron": "mannaseo bangapseumnida",
    "es": "Encantado de conocerle",
-   "en": "Pleased to meet you"
+   "en": "Pleased to meet you",
+   "pron_en": "mahn-nah-suh bahn-gahp-seum-nee-dah"
   },
   {
    "w": "저는 …입니다",
    "pron": "jeoneun … imnida",
    "es": "Yo soy...",
-   "en": "I am..."
+   "en": "I am...",
+   "pron_en": "juh-neun ... eem-nee-dah"
   },
   {
    "w": "이름이 뭐예요?",
    "pron": "ireumi mwoyeyo?",
    "es": "¿Cómo te llamas?",
-   "en": "What's your name?"
+   "en": "What's your name?",
+   "pron_en": "ee-reu-mee mwoh-yeh-yoh"
   },
   {
    "w": "이해 못 했어요",
    "pron": "ihae mot haesseoyo",
    "es": "No he entendido",
-   "en": "I didn't understand"
+   "en": "I didn't understand",
+   "pron_en": "ee-heh mot heh-ssuh-yoh"
   },
   {
    "w": "다시 한번 말해 주세요",
    "pron": "dasi hanbeon malhae juseyo",
    "es": "Repítalo, por favor",
-   "en": "Please say it again"
+   "en": "Please say it again",
+   "pron_en": "dah-shee hahn-buhn mahl-heh joo-seh-yoh"
   },
   {
    "w": "영어 할 수 있어요?",
    "pron": "yeongeo hal su isseoyo?",
    "es": "¿Habla inglés?",
-   "en": "Can you speak English?"
+   "en": "Can you speak English?",
+   "pron_en": "yuhng-uh hal soo ee-ssuh-yoh"
   },
   {
    "w": "얼마예요?",
    "pron": "eolmayeyo?",
    "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "en": "How much is it?",
+   "pron_en": "uhl-mah-yeh-yoh"
   },
   {
    "w": "이거 주세요",
    "pron": "igeo juseyo",
    "es": "Deme esto, por favor",
-   "en": "This one, please"
+   "en": "This one, please",
+   "pron_en": "ee-guh joo-seh-yoh"
   },
   {
    "w": "화장실이 어디예요?",
    "pron": "hwajangsiri eodiyeyo?",
    "es": "¿Dónde está el baño?",
-   "en": "Where is the restroom?"
+   "en": "Where is the restroom?",
+   "pron_en": "hwah-jahng-shee-ree uh-dee-yeh-yoh"
   },
   {
    "w": "계산서 주세요",
    "pron": "gyesanseo juseyo",
    "es": "La cuenta, por favor",
-   "en": "The check, please"
+   "en": "The check, please",
+   "pron_en": "gyeh-sahn-suh joo-seh-yoh"
   },
   {
    "w": "잘 먹겠습니다",
    "pron": "jal meokgetseumnida",
    "es": "Se dice antes de comer (≈ ¡que aproveche!)",
-   "en": "Said before eating"
+   "en": "Said before eating",
+   "pron_en": "jal muhk-get-seum-nee-dah"
   },
   {
    "w": "안녕히 가세요",
    "pron": "annyeonghi gaseyo",
    "es": "Adiós (a quien se va)",
-   "en": "Goodbye (to someone leaving)"
+   "en": "Goodbye (to someone leaving)",
+   "pron_en": "ahn-nyuhng-hee gah-seh-yoh"
   },
   {
    "w": "안녕히 계세요",
    "pron": "annyeonghi gyeseyo",
    "es": "Adiós (a quien se queda)",
-   "en": "Goodbye (to someone staying)"
+   "en": "Goodbye (to someone staying)",
+   "pron_en": "ahn-nyuhng-hee gyeh-seh-yoh"
   }
  ],
  "patterns": [

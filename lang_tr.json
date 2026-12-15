@@ -47,7 +47,8 @@
    "en": "to be / to become",
    "ex": "Doktor olmak istiyorum.",
    "ex_es": "Quiero ser médico.",
-   "ex_en": "I want to become a doctor."
+   "ex_en": "I want to become a doctor.",
+   "pron_en": "ol-MAHK"
   },
   {
    "w": "yapmak",
@@ -56,7 +57,8 @@
    "en": "to do / to make",
    "ex": "Ne yapıyorsun?",
    "ex_es": "¿Qué haces?",
-   "ex_en": "What are you doing?"
+   "ex_en": "What are you doing?",
+   "pron_en": "yahp-MAHK"
   },
   {
    "w": "etmek",
@@ -65,7 +67,8 @@
    "en": "to do (auxiliary verb)",
    "ex": "Teşekkür ederim.",
    "ex_es": "Gracias.",
-   "ex_en": "Thank you."
+   "ex_en": "Thank you.",
+   "pron_en": "et-MEHK"
   },
   {
    "w": "gitmek",
@@ -74,7 +77,8 @@
    "en": "to go",
    "ex": "Eve gidiyorum.",
    "ex_es": "Voy a casa.",
-   "ex_en": "I'm going home."
+   "ex_en": "I'm going home.",
+   "pron_en": "geet-MEHK"
   },
   {
    "w": "gelmek",
@@ -83,7 +87,8 @@
    "en": "to come",
    "ex": "Yarın geliyorum.",
    "ex_es": "Vengo mañana.",
-   "ex_en": "I'm coming tomorrow."
+   "ex_en": "I'm coming tomorrow.",
+   "pron_en": "gel-MEHK"
   },
   {
    "w": "demek",
@@ -92,7 +97,8 @@
    "en": "to say / to mean",
    "ex": "Bu ne demek?",
    "ex_es": "¿Qué significa esto?",
-   "ex_en": "What does this mean?"
+   "ex_en": "What does this mean?",
+   "pron_en": "deh-MEHK"
   },
   {
    "w": "almak",
@@ -101,7 +107,8 @@
    "en": "to take / to buy",
    "ex": "Ekmek aldım.",
    "ex_es": "He comprado pan.",
-   "ex_en": "I bought bread."
+   "ex_en": "I bought bread.",
+   "pron_en": "ahl-MAHK"
   },
   {
    "w": "vermek",
@@ -110,7 +117,8 @@
    "en": "to give",
    "ex": "Bana su verir misiniz?",
    "ex_es": "¿Me da agua, por favor?",
-   "ex_en": "Could you give me some water?"
+   "ex_en": "Could you give me some water?",
+   "pron_en": "ver-MEHK"
   },
   {
    "w": "bilmek",
@@ -119,7 +127,8 @@
    "en": "to know",
    "ex": "Bilmiyorum.",
    "ex_es": "No lo sé.",
-   "ex_en": "I don't know."
+   "ex_en": "I don't know.",
+   "pron_en": "beel-MEHK"
   },
   {
    "w": "istemek",
@@ -128,7 +137,8 @@
    "en": "to want",
    "ex": "Kahve istiyorum.",
    "ex_es": "Quiero café.",
-   "ex_en": "I want coffee."
+   "ex_en": "I want coffee.",
+   "pron_en": "ees-teh-MEHK"
   },
   {
    "w": "görmek",
@@ -137,7 +147,8 @@
    "en": "to see",
    "ex": "Seni görüyorum.",
    "ex_es": "Te veo.",
-   "ex_en": "I see you."
+   "ex_en": "I see you.",
+   "pron_en": "gur-MEHK (o-umlaut: say 'eh' with rounded lips)"
   },
   {
    "w": "konuşmak",
@@ -146,7 +157,8 @@
    "en": "to speak",
    "ex": "Türkçe konuşuyorum.",
    "ex_es": "Hablo turco.",
-   "ex_en": "I speak Turkish."
+   "ex_en": "I speak Turkish.",
+   "pron_en": "ko-noosh-MAHK"
   },
   {
    "w": "anlamak",
@@ -155,7 +167,8 @@
    "en": "to understand",
    "ex": "Anlamıyorum.",
    "ex_es": "No entiendo.",
-   "ex_en": "I don't understand."
+   "ex_en": "I don't understand.",
+   "pron_en": "ahn-lah-MAHK"
   },
   {
    "w": "yemek",
@@ -164,7 +177,8 @@
    "en": "to eat",
    "ex": "Balık yiyorum.",
    "ex_es": "Como pescado.",
-   "ex_en": "I'm eating fish."
+   "ex_en": "I'm eating fish.",
+   "pron_en": "yeh-MEHK"
   },
   {
    "w": "sevmek",
@@ -173,7 +187,8 @@
    "en": "to love / to like",
    "ex": "Seni seviyorum.",
    "ex_es": "Te quiero.",
-   "ex_en": "I love you."
+   "ex_en": "I love you.",
+   "pron_en": "sev-MEHK"
   }
  ],
  "phrases": [
@@ -181,121 +196,141 @@
    "w": "Merhaba",
    "pron": "mérhaba",
    "es": "Hola",
-   "en": "Hello"
+   "en": "Hello",
+   "pron_en": "MEHR-hah-bah"
   },
   {
    "w": "Günaydın",
    "pron": "giunaidín",
    "es": "Buenos días",
-   "en": "Good morning"
+   "en": "Good morning",
+   "pron_en": "gew-nigh-DUHN (ew: say 'ee' with rounded lips)"
   },
   {
    "w": "Teşekkür ederim",
    "pron": "teshekkiúr ederím",
    "es": "Gracias",
-   "en": "Thank you"
+   "en": "Thank you",
+   "pron_en": "teh-shek-KEWR eh-deh-REEM (ew: say 'ee' with rounded lips)"
   },
   {
    "w": "Lütfen",
    "pron": "liútfen",
    "es": "Por favor",
-   "en": "Please"
+   "en": "Please",
+   "pron_en": "LEWT-fen (ew: say 'ee' with rounded lips)"
   },
   {
    "w": "Evet",
    "pron": "evét",
    "es": "Sí",
-   "en": "Yes"
+   "en": "Yes",
+   "pron_en": "eh-VET"
   },
   {
    "w": "Hayır",
    "pron": "háyer (h suave)",
    "es": "No",
-   "en": "No"
+   "en": "No",
+   "pron_en": "hah-YUHR"
   },
   {
    "w": "Affedersiniz",
    "pron": "afedersinís",
    "es": "Disculpe",
-   "en": "Excuse me"
+   "en": "Excuse me",
+   "pron_en": "ahf-feh-der-see-NEEZ"
   },
   {
    "w": "Özür dilerim",
    "pron": "ösiur dilerím",
    "es": "Lo siento / Perdón",
-   "en": "I'm sorry"
+   "en": "I'm sorry",
+   "pron_en": "ur-ZEWR dee-leh-REEM (ur: 'eh' rounded, ew: 'ee' rounded)"
   },
   {
    "w": "Nasılsınız?",
    "pron": "náselsenes",
    "es": "¿Cómo está usted?",
-   "en": "How are you?"
+   "en": "How are you?",
+   "pron_en": "NAH-suhl-suh-nuhz"
   },
   {
    "w": "İyiyim, teşekkürler",
    "pron": "iyiyím, teshekkiurlér",
    "es": "Bien, gracias",
-   "en": "I'm fine, thanks"
+   "en": "I'm fine, thanks",
+   "pron_en": "ee-yee-YEEM, teh-shek-kewr-LEHR"
   },
   {
    "w": "Adım …",
    "pron": "adém",
    "es": "Me llamo…",
-   "en": "My name is…"
+   "en": "My name is…",
+   "pron_en": "ah-DUHM"
   },
   {
    "w": "Tekrar eder misiniz?",
    "pron": "tekrár edér misinís",
    "es": "¿Puede repetirlo?",
-   "en": "Could you repeat that?"
+   "en": "Could you repeat that?",
+   "pron_en": "tek-RAHR eh-DEHR mee-see-NEEZ"
   },
   {
    "w": "Ne kadar?",
    "pron": "ne kadár",
    "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "en": "How much is it?",
+   "pron_en": "neh kah-DAHR"
   },
   {
    "w": "Tuvalet nerede?",
    "pron": "tualét neredé",
    "es": "¿Dónde está el baño?",
-   "en": "Where is the toilet?"
+   "en": "Where is the toilet?",
+   "pron_en": "too-vah-LET neh-reh-DEH"
   },
   {
    "w": "İngilizce biliyor musunuz?",
    "pron": "inguilízye biliyór musunús",
    "es": "¿Sabe inglés?",
-   "en": "Do you know English?"
+   "en": "Do you know English?",
+   "pron_en": "een-gee-LEEZ-jeh bee-lee-YOR moo-soo-NOOZ"
   },
   {
    "w": "Yardım edin!",
    "pron": "yardém edín",
    "es": "¡Ayuda!",
-   "en": "Help!"
+   "en": "Help!",
+   "pron_en": "yahr-DUHM eh-DEEN"
   },
   {
    "w": "Hesap, lütfen",
    "pron": "hesáp, liútfen",
    "es": "La cuenta, por favor",
-   "en": "The bill, please"
+   "en": "The bill, please",
+   "pron_en": "heh-SAHP, LEWT-fen (ew: say 'ee' with rounded lips)"
   },
   {
    "w": "Memnun oldum",
    "pron": "memnún oldúm",
    "es": "Encantado / Encantada",
-   "en": "Nice to meet you"
+   "en": "Nice to meet you",
+   "pron_en": "mem-NOON ol-DOOM"
   },
   {
    "w": "Hoşça kalın",
    "pron": "hoshchá kalén",
    "es": "Adiós (lo dice quien se va)",
-   "en": "Goodbye (said by the one leaving)"
+   "en": "Goodbye (said by the one leaving)",
+   "pron_en": "hosh-CHAH kah-LUHN"
   },
   {
    "w": "Tamam",
    "pron": "tamám",
    "es": "Vale / De acuerdo",
-   "en": "OK"
+   "en": "OK",
+   "pron_en": "tah-MAHM"
   }
  ],
  "patterns": [

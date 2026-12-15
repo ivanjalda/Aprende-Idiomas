@@ -196,7 +196,7 @@ def pagina_verbo(gb, ui, c, d, v, ruta_pag, ruta_alt):
     en = ui == "en"
     raiz = "../../"
     nombre = _nombre(d, ui)
-    w, pron = v["w"], (v.get("pron") or "").strip()
+    w, pron = v["w"], ((v.get("pron_en") if en else None) or v.get("pron") or "").strip()
     sig = v["en"] if en else v["es"]
     otro = v["es"] if en else v["en"]
     ej = v["ex"]
@@ -234,7 +234,7 @@ def pagina_verbo(gb, ui, c, d, v, ruta_pag, ruta_alt):
     if audio_ej:
         cuerpo += '<p><audio controls preload="none" src="%s%s"></audio></p>' % (raiz, h(audio_ej))
     cuerpo += "</div>"
-    filas = [(h(o["w"]), h((o.get("pron") or "")), h(o["en"] if en else o["es"])) for o in d["verbs"] if o.get("w") != w]
+    filas = [(h(o["w"]), h(((o.get("pron_en") if en else None) or o.get("pron") or "")), h(o["en"] if en else o["es"])) for o in d["verbs"] if o.get("w") != w]
     cuerpo += '<div class="card"><h2>%s</h2>%s</div>' % (("More %s verbs" % nombre) if en else ("Más verbos de %s" % nombre),
                                                           _tabla(filas, ["Verb", "Say it", "Meaning"] if en else ["Verbo", "Pronunciación", "Significado"]))
     cuerpo += _botones(ui, c, d, raiz, "index.html", "All verbs" if en else "Todos los verbos")
@@ -287,6 +287,17 @@ def _indices_registro(gb, registro, idiomas, tipo, titulos):
     return creados
 
 
+def _pide_refresco(rel, x):
+    """True si la página en inglés aún no lleva la pronunciación para angloparlantes de sus datos (así no se reescribe a diario)."""
+    p = (x.get("pron_en") or "").strip()
+    if not p:
+        return False
+    try:
+        return h(p) not in open(ruta(rel), encoding="utf-8").read()
+    except OSError:
+        return False
+
+
 def paginas_verbos():
     maximo = 20
     if "--max" in sys.argv:
@@ -298,6 +309,12 @@ def paginas_verbos():
     hechas = {r["k"] for r in registro}
     usadas = {r[u] for r in registro for u in ("en", "es") if r.get(u)}
     nuevas, pendientes = [], 0
+    # las fichas en inglés ya creadas se rehacen con los datos de hoy (p. ej. la pronunciación para angloparlantes)
+    for r in registro:
+        d = idiomas.get(r.get("lang"))
+        v = next((x for x in (d or {}).get("verbs", []) if x.get("w") == r.get("w")), None)
+        if v and r.get("en") and _existe(r["en"]) and _pide_refresco(r["en"], v):
+            escribir(r["en"], pagina_verbo(gb, "en", r["lang"], d, v, r["en"], r.get("es") if r.get("es") else None))
     for c, v in _candidatos_verbos(idiomas):
         k = "%s:%s" % (c, v["w"])
         if k in hechas:

@@ -45,7 +45,8 @@
    "en": "to be",
    "ex": "Είμαι από την Ισπανία.",
    "ex_es": "Soy de España.",
-   "ex_en": "I'm from Spain."
+   "ex_en": "I'm from Spain.",
+   "pron_en": "EE-meh"
   },
   {
    "w": "έχω",
@@ -54,7 +55,8 @@
    "en": "to have",
    "ex": "Έχω έναν αδερφό.",
    "ex_es": "Tengo un hermano.",
-   "ex_en": "I have a brother."
+   "ex_en": "I have a brother.",
+   "pron_en": "EH-kho"
   },
   {
    "w": "κάνω",
@@ -63,7 +65,8 @@
    "en": "to do / to make",
    "ex": "Τι κάνεις;",
    "ex_es": "¿Qué tal? / ¿Qué haces?",
-   "ex_en": "How are you? / What are you doing?"
+   "ex_en": "How are you? / What are you doing?",
+   "pron_en": "KAH-no"
   },
   {
    "w": "θέλω",
@@ -72,7 +75,8 @@
    "en": "to want",
    "ex": "Θέλω έναν καφέ.",
    "ex_es": "Quiero un café.",
-   "ex_en": "I want a coffee."
+   "ex_en": "I want a coffee.",
+   "pron_en": "THEH-lo"
   },
   {
    "w": "μπορώ",
@@ -81,7 +85,8 @@
    "en": "can / to be able to",
    "ex": "Μπορώ να σας βοηθήσω;",
    "ex_es": "¿Puedo ayudarle?",
-   "ex_en": "Can I help you?"
+   "ex_en": "Can I help you?",
+   "pron_en": "bo-RO"
   },
   {
    "w": "πάω",
@@ -90,7 +95,8 @@
    "en": "to go",
    "ex": "Πάω σπίτι.",
    "ex_es": "Voy a casa.",
-   "ex_en": "I'm going home."
+   "ex_en": "I'm going home.",
+   "pron_en": "PAH-o"
   },
   {
    "w": "λέω",
@@ -99,7 +105,8 @@
    "en": "to say",
    "ex": "Τι λες;",
    "ex_es": "¿Qué dices?",
-   "ex_en": "What are you saying?"
+   "ex_en": "What are you saying?",
+   "pron_en": "LEH-o"
   },
   {
    "w": "ξέρω",
@@ -108,7 +115,8 @@
    "en": "to know",
    "ex": "Δεν ξέρω.",
    "ex_es": "No lo sé.",
-   "ex_en": "I don't know."
+   "ex_en": "I don't know.",
+   "pron_en": "KSEH-ro"
   },
   {
    "w": "βλέπω",
@@ -117,7 +125,8 @@
    "en": "to see",
    "ex": "Σε βλέπω αύριο.",
    "ex_es": "Te veo mañana.",
-   "ex_en": "See you tomorrow."
+   "ex_en": "See you tomorrow.",
+   "pron_en": "VLEH-po"
   },
   {
    "w": "μιλάω",
@@ -126,7 +135,8 @@
    "en": "to speak",
    "ex": "Μιλάω λίγα ελληνικά.",
    "ex_es": "Hablo un poco de griego.",
-   "ex_en": "I speak a little Greek."
+   "ex_en": "I speak a little Greek.",
+   "pron_en": "mee-LAH-o"
   },
   {
    "w": "καταλαβαίνω",
@@ -135,7 +145,8 @@
    "en": "to understand",
    "ex": "Δεν καταλαβαίνω.",
    "ex_es": "No entiendo.",
-   "ex_en": "I don't understand."
+   "ex_en": "I don't understand.",
+   "pron_en": "kah-tah-lah-VEH-no"
   },
   {
    "w": "τρώω",
@@ -144,7 +155,8 @@
    "en": "to eat",
    "ex": "Τρώμε στις οκτώ.",
    "ex_es": "Comemos a las ocho.",
-   "ex_en": "We eat at eight."
+   "ex_en": "We eat at eight.",
+   "pron_en": "TRO-o"
   },
   {
    "w": "πίνω",
@@ -153,7 +165,8 @@
    "en": "to drink",
    "ex": "Πίνω νερό.",
    "ex_es": "Bebo agua.",
-   "ex_en": "I drink water."
+   "ex_en": "I drink water.",
+   "pron_en": "PEE-no"
   },
   {
    "w": "έρχομαι",
@@ -162,7 +175,8 @@
    "en": "to come",
    "ex": "Έρχομαι αμέσως.",
    "ex_es": "Vengo enseguida.",
-   "ex_en": "I'm coming right away."
+   "ex_en": "I'm coming right away.",
+   "pron_en": "EHR-kho-meh"
   },
   {
    "w": "αγαπώ",
@@ -171,7 +185,8 @@
    "en": "to love",
    "ex": "Σ' αγαπώ.",
    "ex_es": "Te quiero.",
-   "ex_en": "I love you."
+   "ex_en": "I love you.",
+   "pron_en": "ah-gah-PO"
   }
  ],
  "phrases": [
@@ -179,121 +194,141 @@
    "w": "Γεια σας",
    "pron": "ia sas",
    "es": "Hola / Adiós (formal o a varios)",
-   "en": "Hello / Goodbye (formal or plural)"
+   "en": "Hello / Goodbye (formal or plural)",
+   "pron_en": "YAH sahs"
   },
   {
    "w": "Γεια σου",
    "pron": "ia su",
    "es": "Hola / Adiós (informal)",
-   "en": "Hi / Bye (informal)"
+   "en": "Hi / Bye (informal)",
+   "pron_en": "YAH soo"
   },
   {
    "w": "Καλημέρα",
    "pron": "kaliméra",
    "es": "Buenos días",
-   "en": "Good morning"
+   "en": "Good morning",
+   "pron_en": "kah-lee-MEH-rah"
   },
   {
    "w": "Καλησπέρα",
    "pron": "kalispéra",
    "es": "Buenas tardes",
-   "en": "Good evening"
+   "en": "Good evening",
+   "pron_en": "kah-lee-SPEH-rah"
   },
   {
    "w": "Καληνύχτα",
    "pron": "kaliníjta",
    "es": "Buenas noches (al despedirse)",
-   "en": "Good night"
+   "en": "Good night",
+   "pron_en": "kah-lee-NEEKH-tah"
   },
   {
    "w": "Ευχαριστώ",
    "pron": "efjaristó",
    "es": "Gracias",
-   "en": "Thank you"
+   "en": "Thank you",
+   "pron_en": "ef-khah-ree-STO"
   },
   {
    "w": "Παρακαλώ",
    "pron": "parakaló",
    "es": "Por favor / De nada",
-   "en": "Please / You're welcome"
+   "en": "Please / You're welcome",
+   "pron_en": "pah-rah-kah-LO"
   },
   {
    "w": "Ναι",
    "pron": "ne",
    "es": "Sí",
-   "en": "Yes"
+   "en": "Yes",
+   "pron_en": "NEH"
   },
   {
    "w": "Όχι",
    "pron": "óji",
    "es": "No",
-   "en": "No"
+   "en": "No",
+   "pron_en": "O-khee"
   },
   {
    "w": "Συγγνώμη",
    "pron": "signómi",
    "es": "Perdón / Disculpe",
-   "en": "Sorry / Excuse me"
+   "en": "Sorry / Excuse me",
+   "pron_en": "see-GNO-mee"
   },
   {
    "w": "Τι κάνετε;",
    "pron": "ti kánete",
    "es": "¿Cómo está usted?",
-   "en": "How are you? (formal)"
+   "en": "How are you? (formal)",
+   "pron_en": "tee KAH-neh-teh"
   },
   {
    "w": "Καλά, ευχαριστώ",
    "pron": "kalá, efjaristó",
    "es": "Bien, gracias",
-   "en": "Fine, thanks"
+   "en": "Fine, thanks",
+   "pron_en": "kah-LAH, ef-khah-ree-STO"
   },
   {
    "w": "Με λένε …",
    "pron": "me léne",
    "es": "Me llamo…",
-   "en": "My name is…"
+   "en": "My name is…",
+   "pron_en": "meh LEH-neh"
   },
   {
    "w": "Πόσο κάνει;",
    "pron": "póso káni",
    "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "en": "How much is it?",
+   "pron_en": "PO-so KAH-nee"
   },
   {
    "w": "Πού είναι η τουαλέτα;",
    "pron": "pu íne i tualéta",
    "es": "¿Dónde está el baño?",
-   "en": "Where is the toilet?"
+   "en": "Where is the toilet?",
+   "pron_en": "poo EE-neh ee too-ah-LEH-tah"
   },
   {
    "w": "Μιλάτε αγγλικά;",
    "pron": "miláte angliká",
    "es": "¿Habla inglés?",
-   "en": "Do you speak English?"
+   "en": "Do you speak English?",
+   "pron_en": "mee-LAH-teh ahn-glee-KAH"
   },
   {
    "w": "Βοήθεια!",
    "pron": "voízia",
    "es": "¡Ayuda!",
-   "en": "Help!"
+   "en": "Help!",
+   "pron_en": "vo-EE-thee-ah"
   },
   {
    "w": "Τον λογαριασμό, παρακαλώ",
    "pron": "ton logariazmó, parakaló",
    "es": "La cuenta, por favor",
-   "en": "The bill, please"
+   "en": "The bill, please",
+   "pron_en": "ton lo-gahr-yahz-MO, pah-rah-kah-LO"
   },
   {
    "w": "Χάρηκα",
    "pron": "járika",
    "es": "Encantado / Encantada",
-   "en": "Nice to meet you"
+   "en": "Nice to meet you",
+   "pron_en": "KHAH-ree-kah"
   },
   {
    "w": "Εντάξει",
    "pron": "endáksi",
    "es": "Vale / De acuerdo",
-   "en": "OK"
+   "en": "OK",
+   "pron_en": "en-DAHK-see"
   }
  ],
  "patterns": [

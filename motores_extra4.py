@@ -328,6 +328,7 @@ def _pdf_frases(destino, c, d, ui, frases, info):
     st = {"t": ParagraphStyle("t", fontName=f["negrita"], fontSize=19, leading=23, textColor=colors.white, alignment=TA_LEFT),
           "s": ParagraphStyle("s", fontName=f["normal"], fontSize=9.5, leading=13, textColor=colors.HexColor("#c7d2fe")),
           "c": ParagraphStyle("c", fontName=f["normal"], fontSize=10.5, leading=14, textColor=INK),
+          "cp": ParagraphStyle("cp", fontName=f["normal"], fontSize=9.5, leading=12, textColor=INK),
           "cb": ParagraphStyle("cb", fontName=f["negrita"], fontSize=12.5, leading=16, textColor=INK),
           "m": ParagraphStyle("m", fontName=f["normal"], fontSize=8.5, leading=12, textColor=MUTED),
           "h": ParagraphStyle("h", fontName=f["negrita"], fontSize=9.5, leading=12, textColor=colors.white)}
@@ -352,19 +353,24 @@ def _pdf_frases(destino, c, d, ui, frases, info):
         filas = [[Paragraph(esc(x), st["h"]) for x in cabeceras]]
         sin_glifos = []
         for i, p in enumerate(frases, 1):
-            w, pron, sig = p["w"], (p.get("pron") or "").strip(), p["en" if en else "es"]
-            cw = celda_texto(w, st["cb"], c, 64 * 2.835, 13)
+            w, pron, sig = p["w"], ((p.get("pron_en") if en else None) or p.get("pron") or "").strip(), p["en" if en else "es"]
+            if en and p.get("pron_en"):
+                pron = re.sub(r"\s*\([^)]*\)\s*$", "", pron)   # en el PDF (1 página) sin la nota larga entre paréntesis
+            cw = celda_texto(w, st["cb"], c, (56 if en else 64) * 2.835, 13)
             if cw is None:
                 sin_glifos.append(w)
                 cw = Paragraph("<i>%s</i>" % esc(pron or "—"), st["m"])
-            cp = (celda_texto(pron, st["c"], "en", 38 * 2.835, 10) or Paragraph(esc(pron), st["c"])) if pron else Paragraph("—", st["c"])
+            # en inglés la pronunciación para angloparlantes es más larga: letra algo menor y columna más ancha para que quepa en 1 página
+            est_p = st["cp"] if en else st["c"]
+            cp = (celda_texto(pron, est_p, "en", (48 if en else 38) * 2.835, 10) or Paragraph(esc(pron), est_p)) if pron else Paragraph("—", st["c"])
             if _glifos_en_fuente(f["normal"], sig):
                 cs = Paragraph(esc(sig), st["c"])
             else:                       # el significado trae letras de otra escritura (p. ej. hindi entre parentesis)
                 im = _imagen_parrafo(tmp, c, sig, 10, 52 * 2.835)
                 cs = Image(im[0], width=im[1], height=im[2], hAlign="LEFT") if im else Paragraph(esc(sig.encode("ascii", "ignore").decode()), st["c"])
             filas.append([Paragraph(str(i), st["m"]), cw, cp, cs])
-        tabla = Table(filas, colWidths=[8 * mm, 68 * mm, 42 * mm, 56 * mm], repeatRows=1)
+        anchos = [8 * mm, 60 * mm, 52 * mm, 54 * mm] if en else [8 * mm, 68 * mm, 42 * mm, 56 * mm]
+        tabla = Table(filas, colWidths=anchos, repeatRows=1)
         estilos = [("BACKGROUND", (0, 0), (-1, 0), INDIGO), ("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("LINEBELOW", (0, 0), (-1, -1), 0.4, LINEA),
                    ("TOPPADDING", (0, 0), (-1, -1), 3), ("BOTTOMPADDING", (0, 0), (-1, -1), 3), ("LEFTPADDING", (0, 0), (-1, -1), 5)]
         estilos += [("BACKGROUND", (0, r), (-1, r), SOFT) for r in range(2, len(filas), 2)]
@@ -397,7 +403,7 @@ def _pdf_frases(destino, c, d, ui, frases, info):
 
 
 def _huella_pdf(d, ui):
-    base = json.dumps([d.get("name"), [{k: p.get(k) for k in ("w", "pron", "en" if ui == "en" else "es")} for p in (d.get("phrases") or [])[:20]], ui, VERSION_PDF],
+    base = json.dumps([d.get("name"), [{k: p.get(k) for k in (("w", "pron", "pron_en", "en") if ui == "en" else ("w", "pron", "es"))} for p in (d.get("phrases") or [])[:20]], ui, VERSION_PDF],
                       ensure_ascii=False, sort_keys=True)
     return hashlib.sha256(base.encode("utf-8")).hexdigest()[:16]
 
@@ -647,7 +653,7 @@ def _pagina_palabra(gb, ui, f, c, d, v, frase, previo):
     raiz = "../../"
     nombre = _nombre(d, ui)
     w = v["w"]
-    pron = (v.get("pron") or "").strip()
+    pron = ((v.get("pron_en") if en else None) or v.get("pron") or "").strip()
     m_en, m_es = v.get("en"), v.get("es")
     titulo = M.ajustar([("Word of the day {f}: {w} in {n}" if en else "Palabra del día {f}: {w} en {n}"),
                         ("Word of the day: {w} in {n}" if en else "Palabra del día: {w} en {n}")], 30, 65, f=str(f), w=w, n=nombre)

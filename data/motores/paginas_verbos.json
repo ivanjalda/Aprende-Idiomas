@@ -1,44 +1,44 @@
 {
  "motor": "paginas_verbos",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:58 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:32 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 60
+  "valor": 80
  },
  "detalle": {
   "nuevas_hoy": 20,
   "nuevas_en_esta_ejecucion": 20,
   "maximo_por_dia": 20,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-16",
    "n": 20
   },
-  "pendientes_por_crear": 192,
+  "pendientes_por_crear": 182,
   "anadidas_al_sitemap": 20,
   "nuevas": [
-   "guides/verbs/exist-there-is-things-in-japanese.html",
-   "guias/verbos/haber-existir-cosas-en-japones.html",
-   "guides/verbs/there-is-to-have-to-be-somewhere-in-korean.html",
-   "guias/verbos/haber-tener-estar-en-un-lugar-en-coreano.html",
-   "guides/verbs/say-in-arabic-modern-standard.html",
-   "guias/verbos/decir-en-arabe-estandar-moderno.html",
-   "guides/verbs/speak-to-say-in-russian.html",
-   "guias/verbos/hablar-decir-en-ruso.html",
-   "guides/verbs/do-in-hindi.html",
-   "guias/verbos/hacer-en-hindi.html",
-   "guides/verbs/do-to-make-in-turkish.html",
-   "guias/verbos/hacer-en-turco.html",
-   "guides/verbs/have-in-dutch.html",
-   "guias/verbos/tener-haber-en-neerlandes.html",
-   "guides/verbs/have-in-greek.html",
-   "guias/verbos/tener-en-griego.html",
-   "guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html",
-   "guides/verbs/have-in-spanish.html",
-   "guides/verbs/do-to-make-in-french.html",
-   "guias/verbos/hacer-en-frances.html"
+   "guides/verbs/become-and-future-auxiliary-in-german.html",
+   "guias/verbos/volverse-llegar-a-ser-y-auxiliar-del-en-aleman.html",
+   "guides/verbs/do-to-make-in-italian.html",
+   "guias/verbos/hacer-en-italiano.html",
+   "guides/verbs/have-in-portuguese.html",
+   "guias/verbos/tener-en-portugues.html",
+   "guides/verbs/be-at-in-in-mandarin-chinese.html",
+   "guias/verbos/estar-en-un-lugar-en-chino-mandarin.html",
+   "guides/verbs/exist-to-be-people-and-animals-in-japanese.html",
+   "guias/verbos/haber-estar-personas-y-animales-en-japones.html",
+   "guides/verbs/there-isn-t-not-to-have-in-korean.html",
+   "guias/verbos/no-haber-no-tener-en-coreano.html",
+   "guides/verbs/go-in-arabic-modern-standard.html",
+   "guias/verbos/ir-en-arabe-estandar-moderno.html",
+   "guides/verbs/know-in-russian.html",
+   "guias/verbos/saber-conocer-en-ruso.html",
+   "guides/verbs/go-in-hindi.html",
+   "guias/verbos/ir-en-hindi.html",
+   "guides/verbs/do-auxiliary-verb-in-turkish.html",
+   "guias/verbos/hacer-verbo-auxiliar-en-turco.html"
   ],
   "paginas": [
    {
@@ -337,6 +337,96 @@
     "es": "guias/verbos/hacer-en-frances.html",
     "txt_en": "faire: to do / to make",
     "txt_es": "faire: hacer"
+   },
+   {
+    "k": "de:werden",
+    "lang": "de",
+    "w": "werden",
+    "en": "guides/verbs/become-and-future-auxiliary-in-german.html",
+    "es": "guias/verbos/volverse-llegar-a-ser-y-auxiliar-del-en-aleman.html",
+    "txt_en": "werden: to become (and future auxiliary)",
+    "txt_es": "werden: volverse / llegar a ser (y auxiliar del futuro)"
+   },
+   {
+    "k": "it:fare",
+    "lang": "it",
+    "w": "fare",
+    "en": "guides/verbs/do-to-make-in-italian.html",
+    "es": "guias/verbos/hacer-en-italiano.html",
+    "txt_en": "fare: to do / to make",
+    "txt_es": "fare: hacer"
+   },
+   {
+    "k": "pt:ter",
+    "lang": "pt",
+    "w": "ter",
+    "en": "guides/verbs/have-in-portuguese.html",
+    "es": "guias/verbos/tener-en-portugues.html",
+    "txt_en": "ter: to have",
+    "txt_es": "ter: tener"
+   },
+   {
+    "k": "zh:在",
+    "lang": "zh",
+    "w": "在",
+    "en": "guides/verbs/be-at-in-in-mandarin-chinese.html",
+    "es": "guias/verbos/estar-en-un-lugar-en-chino-mandarin.html",
+    "txt_en": "在: to be at/in",
+    "txt_es": "在: estar en (un lugar)"
+   },
+   {
+    "k": "ja:いる",
+    "lang": "ja",
+    "w": "いる",
+    "en": "guides/verbs/exist-to-be-people-and-animals-in-japanese.html",
+    "es": "guias/verbos/haber-estar-personas-y-animales-en-japones.html",
+    "txt_en": "いる: to exist, to be (people and animals)",
+    "txt_es": "いる: haber, estar (personas y animales)"
+   },
+   {
+    "k": "ko:없다",
+    "lang": "ko",
+    "w": "없다",
+    "en": "guides/verbs/there-isn-t-not-to-have-in-korean.html",
+    "es": "guias/verbos/no-haber-no-tener-en-coreano.html",
+    "txt_en": "없다: there isn't; not to have",
+    "txt_es": "없다: no haber; no tener"
+   },
+   {
+    "k": "ar:ذَهَبَ",
+    "lang": "ar",
+    "w": "ذَهَبَ",
+    "en": "guides/verbs/go-in-arabic-modern-standard.html",
+    "es": "guias/verbos/ir-en-arabe-estandar-moderno.html",
+    "txt_en": "ذَهَبَ: to go",
+    "txt_es": "ذَهَبَ: ir"
+   },
+   {
+    "k": "ru:знать",
+    "lang": "ru",
+    "w": "знать",
+    "en": "guides/verbs/know-in-russian.html",
+    "es": "guias/verbos/saber-conocer-en-ruso.html",
+    "txt_en": "знать: to know",
+    "txt_es": "знать: saber / conocer"
+   },
+   {
+    "k": "hi:जाना",
+    "lang": "hi",
+    "w": "जाना",
+    "en": "guides/verbs/go-in-hindi.html",
+    "es": "guias/verbos/ir-en-hindi.html",
+    "txt_en": "जाना: to go",
+    "txt_es": "जाना: ir"
+   },
+   {
+    "k": "tr:etmek",
+    "lang": "tr",
+    "w": "etmek",
+    "en": "guides/verbs/do-auxiliary-verb-in-turkish.html",
+    "es": "guias/verbos/hacer-verbo-auxiliar-en-turco.html",
+    "txt_en": "etmek: to do (auxiliary verb)",
+    "txt_es": "etmek: hacer (verbo auxiliar)"
    }
   ],
   "indices": [

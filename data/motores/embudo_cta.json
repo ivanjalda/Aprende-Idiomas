@@ -1,7 +1,7 @@
 {
  "motor": "embudo_cta",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:58 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:32 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,11 +9,11 @@
   "valor": 100.0
  },
  "detalle": {
-  "paginas": 296,
-  "con_llamada_antes": 152,
-  "pct_antes": 51.4,
-  "con_llamada_despues": 296,
-  "bloques_anadidos": 104,
+  "paginas": 350,
+  "con_llamada_antes": 201,
+  "pct_antes": 57.4,
+  "con_llamada_despues": 350,
+  "bloques_anadidos": 89,
   "bloques_actualizados": 0,
   "sin_estructura": [],
   "anadidas_ejemplo": [

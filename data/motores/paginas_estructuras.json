@@ -1,34 +1,34 @@
 {
  "motor": "paginas_estructuras",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:58 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:32 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 30
+  "valor": 40
  },
  "detalle": {
   "nuevas_hoy": 10,
   "nuevas_en_esta_ejecucion": 10,
   "maximo_por_dia": 10,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-16",
    "n": 10
   },
-  "pendientes_por_crear": 73,
+  "pendientes_por_crear": 68,
   "anadidas_al_sitemap": 10,
   "nuevas": [
-   "guides/patterns/sujeto-objeto-verbo-in-hindi.html",
-   "guias/estructuras/sujeto-objeto-verbo-en-hindi.html",
-   "guides/patterns/var-yok-in-turkish.html",
-   "guias/estructuras/var-yok-en-turco.html",
-   "guides/patterns/verbo-en-segunda-posicion-in-dutch.html",
-   "guias/estructuras/verbo-en-segunda-posicion-en-neerlandes.html",
-   "guides/patterns/verbo-in-greek.html",
-   "guias/estructuras/verbo-en-griego.html",
-   "guias/estructuras/can-i-verb-en-ingles.html",
-   "guides/patterns/voy-a-infinitivo-in-spanish.html"
+   "guides/patterns/je-vais-infinitif-in-french.html",
+   "guias/estructuras/je-vais-infinitif-en-frances.html",
+   "guides/patterns/modalverb-infinitiv-al-final-in-german.html",
+   "guias/estructuras/modalverb-infinitiv-al-final-en-aleman.html",
+   "guides/patterns/c-e-ci-sono-in-italian.html",
+   "guias/estructuras/c-e-ci-sono-en-italiano.html",
+   "guides/patterns/eu-quero-infinitivo-sustantivo-in-portuguese.html",
+   "guias/estructuras/eu-quero-infinitivo-sustantivo-en-portugues.html",
+   "guides/patterns/yes-no-question-add-ma-at-the-end-in-mandarin-chinese.html",
+   "guias/estructuras/pregunta-de-si-no-se-anade-ma-al-en-chino-mandarin.html"
   ],
   "paginas": [
    {
@@ -183,6 +183,51 @@
     "es": null,
     "txt_en": "Voy a + infinitivo",
     "txt_es": "Voy a + infinitivo"
+   },
+   {
+    "k": "fr:Je vais + infinitif",
+    "lang": "fr",
+    "w": "Je vais + infinitif",
+    "en": "guides/patterns/je-vais-infinitif-in-french.html",
+    "es": "guias/estructuras/je-vais-infinitif-en-frances.html",
+    "txt_en": "Je vais + infinitif",
+    "txt_es": "Je vais + infinitif"
+   },
+   {
+    "k": "de:Modalverb + ... + Infinitiv (al final)",
+    "lang": "de",
+    "w": "Modalverb + ... + Infinitiv (al final)",
+    "en": "guides/patterns/modalverb-infinitiv-al-final-in-german.html",
+    "es": "guias/estructuras/modalverb-infinitiv-al-final-en-aleman.html",
+    "txt_en": "Modalverb + ... + Infinitiv (al final)",
+    "txt_es": "Modalverb + ... + Infinitiv (al final)"
+   },
+   {
+    "k": "it:C'è / Ci sono",
+    "lang": "it",
+    "w": "C'è / Ci sono",
+    "en": "guides/patterns/c-e-ci-sono-in-italian.html",
+    "es": "guias/estructuras/c-e-ci-sono-en-italiano.html",
+    "txt_en": "C'è / Ci sono",
+    "txt_es": "C'è / Ci sono"
+   },
+   {
+    "k": "pt:Eu quero + [infinitivo/sustantivo]",
+    "lang": "pt",
+    "w": "Eu quero + [infinitivo/sustantivo]",
+    "en": "guides/patterns/eu-quero-infinitivo-sustantivo-in-portuguese.html",
+    "es": "guias/estructuras/eu-quero-infinitivo-sustantivo-en-portugues.html",
+    "txt_en": "Eu quero + [infinitivo/sustantivo]",
+    "txt_es": "Eu quero + [infinitivo/sustantivo]"
+   },
+   {
+    "k": "zh:… 吗？",
+    "lang": "zh",
+    "w": "… 吗？",
+    "en": "guides/patterns/yes-no-question-add-ma-at-the-end-in-mandarin-chinese.html",
+    "es": "guias/estructuras/pregunta-de-si-no-se-anade-ma-al-en-chino-mandarin.html",
+    "txt_en": "… 吗？",
+    "txt_es": "… 吗？"
    }
   ],
   "indices": [

@@ -1,18 +1,18 @@
 {
  "motor": "palabra_dia_archivo",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:58 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:32 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "dias_archivados",
-  "valor": 3
+  "valor": 4
  },
  "detalle": {
-  "hoy": "2026-12-10",
+  "hoy": "2026-12-16",
   "creadas_hoy": [
-   "guides/word-of-the-day/2026-12-10.html",
-   "guias/palabra-del-dia/2026-12-10.html"
+   "guides/word-of-the-day/2026-12-16.html",
+   "guias/palabra-del-dia/2026-12-16.html"
   ],
   "paginas_de_indice": 1,
   "indices_reescritos": [
@@ -46,6 +46,14 @@
     "pron": "wéten",
     "es": "saber",
     "en": "to know"
+   },
+   {
+    "fecha": "2026-12-16",
+    "idioma": "it",
+    "w": "venire",
+    "pron": "veníre",
+    "es": "venir",
+    "en": "to come"
    }
   ]
  }

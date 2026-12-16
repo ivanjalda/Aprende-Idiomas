@@ -1,0 +1,144 @@
+{
+ "fecha": "2026-12-16",
+ "idioma": "it",
+ "nombre": {
+  "es": "Italiano",
+  "en": "Italian"
+ },
+ "frase": {
+  "w": "Sì / No",
+  "pron": "si / no",
+  "es": "Sí / No",
+  "en": "Yes / No"
+ },
+ "verbo_de_apoyo": {
+  "w": "venire",
+  "pron": "veníre",
+  "es": "venir",
+  "en": "to come",
+  "ex": "Vieni con me?",
+  "ex_es": "¿Vienes conmigo?",
+  "ex_en": "Are you coming with me?"
+ },
+ "audio": "audios/it/762ede717b.mp3",
+ "guiones": {
+  "es": {
+   "idioma_del_guion": "es",
+   "titulo": "Cómo se dice «Sí / No» en Italiano",
+   "duracion_estimada_s": 23,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "¿Cómo se dice «Sí / No» en Italiano?",
+     "pantalla": "Sí / No",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "Se dice: Sì / No.",
+     "pantalla": "Sì / No",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Se pronuncia así: si / no.",
+     "pantalla": "[si / no]",
+     "segundos": 4,
+     "desde_s": 9,
+     "hasta_s": 13
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "Y un verbo clave: venire significa venir. Ejemplo: Vieni con me? Es decir: ¿Vienes conmigo?",
+     "pantalla": "venire = venir\nVieni con me?",
+     "segundos": 7,
+     "desde_s": 13,
+     "hasta_s": 20
+    },
+    {
+     "paso": "llamada",
+     "voz": "Más frases gratis en linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 20,
+     "hasta_s": 23
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#AprendeItaliano",
+    "#AprenderIdiomas"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  },
+  "en": {
+   "idioma_del_guion": "en",
+   "titulo": "How to say \"Yes / No\" in Italian",
+   "duracion_estimada_s": 25,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "How do you say \"Yes / No\" in Italian?",
+     "pantalla": "Yes / No",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "It is: Sì / No.",
+     "pantalla": "Sì / No",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Say it like this: si / no.",
+     "pantalla": "[si / no]",
+     "segundos": 4,
+     "desde_s": 9,
+     "hasta_s": 13
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "And a key verb: venire means to come. Example: Vieni con me? That is: Are you coming with me?",
+     "pantalla": "venire = to come\nVieni con me?",
+     "segundos": 9,
+     "desde_s": 13,
+     "hasta_s": 22
+    },
+    {
+     "paso": "llamada",
+     "voz": "More free phrases at linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 22,
+     "hasta_s": 25
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#LearnItalian",
+    "#LanguageLearning"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  }
+ },
+ "omitidos": {},
+ "nota": "Solo es el guion: no se publica nada. Los datos salen de lang_it.json."
+}

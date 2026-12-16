@@ -1,7 +1,7 @@
 {
  "motor": "precios_competencia",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:59 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:35 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,26 +9,26 @@
   "valor": 0
  },
  "detalle": {
-  "ultima_lectura": "2026-12-09",
-  "se_leyo_hoy": false,
+  "ultima_lectura": "2026-12-16",
+  "se_leyo_hoy": true,
   "precios": {
    "Duolingo Super": {
     "url": "https://www.duolingo.com/super",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-16",
     "huella": "da39a3ee5e6b",
     "lineas": [],
     "nota": "la página no trae precios en el HTML sin JavaScript: no se puede vigilar su cambio"
    },
    "Babbel": {
     "url": "https://www.babbel.com/prices",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-16",
     "huella": "da39a3ee5e6b",
     "lineas": [],
     "nota": "la página no trae precios en el HTML sin JavaScript: no se puede vigilar su cambio"
    },
    "Busuu": {
     "url": "https://www.busuu.com/en/premium",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-16",
     "huella": "da39a3ee5e6b",
     "lineas": [],
     "nota": "la página no trae precios en el HTML sin JavaScript: no se puede vigilar su cambio"
@@ -37,7 +37,7 @@
   "cambios_hoy": [],
   "historial_de_cambios": [],
   "errores": {},
-  "nota": "se lee una vez por semana: la última lectura fue el 2026-12-09",
+  "nota": null,
   "paginas": {
    "Duolingo Super": "https://www.duolingo.com/super",
    "Babbel": "https://www.babbel.com/prices",

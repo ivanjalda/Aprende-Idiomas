@@ -1,7 +1,7 @@
 {
  "motor": "peso",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:58 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:32 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,17 +10,24 @@
  },
  "detalle": {
   "presupuesto_kb": 300,
-  "paginas": 275,
+  "paginas": 447,
   "sobre_presupuesto": [],
   "mas_pesadas": [
    {
     "pagina": "index.html",
-    "kb": 144.7,
+    "kb": 148.2,
     "recursos": [
      "style.css",
      "app.js",
      "turbo.js",
      "prepara-examen.js"
+    ]
+   },
+   {
+    "pagina": "mapa-web.html",
+    "kb": 68.3,
+    "recursos": [
+     "asistente/asistente.js"
     ]
    },
    {
@@ -86,16 +93,8 @@
      "style.css",
      "asistente/asistente.js"
     ]
-   },
-   {
-    "pagina": "guides/compare/cambridge-c1-advanced-vs-duolingo-english-test.html",
-    "kb": 50.8,
-    "recursos": [
-     "style.css",
-     "asistente/asistente.js"
-    ]
    }
   ],
-  "media_kb": 39.1
+  "media_kb": 36.2
  }
 }

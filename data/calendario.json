@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10",
+ "generado": "2026-12-16",
  "dias_planificados": 30,
  "temas_de_la_semana": [
   "palabras",
@@ -13,222 +13,6 @@
  "fuente": "motor.py (contenido_del_dia y tema_del_dia): lo mismo que publicarán preparar, imagen_diaria y podcast",
  "red_principal": "la recomendación de data/viralidad.json si ya hay datos; si no, rotación por día de la semana",
  "dias": [
-  {
-   "fecha": "2026-12-10",
-   "dia_semana": "Thursday",
-   "idioma": "nl",
-   "nombre": {
-    "es": "Neerlandés",
-    "en": "Dutch"
-   },
-   "frase": {
-    "w": "Ja",
-    "pron": "ia",
-    "es": "Sí",
-    "en": "Yes"
-   },
-   "verbo": {
-    "w": "weten",
-    "pron": "wéten",
-    "es": "saber",
-    "en": "to know"
-   },
-   "tema": "pensar",
-   "tema_texto_es": "🧠 Piensa en el idioma: Tu móvil en el idioma. Pon el móvil, tus apps y tus juegos en el idioma que aprendes. Verás cientos de palabras útiles sin buscarlas.",
-   "tema_texto_en": "🧠 Think in the language: Your phone in the language. Set your phone, apps and games to the language you're learning. You'll see hundreds of useful words without looking for them.",
-   "enlace_es": "https://linguaturbo.com/guias/pensar-en-otro-idioma.html",
-   "enlace_en": "https://linguaturbo.com/guides/how-to-think-in-another-language.html",
-   "red_principal": "facebook",
-   "pieza_principal": "publicación del kit con veto de 2 horas (preparar y salir)",
-   "tambien_sale": [
-    "píldora (Telegram)",
-    "imagen (imagen_diaria)",
-    "pin (pin_diario)",
-    "vídeo (video_diario)",
-    "podcast (podcast)",
-    "palabra del día (palabra_dia_archivo)"
-   ]
-  },
-  {
-   "fecha": "2026-12-11",
-   "dia_semana": "Friday",
-   "idioma": "el",
-   "nombre": {
-    "es": "Griego",
-    "en": "Greek"
-   },
-   "frase": {
-    "w": "Πού είναι η τουαλέτα;",
-    "pron": "pu íne i tualéta",
-    "es": "¿Dónde está el baño?",
-    "en": "Where is the toilet?"
-   },
-   "verbo": {
-    "w": "έχω",
-    "pron": "éjo",
-    "es": "tener",
-    "en": "to have"
-   },
-   "tema": "falsos",
-   "tema_texto_es": "⚠️ Trampa en Griego: «σόμπα (sómba)» parece «sopa», pero significa estufa (la sopa es «σούπα»).",
-   "tema_texto_en": "⚠️ Greek trap: «σόμπα (sómba)» looks like «sopa», but it means stove, heater (soup is «σούπα»).",
-   "enlace_es": "https://linguaturbo.com/guias/",
-   "enlace_en": "https://linguaturbo.com/guides/",
-   "red_principal": "x",
-   "pieza_principal": "texto corto de publicaciones.json",
-   "tambien_sale": [
-    "píldora (Telegram)",
-    "imagen (imagen_diaria)",
-    "pin (pin_diario)",
-    "vídeo (video_diario)",
-    "podcast (podcast)",
-    "palabra del día (palabra_dia_archivo)"
-   ]
-  },
-  {
-   "fecha": "2026-12-12",
-   "dia_semana": "Saturday",
-   "idioma": "en",
-   "nombre": {
-    "es": "Inglés",
-    "en": "English"
-   },
-   "frase": {
-    "w": "I don't understand",
-    "pron": "ai dóunt anderstánd",
-    "es": "No entiendo",
-    "en": "I don't understand"
-   },
-   "verbo": {
-    "w": "know",
-    "pron": "nóu",
-    "es": "saber / conocer",
-    "en": "to know"
-   },
-   "tema": "premium",
-   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
-   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
-   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
-   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
-   "red_principal": "instagram",
-   "pieza_principal": "imagen cuadrada (imagen_diaria)",
-   "tambien_sale": [
-    "píldora (Telegram)",
-    "imagen (imagen_diaria)",
-    "pin (pin_diario)",
-    "vídeo (video_diario)",
-    "podcast (podcast)",
-    "palabra del día (palabra_dia_archivo)"
-   ]
-  },
-  {
-   "fecha": "2026-12-13",
-   "dia_semana": "Sunday",
-   "idioma": "es",
-   "nombre": {
-    "es": "Español",
-    "en": "Spanish"
-   },
-   "frase": {
-    "w": "Me llamo...",
-    "pron": "meh YAH-moh",
-    "es": "Me llamo...",
-    "en": "My name is..."
-   },
-   "verbo": {
-    "w": "ser",
-    "pron": "sehr",
-    "es": "ser (identidad, origen)",
-    "en": "to be (identity, origin)"
-   },
-   "tema": "premium",
-   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
-   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
-   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
-   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
-   "red_principal": "telegram",
-   "pieza_principal": "píldora diaria",
-   "tambien_sale": [
-    "píldora (Telegram)",
-    "imagen (imagen_diaria)",
-    "pin (pin_diario)",
-    "vídeo (video_diario)",
-    "podcast (podcast)",
-    "palabra del día (palabra_dia_archivo)"
-   ]
-  },
-  {
-   "fecha": "2026-12-14",
-   "dia_semana": "Monday",
-   "idioma": "fr",
-   "nombre": {
-    "es": "Francés",
-    "en": "French"
-   },
-   "frase": {
-    "w": "Je m'appelle...",
-    "pron": "ye mapél",
-    "es": "Me llamo...",
-    "en": "My name is..."
-   },
-   "verbo": {
-    "w": "être",
-    "pron": "etr",
-    "es": "ser / estar",
-    "en": "to be"
-   },
-   "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 What's your name? = ¿Cómo te llamas?\n🇪🇸 De nada = De nada\n🇫🇷 prendre = tomar / coger\n🇩🇪 Auf Wiedersehen = Adiós (formal)\n🇮🇹 fare = hacer\n🇵🇹 Muito prazer = Mucho gusto\n🇨🇳 没关系 = No pasa nada\n🇯🇵 おはようございます = Buenos días",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 What's your name? = What's your name?\n🇪🇸 De nada = You're welcome\n🇫🇷 prendre = to take\n🇩🇪 Auf Wiedersehen = Goodbye\n🇮🇹 fare = to do / to make\n🇵🇹 Muito prazer = Nice to meet you\n🇨🇳 没关系 = It's okay / No problem\n🇯🇵 おはようございます = Good morning",
-   "enlace_es": "https://linguaturbo.com/guias/",
-   "enlace_en": "https://linguaturbo.com/guides/",
-   "red_principal": "instagram",
-   "pieza_principal": "imagen cuadrada (imagen_diaria)",
-   "tambien_sale": [
-    "píldora (Telegram)",
-    "imagen (imagen_diaria)",
-    "pin (pin_diario)",
-    "vídeo (video_diario)",
-    "podcast (podcast)",
-    "palabra del día (palabra_dia_archivo)"
-   ]
-  },
-  {
-   "fecha": "2026-12-15",
-   "dia_semana": "Tuesday",
-   "idioma": "de",
-   "nombre": {
-    "es": "Alemán",
-    "en": "German"
-   },
-   "frase": {
-    "w": "Die Rechnung, bitte",
-    "pron": "di réjnung, bíte",
-    "es": "La cuenta, por favor",
-    "en": "The bill, please"
-   },
-   "verbo": {
-    "w": "finden",
-    "pron": "fínden",
-    "es": "encontrar / opinar",
-    "en": "to find"
-   },
-   "tema": "examen",
-   "tema_texto_es": "🎓 Así es el Duolingo English Test (DET) (60 min). Peso oficial: Speaking (subpuntuación) 25%, Writing (subpuntuación) 25%, Reading (subpuntuación) 25%, Listening (subpuntuación) 25%.\nGuía completa gratis 👇",
-   "tema_texto_en": "🎓 This is the Duolingo English Test (DET) (60 min). Official weight: Speaking (subscore) 25%, Writing (subscore) 25%, Reading (subscore) 25%, Listening (subscore) 25%.\nFree full guide 👇",
-   "enlace_es": "https://linguaturbo.com/guias/duolingo-english-test.html",
-   "enlace_en": "https://linguaturbo.com/guides/duolingo-english-test.html",
-   "red_principal": "tiktok",
-   "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
-   "tambien_sale": [
-    "píldora (Telegram)",
-    "imagen (imagen_diaria)",
-    "pin (pin_diario)",
-    "vídeo (video_diario)",
-    "podcast (podcast)",
-    "palabra del día (palabra_dia_archivo)"
-   ]
-  },
   {
    "fecha": "2026-12-16",
    "dia_semana": "Wednesday",
@@ -250,8 +34,8 @@
     "en": "to come"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇵🇹: ¿qué significa «ter» (ter)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇵🇹: what does «ter» (ter) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇮🇳: ¿qué significa «आपका नाम क्या है?» (aapkaa naam kyaa hai)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇮🇳: what does «आपका नाम क्या है?» (AHP-kah NAHM kyah HAY) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -430,8 +214,8 @@
     "en": "to know"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 Where is the bathroom? = ¿Dónde está el baño?\n🇪🇸 ver = ver\n🇫🇷 pouvoir = poder\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Il conto, per favore = La cuenta, por favor\n🇵🇹 Como você se chama? = ¿Cómo te llamas?\n🇨🇳 去 = ir\n🇯🇵 これをください = Deme esto, por favor",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 Where is the bathroom? = Where is the bathroom?\n🇪🇸 ver = to see / to watch\n🇫🇷 pouvoir = can / to be able to\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Il conto, per favore = The bill, please\n🇵🇹 Como você se chama? = What's your name?\n🇨🇳 去 = to go\n🇯🇵 これをください = This o",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 do = hacer (y auxiliar de preguntas)\n🇪🇸 ver = ver\n🇫🇷 pouvoir = poder\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Il conto, per favore = La cuenta, por favor\n🇵🇹 Como você se chama? = ¿Cómo te llamas?\n🇨🇳 去 = ir\n🇯🇵 これをください = Deme esto, por favor",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 do = to do\n🇪🇸 ver = to see / to watch\n🇫🇷 pouvoir = can / to be able to\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Il conto, per favore = The bill, please\n🇵🇹 Como você se chama? = What's your name?\n🇨🇳 去 = to go\n🇯🇵 これをください = This one, please",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -502,8 +286,8 @@
     "en": "to do"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇵🇹: ¿qué significa «ter» (ter)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇵🇹: what does «ter» (ter) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇮🇳: ¿qué significa «आपका नाम क्या है?» (aapkaa naam kyaa hai)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇮🇳: what does «आपका नाम क्या है?» (AHP-kah NAHM kyah HAY) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -682,8 +466,8 @@
     "en": "to give"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 use = usar\n🇪🇸 Gracias = Gracias\n🇫🇷 De rien = De nada\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Ciao = Hola / Adiós (informal)\n🇵🇹 ver = ver\n🇨🇳 你好 = Hola\n🇯🇵 食べる = comer",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 use = to use\n🇪🇸 Gracias = Thank you\n🇫🇷 De rien = You're welcome\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Ciao = Hi / Bye\n🇵🇹 ver = to see\n🇨🇳 你好 = Hello\n🇯🇵 食べる = to eat",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 go = ir\n🇪🇸 Gracias = Gracias\n🇫🇷 De rien = De nada\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Ciao = Hola / Adiós (informal)\n🇵🇹 ver = ver\n🇨🇳 你好 = Hola\n🇯🇵 食べる = comer",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 go = to go\n🇪🇸 Gracias = Thank you\n🇫🇷 De rien = You're welcome\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Ciao = Hi / Bye\n🇵🇹 ver = to see\n🇨🇳 你好 = Hello\n🇯🇵 食べる = to eat",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -754,8 +538,8 @@
     "en": "to have"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇵🇹: ¿qué significa «ter» (ter)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇵🇹: what does «ter» (ter) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇮🇳: ¿qué significa «आपका नाम क्या है?» (aapkaa naam kyaa hai)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇮🇳: what does «आपका नाम क्या है?» (AHP-kah NAHM kyah HAY) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -934,8 +718,8 @@
     "en": "there is; to have; to be (somewhere)"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 Excuse me = Disculpe / Perdone\n🇪🇸 ¿Cómo te llamas? = ¿Cómo te llamas?\n🇫🇷 être = ser / estar\n🇩🇪 gehen = ir (a pie)\n🇮🇹 andare = ir\n🇵🇹 Fala espanhol? = ¿Habla español?\n🇨🇳 很高兴认识你 = Encantado de conocerte\n🇯🇵 もう一度お願いします = Otra vez, por favor",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 Excuse me = Excuse me\n🇪🇸 ¿Cómo te llamas? = What's your name?\n🇫🇷 être = to be\n🇩🇪 gehen = to go\n🇮🇹 andare = to go\n🇵🇹 Fala espanhol? = Do you speak Spanish?\n🇨🇳 很高兴认识你 = Nice to meet you\n🇯🇵 もう一度お願いします = Once more, please",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 know = saber / conocer\n🇪🇸 ¿Cómo te llamas? = ¿Cómo te llamas?\n🇫🇷 être = ser / estar\n🇩🇪 gehen = ir (a pie)\n🇮🇹 andare = ir\n🇵🇹 Fala espanhol? = ¿Habla español?\n🇨🇳 很高兴认识你 = Encantado de conocerte\n🇯🇵 もう一度お願いします = Otra vez, por favor",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 know = to know\n🇪🇸 ¿Cómo te llamas? = What's your name?\n🇫🇷 être = to be\n🇩🇪 gehen = to go\n🇮🇹 andare = to go\n🇵🇹 Fala espanhol? = Do you speak Spanish?\n🇨🇳 很高兴认识你 = Nice to meet you\n🇯🇵 もう一度お願いします = Once more, please",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -1006,8 +790,8 @@
     "en": "to speak / to say"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇵🇹: ¿qué significa «ter» (ter)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇵🇹: what does «ter» (ter) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇮🇳: ¿qué significa «आपका नाम क्या है?» (aapkaa naam kyaa hai)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇮🇳: what does «आपका नाम क्या है?» (AHP-kah NAHM kyah HAY) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -1084,6 +868,222 @@
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "x",
    "pieza_principal": "texto corto de publicaciones.json",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-09",
+   "dia_semana": "Saturday",
+   "idioma": "nl",
+   "nombre": {
+    "es": "Neerlandés",
+    "en": "Dutch"
+   },
+   "frase": {
+    "w": "Hoeveel kost het?",
+    "pron": "huvél kost et",
+    "es": "¿Cuánto cuesta?",
+    "en": "How much is it?"
+   },
+   "verbo": {
+    "w": "doen",
+    "pron": "dun",
+    "es": "hacer",
+    "en": "to do"
+   },
+   "tema": "premium",
+   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
+   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
+   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
+   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
+   "red_principal": "instagram",
+   "pieza_principal": "imagen cuadrada (imagen_diaria)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-10",
+   "dia_semana": "Sunday",
+   "idioma": "el",
+   "nombre": {
+    "es": "Griego",
+    "en": "Greek"
+   },
+   "frase": {
+    "w": "Πού είναι η τουαλέτα;",
+    "pron": "pu íne i tualéta",
+    "es": "¿Dónde está el baño?",
+    "en": "Where is the toilet?"
+   },
+   "verbo": {
+    "w": "μπορώ",
+    "pron": "boró",
+    "es": "poder",
+    "en": "can / to be able to"
+   },
+   "tema": "premium",
+   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
+   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
+   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
+   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
+   "red_principal": "telegram",
+   "pieza_principal": "píldora diaria",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-11",
+   "dia_semana": "Monday",
+   "idioma": "en",
+   "nombre": {
+    "es": "Inglés",
+    "en": "English"
+   },
+   "frase": {
+    "w": "How are you?",
+    "pron": "jáu ar iu",
+    "es": "¿Cómo estás?",
+    "en": "How are you?"
+   },
+   "verbo": {
+    "w": "use",
+    "pron": "iús",
+    "es": "usar",
+    "en": "to use"
+   },
+   "tema": "palabras",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 know = saber / conocer\n🇪🇸 ¿Puede hablar más despacio? = ¿Puede hablar más despacio?\n🇫🇷 devoir = deber / tener que\n🇩🇪 Die Rechnung, bitte = La cuenta, por favor\n🇮🇹 volere = querer\n🇵🇹 poder = poder\n🇨🇳 要 = querer; necesitar\n🇯🇵 なる = convertirse en, llegar a ser",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 know = to know\n🇪🇸 ¿Puede hablar más despacio? = Can you speak more slowly?\n🇫🇷 devoir = must / to have to\n🇩🇪 Die Rechnung, bitte = The bill, please\n🇮🇹 volere = to want\n🇵🇹 poder = can, to be able to\n🇨🇳 要 = to want; to need\n🇯🇵 なる = to become",
+   "enlace_es": "https://linguaturbo.com/guias/",
+   "enlace_en": "https://linguaturbo.com/guides/",
+   "red_principal": "instagram",
+   "pieza_principal": "imagen cuadrada (imagen_diaria)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-12",
+   "dia_semana": "Tuesday",
+   "idioma": "es",
+   "nombre": {
+    "es": "Español",
+    "en": "Spanish"
+   },
+   "frase": {
+    "w": "No entiendo",
+    "pron": "noh ehn-TYEHN-doh",
+    "es": "No entiendo",
+    "en": "I don't understand"
+   },
+   "verbo": {
+    "w": "tener",
+    "pron": "teh-NEHR",
+    "es": "tener",
+    "en": "to have"
+   },
+   "tema": "examen",
+   "tema_texto_es": "🎓 Así es el DELF B2 (170 min). Peso oficial: Compréhension de l'oral 25%, Compréhension des écrits 25%, Production écrite 25%, Production orale 25%.\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the DELF B2 (170 min). Official weight: Listening 25%, Reading 25%, Writing 25%, Speaking 25%.\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/delf-b2.html",
+   "enlace_en": "https://linguaturbo.com/guides/delf-b2.html",
+   "red_principal": "tiktok",
+   "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-13",
+   "dia_semana": "Wednesday",
+   "idioma": "fr",
+   "nombre": {
+    "es": "Francés",
+    "en": "French"
+   },
+   "frase": {
+    "w": "L'addition, s'il vous plaît",
+    "pron": "ladisión, sil vu plé",
+    "es": "La cuenta, por favor",
+    "en": "The bill, please"
+   },
+   "verbo": {
+    "w": "parler",
+    "pron": "parlé",
+    "es": "hablar",
+    "en": "to speak"
+   },
+   "tema": "reto",
+   "tema_texto_es": "🏆 Reto del día 🇮🇳: ¿qué significa «आपका नाम क्या है?» (aapkaa naam kyaa hai)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇮🇳: what does «आपका नाम क्या है?» (AHP-kah NAHM kyah HAY) mean? Answer in the comments; solution tomorrow.",
+   "enlace_es": "https://linguaturbo.com/?lang=es",
+   "enlace_en": "https://linguaturbo.com/?lang=en",
+   "red_principal": "pinterest",
+   "pieza_principal": "pin vertical (pin_diario)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-14",
+   "dia_semana": "Thursday",
+   "idioma": "de",
+   "nombre": {
+    "es": "Alemán",
+    "en": "German"
+   },
+   "frase": {
+    "w": "Auf Wiedersehen",
+    "pron": "auf víderseen",
+    "es": "Adiós (formal)",
+    "en": "Goodbye"
+   },
+   "verbo": {
+    "w": "gehen",
+    "pron": "guéen",
+    "es": "ir (a pie)",
+    "en": "to go"
+   },
+   "tema": "pensar",
+   "tema_texto_es": "🧠 Piensa en el idioma: Etiquetas en casa. Pon notas con el nombre de los objetos en el nuevo idioma. Tu casa se convierte en un diccionario que ves cada día.",
+   "tema_texto_en": "🧠 Think in the language: Label your home. Stick notes with object names in the new language around your home. Your house becomes a dictionary you see every day.",
+   "enlace_es": "https://linguaturbo.com/guias/pensar-en-otro-idioma.html",
+   "enlace_en": "https://linguaturbo.com/guides/how-to-think-in-another-language.html",
+   "red_principal": "facebook",
+   "pieza_principal": "publicación del kit con veto de 2 horas (preparar y salir)",
    "tambien_sale": [
     "píldora (Telegram)",
     "imagen (imagen_diaria)",

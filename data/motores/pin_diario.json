@@ -1,7 +1,7 @@
 {
  "motor": "pin_diario",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:58 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:32 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -13,19 +13,20 @@
   "fuente": "DejaVuSans-Bold.ttf",
   "frase_dibujada": true,
   "logo": true,
-  "imagen": "img/pin/2026-12-10.png",
+  "imagen": "img/pin/2026-12-16.png",
   "ancho": 1000,
   "alto": 1500,
-  "bytes": 55485,
-  "idioma": "nl",
-  "frase": "Ja",
-  "pronunciacion": "ia",
-  "es": "Sí",
-  "en": "Yes",
+  "bytes": 64084,
+  "idioma": "it",
+  "frase": "Sì / No",
+  "pronunciacion": "si / no",
+  "es": "Sí / No",
+  "en": "Yes / No",
   "conservadas": [
    "2026-12-08.png",
    "2026-12-09.png",
-   "2026-12-10.png"
+   "2026-12-10.png",
+   "2026-12-16.png"
   ],
   "borradas": []
  }

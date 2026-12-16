@@ -1,27 +1,27 @@
 {
  "motor": "sitemap_imagenes",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:58 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:32 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "imagenes_listadas",
-  "valor": 21
+  "valor": 23
  },
  "detalle": {
   "archivo": "sitemap-imagenes.xml",
-  "imagenes_propias": 21,
+  "imagenes_propias": 23,
   "paginas_con_imagenes": 15,
   "asociacion": {
    "mencionada_en_la_pagina": 15,
-   "por_idioma_del_dia": 6,
+   "por_idioma_del_dia": 8,
    "sin_pagina": []
   },
   "enlazado_en_robots_txt": true,
   "carpetas": {
    "img/og": 15,
-   "img/pin": 3,
-   "img/diaria": 3
+   "img/pin": 4,
+   "img/diaria": 4
   }
  }
 }

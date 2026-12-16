@@ -1,7 +1,7 @@
 {
  "motor": "cobertura_audio",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:59 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:35 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,13 +9,13 @@
   "valor": 100.0
  },
  "detalle": {
-  "textos_totales": 746,
-  "con_audio": 746,
+  "textos_totales": 751,
+  "con_audio": 751,
   "faltan": 0,
   "por_idioma": {
    "en": {
-    "total": 50,
-    "con_audio": 50,
+    "total": 55,
+    "con_audio": 55,
     "faltan": 0,
     "pct": 100.0,
     "por_tipo": {
@@ -25,8 +25,8 @@
       "pct": 100.0
      },
      "frases": {
-      "total": 20,
-      "con_audio": 20,
+      "total": 25,
+      "con_audio": 25,
       "pct": 100.0
      },
      "ejemplos": {

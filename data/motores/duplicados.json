@@ -1,16 +1,68 @@
 {
  "motor": "duplicados",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:58 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:32 UTC",
  "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "grupos_de_duplicados",
-  "valor": 1
+  "valor": 10
  },
  "detalle": {
-  "paginas_revisadas": 275,
+  "paginas_revisadas": 449,
   "grupos": [
+   {
+    "tipo": "titulo",
+    "texto": "5 phrases to learn this week · LinguaTurbo",
+    "clase": "igual",
+    "paginas": [
+     "data/boletin/2026-W50-en.html",
+     "data/boletin/2026-W51-en.html"
+    ]
+   },
+   {
+    "tipo": "titulo",
+    "texto": "5 frases para aprender esta semana · LinguaTurbo",
+    "clase": "igual",
+    "paginas": [
+     "data/boletin/2026-W50-es.html",
+     "data/boletin/2026-W51-es.html"
+    ]
+   },
+   {
+    "tipo": "descripcion",
+    "texto": "The most useful phrases for travelling, with a simple pronunciation guide and their meaning.",
+    "clase": "igual",
+    "paginas": [
+     "propuestas/landings/frases-viaje-ar-en.html",
+     "propuestas/landings/frases-viaje-de-en.html",
+     "propuestas/landings/frases-viaje-en-en.html",
+     "propuestas/landings/frases-viaje-es-en.html",
+     "propuestas/landings/frases-viaje-fr-en.html",
+     "propuestas/landings/frases-viaje-hi-en.html",
+     "propuestas/landings/frases-viaje-ja-en.html",
+     "propuestas/landings/frases-viaje-pt-en.html",
+     "propuestas/landings/frases-viaje-ru-en.html",
+     "propuestas/landings/frases-viaje-zh-en.html"
+    ]
+   },
+   {
+    "tipo": "descripcion",
+    "texto": "Las frases que más se usan al viajar, con su pronunciación figurada y su significado.",
+    "clase": "igual",
+    "paginas": [
+     "propuestas/landings/frases-viaje-ar-es.html",
+     "propuestas/landings/frases-viaje-de-es.html",
+     "propuestas/landings/frases-viaje-en-es.html",
+     "propuestas/landings/frases-viaje-es-es.html",
+     "propuestas/landings/frases-viaje-fr-es.html",
+     "propuestas/landings/frases-viaje-hi-es.html",
+     "propuestas/landings/frases-viaje-ja-es.html",
+     "propuestas/landings/frases-viaje-pt-es.html",
+     "propuestas/landings/frases-viaje-ru-es.html",
+     "propuestas/landings/frases-viaje-zh-es.html"
+    ]
+   },
    {
     "tipo": "titulo",
     "clase": "casi igual",
@@ -20,11 +72,61 @@
      "guias/decir/como-se-dice-hola-informal-en-ruso.html"
     ],
     "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "titulo",
+    "clase": "casi igual",
+    "texto": "Essential English travel phrases: 20 must-know with pronunciation | LinguaTurbo",
+    "paginas": [
+     "propuestas/landings/frases-viaje-en-en.html",
+     "propuestas/landings/frases-viaje-es-en.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "titulo",
+    "clase": "casi igual",
+    "texto": "Frases de viaje en francés: 20 imprescindibles con pronunciación | LinguaTurbo",
+    "paginas": [
+     "propuestas/landings/frases-viaje-fr-es.html",
+     "propuestas/landings/frases-viaje-ja-es.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "descripcion",
+    "clase": "casi igual",
+    "texto": "Chino mandarín Francés Hablantes (millones) 1100 320 Escritura Caracteres chinos (hanzi): simplificados en China continental y Singapur, tradicionales en T",
+    "paginas": [
+     "propuestas/landings/comparar-zh-fr-es.html",
+     "propuestas/landings/comparar-zh-ja-es.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "descripcion",
+    "clase": "casi igual",
+    "texto": "Mandarin Chinese French Speakers (millions) 1100 320 Script Chinese characters (hanzi): simplified in mainland China and Singapore, traditional in Taiwan.",
+    "paginas": [
+     "propuestas/landings/comparar-zh-fr-en.html",
+     "propuestas/landings/comparar-zh-de-en.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "descripcion",
+    "clase": "casi igual",
+    "texto": "Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente de essere, avere y los verbos",
+    "paginas": [
+     "propuestas/landings/plan-it-es.html",
+     "propuestas/landings/plan-fr-es.html"
+    ],
+    "parecido_minimo": 0.96
    }
   ],
-  "grupos_totales": 1,
-  "iguales": 0,
-  "casi_iguales": 1,
+  "grupos_totales": 10,
+  "iguales": 4,
+  "casi_iguales": 6,
   "nota": "Solo informa: no cambia ninguna página. Los casi iguales se agrupan en bloques (varias páginas con la misma plantilla)."
  }
 }

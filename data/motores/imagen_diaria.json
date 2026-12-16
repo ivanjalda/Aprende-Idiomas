@@ -1,31 +1,32 @@
 {
  "motor": "imagen_diaria",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:58 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:32 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "imagenes_guardadas",
-  "valor": 3
+  "valor": 4
  },
  "detalle": {
   "motor_grafico": "Pillow",
   "fuente": "DejaVuSans-Bold.ttf",
   "palabra_dibujada": true,
-  "imagen": "img/diaria/2026-12-10.png",
+  "imagen": "img/diaria/2026-12-16.png",
   "ancho": 1080,
   "alto": 1080,
-  "bytes": 64146,
-  "idioma": "nl",
-  "palabra": "weten",
-  "pronunciacion": "wéten",
-  "es": "saber",
-  "en": "to know",
+  "bytes": 59216,
+  "idioma": "it",
+  "palabra": "venire",
+  "pronunciacion": "veníre",
+  "es": "venir",
+  "en": "to come",
   "borradas": [],
   "conservadas": [
    "2026-12-08.png",
    "2026-12-09.png",
-   "2026-12-10.png"
+   "2026-12-10.png",
+   "2026-12-16.png"
   ]
  }
 }

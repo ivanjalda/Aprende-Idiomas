@@ -1,31 +1,44 @@
 {
  "motor": "podcast",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:58 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:32 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "episodios_en_el_feed",
-  "valor": 3
+  "valor": 4
  },
  "detalle": {
   "episodio_de_hoy": {
-   "fecha": "2026-12-10",
-   "guid": "linguaturbo-daily-pill-2026-12-10",
-   "idioma": "nl",
+   "fecha": "2026-12-16",
+   "guid": "linguaturbo-daily-pill-2026-12-16",
+   "idioma": "it",
    "tipo": "verbo",
-   "w": "weten",
-   "titulo": "Daily Pill 2026-12-10 · Dutch verb: weten = to know / saber",
-   "descripcion_en": "Dutch verb of the day: weten (wéten) means \"to know\". Example: Ik weet het niet. (I don't know.)",
-   "descripcion_es": "Verbo del día en neerlandés: weten (wéten) significa \"saber\". Ejemplo: Ik weet het niet. (No lo sé.)",
-   "audio": "audios/nl/3c42e16750.mp3",
+   "w": "venire",
+   "titulo": "Daily Pill 2026-12-16 · Italian verb: venire = to come / venir",
+   "descripcion_en": "Italian verb of the day: venire (veníre) means \"to come\". Example: Vieni con me? (Are you coming with me?)",
+   "descripcion_es": "Verbo del día en italiano: venire (veníre) significa \"venir\". Ejemplo: Vieni con me? (¿Vienes conmigo?)",
+   "audio": "audios/it/a37e670db4.mp3",
    "bytes": 11232,
-   "enlace": "https://linguaturbo.com/guides/learn-dutch.html"
+   "enlace": "https://linguaturbo.com/guides/learn-italian.html"
   },
   "imagen": "https://linguaturbo.com/img/podcast-1400.png",
   "imagen_1400": "ya existe",
   "nota": null,
   "episodios": [
+   {
+    "fecha": "2026-12-16",
+    "guid": "linguaturbo-daily-pill-2026-12-16",
+    "idioma": "it",
+    "tipo": "verbo",
+    "w": "venire",
+    "titulo": "Daily Pill 2026-12-16 · Italian verb: venire = to come / venir",
+    "descripcion_en": "Italian verb of the day: venire (veníre) means \"to come\". Example: Vieni con me? (Are you coming with me?)",
+    "descripcion_es": "Verbo del día en italiano: venire (veníre) significa \"venir\". Ejemplo: Vieni con me? (¿Vienes conmigo?)",
+    "audio": "audios/it/a37e670db4.mp3",
+    "bytes": 11232,
+    "enlace": "https://linguaturbo.com/guides/learn-italian.html"
+   },
    {
     "fecha": "2026-12-10",
     "guid": "linguaturbo-daily-pill-2026-12-10",

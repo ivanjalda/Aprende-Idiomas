@@ -1,23 +1,38 @@
 {
  "motor": "ortografia",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:58 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:32 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "avisos",
-  "valor": 4
+  "valor": 10
  },
  "detalle": {
   "revisados": {
    "textos_js": 477,
-   "paginas": 296,
-   "textos_pagina": 5954
+   "paginas": 350,
+   "textos_pagina": 7146
   },
   "por_tipo": {
-   "signo ¿ ? sin cerrar": 4
+   "signo ¿ ? sin cerrar": 10
   },
   "lista": [
+   {
+    "donde": "guias/estructuras/c-e-ci-sono-en-italiano.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Equivale a §: § en singular y § en plural. Ejemplo en italiano: C'è un"
+   },
+   {
+    "donde": "guias/estructuras/c-e-ci-sono-en-italiano.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Equivale a §: § en singular y § en plural. Ejemplo: C'è una farmacia q"
+   },
+   {
+    "donde": "guias/estructuras/c-e-ci-sono-en-italiano.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "C'è una farmacia qui vicino?"
+   },
    {
     "donde": "guias/estructuras/can-i-verb-en-ingles.html",
     "tipo": "signo ¿ ? sin cerrar",
@@ -37,6 +52,21 @@
     "donde": "guias/estructuras/can-i-verb-en-ingles.html",
     "tipo": "signo ¿ ? sin cerrar",
     "texto": "Can I pay by card?"
+   },
+   {
+    "donde": "guias/estructuras/pregunta-de-si-no-se-anade-ma-al-en-chino-mandarin.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Pregunta de sí/no: se añade 吗 (ma) al final Ejemplo en chino mandarín:"
+   },
+   {
+    "donde": "guias/estructuras/pregunta-de-si-no-se-anade-ma-al-en-chino-mandarin.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Pregunta de sí/no: se añade 吗 (ma) al final Ejemplo: 你忙吗？(Nǐ máng ma?)"
+   },
+   {
+    "donde": "guias/estructuras/pregunta-de-si-no-se-anade-ma-al-en-chino-mandarin.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "你忙吗？(Nǐ máng ma?)"
    }
   ],
   "lista_completa": true,

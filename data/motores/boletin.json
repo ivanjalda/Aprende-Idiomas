@@ -1,7 +1,7 @@
 {
  "motor": "boletin",
- "fecha": "2026-12-10",
- "generado": "2026-12-10 07:58 UTC",
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 13:32 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,46 +9,46 @@
   "valor": 2
  },
  "detalle": {
-  "semana": "2026-W50",
-  "creado_hoy": false,
+  "semana": "2026-W51",
+  "creado_hoy": true,
   "es_lunes": false,
   "archivos": [
-   "data/boletin/2026-W50-es.html",
-   "data/boletin/2026-W50-en.html"
+   "data/boletin/2026-W51-es.html",
+   "data/boletin/2026-W51-en.html"
   ],
   "frases": [
    {
-    "idioma": "ru",
-    "frase": "Хорошо",
-    "es": "Bien / Vale",
-    "en": "Good / OK"
-   },
-   {
-    "idioma": "hi",
-    "frase": "मदद कीजिए!",
-    "es": "¡Ayuda!",
-    "en": "Help!"
-   },
-   {
-    "idioma": "tr",
-    "frase": "Hesap, lütfen",
-    "es": "La cuenta, por favor",
-    "en": "The bill, please"
-   },
-   {
-    "idioma": "nl",
-    "frase": "Eet smakelijk",
-    "es": "¡Que aproveche!",
-    "en": "Enjoy your meal"
-   },
-   {
-    "idioma": "el",
-    "frase": "Καλημέρα",
+    "idioma": "en",
+    "frase": "Good morning",
     "es": "Buenos días",
     "en": "Good morning"
+   },
+   {
+    "idioma": "es",
+    "frase": "Mucho gusto",
+    "es": "Mucho gusto / Encantado",
+    "en": "Nice to meet you"
+   },
+   {
+    "idioma": "fr",
+    "frase": "Où sont les toilettes ?",
+    "es": "¿Dónde están los servicios?",
+    "en": "Where is the toilet?"
+   },
+   {
+    "idioma": "de",
+    "frase": "Hallo",
+    "es": "Hola",
+    "en": "Hello"
+   },
+   {
+    "idioma": "it",
+    "frase": "Arrivederci",
+    "es": "Adiós",
+    "en": "Goodbye"
    }
   ],
-  "total_boletines_guardados": 2,
+  "total_boletines_guardados": 4,
   "nota": "No se envía: el envío por Brevo lo autoriza el dueño."
  }
 }

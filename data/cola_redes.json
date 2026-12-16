@@ -96,5 +96,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "2026-12-16",
+  "origen": null,
+  "fecha": "2026-12-16",
+  "es": "🏆 Reto del día 🇷🇺: ¿qué significa «Помогите!» (pamaguíte)? Responde en comentarios; mañana la solución.\n\nhttps://linguaturbo.com/?lang=es&utm_source=redes&utm_campaign=2026-12-16",
+  "en": "🏆 Daily challenge 🇷🇺: what does «Помогите!» (pamaguíte) mean? Answer in the comments; solution tomorrow.\n\nhttps://linguaturbo.com/?lang=en&utm_source=redes&utm_campaign=2026-12-16",
+  "gancho": "pregunta",
+  "hora_utc": 5,
+  "salir_a": "2026-12-16T05:39+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]

@@ -6,14 +6,6 @@
 
 Estado: 14 propuestas
 
-## Reemplazar `i04_migas_pan` (nota 40.0)
-Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
-Sustituto propuesto: **Archivo público de boletines** — Publica cada boletín como página para captar búsquedas.
-
-## Reemplazar `i06_resumen_tabla_contenido` (nota 40.0)
-Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
-Sustituto propuesto: **HowTo automático** — Añade HowTo a las guías con pasos numerados.
-
 ## Reemplazar `i15_formularios_cortos` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sustituto propuesto: **Test de nivel como imán** — Cuestionario corto que termina en el correo y recomienda la guía adecuada.
@@ -44,21 +36,29 @@ Sustituto propuesto: **Resumen personal en Telegram** — Resumen semanal según
 
 ## Reemplazar `q09_robots_noindex` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
-Sustituto propuesto: **Mensaje para visitante nuevo** — Propone un mensaje de bienvenida distinto para quien llega por primera vez.
+Sustituto propuesto: **Archivo público de boletines** — Publica cada boletín como página para captar búsquedas.
 
 ## Reemplazar `q12_bloqueo_render` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
-Sustituto propuesto: **Prueba del enlace de pago** — Comprueba cada día que el enlace de pago abre sin llamar a Stripe.
+Sustituto propuesto: **HowTo automático** — Añade HowTo a las guías con pasos numerados.
 
 ## Reemplazar `q13_ancho_completo` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
-Sustituto propuesto: **Mensajes de error útiles** — Revisa los textos de error del alta y propone mensajes que ayuden a seguir.
+Sustituto propuesto: **Mensaje para visitante nuevo** — Propone un mensaje de bienvenida distinto para quien llega por primera vez.
 
 ## Reemplazar `q16_contenido_fresco` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
-Sin sustituto en la lista de ideas: pedir a la IA o al director.
+Sustituto propuesto: **Mensajes de error útiles** — Revisa los textos de error del alta y propone mensajes que ayuden a seguir.
 
 ## Reemplazar `q17_contenido_delgado` (nota 40.0)
+Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
+Sustituto propuesto: **Prueba del enlace de pago** — Comprueba cada día que el enlace de pago abre sin llamar a Stripe.
+
+## Reemplazar `q18_contenido_duplicado` (nota 40.0)
+Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
+Sin sustituto en la lista de ideas: pedir a la IA o al director.
+
+## Reemplazar `q21_correo_marca` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 

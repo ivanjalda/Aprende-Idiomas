@@ -4,7 +4,7 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Páginas con hreflang: 279; sin x-default: 278
+Páginas con hreflang: 335; sin x-default: 334
 
 - aleman.html
 - arabe.html
@@ -17,6 +17,7 @@ Páginas con hreflang: 279; sin x-default: 278
 - guias/cambridge-c1-advanced.html
 - guias/celpe-bras.html
 - guias/cils-uno-b1.html
+- guias/como-aprender-idiomas.html
 - guias/comparar/cambridge-b2-first-vs-cambridge-c1-advanced.html
 - guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html
 - guias/comparar/cambridge-b2-first-vs-ielts-academic.html
@@ -30,23 +31,32 @@ Páginas con hreflang: 279; sin x-default: 278
 - guias/comparar/ielts-academic-vs-duolingo-english-test.html
 - guias/comparar/index.html
 - guias/comparar/toefl-ibt-vs-duolingo-english-test.html
+- guias/decir/como-se-dice-buenas-noches-saludo-en-japones.html
 - guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-frances.html
+- guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-italiano.html
+- guias/decir/como-se-dice-buenas-tardes-en-portugues.html
+- guias/decir/como-se-dice-buenos-dias-buenas-tardes-en-aleman.html
 - guias/decir/como-se-dice-buenos-dias-en-aleman.html
 - guias/decir/como-se-dice-buenos-dias-en-chino-mandarin.html
 - guias/decir/como-se-dice-buenos-dias-en-italiano.html
 - guias/decir/como-se-dice-buenos-dias-en-japones.html
 - guias/decir/como-se-dice-buenos-dias-en-neerlandes.html
 - guias/decir/como-se-dice-buenos-dias-en-portugues.html
+- guias/decir/como-se-dice-buenos-dias-en-ruso.html
 - guias/decir/como-se-dice-buenos-dias-en-turco.html
 - guias/decir/como-se-dice-buenos-dias-hola-en-frances.html
+- guias/decir/como-se-dice-gracias-coloquial-en-hindi.html
+- guias/decir/como-se-dice-gracias-en-chino-mandarin.html
 - guias/decir/como-se-dice-gracias-en-coreano.html
 - guias/decir/como-se-dice-gracias-en-hindi.html
+- guias/decir/como-se-dice-gracias-en-turco.html
 - guias/decir/como-se-dice-hola-adios-en-hindi.html
 - guias/decir/como-se-dice-hola-adios-formal-o-a-varios-en-griego.html
 - guias/decir/como-se-dice-hola-adios-informal-en-griego.html
 - guias/decir/como-se-dice-hola-adios-informal-en-italiano.html
 - guias/decir/como-se-dice-hola-buenas-tardes-en-japones.html
 - guias/decir/como-se-dice-hola-en-aleman.html
+- guias/decir/como-se-dice-hola-en-arabe-estandar-moderno.html
 - guias/decir/como-se-dice-hola-en-chino-mandarin.html
 - guias/decir/como-se-dice-hola-en-coreano.html
 - guias/decir/como-se-dice-hola-en-neerlandes.html
@@ -56,6 +66,7 @@ Páginas con hreflang: 279; sin x-default: 278
 - guias/decir/como-se-dice-hola-informal-en-frances.html
 - guias/decir/como-se-dice-hola-informal-en-ruso.html
 - guias/decir/como-se-dice-hola-la-paz-sea-con-vosotros-en-arabe-estandar-moderno.html
+- guias/decir/como-se-dice-lo-siento-formal-en-coreano.html
 - guias/decir/como-se-dice-respuesta-al-saludo-en-arabe-estandar-moderno.html
 - guias/decir/index.html
 - guias/dele-b2.html
@@ -65,10 +76,15 @@ Páginas con hreflang: 279; sin x-default: 278
 - guias/estructuras/a-es-b-en-chino-mandarin.html
 - guias/estructuras/a-es-b-en-coreano.html
 - guias/estructuras/a-es-b-en-japones.html
+- guias/estructuras/c-e-ci-sono-en-italiano.html
+- guias/estructuras/eu-quero-infinitivo-sustantivo-en-portugues.html
 - guias/estructuras/eu-sou-origen-profesion-en-portugues.html
 - guias/estructuras/ich-mochte-akkusativ-infinitiv-en-aleman.html
 - guias/estructuras/index.html
+- guias/estructuras/je-vais-infinitif-en-frances.html
 - guias/estructuras/je-voudrais-nom-infinitif-en-frances.html
+- guias/estructuras/modalverb-infinitiv-al-final-en-aleman.html
+- guias/estructuras/pregunta-de-si-no-se-anade-ma-al-en-chino-mandarin.html
 - guias/estructuras/pronombre-sustantivo-adjetivo-en-arabe-estandar-moderno.html
 - guias/estructuras/sujeto-objeto-verbo-en-hindi.html
 - guias/estructuras/tengo-literalmente-junto-a-mi-hay-en-ruso.html
@@ -90,19 +106,3 @@ Páginas con hreflang: 279; sin x-default: 278
 - guias/numeros/los-numeros-en-coreano.html
 - guias/numeros/los-numeros-en-frances.html
 - guias/numeros/los-numeros-en-griego.html
-- guias/numeros/los-numeros-en-hindi.html
-- guias/numeros/los-numeros-en-italiano.html
-- guias/numeros/los-numeros-en-japones.html
-- guias/numeros/los-numeros-en-neerlandes.html
-- guias/numeros/los-numeros-en-portugues.html
-- guias/numeros/los-numeros-en-ruso.html
-- guias/numeros/los-numeros-en-turco.html
-- guias/palabra-del-dia/2026-12-08.html
-- guias/palabra-del-dia/2026-12-09.html
-- guias/palabra-del-dia/2026-12-10.html
-- guias/palabra-del-dia/index.html
-- guias/pdf-gratis/index.html
-- guias/pensar-en-otro-idioma.html
-- guias/siele-global.html
-- guias/tarjetas/index.html
-- guias/test/2026-W50.html

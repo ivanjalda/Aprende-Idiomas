@@ -31,6 +31,6 @@
 - [Apple Podcasts: how to learn a language](https://podcasts.apple.com/search?term=how+to+learn+a+language)
 
 ## Mensaje
-«Hola, soy del equipo de LinguaTurbo (linguaturbo.com). Podemos hablar de: Mapa del sitio · Site map; Learn Spanish fast; Learn French fast. Material gratuito para vuestra audiencia. ¿Os encaja?»
+«Hola, soy del equipo de LinguaTurbo (linguaturbo.com). Podemos hablar de: Mapa del sitio · Site map; Cómo aprender idiomas; How to learn a language. Material gratuito para vuestra audiencia. ¿Os encaja?»
 
 Aviso: nada se envía solo; indicar siempre la relación comercial.

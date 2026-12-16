@@ -4,44 +4,44 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Día 1 · 🇷🇺 Aprende Ruso gratis
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre 🇷🇺 Aprende Ruso gratis
-- Puntos: Por qué aprender Ruso; Los verbos clave de Ruso; Frases útiles en Ruso
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/ruso.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 1 · B2 First (FCE) vs TOEFL iBT (2026 format)
+- Gancho (0-3 s): What almost nobody tells you about B2 First (FCE) vs TOEFL iBT (2026 format)
+- Puntos: Side by side; Frequently asked questions
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/compare/cambridge-b2-first-vs-toefl-ibt.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 2 · 🇨🇳 Aprende Chino mandarín gratis
-- Gancho (0-3 s): 3 errores con 🇨🇳 Aprende Chino mandarín gratis que te cuestan tiempo
-- Puntos: Por qué aprender Chino mandarín; Los verbos clave de Chino mandarín; Frases útiles en Chino mandarín
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/chino.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 2 · Celpe-Bras preparation: complete guide
+- Gancho (0-3 s): 3 mistakes with Celpe-Bras preparation: complete guide that cost you time
+- Puntos: 🎯 Prepare for the Celpe-Bras free; Exam parts and official weight; Tips to pass
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/celpe-bras.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 3 · 🇰🇷 Aprende Coreano gratis
-- Gancho (0-3 s): 🇰🇷 Aprende Coreano gratis: explicado en 30 segundos
-- Puntos: Por qué aprender Coreano; Los verbos clave de Coreano; Frases útiles en Coreano
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/coreano.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 3 · CILS UNO-B1 preparation: complete guide
+- Gancho (0-3 s): CILS UNO-B1 preparation: complete guide: explained in 30 seconds
+- Puntos: 🎯 Prepare for the CILS UNO-B1 free; Exam parts and official weight; Tips to pass
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/cils-uno-b1.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 4 · 🇵🇹 Aprende Portugués gratis
-- Gancho (0-3 s): Si haces esto con 🇵🇹 Aprende Portugués gratis, para ya
-- Puntos: Por qué aprender Portugués; Los verbos clave de Portugués; Frases útiles en Portugués
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/portugues.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 4 · Preparación del TOPIK II: guía completa
+- Gancho (0-3 s): Si haces esto con Preparación del TOPIK II: guía completa, para ya
+- Puntos: 🎯 Prepara el TOPIK II gratis; Partes del examen y peso oficial; Consejos para aprobar
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/topik-ii.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 5 · 🇬🇷 Aprende Griego gratis
-- Gancho (0-3 s): La forma más sencilla de entender 🇬🇷 Aprende Griego gratis
-- Puntos: Por qué aprender Griego; Los verbos clave de Griego; Frases útiles en Griego
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/griego.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 5 · C1 Advanced (CAE) vs TOEFL iBT (formato 2026)
+- Gancho (0-3 s): La forma más sencilla de entender C1 Advanced (CAE) vs TOEFL iBT (formato 2026)
+- Puntos: Comparación; Preguntas frecuentes
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 6 · 🇯🇵 Aprende Japonés gratis
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre 🇯🇵 Aprende Japonés gratis
-- Puntos: Por qué aprender Japonés; Los verbos clave de Japonés; Frases útiles en Japonés
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/japones.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 6 · C1 Advanced (CAE) vs TOEFL iBT (2026 format)
+- Gancho (0-3 s): What almost nobody tells you about C1 Advanced (CAE) vs TOEFL iBT (2026 format)
+- Puntos: Side by side; Frequently asked questions
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/compare/cambridge-c1-advanced-vs-toefl-ibt.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 7 · 🇳🇱 Aprende Neerlandés gratis
-- Gancho (0-3 s): 3 errores con 🇳🇱 Aprende Neerlandés gratis que te cuestan tiempo
-- Puntos: Por qué aprender Neerlandés; Los verbos clave de Neerlandés; Frases útiles en Neerlandés
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/neerlandes.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 7 · DELE B2 vs SIELE Global
+- Gancho (0-3 s): 3 mistakes with DELE B2 vs SIELE Global that cost you time
+- Puntos: Side by side; Frequently asked questions
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/compare/dele-b2-vs-siele-global.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.

@@ -4,7 +4,7 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Botones revisados: 1156. Flojos: 3.
+Botones revisados: 1522. Flojos: 3.
 Ejemplos de texto mejor: «Empieza gratis», «Ver Premium», «Crear mi cuenta gratis».
 
 - index.html: «🤖»

@@ -2,9 +2,27 @@
  "cubiertas": [
   {
    "idioma": "es",
+   "k": "aprender inglés rápido",
+   "mejor": 1.0,
+   "pagina": "ingles.html"
+  },
+  {
+   "idioma": "es",
+   "k": "cómo aprender idiomas",
+   "mejor": 1.0,
+   "pagina": "guias/como-aprender-idiomas.html"
+  },
+  {
+   "idioma": "es",
    "k": "examen TOEFL 2026",
    "mejor": 1.0,
    "pagina": "guias/toefl-ibt.html"
+  },
+  {
+   "idioma": "es",
+   "k": "IELTS preparación",
+   "mejor": 1.0,
+   "pagina": "guias/ielts-academic.html"
   },
   {
    "idioma": "es",
@@ -44,6 +62,12 @@
   },
   {
    "idioma": "en",
+   "k": "IELTS preparation",
+   "mejor": 1.0,
+   "pagina": "guides/ielts-academic.html"
+  },
+  {
+   "idioma": "en",
    "k": "DELE exam",
    "mejor": 1.0,
    "pagina": "guides/dele-b2.html"
@@ -70,24 +94,6 @@
  "gaps": [
   {
    "idioma": "es",
-   "k": "aprender inglés rápido",
-   "mejor": 0.6666666666666666,
-   "pagina": "ingles.html"
-  },
-  {
-   "idioma": "es",
-   "k": "cómo aprender idiomas",
-   "mejor": 0.6666666666666666,
-   "pagina": "turco.html"
-  },
-  {
-   "idioma": "es",
-   "k": "IELTS preparación",
-   "mejor": 0.5,
-   "pagina": "index.html"
-  },
-  {
-   "idioma": "es",
    "k": "frases más usadas en inglés",
    "mejor": 0.6666666666666666,
    "pagina": "ingles.html"
@@ -103,12 +109,6 @@
    "k": "aprender alemán para principiantes",
    "mejor": 0.6666666666666666,
    "pagina": "aleman.html"
-  },
-  {
-   "idioma": "en",
-   "k": "IELTS preparation",
-   "mejor": 0.5,
-   "pagina": "index.html"
   },
   {
    "idioma": "en",

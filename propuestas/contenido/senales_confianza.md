@@ -46,16 +46,17 @@
 - guias/cambridge-b2-first.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/cambridge-c1-advanced.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/celpe-bras.html (2/4): sin fecha en datos estructurados; sin autor u organización
-- guias/decir/como-se-dice-adios-en-ingles.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
-- guias/decir/como-se-dice-buenos-dias-en-japones.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
-- guias/decir/como-se-dice-buenos-dias-en-neerlandes.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
-- guias/decir/como-se-dice-buenos-dias-en-turco.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
-- guias/decir/como-se-dice-gracias-en-coreano.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
-- guias/decir/como-se-dice-gracias-en-hindi.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
-- guias/decir/como-se-dice-hola-adios-informal-en-griego.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
-- guias/decir/como-se-dice-hola-informal-en-frances.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
-- guias/decir/como-se-dice-hola-informal-en-ruso.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
-- guias/decir/como-se-dice-respuesta-al-saludo-en-arabe-estandar-moderno.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/como-aprender-idiomas.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-buenas-noches-saludo-en-japones.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-italiano.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-buenas-tardes-en-portugues.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-buenos-dias-buenas-tardes-en-aleman.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-buenos-dias-en-ruso.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-gracias-coloquial-en-hindi.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-gracias-en-chino-mandarin.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-gracias-en-turco.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-hola-en-arabe-estandar-moderno.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
+- guias/decir/como-se-dice-lo-siento-formal-en-coreano.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
 - guias/decir/index.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
 - guias/dele-b2.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/eoi-certificado.html (2/4): sin fecha en datos estructurados; sin autor u organización
@@ -63,4 +64,3 @@
 - guias/index.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
 - guias/siele-global.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/toefl-ibt.html (2/4): sin fecha en datos estructurados; sin autor u organización
-- guides/cambridge-b2-first.html (2/4): sin fecha en datos estructurados; sin autor u organización

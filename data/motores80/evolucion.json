@@ -6,30 +6,6 @@
  "propuestas": [
   {
    "idea": {
-    "area": "seo",
-    "id": "j07_archivo_boletines",
-    "nombre": "Archivo público de boletines",
-    "que": "Publica cada boletín como página para captar búsquedas."
-   },
-   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "i04_migas_pan",
-   "nota": 40.0,
-   "tipo": "reemplazo"
-  },
-  {
-   "idea": {
-    "area": "seo",
-    "id": "j08_schema_howto_auto",
-    "nombre": "HowTo automático",
-    "que": "Añade HowTo a las guías con pasos numerados."
-   },
-   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "i06_resumen_tabla_contenido",
-   "nota": 40.0,
-   "tipo": "reemplazo"
-  },
-  {
-   "idea": {
     "area": "cro",
     "id": "j01_test_de_nivel",
     "nombre": "Test de nivel como imán",
@@ -114,10 +90,10 @@
   },
   {
    "idea": {
-    "area": "cro",
-    "id": "j10_banner_visitante_nuevo",
-    "nombre": "Mensaje para visitante nuevo",
-    "que": "Propone un mensaje de bienvenida distinto para quien llega por primera vez."
+    "area": "seo",
+    "id": "j07_archivo_boletines",
+    "nombre": "Archivo público de boletines",
+    "que": "Publica cada boletín como página para captar búsquedas."
    },
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
    "motor": "q09_robots_noindex",
@@ -126,13 +102,25 @@
   },
   {
    "idea": {
-    "area": "fiabilidad",
-    "id": "j11_pruebas_enlaces_pago",
-    "nombre": "Prueba del enlace de pago",
-    "que": "Comprueba cada día que el enlace de pago abre sin llamar a Stripe."
+    "area": "seo",
+    "id": "j08_schema_howto_auto",
+    "nombre": "HowTo automático",
+    "que": "Añade HowTo a las guías con pasos numerados."
    },
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
    "motor": "q12_bloqueo_render",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": {
+    "area": "cro",
+    "id": "j10_banner_visitante_nuevo",
+    "nombre": "Mensaje para visitante nuevo",
+    "que": "Propone un mensaje de bienvenida distinto para quien llega por primera vez."
+   },
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q13_ancho_completo",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
@@ -144,21 +132,33 @@
     "que": "Revisa los textos de error del alta y propone mensajes que ayuden a seguir."
    },
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q13_ancho_completo",
-   "nota": 40.0,
-   "tipo": "reemplazo"
-  },
-  {
-   "idea": null,
-   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
    "motor": "q16_contenido_fresco",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
-   "idea": null,
+   "idea": {
+    "area": "fiabilidad",
+    "id": "j11_pruebas_enlaces_pago",
+    "nombre": "Prueba del enlace de pago",
+    "que": "Comprueba cada día que el enlace de pago abre sin llamar a Stripe."
+   },
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
    "motor": "q17_contenido_delgado",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q18_contenido_duplicado",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q21_correo_marca",
    "nota": 40.0,
    "tipo": "reemplazo"
   }

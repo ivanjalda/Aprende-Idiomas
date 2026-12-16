@@ -16,15 +16,15 @@ Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «
 Dónde: r/languagelearning (leer normas), r/Spanish, Quora (idiomas)
 Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/cils-uno-b1.html».
 
-## ¿Cuánto dura B2 First (FCE) comparado con C1 Advanced (CAE)?
+## ¿Cuál es la mejor forma de aprender un idioma?
 Dónde: r/languagelearning (leer normas), r/Spanish, Quora (idiomas)
-Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/comparar/cambridge-b2-first-vs-cambridge-c1-advanced.html».
+Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/como-aprender-idiomas.html».
 
-## ¿Quién organiza B2 First (FCE) y C1 Advanced (CAE)?
+## ¿Cuánto tiempo al día hay que estudiar?
 Dónde: r/languagelearning (leer normas), r/Spanish, Quora (idiomas)
-Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/comparar/cambridge-b2-first-vs-cambridge-c1-advanced.html».
+Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/como-aprender-idiomas.html».
 
-## ¿Cómo se puntúan B2 First (FCE) y C1 Advanced (CAE)?
+## ¿Qué es la repetición espaciada?
 Dónde: r/languagelearning (leer normas), r/Spanish, Quora (idiomas)
-Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/comparar/cambridge-b2-first-vs-cambridge-c1-advanced.html».
+Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/como-aprender-idiomas.html».
 

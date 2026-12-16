@@ -13,8 +13,8 @@
    "cifras": [],
    "f": "propuestas/comunidad/foros.md",
    "promesas": [],
-   "puntos": 34,
-   "repeticiones": 12
+   "puntos": 35,
+   "repeticiones": 10
   },
   {
    "cifras": [
@@ -38,15 +38,15 @@
    "cifras": [],
    "f": "propuestas/cro/movil.md",
    "promesas": [],
-   "puntos": 51,
-   "repeticiones": 18
+   "puntos": 30,
+   "repeticiones": 3
   },
   {
    "cifras": [],
    "f": "propuestas/email/bienvenida.md",
    "promesas": [],
-   "puntos": 26,
-   "repeticiones": 9
+   "puntos": 25,
+   "repeticiones": 8
   },
   {
    "cifras": [
@@ -174,6 +174,50 @@
     "100%"
    ],
    "f": "propuestas/landings/comparar-en-ru-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-es-ar-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-es-ar-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-es-hi-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-es-hi-es.html",
    "promesas": [
     "100%"
    ],
@@ -394,6 +438,50 @@
     "100%"
    ],
    "f": "propuestas/landings/falsos-amigos-de-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/falsos-amigos-el-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/falsos-amigos-el-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/falsos-amigos-en-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/falsos-amigos-en-es.html",
    "promesas": [
     "100%"
    ],
@@ -987,6 +1075,50 @@
    "cifras": [
     "100%"
    ],
+   "f": "propuestas/landings/plan-el-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/plan-el-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/plan-en-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/plan-en-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
    "f": "propuestas/landings/plan-fr-en.html",
    "promesas": [
     "100%"
@@ -1251,8 +1383,8 @@
    "cifras": [],
    "f": "propuestas/marketplace/fichas.md",
    "promesas": [],
-   "puntos": 36,
-   "repeticiones": 20
+   "puntos": 33,
+   "repeticiones": 24
   },
   {
    "cifras": [],
@@ -1260,8 +1392,15 @@
    "promesas": [],
    "puntos": 48,
    "repeticiones": 27
+  },
+  {
+   "cifras": [],
+   "f": "propuestas/seo/clusters.md",
+   "promesas": [],
+   "puntos": 27,
+   "repeticiones": 5
   }
  ],
  "fecha": "2026-12-16",
- "revisados": 201
+ "revisados": 213
 }

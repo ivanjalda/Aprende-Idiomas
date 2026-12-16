@@ -6,21 +6,21 @@
 
 ## Correo 1 (día 0)
 Asunto: Bienvenido a LinguaTurbo: empieza por aquí
-Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://linguaturbo.com/guias/decir/como-se-dice-buenos-dias-en-ingles.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por LinguaTurbo.
+Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://linguaturbo.com/guias/decir/como-se-dice-hola-en-turco.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por LinguaTurbo.
 
 ## Correo 2 (día 1)
-Asunto: have en inglés: significado, ejemplos y : lo más leído
-Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://linguaturbo.com/guias/verbos/tener-haber-en-ingles.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por LinguaTurbo.
+Asunto: zijn en neerlandés: significado, ejemplo: lo más leído
+Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://linguaturbo.com/guias/verbos/ser-estar-en-neerlandes.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por LinguaTurbo.
 
 ## Correo 3 (día 3)
 Asunto: Un error común y cómo evitarlo
-Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://linguaturbo.com/guias/decir/como-se-dice-hola-en-neerlandes.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por LinguaTurbo.
+Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://linguaturbo.com/cookies.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por LinguaTurbo.
 
 ## Correo 4 (día 6)
-Asunto: Cómo se dice «Hola» en coreano: guía paso a paso
-Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://linguaturbo.com/guias/decir/como-se-dice-hola-en-coreano.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por LinguaTurbo.
+Asunto: Estructuras gramaticales en 15 idiomas: guía paso a paso
+Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://linguaturbo.com/guias/estructuras/?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por LinguaTurbo.
 
 ## Correo 5 (día 10)
 Asunto: ¿Qué te falta para dar el siguiente paso?
-Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://linguaturbo.com/guias/decir/como-se-dice-buenos-dias-en-ingles.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por LinguaTurbo.
+Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://linguaturbo.com/guias/decir/como-se-dice-hola-en-turco.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por LinguaTurbo.
 

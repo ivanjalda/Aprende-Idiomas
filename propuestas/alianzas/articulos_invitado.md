@@ -5,11 +5,11 @@
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «How to say "Hello" in Turkish» → enlazar a https://linguaturbo.com/guides/say/how-to-say-hello-in-turkish.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «être in French: meaning, examples and pronunciation» → enlazar a https://linguaturbo.com/guides/verbs/be-in-french.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «είμαι in Greek: meaning, examples and pronunciation» → enlazar a https://linguaturbo.com/guides/verbs/be-in-greek.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «do en inglés: significado, ejemplos y pronunciación» → enlazar a https://linguaturbo.com/guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «How to say "Good afternoon" in Spanish» → enlazar a https://linguaturbo.com/guides/say/how-to-say-good-afternoon-in-spanish.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Cómo se dice «Hola / Buenas tardes» en japonés» → enlazar a https://linguaturbo.com/guias/decir/como-se-dice-hola-buenas-tardes-en-japones.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: ««Vorrei + nome / infinito» en italiano: estructura gramatical y ejemplos» → enlazar a https://linguaturbo.com/guias/estructuras/vorrei-nome-infinito-en-italiano.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «하다 in Korean: meaning, examples and pronunciation» → enlazar a https://linguaturbo.com/guides/verbs/do-in-korean.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «ter in Portuguese: meaning, examples and pronunciation» → enlazar a https://linguaturbo.com/guides/verbs/have-in-portuguese.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «говорить in Russian: meaning, examples and pronunciation» → enlazar a https://linguaturbo.com/guides/verbs/speak-to-say-in-russian.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: aprender inglés rápido](https://www.google.com/search?q=%22escribe+para+nosotros%22+aprender+ingl%C3%A9s+r%C3%A1pido)

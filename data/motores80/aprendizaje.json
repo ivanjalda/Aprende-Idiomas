@@ -86,8 +86,8 @@
    "area": "seo",
    "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 79.2,
+   "novedad": 0.17,
    "venta": true
   },
   "b10_premium_inventario": {
@@ -149,8 +149,8 @@
    "area": "seo",
    "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 40.0,
-   "novedad": 0.0,
+   "nota": 44.2,
+   "novedad": 0.17,
    "venta": true
   },
   "i05_busquedas_cola_larga": {
@@ -163,12 +163,12 @@
    "venta": true
   },
   "i06_resumen_tabla_contenido": {
-   "aporte": 0.0,
+   "aporte": 0.14,
    "area": "seo",
    "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 40.0,
-   "novedad": 0.0,
+   "nota": 49.2,
+   "novedad": 0.17,
    "venta": false
   },
   "i07_carruseles_cuadro": {
@@ -426,10 +426,10 @@
   "i37_motores_sin_uso": {
    "aporte": 1.0,
    "area": "mejora",
-   "ejecuciones": 6,
+   "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 90.0,
-   "novedad": 0.6,
+   "nota": 91.7,
+   "novedad": 0.67,
    "venta": false
   },
   "q08_sitemap_cobertura": {
@@ -473,8 +473,8 @@
    "area": "contenido",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 78.6,
-   "novedad": 0.14,
+   "nota": 82.1,
+   "novedad": 0.29,
    "venta": false
   },
   "q16_contenido_fresco": {
@@ -509,8 +509,8 @@
    "area": "seo",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 78.6,
-   "novedad": 0.14,
+   "nota": 82.1,
+   "novedad": 0.29,
    "venta": false
   },
   "q20_paridad_bilingue": {
@@ -635,8 +635,8 @@
    "area": "comunidad",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 82.1,
-   "novedad": 0.29,
+   "nota": 85.7,
+   "novedad": 0.43,
    "venta": false
   },
   "q36_cadena_ia": {
@@ -716,8 +716,8 @@
    "area": "seo",
    "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 79.2,
-   "novedad": 0.17,
+   "nota": 83.3,
+   "novedad": 0.33,
    "venta": true
   },
   "r07_cta_medibles": {
@@ -806,8 +806,8 @@
    "area": "rendimiento",
    "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 79.2,
+   "novedad": 0.17,
    "venta": false
   },
   "r21_fuentes_display_swap": {
@@ -860,8 +860,8 @@
    "area": "seo",
    "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 79.2,
+   "novedad": 0.17,
    "venta": false
   },
   "r30_slugs_url": {
@@ -869,8 +869,8 @@
    "area": "seo",
    "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 79.2,
+   "novedad": 0.17,
    "venta": false
   },
   "r32_descripciones_accion": {
@@ -887,8 +887,8 @@
    "area": "seo",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 78.6,
+   "novedad": 0.14,
    "venta": true
   },
   "v02_landings_borrador": {
@@ -914,8 +914,8 @@
    "area": "seo",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 78.6,
+   "novedad": 0.14,
    "venta": true
   },
   "v06_pinterest_pines": {
@@ -923,8 +923,8 @@
    "area": "social",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 82.1,
-   "novedad": 0.29,
+   "nota": 78.6,
+   "novedad": 0.14,
    "venta": true
   },
   "v07_tiktok_guiones": {
@@ -1121,8 +1121,8 @@
    "area": "seo",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 78.6,
+   "novedad": 0.14,
    "venta": true
   },
   "v29_b2b_alianzas": {

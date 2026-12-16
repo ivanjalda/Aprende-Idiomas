@@ -4,55 +4,57 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo fotos de aspecto real y con el logo.
 
-## B2 First (FCE): complete guide (lista)
-Diapositiva 1: título «B2 First (FCE): complete guide» + logo logo.svg
-Diapositiva 2: Practise Part 4 (key word transformations) daily: it is worth up to 2 marks per question.
-Diapositiva 3: In Writing, plan for 5 minutes before you write and stay within 140–190 words.
-Diapositiva 4: In Listening, use the first play to choose and the second to check.
-Diapositiva 5: In Speaking, talk to your partner, not only the examiner: ask for their opinion.
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guides/cambridge-b2-first.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## 🇮🇹 Aprende Italiano rápido y gratis (lista)
+Diapositiva 1: título «🇮🇹 Aprende Italiano rápido y gratis» + logo logo.svg
+Diapositiva 2: CILS (Certificazione di Italiano come Lingua Straniera) (Università per Stranieri di Siena) · A1, A2, B1, B2, 
+Diapositiva 3: CELI (Certificati di Conoscenza della Lingua Italiana) (Università per Stranieri di Perugia) · A1, A2, B1, B2,
+Diapositiva 4: PLIDA (Progetto Lingua Italiana Dante Alighieri) (Società Dante Alighieri) · A1, A2, B1, B2, C1, C2 · web ofic
+Diapositiva 5: Certificado de la Escuela Oficial de Idiomas (EOI) - Italiano (Escuelas Oficiales de Idiomas (Ministerio de Ed
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/italiano.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## C1 Advanced (CAE): complete guide (tabla)
-Diapositiva 1: título «C1 Advanced (CAE): complete guide» + logo logo.svg
-Diapositiva 2: Reading and Use of English · 40% · 90
-Diapositiva 3: Writing · 20% · 90
-Diapositiva 4: Listening · 20% · 40
-Diapositiva 5: Speaking · 20% · 15
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guides/cambridge-c1-advanced.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## 🇮🇹 Aprende Italiano rápido y gratis (lista)
+Diapositiva 1: título «🇮🇹 Aprende Italiano rápido y gratis» + logo logo.svg
+Diapositiva 2: Las consonantes dobles se pronuncian más largas y cambian el significado: "sete" (sed) y "sette" (siete).
+Diapositiva 3: Ojo con la c y la g: delante de e/i suenan "ch" y "y" suave (ciao, gelato); "ch" suena "k" (chiesa), "gn" suen
+Diapositiva 4: Los plurales no llevan -s: libro → libri, casa → case.
+Diapositiva 5: El pasado más usado es el passato prossimo con avere o essere: "ho mangiato", "sono andato".
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/italiano.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## C1 Advanced (CAE): complete guide (lista)
-Diapositiva 1: título «C1 Advanced (CAE): complete guide» + logo logo.svg
-Diapositiva 2: Learn collocations and fixed phrases: they drive Use of English Parts 1 and 4.
-Diapositiva 3: In Reading Part 7, track linking words and references (this, such, however).
-Diapositiva 4: In the essay, choose which of the two points matters more and justify it clearly.
-Diapositiva 5: Read English news 20 minutes a day to build speed (3,000–3,500 words in the exam).
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guides/cambridge-c1-advanced.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## 🇯🇵 Aprende Japonés rápido y gratis (tabla)
+Diapositiva 1: título «🇯🇵 Aprende Japonés rápido y gratis» + logo logo.svg
+Diapositiva 2: する · suru · hacer
+Diapositiva 3: ある · aru · haber, existir (cosas)
+Diapositiva 4: いる · iru · haber, estar (personas y animales)
+Diapositiva 5: なる · naru · convertirse en, llegar a ser
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/japones.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## Celpe-Bras: complete guide (tabla)
-Diapositiva 1: título «Celpe-Bras: complete guide» + logo logo.svg
-Diapositiva 2: Written part (group) · — · 180
-Diapositiva 3: Oral part (individual) · — · 20
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guides/celpe-bras.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## 🇯🇵 Aprende Japonés rápido y gratis (tabla)
+Diapositiva 1: título «🇯🇵 Aprende Japonés rápido y gratis» + logo logo.svg
+Diapositiva 2: こんにちは · konnichiwa · Hola / Buenas tardes
+Diapositiva 3: おはようございます · ohayō gozaimasu · Buenos días
+Diapositiva 4: こんばんは · konbanwa · Buenas noches (saludo)
+Diapositiva 5: ありがとうございます · arigatō gozaimasu · Muchas gracias
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/japones.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## Celpe-Bras: complete guide (lista)
-Diapositiva 1: título «Celpe-Bras: complete guide» + logo logo.svg
-Diapositiva 2: For each task, identify who is writing, to whom and why: that drives your score.
-Diapositiva 3: Use the information from the videos and audio; do not copy whole sentences.
-Diapositiva 4: Practise genres: letter, email, article, notice.
-Diapositiva 5: In the oral, discuss the prompts with your opinion and examples.
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guides/celpe-bras.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## 🇯🇵 Aprende Japonés rápido y gratis (lista)
+Diapositiva 1: título «🇯🇵 Aprende Japonés rápido y gratis» + logo logo.svg
+Diapositiva 2: Aprovecha tu ventaja: el japonés tiene las mismas cinco vocales que el español (a, i, u, e, o), así que la pro
+Diapositiva 3: Aprende primero hiragana y luego katakana (unas dos semanas cada uno) antes de empezar con los kanji.
+Diapositiva 4: Acostúmbrate al orden sujeto–objeto–verbo y a las partículas は, が, を y に: son la clave de la gramática.
+Diapositiva 5: Busca palabras prestadas en katakana: muchas vienen del inglés y algunas del portugués, como パン (pan).
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/japones.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## CILS UNO-B1: complete guide (tabla)
-Diapositiva 1: título «CILS UNO-B1: complete guide» + logo logo.svg
-Diapositiva 2: Listening · — · 30
-Diapositiva 3: Reading · — · 50
-Diapositiva 4: Language structures · — · 60
-Diapositiva 5: Writing · — · 70
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guides/cils-uno-b1.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## Mapa del sitio · Site map (lista)
+Diapositiva 1: título «Mapa del sitio · Site map» + logo logo.svg
+Diapositiva 2: LinguaTurbo · Learn 15 Languages & Pass TOEFL, IELTS, DELE
+Diapositiva 3: Aprende Alemán rápido y gratis: verbos, frases y exámenes
+Diapositiva 4: Aprende Chino mandarín rápido y gratis: verbos, frases y exámenes
+Diapositiva 5: Aprende Coreano rápido y gratis: verbos, frases y exámenes
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/mapa-web.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 

@@ -14,13 +14,13 @@
   - A: 🇨🇳 Aprende Chino mandarín gratis: lo esencial en 2 minutos
   - B: ¿Sabes qué falla casi siempre en 🇨🇳 Aprende Chino mandarín gratis?
 - 2026-12-16:aleman
-  - A: 🇩🇪 Aprende Alemán gratis: lo esencial en 2 minutos
-  - B: ¿Sabes qué falla casi siempre en 🇩🇪 Aprende Alemán gratis?
+  - A: 🇩🇪 Aprende Alemán rápido y gratis: lo esencial en 2 minutos
+  - B: ¿Sabes qué falla casi siempre en 🇩🇪 Aprende Alemán rápido y gratis?
 - 2026-12-16:arabe
-  - A: 🇸🇦 Aprende Árabe (estándar moderno) gratis: lo esencial en 2 minutos
+  - A: 🇸🇦 Aprende Árabe (estándar moderno) rápido y gratis: lo esencial en 2 minutos
   - B: ¿Sabes qué falla casi siempre en 🇸🇦 Aprende Árabe (estándar moderno)?
 - 2026-12-16:chino
-  - A: 🇨🇳 Aprende Chino mandarín gratis: lo esencial en 2 minutos
-  - B: ¿Sabes qué falla casi siempre en 🇨🇳 Aprende Chino mandarín gratis?
+  - A: 🇨🇳 Aprende Chino mandarín rápido y gratis: lo esencial en 2 minutos
+  - B: ¿Sabes qué falla casi siempre en 🇨🇳 Aprende Chino mandarín rápido y ?
 
 Ganadores medidos: sin resultados todavía (volcar aperturas de Brevo en data/motores80/asuntos_resultados.json)

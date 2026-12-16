@@ -8,4 +8,4 @@
 - Ninguna.
 
 ## Destinos con una sola ancla
-- `guides/toefl-ibt.html`: 39 enlaces, casi todos con «toefl 2026»; variar entre «TOEFL iBT (2026 format): complete guide» y una frase que describa el beneficio
+- `guides/toefl-ibt.html`: 40 enlaces, casi todos con «toefl 2026»; variar entre «TOEFL iBT (2026 format) preparation: complete guide» y una frase que describa el beneficio

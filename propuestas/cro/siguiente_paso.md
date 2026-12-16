@@ -4,62 +4,62 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo enlaza a páginas de esta marca.
 
-## guides/verbs/be-to-become-in-turkish.html
+## guides/compare/cambridge-c1-advanced-vs-toefl-ibt.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/do-to-make-in-turkish.html">yapmak in Turkish: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/be-identity-in-mandarin-chinese.html">是 in Mandarin Chinese: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/compare/cambridge-b2-first-vs-toefl-ibt.html">B2 First (FCE) vs TOEFL iBT (2026 format)</a></li><li><a href="/guides/compare/toefl-ibt-vs-duolingo-english-test.html">TOEFL iBT (2026 format) vs Duolingo English Test (DET)</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/verbs/have-in-spanish.html
+## guides/compare/dele-b2-vs-siele-global.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-identity-origin-in-spanish.html">ser in Spanish: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/be-state-location-in-spanish.html">estar in Spanish: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/compare/eoi-certificado-vs-siele-global.html">Spain&#x27;s EOI Certificate (B1, B2, C1, C2) vs SIELE Global</a></li><li><a href="/guides/compare/eoi-certificado-vs-dele-b2.html">Spain&#x27;s EOI Certificate (B1, B2, C1, C2) vs DELE B2</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guias/decir/como-se-dice-hola-adios-en-hindi.html
+## guias/comparar/dele-b2-vs-siele-global.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/decir/como-se-dice-hola-adios-formal-o-a-varios-en-griego.html">Cómo se dice «Hola / Adiós (formal o a varios)» en griego</a></li><li><a href="/guias/decir/como-se-dice-hola-adios-informal-en-griego.html">Cómo se dice «Hola / Adiós (informal)» en griego</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/comparar/eoi-certificado-vs-siele-global.html">Certificado EOI (B1, B2, C1, C2) vs SIELE Global</a></li><li><a href="/guias/comparar/eoi-certificado-vs-dele-b2.html">Certificado EOI (B1, B2, C1, C2) vs DELE B2</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guides/verbs/be-identity-origin-in-spanish.html
+## guides/topik-ii.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-state-location-in-spanish.html">estar in Spanish: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/have-in-spanish.html">tener in Spanish: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/cambridge-b2-first.html">B2 First (FCE) preparation: complete guide</a></li><li><a href="/guides/cambridge-c1-advanced.html">C1 Advanced (CAE) preparation: complete guide</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guias/decir/como-se-dice-buenos-dias-en-chino-mandarin.html
+## guides/compare/ielts-academic-vs-duolingo-english-test.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/decir/como-se-dice-buenos-dias-en-aleman.html">Cómo se dice «Buenos días» en alemán</a></li><li><a href="/guias/decir/como-se-dice-buenos-dias-en-ingles.html">Cómo se dice «Buenos días» en inglés</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/compare/cambridge-b2-first-vs-duolingo-english-test.html">B2 First (FCE) vs Duolingo English Test (DET)</a></li><li><a href="/guides/compare/cambridge-c1-advanced-vs-duolingo-english-test.html">C1 Advanced (CAE) vs Duolingo English Test (DET)</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/say/how-to-say-good-evening-in-french.html
+## guias/comparar/ielts-academic-vs-duolingo-english-test.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-hello-good-morning-in-french.html">How to say &quot;Hello / Good morning&quot; in French</a></li><li><a href="/guides/say/how-to-say-good-afternoon-in-spanish.html">How to say &quot;Good afternoon&quot; in Spanish</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html">B2 First (FCE) vs Duolingo English Test (DET)</a></li><li><a href="/guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html">C1 Advanced (CAE) vs Duolingo English Test (DET)</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guides/verbs/be-past-was-in-arabic-modern-standard.html
+## guias/test/2026-W51.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/say-in-arabic-modern-standard.html">قَالَ in Arabic (Modern Standard): meaning, examples and pronunciation</a></li><li><a href="/guides/patterns/pronombre-sustantivo-adjetivo-in-arabic-modern-standard.html">&quot;[pronombre] + [sustantivo/adjetivo]&quot; in Arabic (Modern Standard): grammar patte</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/test/2026-W50.html">Test semanal 2026-W50: 10 preguntas en 10 idiomas</a></li><li><a href="/guias/comparar/toefl-ibt-vs-duolingo-english-test.html">TOEFL iBT (formato 2026) vs Duolingo English Test (DET)</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guias/decir/como-se-dice-buenos-dias-en-portugues.html
+## guides/compare/cambridge-b2-first-vs-duolingo-english-test.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/decir/como-se-dice-buenos-dias-en-aleman.html">Cómo se dice «Buenos días» en alemán</a></li><li><a href="/guias/decir/como-se-dice-buenos-dias-en-chino-mandarin.html">Cómo se dice «Buenos días» en chino mandarín</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/compare/cambridge-c1-advanced-vs-duolingo-english-test.html">C1 Advanced (CAE) vs Duolingo English Test (DET)</a></li><li><a href="/guides/compare/ielts-academic-vs-duolingo-english-test.html">IELTS Academic vs Duolingo English Test (DET)</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guias/estructuras/pronombre-sustantivo-adjetivo-en-arabe-estandar-moderno.html
+## guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/estructuras/a-es-b-en-chino-mandarin.html">«A 是 B» en chino mandarín: estructura gramatical y ejemplos</a></li><li><a href="/guias/estructuras/a-es-b-en-coreano.html">«[N]은/는 [N]이에요/예요» en coreano: estructura gramatical y ejemplos</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html">C1 Advanced (CAE) vs Duolingo English Test (DET)</a></li><li><a href="/guias/comparar/ielts-academic-vs-duolingo-english-test.html">IELTS Academic vs Duolingo English Test (DET)</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guides/patterns/quiero-infinitivo-in-spanish.html
+## guides/compare/cambridge-b2-first-vs-ielts-academic.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/patterns/voy-a-infinitivo-in-spanish.html">&quot;Voy a + infinitivo&quot; in Spanish: grammar pattern and examples</a></li><li><a href="/guides/patterns/a-is-b-in-japanese.html">&quot;A は B です&quot; in Japanese: grammar pattern and examples</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/compare/cambridge-c1-advanced-vs-ielts-academic.html">C1 Advanced (CAE) vs IELTS Academic</a></li><li><a href="/guides/compare/ielts-academic-vs-duolingo-english-test.html">IELTS Academic vs Duolingo English Test (DET)</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/say/how-to-say-hello-good-afternoon-in-japanese.html
+## guides/compare/cambridge-c1-advanced-vs-duolingo-english-test.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-good-afternoon-in-spanish.html">How to say &quot;Good afternoon&quot; in Spanish</a></li><li><a href="/guides/say/how-to-say-good-morning-in-japanese.html">How to say &quot;Good morning&quot; in Japanese</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/compare/cambridge-b2-first-vs-duolingo-english-test.html">B2 First (FCE) vs Duolingo English Test (DET)</a></li><li><a href="/guides/compare/ielts-academic-vs-duolingo-english-test.html">IELTS Academic vs Duolingo English Test (DET)</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/say/how-to-say-hello-goodbye-in-hindi.html
+## guias/comparar/cambridge-b2-first-vs-ielts-academic.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-hello-goodbye-formal-or-plural-in-greek.html">How to say &quot;Hello / Goodbye (formal or plural)&quot; in Greek</a></li><li><a href="/guides/say/how-to-say-hello-formal-in-russian.html">How to say &quot;Hello (formal)&quot; in Russian</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/comparar/cambridge-c1-advanced-vs-ielts-academic.html">C1 Advanced (CAE) vs IELTS Academic</a></li><li><a href="/guias/comparar/ielts-academic-vs-duolingo-english-test.html">IELTS Academic vs Duolingo English Test (DET)</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```

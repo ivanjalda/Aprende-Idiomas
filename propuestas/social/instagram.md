@@ -4,58 +4,58 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Foto real con logo; sin renders.
 
-## Día 1 · 🇷🇺 Aprende Ruso gratis
-Lo que casi nadie te cuenta sobre 🇷🇺 Aprende Ruso gratis
+## Día 1 · B2 First (FCE) vs TOEFL iBT (2026 format)
+What almost nobody tells you about B2 First (FCE) vs TOEFL iBT (2026 format)
 
-Carrusel: portada con logo + Por qué aprender Ruso | Los verbos clave de Ruso | Frases útiles en Ruso | Plan de estudio | Exámenes oficiales | llamada a la acción.
-Texto: Ruso desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (TORFL / ТРКИ).
-#aprende #ruso #gratis #linguaturbo
-Link en bio: https://linguaturbo.com/ruso.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Side by side | Frequently asked questions | llamada a la acción.
+Texto: B2 First (FCE) vs TOEFL iBT (2026 format): duration, parts, scoring and level, with official sources. Free English exam comparison.
+#first #toefl #2026 #format #linguaturbo
+Link en bio: https://linguaturbo.com/guides/compare/cambridge-b2-first-vs-toefl-ibt.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 2 · 🇨🇳 Aprende Chino mandarín gratis
-3 errores con 🇨🇳 Aprende Chino mandarín gratis que te cuestan tiempo
+## Día 2 · Celpe-Bras preparation: complete guide
+3 mistakes with Celpe-Bras preparation: complete guide that cost you time
 
-Carrusel: portada con logo + Por qué aprender Chino mandarín | Los verbos clave de Chino mandarín | Frases útiles en Chino mandarín | Plan de estudio | Exámenes oficiales | llamada a la acción.
-Texto: Chino mandarín desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (HSK, HSKK).
-#aprende #chino #mandarín #gratis #linguaturbo
-Link en bio: https://linguaturbo.com/chino.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + 🎯 Prepare for the Celpe-Bras free | Exam parts and official weight | Tips to pass | Common mistakes | 4-week preparation plan | llamada a la acción.
+Texto: How to prepare for the Celpe-Bras by Inep (Brazilian Ministry of Education): each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass.
+#celpe #bras #preparation #complete #guide #linguaturbo
+Link en bio: https://linguaturbo.com/guides/celpe-bras.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 3 · 🇰🇷 Aprende Coreano gratis
-🇰🇷 Aprende Coreano gratis: explicado en 30 segundos
+## Día 3 · CILS UNO-B1 preparation: complete guide
+CILS UNO-B1 preparation: complete guide: explained in 30 seconds
 
-Carrusel: portada con logo + Por qué aprender Coreano | Los verbos clave de Coreano | Frases útiles en Coreano | Plan de estudio | Exámenes oficiales | llamada a la acción.
-Texto: Coreano desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (TOPIK, Certificado de la Escuela Oficial de Idiomas).
-#aprende #coreano #gratis #linguaturbo
-Link en bio: https://linguaturbo.com/coreano.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + 🎯 Prepare for the CILS UNO-B1 free | Exam parts and official weight | Tips to pass | Common mistakes | 4-week preparation plan | llamada a la acción.
+Texto: How to prepare for the CILS UNO-B1 by Università per Stranieri di Siena: each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass.
+#cils #preparation #complete #guide #linguaturbo
+Link en bio: https://linguaturbo.com/guides/cils-uno-b1.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 4 · 🇵🇹 Aprende Portugués gratis
-Si haces esto con 🇵🇹 Aprende Portugués gratis, para ya
+## Día 4 · Preparación del TOPIK II: guía completa
+Si haces esto con Preparación del TOPIK II: guía completa, para ya
 
-Carrusel: portada con logo + Por qué aprender Portugués | Los verbos clave de Portugués | Frases útiles en Portugués | Plan de estudio | Exámenes oficiales | llamada a la acción.
-Texto: Portugués desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (CAPLE, Celpe-Bras).
-#aprende #portugués #gratis #linguaturbo
-Link en bio: https://linguaturbo.com/portugues.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + 🎯 Prepara el TOPIK II gratis | Partes del examen y peso oficial | Consejos para aprobar | Errores típicos | Plan de preparación de 4 semanas | llamada a la acción.
+Texto: Cómo preparar el TOPIK II de NIIED (Instituto Nacional de Educación Internacional, Corea): cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 semanas para aprobar.
+#preparación #topik #guía #completa #linguaturbo
+Link en bio: https://linguaturbo.com/guias/topik-ii.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 5 · 🇬🇷 Aprende Griego gratis
-La forma más sencilla de entender 🇬🇷 Aprende Griego gratis
+## Día 5 · C1 Advanced (CAE) vs TOEFL iBT (formato 2026)
+La forma más sencilla de entender C1 Advanced (CAE) vs TOEFL iBT (formato 2026)
 
-Carrusel: portada con logo + Por qué aprender Griego | Los verbos clave de Griego | Frases útiles en Griego | Plan de estudio | Exámenes oficiales | llamada a la acción.
-Texto: Griego desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (Certificado de Griego).
-#aprende #griego #gratis #linguaturbo
-Link en bio: https://linguaturbo.com/griego.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Comparación | Preguntas frecuentes | llamada a la acción.
+Texto: C1 Advanced (CAE) vs TOEFL iBT (formato 2026): duración, partes, puntuación y nivel, con fuentes oficiales. Comparativa gratis de exámenes de inglés.
+#advanced #toefl #formato #2026 #linguaturbo
+Link en bio: https://linguaturbo.com/guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 6 · 🇯🇵 Aprende Japonés gratis
-Lo que casi nadie te cuenta sobre 🇯🇵 Aprende Japonés gratis
+## Día 6 · C1 Advanced (CAE) vs TOEFL iBT (2026 format)
+What almost nobody tells you about C1 Advanced (CAE) vs TOEFL iBT (2026 format)
 
-Carrusel: portada con logo + Por qué aprender Japonés | Los verbos clave de Japonés | Frases útiles en Japonés | Plan de estudio | Exámenes oficiales | llamada a la acción.
-Texto: Japonés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (JLPT, Certificado de la Escuela Oficial de Idiomas).
-#aprende #japonés #gratis #linguaturbo
-Link en bio: https://linguaturbo.com/japones.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Side by side | Frequently asked questions | llamada a la acción.
+Texto: C1 Advanced (CAE) vs TOEFL iBT (2026 format): duration, parts, scoring and level, with official sources. Free English exam comparison.
+#advanced #toefl #2026 #format #linguaturbo
+Link en bio: https://linguaturbo.com/guides/compare/cambridge-c1-advanced-vs-toefl-ibt.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 7 · 🇳🇱 Aprende Neerlandés gratis
-3 errores con 🇳🇱 Aprende Neerlandés gratis que te cuestan tiempo
+## Día 7 · DELE B2 vs SIELE Global
+3 mistakes with DELE B2 vs SIELE Global that cost you time
 
-Carrusel: portada con logo + Por qué aprender Neerlandés | Los verbos clave de Neerlandés | Frases útiles en Neerlandés | Plan de estudio | Exámenes oficiales | llamada a la acción.
-Texto: Neerlandés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (CNaVT, Staatsexamen NT2).
-#aprende #neerlandés #gratis #linguaturbo
-Link en bio: https://linguaturbo.com/neerlandes.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Side by side | Frequently asked questions | llamada a la acción.
+Texto: DELE B2 vs SIELE Global: duration, parts, scoring, level and who each one is for, with the official sources. A free Spanish exam comparison by LinguaTurbo.
+#dele #siele #global #linguaturbo
+Link en bio: https://linguaturbo.com/guides/compare/dele-b2-vs-siele-global.html?utm_source=instagram&utm_medium=social&utm_campaign=post

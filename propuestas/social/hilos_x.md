@@ -4,38 +4,38 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## guides/learn-greek.html
-- Learn Greek fast 🧵
-- 1/ Why learn Greek: Modern Greek is the official language of Greece and Cyprus and one of the official languages of the European Union. For Spanish speakers its pronunciation is very easy: it has the same five vowels and sounds like the Spanish «z» and «j». Thousands of Spanish
-- 2/ Your study plan: ⚡ Fast (30 days): 30 days: week 1, alphabet and letter combinations; weeks 2-4, one hour a day with the 15 key verbs, the 20 phrases and present-tense verbs. By the end you will read signs, greet people, order in a taverna and ask for directions.
-- 3/ Frequently asked questions: The US Foreign Service Institute estimates about 1100 class hours for an English speaker to reach professional working proficiency. With 15 minutes a day of the most frequent words you can hold basic conversations much sooner.
-- Full details: https://linguaturbo.com/guides/learn-greek.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+## ingles.html
+- 🇬🇧 Aprende Inglés rápido y gratis 🧵
+- 1/ 🚀 Empieza gratis hoy: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta.
+- 2/ Por qué aprender Inglés: El inglés es el idioma más usado del mundo en negocios, ciencia, internet y turismo. Lo hablan aproximadamente 1.500 millones de personas entre nativos y quienes lo usan como segunda lengua (cifra aproximada). Su gramática es sencilla para un hispano
+- 3/ Plan de estudio: ⚡ Rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente simple y preguntas con do/does; semana 3: pasado simple y futuro con "going to" y frases de supervivencia; semana
+- Todo el detalle: https://linguaturbo.com/ingles.html?utm_source=x&utm_medium=social&utm_campaign=hilo
 
-## guides/learn-hindi.html
-- Learn Hindi fast 🧵
-- 1/ Why learn Hindi: Hindi is one of the most widely spoken languages in the world and, together with English, the official language of the Government of India. It is written in Devanagari, a very phonetic script where each sign has a fixed sound. It is the gateway to Bollywood 
-- 2/ Your study plan: ⚡ Fast (30 days): 30 days: weeks 1-2, Devanagari script and sounds; weeks 3-4, the 15 key verbs, the 20 phrases and sentence order (verb last). By the end you will greet, introduce yourself, order food and ask prices.
-- 3/ Frequently asked questions: The US Foreign Service Institute estimates about 1100 class hours for an English speaker to reach professional working proficiency. With 15 minutes a day of the most frequent words you can hold basic conversations much sooner.
-- Full details: https://linguaturbo.com/guides/learn-hindi.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+## italiano.html
+- 🇮🇹 Aprende Italiano rápido y gratis 🧵
+- 1/ 🚀 Empieza gratis hoy: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta.
+- 2/ Por qué aprender Italiano: El italiano es la lengua del arte, la música, la moda y la gastronomía, y es oficial en Italia, Suiza, San Marino y el Vaticano. Lo hablan aproximadamente 70 millones de personas (cifra aproximada). Es probablemente el idioma más fácil para un hisp
+- 3/ Plan de estudio: ⚡ Rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente de essere, avere y los verbos en -are/-ere/-ire; semana 3: passato prossimo y plurales y frases de supervivencia;
+- Todo el detalle: https://linguaturbo.com/italiano.html?utm_source=x&utm_medium=social&utm_campaign=hilo
 
-## guides/learn-italian.html
-- Learn Italian fast 🧵
-- 1/ Why learn Italian: Italian is the language of art, music, fashion and food, and is official in Italy, Switzerland, San Marino and Vatican City. It is spoken by approximately 70 million people (approximate figure). It is probably the easiest language for Spanish speakers than
-- 2/ Your study plan: ⚡ Fast (30 days): Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: present tense of essere, avere and -are/-ere/-ire verbs; week 3: the passato prossimo and plurals and survival phrases; week 4: 15-
-- 3/ Frequently asked questions: The US Foreign Service Institute estimates about 600 class hours for an English speaker to reach professional working proficiency. With 15 minutes a day of the most frequent words you can hold basic conversations much sooner.
-- Full details: https://linguaturbo.com/guides/learn-italian.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+## japones.html
+- 🇯🇵 Aprende Japonés rápido y gratis 🧵
+- 1/ 🚀 Empieza gratis hoy: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta.
+- 2/ Por qué aprender Japonés: El japonés es la lengua de Japón y la puerta al anime, el manga, la tecnología y una cultura milenaria. Su pronunciación es muy fácil para hispanohablantes, porque tiene las mismas cinco vocales. El reto está en la escritura y en el orden de la fras
+- 3/ Plan de estudio: ⚡ Rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, hiragana; semana 2, katakana; semanas 3–4, las 20 frases clave, los 15 verbos en forma -masu y diálogos de viaje.
+- Todo el detalle: https://linguaturbo.com/japones.html?utm_source=x&utm_medium=social&utm_campaign=hilo
 
-## guides/learn-japanese.html
-- Learn Japanese fast 🧵
-- 1/ Why learn Japanese: Japanese is the language of Japan and the gateway to anime, manga, technology and an ancient culture. Its pronunciation is easy for Spanish speakers, since it has the same five vowels. The challenge lies in the writing system and in word order, with the v
-- 2/ Your study plan: ⚡ Fast (30 days): 30 intensive days: 1–2 hours daily. Week 1, hiragana; week 2, katakana; weeks 3–4, the 20 key phrases, the 15 verbs in -masu form and travel dialogues.
-- 3/ Frequently asked questions: The US Foreign Service Institute estimates about 2200 class hours for an English speaker to reach professional working proficiency. With 15 minutes a day of the most frequent words you can hold basic conversations much sooner.
-- Full details: https://linguaturbo.com/guides/learn-japanese.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+## neerlandes.html
+- 🇳🇱 Aprende Neerlandés rápido y gratis 🧵
+- 1/ 🚀 Empieza gratis hoy: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta.
+- 2/ Por qué aprender Neerlandés: El neerlandés (u holandés) es la lengua oficial de los Países Bajos, de Flandes en Bélgica y de Surinam. Está muy emparentado con el inglés y el alemán, así que si sabes algo de inglés reconocerás muchas palabras. Es una lengua clave para trabaja
+- 3/ Plan de estudio: ⚡ Rápido (30 días): 30 días: una hora diaria con pronunciación (g, ui, ij, oe), las 15 palabras clave, las 20 frases y el orden de la frase con el verbo en segunda posición. Al final podrás presentarte, comprar y orientarte en la ciudad.
+- Todo el detalle: https://linguaturbo.com/neerlandes.html?utm_source=x&utm_medium=social&utm_campaign=hilo
 
-## guides/learn-korean.html
-- Learn Korean fast 🧵
-- 1/ Why learn Korean: Korean is the language of South and North Korea, and it is booming worldwide thanks to K-pop, K-dramas and Korean technology. Its alphabet, Hangul, is so logical that you can learn to read it in a few days. The grammar, with the verb at the end and differen
-- 2/ Your study plan: ⚡ Fast (30 days): 30 intensive days: 1–2 hours daily. Week 1, all of Hangul; weeks 2–3, the 20 phrases and 15 verbs in -요 form; week 4, numbers, travel dialogues and basic TOPIK I level.
-- 3/ Frequently asked questions: The US Foreign Service Institute estimates about 2200 class hours for an English speaker to reach professional working proficiency. With 15 minutes a day of the most frequent words you can hold basic conversations much sooner.
-- Full details: https://linguaturbo.com/guides/learn-korean.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+## portugues.html
+- 🇵🇹 Aprende Portugués rápido y gratis 🧵
+- 1/ 🚀 Empieza gratis hoy: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta.
+- 2/ Por qué aprender Portugués: El portugués es la lengua más cercana al español: comparte gran parte del vocabulario y casi toda la gramática. Se habla en cuatro continentes y Brasil es su país con más hablantes. El reto principal para un hispanohablante es la pronunciación, co
+- 3/ Plan de estudio: ⚡ Rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, pronunciación y falsos amigos; semanas 2–3, verbos frecuentes y frases de viaje; semana 4, conversación diaria con nativos o un tutor.
+- Todo el detalle: https://linguaturbo.com/portugues.html?utm_source=x&utm_medium=social&utm_campaign=hilo
 

@@ -4,38 +4,38 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear la ficha solo con autorización del dueño y sin gastar nada.
 
-## Gumroad · 🇷🇺 Aprende Ruso gratis
-- Título: 🇷🇺 Aprende Ruso gratis — por LinguaTurbo
-- Descripción: Ruso desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (TORFL / ТРКИ).
-- Capítulos: Por qué aprender Ruso; Los verbos clave de Ruso; Frases útiles en Ruso; Plan de estudio; Exámenes oficiales; Trucos; Más idiomas
+## Gumroad · B2 First (FCE) vs TOEFL iBT (2026 format)
+- Título: B2 First (FCE) vs TOEFL iBT (2026 format) — por LinguaTurbo
+- Descripción: B2 First (FCE) vs TOEFL iBT (2026 format): duration, parts, scoring and level, with official sources. Free English exam comparison.
+- Capítulos: Side by side; Frequently asked questions
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/ruso.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guides/compare/cambridge-b2-first-vs-toefl-ibt.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
 
-## Hotmart · 🇷🇺 Aprende Ruso gratis
-- Título: 🇷🇺 Aprende Ruso gratis — por LinguaTurbo
-- Descripción: Ruso desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (TORFL / ТРКИ).
-- Capítulos: Por qué aprender Ruso; Los verbos clave de Ruso; Frases útiles en Ruso; Plan de estudio; Exámenes oficiales; Trucos; Más idiomas
+## Hotmart · B2 First (FCE) vs TOEFL iBT (2026 format)
+- Título: B2 First (FCE) vs TOEFL iBT (2026 format) — por LinguaTurbo
+- Descripción: B2 First (FCE) vs TOEFL iBT (2026 format): duration, parts, scoring and level, with official sources. Free English exam comparison.
+- Capítulos: Side by side; Frequently asked questions
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/ruso.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guides/compare/cambridge-b2-first-vs-toefl-ibt.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
 
-## Amazon KDP · 🇷🇺 Aprende Ruso gratis
-- Título: 🇷🇺 Aprende Ruso gratis — por LinguaTurbo
-- Descripción: Ruso desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (TORFL / ТРКИ).
-- Capítulos: Por qué aprender Ruso; Los verbos clave de Ruso; Frases útiles en Ruso; Plan de estudio; Exámenes oficiales; Trucos; Más idiomas
+## Amazon KDP · B2 First (FCE) vs TOEFL iBT (2026 format)
+- Título: B2 First (FCE) vs TOEFL iBT (2026 format) — por LinguaTurbo
+- Descripción: B2 First (FCE) vs TOEFL iBT (2026 format): duration, parts, scoring and level, with official sources. Free English exam comparison.
+- Capítulos: Side by side; Frequently asked questions
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/ruso.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guides/compare/cambridge-b2-first-vs-toefl-ibt.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
 
-## Udemy · 🇷🇺 Aprende Ruso gratis
-- Título: 🇷🇺 Aprende Ruso gratis — por LinguaTurbo
-- Descripción: Ruso desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (TORFL / ТРКИ).
-- Capítulos: Por qué aprender Ruso; Los verbos clave de Ruso; Frases útiles en Ruso; Plan de estudio; Exámenes oficiales; Trucos; Más idiomas
+## Udemy · B2 First (FCE) vs TOEFL iBT (2026 format)
+- Título: B2 First (FCE) vs TOEFL iBT (2026 format) — por LinguaTurbo
+- Descripción: B2 First (FCE) vs TOEFL iBT (2026 format): duration, parts, scoring and level, with official sources. Free English exam comparison.
+- Capítulos: Side by side; Frequently asked questions
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/ruso.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guides/compare/cambridge-b2-first-vs-toefl-ibt.html?utm_source=udemy&utm_medium=social&utm_campaign=ficha
 
-## Etsy · 🇷🇺 Aprende Ruso gratis
-- Título: 🇷🇺 Aprende Ruso gratis — por LinguaTurbo
-- Descripción: Ruso desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (TORFL / ТРКИ).
-- Capítulos: Por qué aprender Ruso; Los verbos clave de Ruso; Frases útiles en Ruso; Plan de estudio; Exámenes oficiales; Trucos; Más idiomas
+## Etsy · B2 First (FCE) vs TOEFL iBT (2026 format)
+- Título: B2 First (FCE) vs TOEFL iBT (2026 format) — por LinguaTurbo
+- Descripción: B2 First (FCE) vs TOEFL iBT (2026 format): duration, parts, scoring and level, with official sources. Free English exam comparison.
+- Capítulos: Side by side; Frequently asked questions
 - Portada: imagen real con el logo de LinguaTurbo.
-- Enlace de vuelta a la web: https://linguaturbo.com/ruso.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://linguaturbo.com/guides/compare/cambridge-b2-first-vs-toefl-ibt.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
 

@@ -6,20 +6,33 @@
 
 | Página | Problema | Propuesta |
 |---|---|---|
-| arabe.html | largo (66) | Aprende Árabe (estándar moderno) gratis: verbos, frases y | Lingu |
 | cookies.html | corto (21) | Cookies · LinguaTurbo | LinguaTurbo |
-| guias/cambridge-b2-first.html | largo (68) | B2 First (FCE): estructura, puntuación, consejos y plan | LinguaT |
-| guias/cambridge-c1-advanced.html | largo (71) | C1 Advanced (CAE): estructura, puntuación, consejos y | LinguaTur |
-| guias/duolingo-english-test.html | largo (81) | Duolingo English Test (DET): estructura, puntuación, | LinguaTurb |
-| guias/eoi-certificado.html | largo (86) | Certificado EOI (B1, B2, C1, C2): estructura, puntuación, | Lingu |
-| guias/goethe-b1.html | largo (74) | Goethe-Zertifikat B1: estructura, puntuación, consejos y | Lingua |
-| guias/hsk-4-hsk30.html | largo (77) | HSK 4 (formato HSK 3.0): estructura, puntuación, consejos | Lingu |
-| guias/ielts-academic.html | largo (68) | IELTS Academic: estructura, puntuación, consejos y plan | LinguaT |
-| guias/siele-global.html | largo (66) | SIELE Global: estructura, puntuación, consejos y plan de | Lingua |
-| guias/toefl-ibt.html | largo (78) | TOEFL iBT (formato 2026): estructura, puntuación, | LinguaTurbo |
-| guides/duolingo-english-test.html | largo (70) | Duolingo English Test (DET): Format, Scoring, Tips & | LinguaTurb |
+| guias/cambridge-b2-first.html | largo (80) | Preparación del B2 First (FCE): plan de 4 semanas, | LinguaTurbo |
+| guias/cambridge-c1-advanced.html | largo (83) | Preparación del C1 Advanced (CAE): plan de 4 semanas, | LinguaTur |
+| guias/celpe-bras.html | largo (76) | Preparación del Celpe-Bras: plan de 4 semanas, partes, | LinguaTu |
+| guias/cils-uno-b1.html | largo (77) | Preparación del CILS UNO-B1: plan de 4 semanas, partes, | LinguaT |
+| guias/como-aprender-idiomas.html | largo (73) | Cómo aprender idiomas: 12 técnicas con base científica y | Lingua |
+| guias/dele-b2.html | largo (73) | Preparación del DELE B2: plan de 4 semanas, partes, | LinguaTurbo |
+| guias/delf-b2.html | largo (73) | Preparación del DELF B2: plan de 4 semanas, partes, | LinguaTurbo |
+| guias/duolingo-english-test.html | largo (93) | Preparación del Duolingo English Test (DET): plan de 4 | LinguaTu |
+| guias/eoi-certificado.html | largo (98) | Preparación del Certificado EOI (B1, B2, C1, C2): plan de | Lingu |
+| guias/goethe-b1.html | largo (86) | Preparación del Goethe-Zertifikat B1: plan de 4 semanas, | Lingua |
+| guias/hsk-4-hsk30.html | largo (89) | Preparación del HSK 4 (formato HSK 3.0): plan de 4 | LinguaTurbo |
+| guias/ielts-academic.html | largo (80) | Preparación del IELTS Academic: plan de 4 semanas, | LinguaTurbo |
+| guias/jlpt-n3.html | largo (73) | Preparación del JLPT N3: plan de 4 semanas, partes, | LinguaTurbo |
+| guias/siele-global.html | largo (78) | Preparación del SIELE Global: plan de 4 semanas, partes, | Lingua |
+| guias/toefl-ibt.html | largo (90) | Preparación del TOEFL iBT (formato 2026): plan de 4 | LinguaTurbo |
+| guias/topik-ii.html | largo (74) | Preparación del TOPIK II: plan de 4 semanas, partes, | LinguaTurb |
+| guides/cambridge-b2-first.html | largo (69) | B2 First (FCE) Preparation: 4-Week Study Plan, Format, | LinguaTu |
+| guides/cambridge-c1-advanced.html | largo (72) | C1 Advanced (CAE) Preparation: 4-Week Study Plan, Format, | Lingu |
+| guides/cils-uno-b1.html | largo (66) | CILS UNO-B1 Preparation: 4-Week Study Plan, Format, | LinguaTurbo |
+| guides/duolingo-english-test.html | largo (82) | Duolingo English Test (DET) Preparation: 4-Week Study | LinguaTur |
 | guides/easiest-languages-to-learn.html | largo (68) | Easiest Languages to Learn for English Speakers (FSI | LinguaTurb |
-| guides/eoi-certificado.html | largo (83) | Spain's EOI Certificate (B1, B2, C1, C2): Format, | LinguaTurbo |
+| guides/eoi-certificado.html | largo (95) | Spain's EOI Certificate (B1, B2, C1, C2) Preparation: | LinguaTur |
+| guides/goethe-b1.html | largo (75) | Goethe-Zertifikat B1 Preparation: 4-Week Study Plan, | LinguaTurb |
+| guides/how-to-learn-a-language.html | largo (73) | How to Learn a Language: 12 Science-Backed Techniques and | Lingu |
+| guides/hsk-4-hsk30.html | largo (77) | HSK 4 (HSK 3.0 format) Preparation: 4-Week Study Plan, | LinguaTu |
+| guides/ielts-academic.html | largo (69) | IELTS Academic Preparation: 4-Week Study Plan, Format, | LinguaTu |
 | guides/learn-arabic-modern-standard.html | largo (85) | How to Learn Arabic (Modern Standard) Fast: Key Verbs, | LinguaTu |
 | guides/learn-dutch.html | largo (66) | How to Learn Dutch Fast: Key Verbs, Phrases & a 30-Day | LinguaTu |
 | guides/learn-english.html | largo (68) | How to Learn English Fast: Key Verbs, Phrases & a 30-Day | Lingua |
@@ -35,5 +48,6 @@
 | guides/learn-russian.html | largo (68) | How to Learn Russian Fast: Key Verbs, Phrases & a 30-Day | Lingua |
 | guides/learn-spanish.html | largo (68) | How to Learn Spanish Fast: Key Verbs, Phrases & a 30-Day | Lingua |
 | guides/learn-turkish.html | largo (68) | How to Learn Turkish Fast: Key Verbs, Phrases & a 30-Day | Lingua |
-| guides/toefl-ibt.html | largo (66) | TOEFL iBT (2026 format): Format, Scoring, Tips & 4-Week | LinguaT |
+| guides/siele-global.html | largo (67) | SIELE Global Preparation: 4-Week Study Plan, Format, | LinguaTurb |
+| guides/toefl-ibt.html | largo (78) | TOEFL iBT (2026 format) Preparation: 4-Week Study Plan, | LinguaT |
 | privacidad.html | corto (24) | Privacidad · LinguaTurbo | LinguaTurbo |

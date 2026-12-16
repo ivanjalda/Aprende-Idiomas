@@ -12,10 +12,10 @@ Fecha: 2026-12-16 · Para: ALTAIR
 
 ## 2. Las 5 acciones principales para ALTAIR
 
-1. [VENTAS] Crear página para «aprender inglés rápido» (es): hoy la mejor es ingles.html y solo cubre 66 %.
-2. [VENTAS] Crear página para «cómo aprender idiomas» (es): hoy la mejor es turco.html y solo cubre 66 %.
-3. [VENTAS] Crear página para «IELTS preparación» (es): hoy la mejor es index.html y solo cubre 50 %.
-4. [VENTAS] 19 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
+1. [VENTAS] Crear página para «frases más usadas en inglés» (es): hoy la mejor es ingles.html y solo cubre 66 %.
+2. [VENTAS] Crear página para «aprender francés desde cero» (es): hoy la mejor es frances.html y solo cubre 50 %.
+3. [VENTAS] Crear página para «aprender alemán para principiantes» (es): hoy la mejor es aleman.html y solo cubre 66 %.
+4. [VENTAS] 4 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
 5. 1 automatizaciones fallan a menudo: Motores extra.
 
 ## 3. Lo que necesita al dueño
@@ -27,7 +27,7 @@ Fecha: 2026-12-16 · Para: ALTAIR
 ## 4. Estado de los motores nuevos
 
 - Ejecutados hoy: 133 · bien: 131 · con aviso: 2 · con error: 0
-- Con aviso: i36_calidad_borradores, i25_anual_vs_mensual
+- Con aviso: i25_anual_vs_mensual, i36_calidad_borradores
 - Cambios aplicados hoy en la web (seguros, sin tocar precios ni pagos): 31
   - aleman.html: og:site_name para Rich Pins
   - arabe.html: og:site_name para Rich Pins
@@ -38,7 +38,7 @@ Fecha: 2026-12-16 · Para: ALTAIR
 
 ## 5. Autoaprendizaje
 
-- Nota media de utilidad: 66/100 · peores: v03_faq_schema, v15_embudo_mapa, v23_prueba_social
+- Nota media de utilidad: 67/100 · peores: v03_faq_schema, v15_embudo_mapa, v23_prueba_social
 - Evolución: 14 propuestas (ver `propuestas/EVOLUCION.md`)
 
 — Equipo Babel, LinguaTurbo (reporta a ALTAIR)

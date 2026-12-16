@@ -1,4 +1,12 @@
 {
+ "guias/como-aprender-idiomas.html": {
+  "ultimo": "2026-12-16",
+  "veces": 1
+ },
+ "guides/how-to-learn-a-language.html": {
+  "ultimo": "2026-12-16",
+  "veces": 1
+ },
  "guides/learn-arabic-modern-standard.html": {
   "ultimo": "2026-12-10",
   "veces": 1
@@ -37,6 +45,10 @@
  },
  "guides/learn-spanish.html": {
   "ultimo": "2026-12-10",
+  "veces": 1
+ },
+ "ingles.html": {
+  "ultimo": "2026-12-16",
   "veces": 1
  },
  "mapa-web.html": {

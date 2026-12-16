@@ -5,11 +5,11 @@
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Nuestras páginas más enlazables
-- https://linguaturbo.com/ingles.html (🇬🇧 Aprende Inglés gratis)
-- https://linguaturbo.com/espanol.html (🇪🇸 Aprende Español gratis)
-- https://linguaturbo.com/aleman.html (🇩🇪 Aprende Alemán gratis)
-- https://linguaturbo.com/chino.html (🇨🇳 Aprende Chino mandarín gratis)
-- https://linguaturbo.com/frances.html (🇫🇷 Aprende Francés gratis)
+- https://linguaturbo.com/ingles.html (🇬🇧 Aprende Inglés rápido y gratis)
+- https://linguaturbo.com/espanol.html (🇪🇸 Aprende Español rápido y gratis)
+- https://linguaturbo.com/aleman.html (🇩🇪 Aprende Alemán rápido y gratis)
+- https://linguaturbo.com/chino.html (🇨🇳 Aprende Chino mandarín rápido y gratis)
+- https://linguaturbo.com/frances.html (🇫🇷 Aprende Francés rápido y gratis)
 
 ## Búsquedas
 - [Recursos .edu: aprender inglés rápido](https://www.google.com/search?q=site%3A.edu+recursos+aprender+ingl%C3%A9s+r%C3%A1pido)

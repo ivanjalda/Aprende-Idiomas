@@ -30,6 +30,15 @@ def copia():
     shutil.rmtree(os.path.join(destino, "img", "diaria"), ignore_errors=True)
     shutil.rmtree(os.path.join(destino, "guides", "say"), ignore_errors=True)
     shutil.rmtree(os.path.join(destino, "guias", "decir"), ignore_errors=True)
+    # el mapa del sitio de la web ya lista las paginas «how to say» publicadas: se quitan tambien,
+    # para que el mapa de la copia cuadre con las carpetas que se acaban de vaciar
+    sm = os.path.join(destino, "sitemap.xml")
+    if os.path.isfile(sm):
+        with open(sm, encoding="utf-8") as f:
+            xml = f.read()
+        xml = re.sub(r"\s*<url>(?:(?!</url>).)*?/(?:guides/say|guias/decir)/[^<]+\.html</loc>.*?</url>", "", xml, flags=re.S)
+        with open(sm, "w", encoding="utf-8") as f:
+            f.write(xml)
     # lote 2: lo que crean los motores nuevos tambien se parte de cero (404.html, feed.xml, img/pin, img/og)
     for n in ("404.html", "feed.xml"):
         if os.path.exists(os.path.join(destino, n)):

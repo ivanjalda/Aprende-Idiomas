@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-12-16 13:29 UTC",
+ "ultima_ejecucion": "2026-12-16 17:06 UTC",
  "web": "https://linguaturbo.com/",
  "motores": [
   {
@@ -49,7 +49,7 @@
    "es": "Mejora diaria",
    "en": "Daily improvement",
    "ok": true,
-   "dato": "Reto del día nuevo (5 preguntas)"
+   "dato": "Reto del día nuevo (5 preguntas), Artículo nuevo escrito por IA"
   },
   {
    "id": "seo",
@@ -104,6 +104,11 @@
   }
  ],
  "ejecuciones": [
+  {
+   "cuando": "2026-12-16 17:06 UTC",
+   "ok": true,
+   "avisos": 5
+  },
   {
    "cuando": "2026-12-16 13:29 UTC",
    "ok": true,
@@ -248,11 +253,6 @@
    "cuando": "2026-12-07 00:40 UTC",
    "ok": true,
    "avisos": 4
-  },
-  {
-   "cuando": "2026-12-06 22:18 UTC",
-   "ok": true,
-   "avisos": 5
   }
  ]
 }

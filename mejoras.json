@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "ideas": [
   "Ampliar las frases de Inglés (ahora 20)",
   "Ampliar las frases de Español (ahora 20)",
@@ -15,6 +15,12 @@
   "Ampliar las frases de Hindi (ahora 20)"
  ],
  "hechas": [
+  {
+   "fecha": "2026-12-16",
+   "hecho": [
+    "Reto del día nuevo (5 preguntas)"
+   ]
+  },
   {
    "fecha": "2026-12-15",
    "hecho": [
@@ -155,12 +161,6 @@
   },
   {
    "fecha": "2026-12-07",
-   "hecho": [
-    "Reto del día nuevo (5 preguntas)"
-   ]
-  },
-  {
-   "fecha": "2026-12-06",
    "hecho": [
     "Reto del día nuevo (5 preguntas)"
    ]
@@ -376,6 +376,10 @@
   {
    "fecha": "2026-12-15",
    "articulos": 17
+  },
+  {
+   "fecha": "2026-12-16",
+   "articulos": 18
   }
  ]
 }

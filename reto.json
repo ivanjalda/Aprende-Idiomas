@@ -1,24 +1,128 @@
 {
- "fecha": "2026-12-15",
- "idioma": "ru",
- "flag": "🇷🇺",
+ "fecha": "2026-12-16",
+ "idioma": "hi",
+ "flag": "🇮🇳",
  "nombre": {
-  "es": "Ruso",
-  "en": "Russian"
+  "es": "Hindi",
+  "en": "Hindi"
  },
  "preguntas": [
   {
-   "w": "Помогите!",
-   "pron": "pamaguíte",
+   "w": "आपका नाम क्या है?",
+   "pron": "aapkaa naam kyaa hai",
    "opciones": [
     {
-     "es": "¿Cuánto cuesta esto?",
-     "en": "How much does this cost?",
+     "es": "comer",
+     "en": "to eat",
      "ok": false
     },
     {
-     "es": "ir (a pie)",
-     "en": "to go (on foot)",
+     "es": "Sé un poco de hindi",
+     "en": "I know a little Hindi",
+     "ok": false
+    },
+    {
+     "es": "¿Cómo se llama usted?",
+     "en": "What is your name?",
+     "ok": true
+    },
+    {
+     "es": "ser / estar",
+     "en": "to be",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "खाना",
+   "pron": "khaanaa",
+   "opciones": [
+    {
+     "es": "comer",
+     "en": "to eat",
+     "ok": true
+    },
+    {
+     "es": "¿Dónde está el baño?",
+     "en": "Where is the toilet?",
+     "ok": false
+    },
+    {
+     "es": "Gracias (coloquial)",
+     "en": "Thanks",
+     "ok": false
+    },
+    {
+     "es": "¿Cuánto cuesta esto?",
+     "en": "How much is this?",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "सकना",
+   "pron": "saknaa",
+   "opciones": [
+    {
+     "es": "poder (auxiliar)",
+     "en": "can / to be able to",
+     "ok": true
+    },
+    {
+     "es": "ir",
+     "en": "to go",
+     "ok": false
+    },
+    {
+     "es": "ser / estar",
+     "en": "to be",
+     "ok": false
+    },
+    {
+     "es": "hacer",
+     "en": "to do",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "देना",
+   "pron": "denaa",
+   "opciones": [
+    {
+     "es": "Sé un poco de hindi",
+     "en": "I know a little Hindi",
+     "ok": false
+    },
+    {
+     "es": "ir",
+     "en": "to go",
+     "ok": false
+    },
+    {
+     "es": "dar",
+     "en": "to give",
+     "ok": true
+    },
+    {
+     "es": "ser / estar",
+     "en": "to be",
+     "ok": false
+    }
+   ]
+  },
+  {
+   "w": "कोई बात नहीं",
+   "pron": "koii baat nahíin",
+   "opciones": [
+    {
+     "es": "No pasa nada / De nada",
+     "en": "No problem / Never mind",
+     "ok": true
+    },
+    {
+     "es": "tomar / coger",
+     "en": "to take",
      "ok": false
     },
     {
@@ -27,112 +131,8 @@
      "ok": false
     },
     {
-     "es": "¡Ayuda!",
-     "en": "Help!",
-     "ok": true
-    }
-   ]
-  },
-  {
-   "w": "давать",
-   "pron": "davát",
-   "opciones": [
-    {
-     "es": "dar",
-     "en": "to give",
-     "ok": true
-    },
-    {
-     "es": "poder",
-     "en": "can / to be able to",
-     "ok": false
-    },
-    {
-     "es": "Me llamo…",
-     "en": "My name is…",
-     "ok": false
-    },
-    {
-     "es": "Por favor / De nada",
-     "en": "Please / You're welcome",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "До свидания",
-   "pron": "da svidánia",
-   "opciones": [
-    {
-     "es": "La cuenta, por favor",
-     "en": "The bill, please",
-     "ok": false
-    },
-    {
-     "es": "poder",
-     "en": "can / to be able to",
-     "ok": false
-    },
-    {
-     "es": "Adiós",
-     "en": "Goodbye",
-     "ok": true
-    },
-    {
-     "es": "¿Qué tal?",
-     "en": "How are you?",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "мочь",
-   "pron": "moch",
-   "opciones": [
-    {
-     "es": "¿Cuánto cuesta esto?",
-     "en": "How much does this cost?",
-     "ok": false
-    },
-    {
-     "es": "hablar / decir",
-     "en": "to speak / to say",
-     "ok": false
-    },
-    {
-     "es": "poder",
-     "en": "can / to be able to",
-     "ok": true
-    },
-    {
-     "es": "¡Ayuda!",
-     "en": "Help!",
-     "ok": false
-    }
-   ]
-  },
-  {
-   "w": "мочь",
-   "pron": "moch",
-   "opciones": [
-    {
-     "es": "pensar / creer",
-     "en": "to think",
-     "ok": false
-    },
-    {
-     "es": "comer",
-     "en": "to eat",
-     "ok": false
-    },
-    {
-     "es": "poder",
-     "en": "can / to be able to",
-     "ok": true
-    },
-    {
-     "es": "Sí",
-     "en": "Yes",
+     "es": "¿Cómo está usted? (a un hombre; a una mujer: कैसी, kéisii)",
+     "en": "How are you? (to a man; to a woman: कैसी, kaisī)",
      "ok": false
     }
    ]

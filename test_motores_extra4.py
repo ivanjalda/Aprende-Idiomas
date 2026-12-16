@@ -63,6 +63,9 @@ def paginas_html(r):
 # ------------------------------------------------------------------ pruebas
 def prueba_embudo_cta():
     r = copia4()
+    # las paginas de idioma ya traen su propia caja de alta (motor.py); para probar el bloque
+    # se parte de una copia sin esos enlaces
+    escribir(r, "espanol.html", leer(r, "espanol.html").replace("#cuenta", "#idiomas").replace("#simulacro", "#idiomas"))
     antes = leer(r, "espanol.html")
     assert "#cuenta" not in antes and "#simulacro" not in antes
     correr(r, "embudo_cta")

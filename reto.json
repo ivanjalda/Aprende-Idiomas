@@ -31,7 +31,8 @@
      "en": "to be",
      "ok": false
     }
-   ]
+   ],
+   "pron_en": "AHP-kah NAHM kyah HAY"
   },
   {
    "w": "खाना",
@@ -57,7 +58,8 @@
      "en": "How much is this?",
      "ok": false
     }
-   ]
+   ],
+   "pron_en": "KHAH-nah"
   },
   {
    "w": "सकना",
@@ -83,7 +85,8 @@
      "en": "to do",
      "ok": false
     }
-   ]
+   ],
+   "pron_en": "SUHK-nah"
   },
   {
    "w": "देना",
@@ -109,7 +112,8 @@
      "en": "to be",
      "ok": false
     }
-   ]
+   ],
+   "pron_en": "DEH-nah"
   },
   {
    "w": "कोई बात नहीं",
@@ -135,7 +139,8 @@
      "en": "How are you? (to a man; to a woman: कैसी, kaisī)",
      "ok": false
     }
-   ]
+   ],
+   "pron_en": "KO-ee BAHT nah-HEEN"
   }
  ]
 }

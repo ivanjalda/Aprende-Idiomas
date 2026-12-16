@@ -327,7 +327,7 @@ function retoHTML() {
   if (st.i >= ps.length) return `<div class="card" id="reto"><h3>🏆 ${t("reto")} ${r.flag || ""}</h3><p class="pill-big">${st.ok}/${ps.length} ${t("aciertos")}</p><button class="btn sm" onclick="window._reto={i:0,ok:0};document.getElementById('reto').outerHTML=retoHTML();banderas(document.getElementById('reto'))">${t("otraVez")}</button> <a class="btn sm" href="#idioma/${r.idioma}">${t("abrir")} →</a></div>`;
   const p = ps[st.i];
   return `<div class="card" id="reto"><h3>🏆 ${t("reto")} ${r.flag || ""} <span class="muted" style="font-size:13px">${st.i + 1}/${ps.length}</span></h3><p class="muted" style="margin:0">${t("retoP")}</p>
-   <p class="pill-big" style="margin:6px 0">${esc(p.w)} <span class="pron">${esc(p.pron)}</span></p>
+   <p class="pill-big" style="margin:6px 0">${esc(p.w)} <span class="pron">${esc(pr(p))}</span></p>
    ${p.opciones.map((o, k) => `<button class="btn sm" style="display:block;width:100%;margin:5px 0;text-align:left" onclick="retoResp(${k})">${esc(L === "es" ? o.es : o.en)}</button>`).join("")}</div>`;
 }
 function retoResp(k) {

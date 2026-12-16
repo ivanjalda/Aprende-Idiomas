@@ -57,79 +57,92 @@
    "w": "S'il vous plaît",
    "pron": "sil vu plé",
    "es": "Por favor",
-   "en": "Please"
+   "en": "Please",
+   "pron_en": "seel voo PLAY"
   },
   "de": {
    "w": "können",
    "pron": "kœnen (o con labios redondeados)",
    "es": "poder / saber hacer",
-   "en": "can / to be able to"
+   "en": "can / to be able to",
+   "pron_en": "KUH-nen (o-umlaut: say 'eh' with rounded lips)"
   },
   "it": {
    "w": "Buonasera",
    "pron": "buonaséra",
    "es": "Buenas tardes / Buenas noches",
-   "en": "Good evening"
+   "en": "Good evening",
+   "pron_en": "bwoh-nah-SEH-rah"
   },
   "pt": {
    "w": "Por favor",
    "pron": "por favór",
    "es": "Por favor",
-   "en": "Please"
+   "en": "Please",
+   "pron_en": "poor fah-VOHR"
   },
   "zh": {
    "w": "我是西班牙人",
    "pron": "wǒ shì Xībānyá rén",
    "es": "Soy español / española",
-   "en": "I'm Spanish"
+   "en": "I'm Spanish",
+   "pron_en": "woh shr shee-bahn-yah run"
   },
   "ja": {
    "w": "食べる",
    "pron": "taberu",
    "es": "comer",
-   "en": "to eat"
+   "en": "to eat",
+   "pron_en": "ta-be-ru"
   },
   "ko": {
    "w": "알다",
    "pron": "alda",
    "es": "saber, conocer",
-   "en": "to know"
+   "en": "to know",
+   "pron_en": "al-dah"
   },
   "ar": {
    "w": "جَاءَ",
    "pron": "jaa'a",
    "es": "venir",
-   "en": "to come"
+   "en": "to come",
+   "pron_en": "JAH-ah"
   },
   "ru": {
    "w": "знать",
    "pron": "znat",
    "es": "saber / conocer",
-   "en": "to know"
+   "en": "to know",
+   "pron_en": "ZNAHT"
   },
   "hi": {
    "w": "चाहना",
    "pron": "chaahnaa",
    "es": "querer / desear",
-   "en": "to want / to wish"
+   "en": "to want / to wish",
+   "pron_en": "CHAH-nah"
   },
   "tr": {
    "w": "Ne kadar?",
    "pron": "ne kadár",
    "es": "¿Cuánto cuesta?",
-   "en": "How much is it?"
+   "en": "How much is it?",
+   "pron_en": "neh kah-DAHR"
   },
   "nl": {
    "w": "zien",
    "pron": "zin",
    "es": "ver",
-   "en": "to see"
+   "en": "to see",
+   "pron_en": "ZEEN"
   },
   "el": {
    "w": "Με λένε …",
    "pron": "me léne",
    "es": "Me llamo…",
-   "en": "My name is…"
+   "en": "My name is…",
+   "pron_en": "meh LEH-neh"
   }
  },
  "articulo": {

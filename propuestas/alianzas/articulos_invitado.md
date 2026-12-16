@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «Weekly quiz 2026-W50: 10 questions in 10 languages» → enlazar a https://linguaturbo.com/guides/quiz/2026-W50.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «TOEFL iBT (formato 2026): guía completa» → enlazar a https://linguaturbo.com/guias/toefl-ibt.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «B2 First (FCE): complete guide» → enlazar a https://linguaturbo.com/guides/cambridge-b2-first.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Certificado EOI (B1, B2, C1, C2) vs SIELE Global» → enlazar a https://linguaturbo.com/guias/comparar/eoi-certificado-vs-siele-global.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «B2 First (FCE): guía completa» → enlazar a https://linguaturbo.com/guias/cambridge-b2-first.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «How to say "Hello" in Turkish» → enlazar a https://linguaturbo.com/guides/say/how-to-say-hello-in-turkish.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «être in French: meaning, examples and pronunciation» → enlazar a https://linguaturbo.com/guides/verbs/be-in-french.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «είμαι in Greek: meaning, examples and pronunciation» → enlazar a https://linguaturbo.com/guides/verbs/be-in-greek.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «do en inglés: significado, ejemplos y pronunciación» → enlazar a https://linguaturbo.com/guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «How to say "Good afternoon" in Spanish» → enlazar a https://linguaturbo.com/guides/say/how-to-say-good-afternoon-in-spanish.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: aprender inglés rápido](https://www.google.com/search?q=%22escribe+para+nosotros%22+aprender+ingl%C3%A9s+r%C3%A1pido)

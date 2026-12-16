@@ -1,12 +1,12 @@
 # Secuencia gratis → Premium
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Remitente info@linguaturbo.com. Borrador: lo envía el dueño desde Brevo.
 
 ## Correo 1 (día 0)
 Asunto: Tu primer paso gratis
-Cuerpo: Valor gratis: Learn Spanish fast → https://linguaturbo.com/guides/learn-spanish.html?utm_source=email&utm_medium=social&utm_campaign=premium
+Cuerpo: Valor gratis: Mapa del sitio · Site map → https://linguaturbo.com/mapa-web.html?utm_source=email&utm_medium=social&utm_campaign=premium
 
 ## Correo 2 (día 3)
 Asunto: Lo que te estás perdiendo

@@ -1,6 +1,6 @@
 # Conversión en móvil
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -17,6 +17,7 @@
 - italiano.html: sin botón de conversión entre los primeros enlaces
 - japones.html: sin botón de conversión entre los primeros enlaces
 - legal.html: sin botón de conversión entre los primeros enlaces
+- mapa-web.html: sin botón de conversión entre los primeros enlaces
 - neerlandes.html: sin botón de conversión entre los primeros enlaces
 - portugues.html: sin botón de conversión entre los primeros enlaces
 - privacidad.html: sin botón de conversión entre los primeros enlaces

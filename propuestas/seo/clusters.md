@@ -1,6 +1,6 @@
 # Grupos de contenido
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -8,19 +8,19 @@
 Eje sugerido: guias/estructuras/a-es-b-en-chino-mandarin.html
 
 ## examples (45 páginas)
-Eje sugerido: guides/patterns/a-is-b-in-japanese.html
-
-## pronunciación (30 páginas)
-Eje sugerido: guias/verbos/decir-en-arabe-estandar-moderno.html
+Eje sugerido: guides/verbs/do-in-korean.html
 
 ## significado (30 páginas)
 Eje sugerido: guias/verbos/decir-en-arabe-estandar-moderno.html
 
+## pronunciación (30 páginas)
+Eje sugerido: guias/verbos/decir-en-arabe-estandar-moderno.html
+
 ## pronunciation (30 páginas)
-Eje sugerido: guides/verbs/be-identity-in-mandarin-chinese.html
+Eje sugerido: guides/verbs/do-in-korean.html
 
 ## meaning (30 páginas)
-Eje sugerido: guides/verbs/be-identity-in-mandarin-chinese.html
+Eje sugerido: guides/verbs/do-in-korean.html
 
 ## gratis (18 páginas)
 Eje sugerido: guias/index.html

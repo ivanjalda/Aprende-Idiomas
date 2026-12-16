@@ -1,6 +1,6 @@
 # Señales de confianza del contenido
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -34,6 +34,7 @@
 - guides/learn-turkish.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - guides/topik-ii.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - index.html (1/4): sin fecha en datos estructurados; sin enlace a fuente oficial; sin aviso legal o descargo
+- mapa-web.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - aleman.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - arabe.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - chino.html (2/4): sin fecha en datos estructurados; sin autor u organización
@@ -63,4 +64,3 @@
 - guias/siele-global.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/toefl-ibt.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guides/cambridge-b2-first.html (2/4): sin fecha en datos estructurados; sin autor u organización
-- guides/cambridge-c1-advanced.html (2/4): sin fecha en datos estructurados; sin autor u organización

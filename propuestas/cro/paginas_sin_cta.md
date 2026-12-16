@@ -1,6 +1,6 @@
 # Páginas sin llamada a la acción
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Conversión = #cuenta, premium, #signup
 
@@ -17,6 +17,7 @@
 - italiano.html
 - japones.html
 - legal.html
+- mapa-web.html
 - neerlandes.html
 - portugues.html
 - privacidad.html

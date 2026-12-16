@@ -1,10 +1,10 @@
 # Datos estructurados que faltan
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (62)
+## Article (63)
 - aleman.html
 - arabe.html
 - chino.html

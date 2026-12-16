@@ -1,8 +1,8 @@
 {
  "fallando": {
   "Motores extra": [
-   19,
-   19
+   17,
+   17
   ]
  },
  "resumen": {
@@ -10,28 +10,32 @@
    3,
    0
   ],
+  "C16 SEO diario (IndexNow + mapa del sitio)": [
+   1,
+   0
+  ],
   "Director (informa a YARVIS)": [
    4,
    0
   ],
   "Kit de motores": [
-   23,
+   22,
    0
   ],
   "Motor diario": [
-   6,
+   7,
    0
   ],
   "Motores extra": [
-   19,
-   19
+   17,
+   17
   ],
   "Motores80 (LinguaTurbo) · 80 motores diarios con autoaprendizaje": [
-   3,
+   2,
    0
   ],
   "pages build and deployment": [
-   42,
+   44,
    0
   ]
  }

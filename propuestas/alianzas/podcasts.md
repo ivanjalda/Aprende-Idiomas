@@ -1,6 +1,6 @@
 # Podcasts para ser invitado
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -31,6 +31,6 @@
 - [Apple Podcasts: how to learn a language](https://podcasts.apple.com/search?term=how+to+learn+a+language)
 
 ## Mensaje
-«Hola, soy del equipo de LinguaTurbo (linguaturbo.com). Podemos hablar de: Learn Spanish fast; Learn French fast; Learn German fast. Material gratuito para vuestra audiencia. ¿Os encaja?»
+«Hola, soy del equipo de LinguaTurbo (linguaturbo.com). Podemos hablar de: Mapa del sitio · Site map; Learn Spanish fast; Learn French fast. Material gratuito para vuestra audiencia. ¿Os encaja?»
 
 Aviso: nada se envía solo; indicar siempre la relación comercial.

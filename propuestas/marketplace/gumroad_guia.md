@@ -1,22 +1,17 @@
 # Guía PDF para Gumroad
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-# Ficha: Learn French fast
+# Ficha: TOEFL iBT (formato 2026) vs Duolingo English Test (DET)
 - Plataforma: Gumroad (o Hotmart/KDP)
-- Título: Learn French fast
-- Descripción corta: Learn French fast: 15 key verbs and 20 phrases with pronunciation, about 750 FSI class hours, and the DELF exam.
+- Título: TOEFL iBT (formato 2026) vs Duolingo English Test (DET)
+- Descripción corta: TOEFL iBT (formato 2026) vs Duolingo English Test (DET): duración, partes, puntuación y nivel, con fuentes oficiales. Comparativa gratis de exámenes de inglés.
 - Contenido del PDF (con el logo en portada y pie, orden de la guía original):
-  - Why learn French
-  - The 15 French verbs you need first
-  - Everyday French phrases
-  - Your study plan
-  - Tips to learn French faster
-  - Official French exams
-  - Frequently asked questions
+  - Comparación
+  - Preguntas frecuentes
 - Para quién: Estudiantes y adultos de EE. UU., España, Australia y Latinoamérica que quieren aprender un idioma rápido o aprobar un examen oficial (Cambridge, IELTS, TOEFL, EOI, DELE, DELF, Goethe, JLPT, HSK).
-- Gancho gratis: la versión web https://linguaturbo.com/guides/learn-french.html
+- Gancho gratis: la versión web https://linguaturbo.com/guias/comparar/toefl-ibt-vs-duolingo-english-test.html
 - Precio: lo decide el dueño (este motor no fija precios)
 - Aviso: indicar que es material informativo y no oficial.

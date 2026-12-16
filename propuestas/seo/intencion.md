@@ -1,9 +1,9 @@
 # Cobertura por intención
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- aprender: 228 páginas
+- aprender: 229 páginas
 - comparar: 27 páginas
 - comprar: 45 páginas

@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (en) learn japanese step by step
-- (en) learn japanese for beginners
-- (en) learn japanese price
-- (en) learn japanese best
-- (en) learn japanese pdf
-- (en) learn japanese examples
-- (en) learn japanese common mistakes
 - (en) how to think in another language common mistakes
 - (es) aprender inglés rápido paso a paso
 - (es) aprender inglés rápido para principiantes
@@ -44,3 +37,10 @@
 - (es) frases más usadas en inglés para principiantes
 - (es) frases más usadas en inglés precio
 - (es) frases más usadas en inglés mejor
+- (es) frases más usadas en inglés ejemplos
+- (es) frases más usadas en inglés errores comunes
+- (es) aprender francés desde cero gratis
+- (es) aprender francés desde cero paso a paso
+- (es) aprender francés desde cero para principiantes
+- (es) aprender francés desde cero precio
+- (es) aprender francés desde cero mejor

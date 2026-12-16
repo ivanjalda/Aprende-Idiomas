@@ -1,9 +1,10 @@
 # Páginas sin captura de correo
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
+- mapa-web.html (2691 palabras)
 - guides/how-to-think-in-another-language.html (940 palabras)
 - guias/pensar-en-otro-idioma.html (929 palabras)
 - ingles.html (828 palabras)

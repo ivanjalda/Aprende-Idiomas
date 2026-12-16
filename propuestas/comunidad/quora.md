@@ -1,20 +1,8 @@
 # Preguntas de Quora
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Leer las normas de cada espacio; respuesta útil primero, enlace después.
-
-## most used spanish phrases
-Buscar: https://www.quora.com/search?q=most+used+spanish+phrases
-Respuesta: Create your free account to save your progress, keep your streak and get the daily pill. … Más detalle en https://linguaturbo.com/guides/free-pdfs/?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
-
-## learn french from scratch
-Buscar: https://www.quora.com/search?q=learn+french+from+scratch
-Respuesta: French is spoken in Europe, the Americas and much of Africa, and is an official language of the UN and the European Union. It is spoken by approximately 320 million people (approximate figure). It shares a lot of vocabulary with Spanish, although its pronunciation and spelling need attention. … Más detalle en https://linguaturbo.com/guides/learn-french.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
-
-## learn german for beginners
-Buscar: https://www.quora.com/search?q=learn+german+for+beginners
-Respuesta: German is the most widely spoken native language in the European Union and a key language in industry, engineering and science. It is spoken by approximately 130 million people (approximate figure). Its pronunciation is fairly regular; the hardest parts for Spanish speakers are cases and word order. … Más detalle en https://linguaturbo.com/guides/learn-german.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
 
 ## learn japanese
 Buscar: https://www.quora.com/search?q=learn+japanese
@@ -23,3 +11,15 @@ Respuesta: Japanese is the language of Japan and the gateway to anime, manga, te
 ## how to think in another language
 Buscar: https://www.quora.com/search?q=how+to+think+in+another+language
 Respuesta: Switch the voice in your head to the new language for short moments each day. Start with simple sentences and build up. … Más detalle en https://linguaturbo.com/guides/how-to-think-in-another-language.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
+
+## aprender inglés rápido
+Buscar: https://www.quora.com/search?q=aprender+ingl%C3%A9s+r%C3%A1pido
+Respuesta: El inglés es el idioma más usado del mundo en negocios, ciencia, internet y turismo. Lo hablan aproximadamente 1.500 millones de personas entre nativos y quienes lo usan como segunda lengua (cifra aproximada). Su gramática es sencilla para un hispanohablante, pero la pronunciación y la ortografía requieren práctica. … Más detalle en https://linguaturbo.com/ingles.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
+
+## cómo aprender idiomas
+Buscar: https://www.quora.com/search?q=c%C3%B3mo+aprender+idiomas
+Respuesta: El turco es la lengua oficial de Turquía y de Chipre, y lo hablan grandes comunidades en Alemania y el resto de Europa. Usa el alfabeto latino y se lee tal como se escribe, sin excepciones. Su gramática es muy regular: las palabras se forman añadiendo sufijos como piezas de construcción. … Más detalle en https://linguaturbo.com/turco.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
+
+## examen TOEFL 2026
+Buscar: https://www.quora.com/search?q=examen+TOEFL+2026
+Respuesta: Todo sobre el TOEFL iBT (formato 2026) de ETS: cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 semanas para aprobar. … Más detalle en https://linguaturbo.com/guias/toefl-ibt.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).

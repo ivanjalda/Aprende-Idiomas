@@ -1,6 +1,6 @@
 # Resumen de una línea
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -30,7 +30,7 @@
 - guides/learn-spanish.html: `<p class="resumen"><strong>In one line:</strong> Learn Spanish fast: 15 key verbs and 20 phrases with pronunciation, about 600 FSI class hours, and the DELE exam.</p>`
 - guides/learn-turkish.html: `<p class="resumen"><strong>In one line:</strong> Learn Turkish fast: 15 key verbs and 20 phrases with pronunciation, about 1100 FSI class hours, and the TYS exam.</p>`
 - hindi.html: `<p class="resumen"><strong>En una línea:</strong> Hindi desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (ACTFL OPI / OPIc).</p>`
+- index.html: `<p class="resumen"><strong>In one line:</strong> Learn Spanish, English and 13 more languages with daily streaks, audio, a timed level test and official exam guides (TOEFL 2026, IELTS, DELE).</p>`
 - ingles.html: `<p class="resumen"><strong>En una línea:</strong> Inglés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (B1 Preliminary, B2 First, C1 Advanced).</p>`
 - italiano.html: `<p class="resumen"><strong>En una línea:</strong> Italiano desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (CILS, CELI, PLIDA).</p>`
 - japones.html: `<p class="resumen"><strong>En una línea:</strong> Japonés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (JLPT, Certificado de la Escuela Oficial de Idiomas).</p>`
-- neerlandes.html: `<p class="resumen"><strong>En una línea:</strong> Neerlandés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (CNaVT, Staatsexamen NT2).</p>`

@@ -1,61 +1,61 @@
 # Instagram (7 días)
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-15
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Foto real con logo; sin renders.
 
-## Día 1 · sein en alemán: significado, ejemplos y pronunciación
-Lo que casi nadie te cuenta sobre sein en alemán: significado, ejemplos y pronunciación
+## Día 1 · 🇷🇺 Aprende Ruso gratis
+Lo que casi nadie te cuenta sobre 🇷🇺 Aprende Ruso gratis
 
-Carrusel: portada con logo + Significado | Ejemplo | Más verbos de alemán | Preguntas frecuentes | llamada a la acción.
-Texto: «sein» es un verbo clave de alemán: «ser / estar». Mira un ejemplo con traducción y más verbos de alemán. Gratis con LinguaTurbo.
-#sein #alemán #significado #ejemplos #pronunciación #linguaturbo
-Link en bio: https://linguaturbo.com/guias/verbos/ser-estar-en-aleman.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Por qué aprender Ruso | Los verbos clave de Ruso | Frases útiles en Ruso | Plan de estudio | Exámenes oficiales | llamada a la acción.
+Texto: Ruso desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (TORFL / ТРКИ).
+#aprende #ruso #gratis #linguaturbo
+Link en bio: https://linguaturbo.com/ruso.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 2 · be en inglés: significado, ejemplos y pronunciación
-3 errores con be en inglés: significado, ejemplos y pronunciación que te cuestan tiempo
+## Día 2 · 🇨🇳 Aprende Chino mandarín gratis
+3 errores con 🇨🇳 Aprende Chino mandarín gratis que te cuestan tiempo
 
-Carrusel: portada con logo + Significado | Ejemplo | Más verbos de inglés | Preguntas frecuentes | llamada a la acción.
-Texto: «be» es un verbo clave de inglés: significa «ser / estar». Mira su pronunciación (bi), un ejemplo con traducción y más verbos de inglés. Gratis con LinguaTurbo.
-#inglés #significado #ejemplos #pronunciación #linguaturbo
-Link en bio: https://linguaturbo.com/guias/verbos/ser-estar-en-ingles.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Por qué aprender Chino mandarín | Los verbos clave de Chino mandarín | Frases útiles en Chino mandarín | Plan de estudio | Exámenes oficiales | llamada a la acción.
+Texto: Chino mandarín desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (HSK, HSKK).
+#aprende #chino #mandarín #gratis #linguaturbo
+Link en bio: https://linguaturbo.com/chino.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 3 · haben en alemán: significado, ejemplos y pronunciación
-haben en alemán: significado, ejemplos y pronunciación: explicado en 30 segundos
+## Día 3 · 🇰🇷 Aprende Coreano gratis
+🇰🇷 Aprende Coreano gratis: explicado en 30 segundos
 
-Carrusel: portada con logo + Significado | Ejemplo | Más verbos de alemán | Preguntas frecuentes | llamada a la acción.
-Texto: «haben» es un verbo clave de alemán: «tener / haber». Mira un ejemplo con traducción y más verbos de alemán. Gratis con LinguaTurbo.
-#haben #alemán #significado #ejemplos #pronunciación #linguaturbo
-Link en bio: https://linguaturbo.com/guias/verbos/tener-haber-en-aleman.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Por qué aprender Coreano | Los verbos clave de Coreano | Frases útiles en Coreano | Plan de estudio | Exámenes oficiales | llamada a la acción.
+Texto: Coreano desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (TOPIK, Certificado de la Escuela Oficial de Idiomas).
+#aprende #coreano #gratis #linguaturbo
+Link en bio: https://linguaturbo.com/coreano.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 4 · How to say "Good morning" in Italian
-If you do this with How to say "Good morning" in Italian, stop now
+## Día 4 · 🇵🇹 Aprende Portugués gratis
+Si haces esto con 🇵🇹 Aprende Portugués gratis, para ya
 
-Carrusel: portada con logo + The answer | More everyday Italian phrases | Frequently asked questions | llamada a la acción.
-Texto: "Good morning" in Italian is "Buongiorno" (buonyórno). Hear how to say it, what it means and more everyday Italian phrases. Free with LinguaTurbo.
-#good #morning #italian #linguaturbo
-Link en bio: https://linguaturbo.com/guides/say/how-to-say-good-morning-in-italian.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Por qué aprender Portugués | Los verbos clave de Portugués | Frases útiles en Portugués | Plan de estudio | Exámenes oficiales | llamada a la acción.
+Texto: Portugués desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (CAPLE, Celpe-Bras).
+#aprende #portugués #gratis #linguaturbo
+Link en bio: https://linguaturbo.com/portugues.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 5 · How to say "Good morning" in Spanish
-The simplest way to understand How to say "Good morning" in Spanish
+## Día 5 · 🇬🇷 Aprende Griego gratis
+La forma más sencilla de entender 🇬🇷 Aprende Griego gratis
 
-Carrusel: portada con logo + The answer | More everyday Spanish phrases | Frequently asked questions | llamada a la acción.
-Texto: "Good morning" in Spanish is "Buenos días" (BWEH-nohs DEE-ahs). Hear how to say it, what it means and more everyday Spanish phrases. Free with LinguaTurbo.
-#good #morning #spanish #linguaturbo
-Link en bio: https://linguaturbo.com/guides/say/how-to-say-good-morning-in-spanish.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Por qué aprender Griego | Los verbos clave de Griego | Frases útiles en Griego | Plan de estudio | Exámenes oficiales | llamada a la acción.
+Texto: Griego desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (Certificado de Griego).
+#aprende #griego #gratis #linguaturbo
+Link en bio: https://linguaturbo.com/griego.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 6 · olmak en turco: significado, ejemplos y pronunciación
-Lo que casi nadie te cuenta sobre olmak en turco: significado, ejemplos y pronunciación
+## Día 6 · 🇯🇵 Aprende Japonés gratis
+Lo que casi nadie te cuenta sobre 🇯🇵 Aprende Japonés gratis
 
-Carrusel: portada con logo + Significado | Ejemplo | Más verbos de turco | Preguntas frecuentes | llamada a la acción.
-Texto: «olmak» es un verbo clave de turco: «ser / estar / llegar a ser». Mira un ejemplo con traducción y más verbos de turco. Gratis con LinguaTurbo.
-#olmak #turco #significado #ejemplos #pronunciación #linguaturbo
-Link en bio: https://linguaturbo.com/guias/verbos/ser-estar-llegar-a-ser-en-turco.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Por qué aprender Japonés | Los verbos clave de Japonés | Frases útiles en Japonés | Plan de estudio | Exámenes oficiales | llamada a la acción.
+Texto: Japonés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (JLPT, Certificado de la Escuela Oficial de Idiomas).
+#aprende #japonés #gratis #linguaturbo
+Link en bio: https://linguaturbo.com/japones.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 7 · Cómo se dice «Hola» en portugués
-3 errores con Cómo se dice «Hola» en portugués que te cuestan tiempo
+## Día 7 · 🇳🇱 Aprende Neerlandés gratis
+3 errores con 🇳🇱 Aprende Neerlandés gratis que te cuestan tiempo
 
-Carrusel: portada con logo + La respuesta | Más frases de portugués de cada día | Preguntas frecuentes | llamada a la acción.
-Texto: «Hola» en portugués se dice «Olá» (olá). Escúchalo, mira qué significa y aprende más frases de portugués de cada día. Gratis con LinguaTurbo.
-#cómo #dice #hola #portugués #linguaturbo
-Link en bio: https://linguaturbo.com/guias/decir/como-se-dice-hola-en-portugues.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Por qué aprender Neerlandés | Los verbos clave de Neerlandés | Frases útiles en Neerlandés | Plan de estudio | Exámenes oficiales | llamada a la acción.
+Texto: Neerlandés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (CNaVT, Staatsexamen NT2).
+#aprende #neerlandés #gratis #linguaturbo
+Link en bio: https://linguaturbo.com/neerlandes.html?utm_source=instagram&utm_medium=social&utm_campaign=post

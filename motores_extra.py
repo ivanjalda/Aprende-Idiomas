@@ -797,7 +797,7 @@ def como_se_dice():
                 escribir(r_es, pagina_frase(gb, "es", c, d, p, otras, r_es, alt_es))
                 nuevas.append(r_es)
                 usadas.add(r_es)
-            registro.append({"k": k, "lang": c, "w": p["w"], "en": r_en, "es": r_es})
+            registro.append({"k": k, "lang": c, "w": p["w"], "en": r_en, "es": r_es, "en": bool(r_en)})
             hechas.add(k)
         indice_say(gb, registro, idiomas)
     finally:
@@ -810,7 +810,7 @@ def como_se_dice():
               {"nuevas_hoy": len(nuevas) + ya_hoy, "nuevas_en_esta_ejecucion": len(nuevas), "maximo_por_dia": maximo,
                "creadas_en_el_dia": {"fecha": str(hoy()), "n": len(nuevas) + ya_hoy},
                "pendientes_por_crear": pendientes, "anadidas_al_sitemap": en_mapa, "nuevas": prev_nuevas + nuevas,
-               "paginas": registro,
+               "paginas": [{"k": r["k"], "lang": r["lang"], "w": r["w"], "en": r.get("en"), "es": r.get("es"), "en": bool(r.get("en"))} for r in registro],
                "indices": ["guides/say/index.html", "guias/decir/index.html"]})
     return 0
 
@@ -963,7 +963,7 @@ GENERAL = [("DejaVuSans-Bold.ttf", 0), ("LiberationSans-Bold.ttf", 0), ("FreeSan
 
 
 def _tofu(fuente, texto):
-    nada = bytes(fuente.getmask("￿"))
+    nada = bytes(fuente.getmask(""))
     for ch in texto:
         if ch.isspace() or ch in "‌‍":
             continue

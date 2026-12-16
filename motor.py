@@ -109,6 +109,8 @@ def contenido_del_dia(idiomas, tecnicas, hoy):
         p = elegir(idiomas[cc].get("phrases", []) + idiomas[cc].get("verbs", []), cc + str(hoy))
         if p:
             palabras[cc] = {"w": p.get("w"), "pron": p.get("pron", ""), "es": p.get("es"), "en": p.get("en")}
+            if p.get("pron_en"):
+                palabras[cc]["pron_en"] = p["pron_en"]  # pronunciacion para angloparlantes (web en ingles)
     pildora = {
         "idioma": c, "flag": L.get("flag"), "nombre": L.get("name"),
         "verbo": verbo, "frase": frase, "truco": truco,
@@ -191,7 +193,7 @@ def tema_del_dia(hoy, pildora, palabras, idiomas):
         q = (r.get("preguntas") or [None])[0]
         if q:
             es = "🏆 Reto del día %s: ¿qué significa «%s» (%s)? Responde en comentarios; mañana la solución." % (r.get("flag", ""), q.get("w"), q.get("pron", ""))
-            en = "🏆 Daily challenge %s: what does «%s» (%s) mean? Answer in the comments; solution tomorrow." % (r.get("flag", ""), q.get("w"), q.get("pron", ""))
+            en = "🏆 Daily challenge %s: what does «%s» (%s) mean? Answer in the comments; solution tomorrow." % (r.get("flag", ""), q.get("w"), q.get("pron_en") or q.get("pron", ""))
             enl_es, enl_en = WEB + "?lang=es", WEB + "?lang=en"
     elif tema == "pensar":
         m = (leer("metodo_cerebro.json", {}) or {}).get("pensar", [])
@@ -437,8 +439,11 @@ def reto_del_dia(idiomas, hoy):
                 vistos.add(o.get("w"))
                 ops.append(o)
         ops.sort(key=lambda o: hashlib.md5((o.get("w", "") + str(hoy)).encode()).hexdigest())
-        preguntas.append({"w": ok.get("w"), "pron": ok.get("pron", ""),
-                          "opciones": [{"es": o.get("es"), "en": o.get("en"), "ok": o is ok} for o in ops]})
+        q = {"w": ok.get("w"), "pron": ok.get("pron", ""),
+             "opciones": [{"es": o.get("es"), "en": o.get("en"), "ok": o is ok} for o in ops]}
+        if ok.get("pron_en"):
+            q["pron_en"] = ok["pron_en"]  # pronunciacion para angloparlantes (web en ingles)
+        preguntas.append(q)
     return {"fecha": str(hoy), "idioma": c, "flag": L.get("flag"), "nombre": L.get("name"), "preguntas": preguntas}
 
 

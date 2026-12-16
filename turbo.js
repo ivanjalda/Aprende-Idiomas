@@ -518,10 +518,12 @@ const HIST = [];
 
 /* Preguntas frecuentes de la portada (las añade el motor 5 en index.html): solo en Inicio y en el idioma elegido */
 function faqPortada() {
-  const s = document.getElementById("faq"); if (!s) return;
   const r = (location.hash.slice(1) || "inicio").split("/")[0];
-  s.style.display = r === "inicio" ? "" : "none";
-  s.querySelectorAll("[lang]").forEach(d => { d.style.display = d.getAttribute("lang") === (L === "es" ? "es" : "en") ? "" : "none"; });
+  ["faq", "ventajas"].forEach(id => {
+    const s = document.getElementById(id); if (!s) return;
+    s.style.display = r === "inicio" ? "" : "none";
+    s.querySelectorAll("[lang]").forEach(d => { d.style.display = d.getAttribute("lang") === (L === "es" ? "es" : "en") ? "" : "none"; });
+  });
 }
 window.addEventListener("hashchange", () => setTimeout(faqPortada, 0));
 (function () { const _r = ruta; ruta = function () { const x = _r.apply(this, arguments); setTimeout(faqPortada, 0); return x; }; })();

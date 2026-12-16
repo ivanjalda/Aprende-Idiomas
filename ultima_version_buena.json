@@ -297,6 +297,36 @@
     "pron": "ai níid jelp",
     "es": "Necesito ayuda",
     "en": "I need help"
+   },
+   {
+    "w": "Could you please ring that up?",
+    "pron": "Cud iu plis ring dat ap?",
+    "es": "¿Podría cobrarme esto, por favor?",
+    "en": "Could you please ring that up?"
+   },
+   {
+    "w": "I'd like to book a table for two, please.",
+    "pron": "Aid laik tu buk a teibl for tu, plis.",
+    "es": "Me gustaría reservar una mesa para dos, por favor.",
+    "en": "I'd like to book a table for two, please."
+   },
+   {
+    "w": "Are you still working on this project?",
+    "pron": "Ar iu stil workin on dis proyect?",
+    "es": "¿Sigues trabajando en este proyecto?",
+    "en": "Are you still working on this project?"
+   },
+   {
+    "w": "I've been feeling a bit under the weather.",
+    "pron": "Aiv bin filin a bit ander de weder.",
+    "es": "He estado sintiéndome un poco mal de salud.",
+    "en": "I've been feeling a bit under the weather."
+   },
+   {
+    "w": "Let's catch up over the weekend.",
+    "pron": "Lets catch ap ouver de wikend.",
+    "es": "Pongámonos al día el fin de semana.",
+    "en": "Let's catch up over the weekend."
    }
   ],
   "patterns": [

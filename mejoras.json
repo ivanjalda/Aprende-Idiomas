@@ -1,7 +1,10 @@
 {
  "fecha": "2026-12-16",
  "ideas": [
-  "Ampliar las frases de Inglés (ahora 20)",
+  "Convertir los artículos del blog más leídos sobre exámenes oficiales en guías PDF descargables a cambio de registrarse en el plan gratuito.",
+  "Lanzar una campaña relámpago por email ofreciendo 7 días de Premium gratis a los usuarios actuales que inviten a un amigo a crear su cuenta.",
+  "Crear un \"Reto de 5 días\" en redes sociales usando el entrenador interactivo que requiera registro gratuito para guardar el progreso y ver los resultados.",
+  "Ampliar las frases de Inglés (ahora 25)",
   "Ampliar las frases de Español (ahora 20)",
   "Ampliar las frases de Francés (ahora 20)",
   "Ampliar las frases de Alemán (ahora 20)",
@@ -9,12 +12,17 @@
   "Ampliar las frases de Portugués (ahora 20)",
   "Ampliar las frases de Chino mandarín (ahora 20)",
   "Ampliar las frases de Japonés (ahora 20)",
-  "Ampliar las frases de Coreano (ahora 20)",
-  "Ampliar las frases de Árabe (estándar moderno) (ahora 20)",
-  "Ampliar las frases de Ruso (ahora 20)",
-  "Ampliar las frases de Hindi (ahora 20)"
+  "Ampliar las frases de Coreano (ahora 20)"
  ],
  "hechas": [
+  {
+   "fecha": "2026-12-16",
+   "hecho": [
+    "5 frases nuevas de Inglés",
+    "Reto del día nuevo (5 preguntas)",
+    "Artículo nuevo escrito por IA"
+   ]
+  },
   {
    "fecha": "2026-12-16",
    "hecho": [
@@ -173,12 +181,6 @@
   },
   {
    "fecha": "2026-12-07",
-   "hecho": [
-    "Reto del día nuevo (5 preguntas)"
-   ]
-  },
-  {
-   "fecha": "2026-12-06",
    "hecho": [
     "Reto del día nuevo (5 preguntas)"
    ]
@@ -388,6 +390,10 @@
   {
    "fecha": "2026-12-16",
    "articulos": 18
+  },
+  {
+   "fecha": "2026-12-16",
+   "articulos": 19
   }
  ]
 }

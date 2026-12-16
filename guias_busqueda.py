@@ -256,18 +256,32 @@ def paginas_examen(examenes, salida):
             nom = EN_NOMBRE.get(e["id"], e["nombre"]) if ui == "en" else e["nombre"]
             org = EN_ORG.get(e["id"], e.get("organismo", "")) if ui == "en" else e.get("organismo", "")
             if ui == "en":
-                titulo = "%s: Format, Scoring, Tips & 4-Week Study Plan" % nom
-                desc = "Everything about the %s by %s: each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass." % (nom, org)
-                h1 = "%s: complete guide" % nom
+                titulo = "%s Preparation: 4-Week Study Plan, Format, Scoring & Tips" % nom
+                desc = "How to prepare for the %s by %s: each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass." % (nom, org)
+                h1 = "%s preparation: complete guide" % nom
             else:
-                titulo = "%s: estructura, puntuación, consejos y plan de 4 semanas" % nom
-                desc = "Todo sobre el %s de %s: cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 semanas para aprobar." % (nom, e.get("organismo", ""))
-                h1 = "%s: guía completa" % nom
+                titulo = "Preparación del %s: plan de 4 semanas, partes, puntuación y consejos" % nom
+                desc = "Cómo preparar el %s de %s: cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 semanas para aprobar." % (nom, e.get("organismo", ""))
+                h1 = "Preparación del %s: guía completa" % nom
             P = lambda o: (o or {}).get(ui, "")
             partes = e.get("partes", [])
             cuerpo = '<div class="card"><p>%s</p><div class="facts">%s%s</div></div>' % (h(P(e.get("para_quien"))),
                 ('<span class="tag">⏱️ %s: %d min</span>' % ("Duration" if ui == "en" else "Duración", e["duracion_min"])) if e.get("duracion_min") else "",
                 ('<span class="tag">🎯 %s</span>' % h(P(e.get("puntuacion")))) if e.get("puntuacion") else "")
+            app = "../?lang=en" if ui == "en" else "../?lang=es"
+            sim = "#simulacro/%s" % e["idioma"] if e.get("idioma") else "#simulacro"
+            if ui == "en":
+                cuerpo += ('<div class="card" style="border-color:var(--pri)"><h2>🎯 Prepare for the %s free</h2><p>Free forever: the timed practice test, '
+                           'a smart trainer with spaced review, key verbs and phrases with audio and official exam summaries. No card needed.</p>'
+                           '<p class="muted">Premium adds a study plan for your exam, PDF guides, our own audio and a personal Telegram.</p>'
+                           '<a class="btn pri" href="%s%s">⏱️ Take the timed practice test</a> <a class="btn" href="%s#cuenta">Create my free account</a> '
+                           '<a class="btn" href="%s#premium">⭐ See Premium</a></div>') % (h(nom), app, sim, app, app)
+            else:
+                cuerpo += ('<div class="card" style="border-color:var(--pri)"><h2>🎯 Prepara el %s gratis</h2><p>Gratis para siempre: test con reloj, '
+                           'entrenador con repaso inteligente, verbos y frases clave con audio y resúmenes de exámenes oficiales. Sin tarjeta.</p>'
+                           '<p class="muted">Premium añade plan para tu examen, guías PDF, audios propios y Telegram personal.</p>'
+                           '<a class="btn pri" href="%s%s">⏱️ Hacer el test con reloj</a> <a class="btn" href="%s#cuenta">Crear mi cuenta gratis</a> '
+                           '<a class="btn" href="%s#premium">⭐ Ver Premium</a></div>') % (h(nom), app, sim, app, app)
             cuerpo += '<div class="card"><h2>%s</h2>%s</div>' % ("Exam parts and official weight" if ui == "en" else "Partes del examen y peso oficial",
                 tabla([(P(p.get("nombre")), ("%d%%" % p["peso"]) if p.get("peso") else "—", p.get("minutos") or "—", P(p.get("tareas"))) for p in partes],
                       ["Part", "Weight", "Min", "Tasks"] if ui == "en" else ["Parte", "Peso", "Min", "Tareas"]))
@@ -277,7 +291,7 @@ def paginas_examen(examenes, salida):
                     cuerpo += '<div class="card"><h2>%s</h2><ul>%s</ul></div>' % (tit[0] if ui == "en" else tit[1], "".join("<li>%s</li>" % h(x) for x in lst))
             plan = (e.get("plan_4_semanas") or {}).get(ui, [])
             if plan:
-                cuerpo += '<div class="card"><h2>%s</h2><ol>%s</ol></div>' % ("4-week study plan" if ui == "en" else "Plan de estudio de 4 semanas", "".join("<li>%s</li>" % h(x) for x in plan))
+                cuerpo += '<div class="card"><h2>%s</h2><ol>%s</ol></div>' % ("4-week preparation plan" if ui == "en" else "Plan de preparación de 4 semanas", "".join("<li>%s</li>" % h(x) for x in plan))
             cuerpo += '<p class="muted">%s <a href="%s" rel="noopener">%s</a>.</p>' % ("Source:" if ui == "en" else "Fuente:", h(e.get("url", "")), h(org))
             faqs = []
             if e.get("duracion_min"):
@@ -344,6 +358,55 @@ def paginas_temas(langs, examenes, metodo, salida):
                  else "IELTS Academic frente al nuevo TOEFL iBT: formato, duración, puntuación y quién acepta cada uno, con fuentes oficiales."),
                 "IELTS vs TOEFL" if ui == "en" else "IELTS o TOEFL", cuerpo, faqs, alterna=alt))
             out[ui].append((ruta, "IELTS vs TOEFL" if ui == "en" else "IELTS o TOEFL"))
+    # Cómo aprender idiomas: técnicas reales de tecnicas.json y la rutina y consejos de metodo_cerebro.json
+    tecnicas = leer("tecnicas.json", []) or []
+    if tecnicas and metodo.get("rutina"):
+        r_en, r_es = "guides/how-to-learn-a-language.html", "guias/como-aprender-idiomas.html"
+        for ui in ("en", "es"):
+            P = lambda o: (o or {}).get(ui, "")
+            es = ui == "es"
+            app = "../?lang=es" if es else "../?lang=en"
+            ruta, alt = (r_es, r_en) if es else (r_en, r_es)
+            n = len(tecnicas)
+            rut = metodo["rutina"]
+            nombres = (("directo", "Mínimo eficaz", "Minimum effective dose"), ("lento", "Poco tiempo", "Little time"),
+                       ("medio", "Ritmo medio", "Steady pace"), ("rapido", "Ritmo intensivo", "Intensive pace"))
+            cuerpo = '<div class="card" style="border-color:var(--pri)"><h2>%s</h2><p>%s</p><a class="btn pri" href="%s#cuenta">%s</a> <a class="btn" href="%s#simulacro">⏱️ %s</a> <a class="btn" href="%s#premium">⭐ %s</a></div>' % (
+                "🚀 Empieza gratis hoy" if es else "🚀 Start free today",
+                ("Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta." if es
+                 else "Free forever: all 15 languages, daily challenges with streaks, a smart trainer with spaced review, a timed test and official exam summaries. No card needed."),
+                app, "Crear mi cuenta gratis" if es else "Create my free account", app, "Hacer el test con reloj" if es else "Take the timed test",
+                app, "Ver Premium" if es else "See Premium")
+            cuerpo += '<div class="card"><h2>%s</h2><p class="muted">%s</p><ul>%s</ul></div>' % (
+                "Tu rutina diaria según el tiempo que tienes" if es else "Your daily routine, based on the time you have",
+                "Elige el ritmo que puedas mantener: lo que más cuenta es no romper la racha." if es else "Pick the pace you can keep: what matters most is not breaking the streak.",
+                "".join("<li><b>%s.</b> %s</li>" % (h(a if es else b), h(P(rut.get(k)))) for k, a, b in nombres if P(rut.get(k))))
+            cuerpo += '<h2 class="sec">%s</h2>' % (("🧠 Las %d técnicas que usamos (y por qué funcionan)" % n) if es else ("🧠 The %d techniques we use (and why they work)" % n))
+            cuerpo += "".join('<div class="card"><h3>%s %s</h3><p>%s</p><ol>%s</ol><p class="muted">%s %s</p></div>' % (
+                x.get("icono", ""), h(P(x.get("titulo"))), h(P(x.get("resumen"))), "".join("<li>%s</li>" % h(z) for z in (x.get("pasos") or {}).get(ui, [])),
+                "🔬" , h(P(x.get("ciencia")))) for x in tecnicas)
+            if metodo.get("poliglota"):
+                cuerpo += '<div class="card"><h2>%s</h2><ul>%s</ul></div>' % ("Si aprendes varios idiomas a la vez" if es else "If you learn several languages at once",
+                    "".join("<li><b>%s %s.</b> %s</li>" % (x.get("icono", ""), h(P(x.get("titulo"))), h(P(x.get("resumen")))) for x in metodo["poliglota"]))
+            cuerpo += '<div class="card"><h2>%s</h2><p>%s</p></div>' % ("Sigue leyendo" if es else "Keep reading", (
+                '<a href="pensar-en-otro-idioma.html">Cómo pensar en otro idioma</a> · <a href="idiomas-mas-faciles.html">Idiomas más fáciles de aprender</a> · <a href="ielts-o-toefl.html">IELTS o TOEFL</a> · <a href="index.html">Todas las guías</a>' if es else
+                '<a href="how-to-think-in-another-language.html">How to think in another language</a> · <a href="easiest-languages-to-learn.html">Easiest languages to learn</a> · <a href="ielts-vs-toefl.html">IELTS vs TOEFL</a> · <a href="index.html">All guides</a>'))
+            t_sr = next((x for x in tecnicas if x.get("id") == "repeticion-espaciada"), tecnicas[0])
+            faqs = [(("¿Cuál es la mejor forma de aprender un idioma?" if es else "What is the best way to learn a language?"),
+                     ("Combinar repaso espaciado, recuerdo activo, lo más usado primero y hablar desde el primer día, poco cada día. %s" % P(rut.get("directo"))) if es else
+                     ("Combine spaced review, active recall, the most frequent words first and speaking from day one, a little every day. %s" % P(rut.get("directo")))),
+                    (("¿Cuánto tiempo al día hay que estudiar?" if es else "How much time a day should I study?"),
+                     " ".join("%s: %s" % ((a if es else b), P(rut.get(k)).split(":")[0]) for k, a, b in nombres if P(rut.get(k))) + "."),
+                    (("¿Qué es la repetición espaciada?" if es else "What is spaced repetition?"), "%s %s" % (P(t_sr.get("resumen")), P(t_sr.get("ciencia")))),
+                    (("¿LinguaTurbo es gratis?" if es else "Is LinguaTurbo free?"),
+                     ("Sí. Los 15 idiomas, los retos diarios, el entrenador y los resúmenes de exámenes son gratis. Premium (próximamente) añade guías PDF, audios propios y Telegram personal." if es else
+                      "Yes. All 15 languages, daily challenges, the trainer and exam summaries are free. Premium (coming soon) adds downloadable PDF guides, our own audio and a personal Telegram."))]
+            open(os.path.join(salida, ruta), "w", encoding="utf-8").write(pagina(ui, ruta,
+                ("Cómo aprender idiomas: %d técnicas con base científica y tu rutina diaria" % n) if es else ("How to Learn a Language: %d Science-Backed Techniques and a Daily Routine" % n),
+                ("Cómo aprender un idioma rápido y gratis: %d técnicas que funcionan (repetición espaciada, recuerdo activo, shadowing…), una rutina de 10 a 90 minutos y consejos para varios idiomas." % n) if es else
+                ("How to learn a language fast and free: %d techniques that work (spaced repetition, active recall, shadowing…), a 10 to 90-minute daily routine and tips for several languages." % n),
+                "Cómo aprender idiomas" if es else "How to learn a language", cuerpo, faqs, alterna=alt))
+            out[ui].append((ruta, "Cómo aprender idiomas" if es else "How to learn a language"))
     # Pensar en otro idioma
     if metodo.get("pensar"):
         for ui in ("en", "es"):
@@ -375,8 +438,8 @@ def main():
     metodo = leer("metodo_cerebro.json", {}) or {}
     for carpeta in ("guides", "guias"):
         os.makedirs(os.path.join(AQUI, carpeta), exist_ok=True)
-    LATERAL["en"] = '<div class="card"><h3>📑 Popular guides</h3><p><a href="../guides/toefl-ibt.html">TOEFL 2026</a><br><a href="../guides/ielts-vs-toefl.html">IELTS vs TOEFL</a><br><a href="../guides/learn-spanish.html">Learn Spanish fast</a><br><a href="../guides/easiest-languages-to-learn.html">Easiest languages</a></p></div>'
-    LATERAL["es"] = '<div class="card"><h3>📑 Guías más vistas</h3><p><a href="../guias/eoi-certificado.html">Certificado EOI</a><br><a href="../guias/cambridge-b2-first.html">Cambridge B2 First</a><br><a href="../guias/ielts-o-toefl.html">IELTS o TOEFL</a><br><a href="../guias/idiomas-mas-faciles.html">Idiomas más fáciles</a></p></div>'
+    LATERAL["en"] = '<div class="card"><h3>📑 Popular guides</h3><p><a href="../guides/toefl-ibt.html">TOEFL 2026</a><br><a href="../guides/ielts-vs-toefl.html">IELTS vs TOEFL</a><br><a href="../guides/learn-spanish.html">Learn Spanish fast</a><br><a href="../guides/easiest-languages-to-learn.html">Easiest languages</a><br><a href="../guides/how-to-learn-a-language.html">How to learn a language</a></p></div>'
+    LATERAL["es"] = '<div class="card"><h3>📑 Guías más vistas</h3><p><a href="../guias/eoi-certificado.html">Certificado EOI</a><br><a href="../guias/cambridge-b2-first.html">Cambridge B2 First</a><br><a href="../guias/ielts-o-toefl.html">IELTS o TOEFL</a><br><a href="../guias/idiomas-mas-faciles.html">Idiomas más fáciles</a><br><a href="../guias/como-aprender-idiomas.html">Cómo aprender idiomas</a></p></div>'
     idiomas_en = list(paginas_idioma(langs, AQUI))
     exam = paginas_examen(examenes, AQUI)
     temas = paginas_temas(langs, examenes, metodo, AQUI)

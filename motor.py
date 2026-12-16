@@ -447,22 +447,33 @@ def reto_del_dia(idiomas, hoy):
     return {"fecha": str(hoy), "idioma": c, "flag": L.get("flag"), "nombre": L.get("name"), "preguntas": preguntas}
 
 
+# Modelos de Gemini en orden (Google retira modelos para cuentas nuevas: 404). GEMINI_MODELS (separados por comas) los cambia.
+MODELOS_GEMINI = ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"]
+
+
 def gemini(prompt):
     """Opcional y gratis: si existe el secreto GEMINI_API_KEY, Gemini escribe contenido nuevo cada dia."""
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         return None
-    modelo = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-    url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s" % (modelo, key)
     cuerpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode()
-    try:
-        req = urllib.request.Request(url, data=cuerpo, headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=90) as r:
-            d = json.loads(r.read().decode())
-        return d["candidates"][0]["content"]["parts"][0]["text"]
-    except Exception as ex:
-        print("Gemini: sin respuesta (%s)" % ex.__class__.__name__)
-        return None
+    for modelo in list(dict.fromkeys([m.strip() for m in [os.environ.get("GEMINI_MODEL", "")] + os.environ.get("GEMINI_MODELS", "").split(",") if m.strip()]
+                         + MODELOS_GEMINI)):
+        url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s" % (modelo, key)
+        try:
+            req = urllib.request.Request(url, data=cuerpo, headers={"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                d = json.loads(r.read().decode())
+            return d["candidates"][0]["content"]["parts"][0]["text"]
+        except urllib.error.HTTPError as ex:
+            print("Gemini %s: HTTP %s" % (modelo, ex.code))
+            if ex.code in (400, 403, 404, 429, 500, 503):
+                continue  # modelo retirado, sin cuota u ocupado: el siguiente
+            return None
+        except Exception as ex:
+            print("Gemini: sin respuesta (%s)" % ex.__class__.__name__)
+            return None
+    return None
 
 
 def crecer_contenido(idiomas, hoy):

@@ -110,5 +110,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "2026-12-17",
+  "origen": null,
+  "fecha": "2026-12-17",
+  "es": "🧠 Piensa en el idioma: Diario de emociones. Escribe cada noche 3 frases sobre cómo te sientes y por qué. Las emociones ayudan a que las palabras se queden.\n\nhttps://linguaturbo.com/guias/pensar-en-otro-idioma.html?utm_source=redes&utm_campaign=2026-12-17",
+  "en": "🧠 Think in the language: Emotional journal. Each night, write 3 sentences about how you feel and why. Emotions help words stick.\n\nhttps://linguaturbo.com/guides/how-to-think-in-another-language.html?utm_source=redes&utm_campaign=2026-12-17",
+  "gancho": "numero",
+  "hora_utc": 12,
+  "salir_a": "2026-12-17T12:28+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]

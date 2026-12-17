@@ -10,7 +10,7 @@
    "idioma": "es",
    "k": "cómo aprender idiomas",
    "mejor": 1.0,
-   "pagina": "guias/como-aprender-idiomas.html"
+   "pagina": "turco.html"
   },
   {
    "idioma": "es",
@@ -29,6 +29,24 @@
    "k": "examen DELE",
    "mejor": 1.0,
    "pagina": "guias/dele-b2.html"
+  },
+  {
+   "idioma": "es",
+   "k": "frases más usadas en inglés",
+   "mejor": 1.0,
+   "pagina": "ingles.html"
+  },
+  {
+   "idioma": "es",
+   "k": "aprender francés desde cero",
+   "mejor": 1.0,
+   "pagina": "frances.html"
+  },
+  {
+   "idioma": "es",
+   "k": "aprender alemán para principiantes",
+   "mejor": 1.0,
+   "pagina": "aleman.html"
   },
   {
    "idioma": "es",
@@ -75,8 +93,20 @@
   {
    "idioma": "en",
    "k": "most used spanish phrases",
-   "mejor": 0.75,
-   "pagina": "guides/free-pdfs/index.html"
+   "mejor": 1.0,
+   "pagina": "guides/learn-spanish.html"
+  },
+  {
+   "idioma": "en",
+   "k": "learn french from scratch",
+   "mejor": 1.0,
+   "pagina": "guides/learn-french.html"
+  },
+  {
+   "idioma": "en",
+   "k": "learn german for beginners",
+   "mejor": 1.0,
+   "pagina": "guides/learn-german.html"
   },
   {
    "idioma": "en",
@@ -91,36 +121,5 @@
    "pagina": "guides/how-to-think-in-another-language.html"
   }
  ],
- "gaps": [
-  {
-   "idioma": "es",
-   "k": "frases más usadas en inglés",
-   "mejor": 0.6666666666666666,
-   "pagina": "ingles.html"
-  },
-  {
-   "idioma": "es",
-   "k": "aprender francés desde cero",
-   "mejor": 0.5,
-   "pagina": "frances.html"
-  },
-  {
-   "idioma": "es",
-   "k": "aprender alemán para principiantes",
-   "mejor": 0.6666666666666666,
-   "pagina": "aleman.html"
-  },
-  {
-   "idioma": "en",
-   "k": "learn french from scratch",
-   "mejor": 0.6666666666666666,
-   "pagina": "guides/learn-french.html"
-  },
-  {
-   "idioma": "en",
-   "k": "learn german for beginners",
-   "mejor": 0.6666666666666666,
-   "pagina": "guides/learn-german.html"
-  }
- ]
+ "gaps": []
 }

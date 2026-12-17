@@ -1,12 +1,11 @@
 # Búsquedas de compra y comparación sin respuesta en la web
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 - aprender inglés rápido: ¿cuál es la mejor opción?
 - aprender inglés rápido: errores comunes
-- cómo aprender idiomas: ¿cuánto cuesta?
 - cómo aprender idiomas: errores comunes
 - examen TOEFL 2026: ¿cuánto cuesta?
 - examen TOEFL 2026: ¿cuál es la mejor opción?
@@ -14,18 +13,12 @@
 - IELTS preparación: ¿cuál es la mejor opción?
 - examen DELE: ¿cuánto cuesta?
 - examen DELE: ¿cuál es la mejor opción?
-- frases más usadas en inglés: ¿cuánto cuesta?
 - frases más usadas en inglés: ¿cuál es la mejor opción?
 - frases más usadas en inglés: errores comunes
-- frases más usadas en inglés: guía paso a paso
-- aprender francés desde cero: ¿cuánto cuesta?
 - aprender francés desde cero: ¿cuál es la mejor opción?
 - aprender francés desde cero: errores comunes
-- aprender francés desde cero: guía paso a paso
-- aprender alemán para principiantes: ¿cuánto cuesta?
 - aprender alemán para principiantes: ¿cuál es la mejor opción?
 - aprender alemán para principiantes: errores comunes
-- aprender alemán para principiantes: guía paso a paso
 - aprender japonés: ¿cuál es la mejor opción?
 - aprender japonés: errores comunes
 - cómo pensar en otro idioma: errores comunes
@@ -44,7 +37,6 @@
 - DELE exam: how much does it cost?
 - DELE exam: what is the best option?
 - DELE exam: step-by-step guide
-- most used spanish phrases: how much does it cost?
 - most used spanish phrases: what is the best option?
 - most used spanish phrases: common mistakes
 - most used spanish phrases: step-by-step guide

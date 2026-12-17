@@ -1,3 +1,20 @@
 {
- "pares": []
+ "pares": [
+  [
+   "guias/ap-german-language-and-culture.html",
+   "guias/ap-italian-language-and-culture.html"
+  ],
+  [
+   "guides/ap-french-language-and-culture.html",
+   "guides/ap-german-language-and-culture.html"
+  ],
+  [
+   "guides/ap-french-language-and-culture.html",
+   "guides/ap-italian-language-and-culture.html"
+  ],
+  [
+   "guides/ap-german-language-and-culture.html",
+   "guides/ap-italian-language-and-culture.html"
+  ]
+ ]
 }

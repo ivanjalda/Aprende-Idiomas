@@ -1,30 +1,30 @@
 # Respuestas para foros
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Reglas: responder primero con valor, avisar de que somos de la marca, enlazar solo si encaja y la norma del foro lo permite. Nada automático.
 
-## ¿Cuánto dura el CILS UNO-B1?
+## ¿Cuánto dura el B2 First (FCE)?
 Dónde: r/languagelearning (leer normas), r/Spanish, Quora (idiomas)
-Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/cils-uno-b1.html».
+Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/cambridge-b2-first.html».
 
-## ¿Cómo se puntúa el CILS UNO-B1?
+## ¿Cómo se puntúa el B2 First (FCE)?
 Dónde: r/languagelearning (leer normas), r/Spanish, Quora (idiomas)
-Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/cils-uno-b1.html».
+Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/cambridge-b2-first.html».
 
-## ¿Qué partes tiene el CILS UNO-B1?
+## ¿Qué partes tiene el B2 First (FCE)?
 Dónde: r/languagelearning (leer normas), r/Spanish, Quora (idiomas)
-Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/cils-uno-b1.html».
+Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/cambridge-b2-first.html».
 
-## ¿Cuál es la mejor forma de aprender un idioma?
+## ¿Cuánto dura el C1 Advanced (CAE)?
 Dónde: r/languagelearning (leer normas), r/Spanish, Quora (idiomas)
-Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/como-aprender-idiomas.html».
+Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/cambridge-c1-advanced.html».
 
-## ¿Cuánto tiempo al día hay que estudiar?
+## ¿Cómo se puntúa el C1 Advanced (CAE)?
 Dónde: r/languagelearning (leer normas), r/Spanish, Quora (idiomas)
-Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/como-aprender-idiomas.html».
+Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/cambridge-c1-advanced.html».
 
-## ¿Qué es la repetición espaciada?
+## ¿Qué partes tiene el C1 Advanced (CAE)?
 Dónde: r/languagelearning (leer normas), r/Spanish, Quora (idiomas)
-Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/como-aprender-idiomas.html».
+Respuesta: (1) responde la duda en 3-4 frases con lo que dice la página; (2) «Soy parte del equipo de LinguaTurbo; lo explicamos con más detalle aquí: https://linguaturbo.com/guias/cambridge-c1-advanced.html».
 

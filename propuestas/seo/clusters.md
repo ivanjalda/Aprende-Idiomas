@@ -1,44 +1,44 @@
 # Grupos de contenido
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## ejemplos (60 páginas)
-Eje sugerido: guias/estructuras/c-e-ci-sono-en-italiano.html
+## ejemplos (75 páginas)
+Eje sugerido: guias/estructuras/hay-no-hay-tengo-no-tengo-n-en-coreano.html
 
-## examples (60 páginas)
-Eje sugerido: guides/patterns/c-e-ci-sono-in-italian.html
+## examples (75 páginas)
+Eje sugerido: guides/patterns/i-need-want-literally-to-me-is-in-hindi.html
 
-## significado (40 páginas)
-Eje sugerido: guias/verbos/haber-estar-personas-y-animales-en-japones.html
+## significado (50 páginas)
+Eje sugerido: guias/verbos/convertirse-en-llegar-a-ser-en-japones.html
 
-## pronunciación (40 páginas)
-Eje sugerido: guias/verbos/haber-estar-personas-y-animales-en-japones.html
+## pronunciación (50 páginas)
+Eje sugerido: guias/verbos/convertirse-en-llegar-a-ser-en-japones.html
 
-## meaning (40 páginas)
-Eje sugerido: guides/verbs/be-at-in-in-mandarin-chinese.html
+## meaning (50 páginas)
+Eje sugerido: guides/verbs/become-in-japanese.html
 
-## pronunciation (40 páginas)
-Eje sugerido: guides/verbs/be-at-in-in-mandarin-chinese.html
+## pronunciation (50 páginas)
+Eje sugerido: guides/verbs/become-in-japanese.html
 
-## grammar (21 páginas)
+## grammar (26 páginas)
 Eje sugerido: guides/patterns/index.html
 
-## hindi (20 páginas)
+## estructura (25 páginas)
+Eje sugerido: guias/estructuras/hay-no-hay-tengo-no-tengo-n-en-coreano.html
+
+## gramatical (25 páginas)
+Eje sugerido: guias/estructuras/hay-no-hay-tengo-no-tengo-n-en-coreano.html
+
+## pattern (25 páginas)
+Eje sugerido: guides/patterns/i-need-want-literally-to-me-is-in-hindi.html
+
+## language (24 páginas)
+Eje sugerido: guides/how-to-learn-a-language.html
+
+## hindi (22 páginas)
 Eje sugerido: hindi.html
-
-## estructura (20 páginas)
-Eje sugerido: guias/estructuras/c-e-ci-sono-en-italiano.html
-
-## gramatical (20 páginas)
-Eje sugerido: guias/estructuras/c-e-ci-sono-en-italiano.html
-
-## pattern (20 páginas)
-Eje sugerido: guides/patterns/c-e-ci-sono-in-italian.html
-
-## gratis (18 páginas)
-Eje sugerido: guias/index.html
 
 ## Páginas huérfanas (0)
 

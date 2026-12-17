@@ -1,7 +1,7 @@
 {
  "aceptadas": [],
  "estado": "14 propuestas",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "huecos": [],
  "propuestas": [
   {
@@ -151,14 +151,14 @@
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q18_contenido_duplicado",
+   "motor": "q21_correo_marca",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q21_correo_marca",
+   "motor": "q22_legal_avisos",
    "nota": 40.0,
    "tipo": "reemplazo"
   }

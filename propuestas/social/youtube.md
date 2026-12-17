@@ -1,62 +1,58 @@
 # YouTube
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## B2 First (FCE) vs TOEFL iBT (2026 format)
-B2 First (FCE) vs TOEFL iBT (2026 format): duration, parts, scoring and level, with official sources. Free English exam comparison.
+## する in Japanese: meaning, examples and pronunciation
+"する" is a key Japanese verb: it means "to do". See its pronunciation (su-ru), an example with translation and more Japanese verbs. Free with LinguaTurbo.
 
 Capítulos:
-00:00 Side by side
+00:00 Meaning
+02:00 Example
+04:00 More Japanese verbs
+06:00 Frequently asked questions
+
+Más: https://linguaturbo.com/guides/verbs/do-in-japanese.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## faire in French: meaning, examples and pronunciation
+"faire" is a key French verb: "to do / to make". See an example with translation and more French verbs. Free with LinguaTurbo.
+
+Capítulos:
+00:00 Meaning
+02:00 Example
+04:00 More French verbs
+06:00 Frequently asked questions
+
+Más: https://linguaturbo.com/guides/verbs/do-to-make-in-french.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## Numbers in Korean
+Learn the numbers 1 to 10 in Korean: 하나 / 일, 둘 / 이, 셋 / 삼, 넷 / 사.... Free with LinguaTurbo.
+
+Capítulos:
+00:00 1 to 10
 02:00 Frequently asked questions
 
-Más: https://linguaturbo.com/guides/compare/cambridge-b2-first-vs-toefl-ibt.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://linguaturbo.com/guides/numbers/numbers-in-korean.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Celpe-Bras preparation: complete guide
-How to prepare for the Celpe-Bras by Inep (Brazilian Ministry of Education): each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass.
-
-Capítulos:
-00:00 🎯 Prepare for the Celpe-Bras free
-02:00 Exam parts and official weight
-04:00 Tips to pass
-06:00 Common mistakes
-08:00 4-week preparation plan
-10:00 Frequently asked questions
-
-Más: https://linguaturbo.com/guides/celpe-bras.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## CILS UNO-B1 preparation: complete guide
-How to prepare for the CILS UNO-B1 by Università per Stranieri di Siena: each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass.
+## "A 是 B" in Mandarin Chinese: grammar pattern and examples
+A is B Example in Mandarin Chinese: 我是学生。(Wǒ shì xuésheng.) Free with LinguaTurbo.
 
 Capítulos:
-00:00 🎯 Prepare for the CILS UNO-B1 free
-02:00 Exam parts and official weight
-04:00 Tips to pass
-06:00 Common mistakes
-08:00 4-week preparation plan
-10:00 Frequently asked questions
+00:00 The pattern
+02:00 Example
+04:00 More Mandarin Chinese patterns
+06:00 Frequently asked questions
 
-Más: https://linguaturbo.com/guides/cils-uno-b1.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://linguaturbo.com/guides/patterns/a-is-b-in-mandarin-chinese.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Preparación del TOPIK II: guía completa
-Cómo preparar el TOPIK II de NIIED (Instituto Nacional de Educación Internacional, Corea): cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 semanas para aprobar.
+## "Я хочу + infinitivo" in Russian: grammar pattern and exam
+«I want to + verb». Example in Russian: Я хочу пить. Free with LinguaTurbo.
 
 Capítulos:
-00:00 🎯 Prepara el TOPIK II gratis
-02:00 Partes del examen y peso oficial
-04:00 Consejos para aprobar
-06:00 Errores típicos
-08:00 Plan de preparación de 4 semanas
-10:00 Preguntas frecuentes
+00:00 The pattern
+02:00 Example
+04:00 More Russian patterns
+06:00 Frequently asked questions
 
-Más: https://linguaturbo.com/guias/topik-ii.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## C1 Advanced (CAE) vs TOEFL iBT (formato 2026)
-C1 Advanced (CAE) vs TOEFL iBT (formato 2026): duración, partes, puntuación y nivel, con fuentes oficiales. Comparativa gratis de exámenes de inglés.
-
-Capítulos:
-00:00 Comparación
-02:00 Preguntas frecuentes
-
-Más: https://linguaturbo.com/guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://linguaturbo.com/guides/patterns/infinitivo-in-russian.html?utm_source=youtube&utm_medium=social&utm_campaign=video

@@ -1,61 +1,61 @@
 # Instagram (7 días)
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Foto real con logo; sin renders.
 
-## Día 1 · B2 First (FCE) vs TOEFL iBT (2026 format)
-What almost nobody tells you about B2 First (FCE) vs TOEFL iBT (2026 format)
+## Día 1 · する in Japanese: meaning, examples and pronunciation
+What almost nobody tells you about する in Japanese: meaning, examples and pronunciation
 
-Carrusel: portada con logo + Side by side | Frequently asked questions | llamada a la acción.
-Texto: B2 First (FCE) vs TOEFL iBT (2026 format): duration, parts, scoring and level, with official sources. Free English exam comparison.
-#first #toefl #2026 #format #linguaturbo
-Link en bio: https://linguaturbo.com/guides/compare/cambridge-b2-first-vs-toefl-ibt.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Meaning | Example | More Japanese verbs | Frequently asked questions | llamada a la acción.
+Texto: "する" is a key Japanese verb: it means "to do". See its pronunciation (su-ru), an example with translation and more Japanese verbs. Free with LinguaTurbo.
+#japanese #meaning #examples #pronunciation #linguaturbo
+Link en bio: https://linguaturbo.com/guides/verbs/do-in-japanese.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 2 · Celpe-Bras preparation: complete guide
-3 mistakes with Celpe-Bras preparation: complete guide that cost you time
+## Día 2 · faire in French: meaning, examples and pronunciation
+3 mistakes with faire in French: meaning, examples and pronunciation that cost you time
 
-Carrusel: portada con logo + 🎯 Prepare for the Celpe-Bras free | Exam parts and official weight | Tips to pass | Common mistakes | 4-week preparation plan | llamada a la acción.
-Texto: How to prepare for the Celpe-Bras by Inep (Brazilian Ministry of Education): each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass.
-#celpe #bras #preparation #complete #guide #linguaturbo
-Link en bio: https://linguaturbo.com/guides/celpe-bras.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Meaning | Example | More French verbs | Frequently asked questions | llamada a la acción.
+Texto: "faire" is a key French verb: "to do / to make". See an example with translation and more French verbs. Free with LinguaTurbo.
+#faire #french #meaning #examples #pronunciation #linguaturbo
+Link en bio: https://linguaturbo.com/guides/verbs/do-to-make-in-french.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 3 · CILS UNO-B1 preparation: complete guide
-CILS UNO-B1 preparation: complete guide: explained in 30 seconds
+## Día 3 · Numbers in Korean
+Numbers in Korean: explained in 30 seconds
 
-Carrusel: portada con logo + 🎯 Prepare for the CILS UNO-B1 free | Exam parts and official weight | Tips to pass | Common mistakes | 4-week preparation plan | llamada a la acción.
-Texto: How to prepare for the CILS UNO-B1 by Università per Stranieri di Siena: each part and its official weight, timing, scoring, common mistakes and a 4-week plan to pass.
-#cils #preparation #complete #guide #linguaturbo
-Link en bio: https://linguaturbo.com/guides/cils-uno-b1.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + 1 to 10 | Frequently asked questions | llamada a la acción.
+Texto: Learn the numbers 1 to 10 in Korean: 하나 / 일, 둘 / 이, 셋 / 삼, 넷 / 사.... Free with LinguaTurbo.
+#numbers #korean #linguaturbo
+Link en bio: https://linguaturbo.com/guides/numbers/numbers-in-korean.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 4 · Preparación del TOPIK II: guía completa
-Si haces esto con Preparación del TOPIK II: guía completa, para ya
+## Día 4 · "A 是 B" in Mandarin Chinese: grammar pattern and examples
+If you do this with "A 是 B" in Mandarin Chinese: grammar pattern and examples, stop now
 
-Carrusel: portada con logo + 🎯 Prepara el TOPIK II gratis | Partes del examen y peso oficial | Consejos para aprobar | Errores típicos | Plan de preparación de 4 semanas | llamada a la acción.
-Texto: Cómo preparar el TOPIK II de NIIED (Instituto Nacional de Educación Internacional, Corea): cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 semanas para aprobar.
-#preparación #topik #guía #completa #linguaturbo
-Link en bio: https://linguaturbo.com/guias/topik-ii.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + The pattern | Example | More Mandarin Chinese patterns | Frequently asked questions | llamada a la acción.
+Texto: A is B Example in Mandarin Chinese: 我是学生。(Wǒ shì xuésheng.) Free with LinguaTurbo.
+#mandarin #chinese #grammar #pattern #examples #linguaturbo
+Link en bio: https://linguaturbo.com/guides/patterns/a-is-b-in-mandarin-chinese.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 5 · C1 Advanced (CAE) vs TOEFL iBT (formato 2026)
-La forma más sencilla de entender C1 Advanced (CAE) vs TOEFL iBT (formato 2026)
+## Día 5 · "Я хочу + infinitivo" in Russian: grammar pattern and examples
+The simplest way to understand "Я хочу + infinitivo" in Russian: grammar pattern and exampl
 
-Carrusel: portada con logo + Comparación | Preguntas frecuentes | llamada a la acción.
-Texto: C1 Advanced (CAE) vs TOEFL iBT (formato 2026): duración, partes, puntuación y nivel, con fuentes oficiales. Comparativa gratis de exámenes de inglés.
-#advanced #toefl #formato #2026 #linguaturbo
-Link en bio: https://linguaturbo.com/guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + The pattern | Example | More Russian patterns | Frequently asked questions | llamada a la acción.
+Texto: «I want to + verb». Example in Russian: Я хочу пить. Free with LinguaTurbo.
+#infinitivo #russian #grammar #pattern #examples #linguaturbo
+Link en bio: https://linguaturbo.com/guides/patterns/infinitivo-in-russian.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 6 · C1 Advanced (CAE) vs TOEFL iBT (2026 format)
-What almost nobody tells you about C1 Advanced (CAE) vs TOEFL iBT (2026 format)
+## Día 6 · "[N]이/가 있어요 / 없어요" in Korean: grammar pattern and examples
+What almost nobody tells you about "[N]이/가 있어요 / 없어요" in Korean: grammar pattern and examples
 
-Carrusel: portada con logo + Side by side | Frequently asked questions | llamada a la acción.
-Texto: C1 Advanced (CAE) vs TOEFL iBT (2026 format): duration, parts, scoring and level, with official sources. Free English exam comparison.
-#advanced #toefl #2026 #format #linguaturbo
-Link en bio: https://linguaturbo.com/guides/compare/cambridge-c1-advanced-vs-toefl-ibt.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + The pattern | Example | More Korean patterns | Frequently asked questions | llamada a la acción.
+Texto: There is / isn't; I have / don't have [N] Example in Korean: 질문이 있어요. (Jilmuni isseoyo.) Free with LinguaTurbo.
+#korean #grammar #pattern #examples #linguaturbo
+Link en bio: https://linguaturbo.com/guides/patterns/there-is-isn-t-i-have-don-t-have-n-in-korean.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 7 · DELE B2 vs SIELE Global
-3 mistakes with DELE B2 vs SIELE Global that cost you time
+## Día 7 · 이다 in Korean: meaning, examples and pronunciation
+3 mistakes with 이다 in Korean: meaning, examples and pronunciation that cost you time
 
-Carrusel: portada con logo + Side by side | Frequently asked questions | llamada a la acción.
-Texto: DELE B2 vs SIELE Global: duration, parts, scoring, level and who each one is for, with the official sources. A free Spanish exam comparison by LinguaTurbo.
-#dele #siele #global #linguaturbo
-Link en bio: https://linguaturbo.com/guides/compare/dele-b2-vs-siele-global.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Meaning | Example | More Korean verbs | Frequently asked questions | llamada a la acción.
+Texto: "이다" is a key Korean verb: "to be (identity)". See an example with translation and more Korean verbs. Free with LinguaTurbo.
+#korean #meaning #examples #pronunciation #linguaturbo
+Link en bio: https://linguaturbo.com/guides/verbs/be-identity-in-korean.html?utm_source=instagram&utm_medium=social&utm_campaign=post

@@ -1,22 +1,22 @@
 # Informe diario al director · LinguaTurbo
 
 — Equipo Babel, LinguaTurbo (reporta a ALTAIR)
-Fecha: 2026-12-16 · Para: ALTAIR
+Fecha: 2026-12-17 · Para: ALTAIR
 
 **Motores en servicio: 209** (existentes 70 + nuevos 139; de ventas 90) · meta 150
 
 ## 1. Ventas y clientes nuevos
 
 - Todavía no hay cifras de altas leídas en los datos del repositorio.
-- Motores de ventas que hoy dejaron trabajo listo: 69 de 95 (propuestas en `propuestas/`).
+- Motores de ventas que hoy dejaron trabajo listo: 66 de 95 (propuestas en `propuestas/`).
 
 ## 2. Las 5 acciones principales para ALTAIR
 
-1. [VENTAS] Crear página para «frases más usadas en inglés» (es): hoy la mejor es ingles.html y solo cubre 66 %.
-2. [VENTAS] Crear página para «aprender francés desde cero» (es): hoy la mejor es frances.html y solo cubre 50 %.
-3. [VENTAS] Crear página para «aprender alemán para principiantes» (es): hoy la mejor es aleman.html y solo cubre 66 %.
-4. [VENTAS] 4 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
-5. 1 automatizaciones fallan a menudo: Motores extra.
+1. [VENTAS] 4 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
+2. 1 automatizaciones fallan a menudo: Motores extra.
+3. [VENTAS] Reescribir 53 títulos (propuestas en propuestas/titulos_ctr.md).
+4. [VENTAS] 71 países sin página propia (lista en propuestas/seo/paginas_pais.md).
+5. [VENTAS] 40 búsquedas de cola larga sin página hoy (propuestas/seo/cola_larga.md).
 
 ## 3. Lo que necesita al dueño
 
@@ -26,7 +26,7 @@ Fecha: 2026-12-16 · Para: ALTAIR
 
 ## 4. Estado de los motores nuevos
 
-- Ejecutados hoy: 133 · bien: 131 · con aviso: 2 · con error: 0
+- Ejecutados hoy: 134 · bien: 132 · con aviso: 2 · con error: 0
 - Con aviso: i25_anual_vs_mensual, i36_calidad_borradores
 - Cambios aplicados hoy en la web (seguros, sin tocar precios ni pagos): 31
   - aleman.html: og:site_name para Rich Pins

@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «Cómo se dice «Hola / Buenas tardes» en japonés» → enlazar a https://linguaturbo.com/guias/decir/como-se-dice-hola-buenas-tardes-en-japones.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: ««Vorrei + nome / infinito» en italiano: estructura gramatical y ejemplos» → enlazar a https://linguaturbo.com/guias/estructuras/vorrei-nome-infinito-en-italiano.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «하다 in Korean: meaning, examples and pronunciation» → enlazar a https://linguaturbo.com/guides/verbs/do-in-korean.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «ter in Portuguese: meaning, examples and pronunciation» → enlazar a https://linguaturbo.com/guides/verbs/have-in-portuguese.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «говорить in Russian: meaning, examples and pronunciation» → enlazar a https://linguaturbo.com/guides/verbs/speak-to-say-in-russian.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «ter en portugués: significado, ejemplos y pronunciación» → enlazar a https://linguaturbo.com/guias/verbos/tener-en-portugues.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «estar en portugués: significado, ejemplos y pronunciación» → enlazar a https://linguaturbo.com/guias/verbos/estar-en-portugues.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Mapa del sitio · Site map» → enlazar a https://linguaturbo.com/mapa-web.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Cómo aprender idiomas» → enlazar a https://linguaturbo.com/guias/como-aprender-idiomas.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «How to learn a language» → enlazar a https://linguaturbo.com/guides/how-to-learn-a-language.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: aprender inglés rápido](https://www.google.com/search?q=%22escribe+para+nosotros%22+aprender+ingl%C3%A9s+r%C3%A1pido)

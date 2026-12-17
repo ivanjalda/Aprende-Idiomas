@@ -1,10 +1,10 @@
 # Hreflang x-default
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Páginas con hreflang: 335; sin x-default: 334
+Páginas con hreflang: 403; sin x-default: 402
 
 - aleman.html
 - arabe.html
@@ -13,6 +13,10 @@ Páginas con hreflang: 335; sin x-default: 334
 - espanol.html
 - frances.html
 - griego.html
+- guias/ap-french-language-and-culture.html
+- guias/ap-german-language-and-culture.html
+- guias/ap-italian-language-and-culture.html
+- guias/ap-spanish-language-and-culture.html
 - guias/cambridge-b2-first.html
 - guias/cambridge-c1-advanced.html
 - guias/celpe-bras.html
@@ -25,12 +29,22 @@ Páginas con hreflang: 335; sin x-default: 334
 - guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html
 - guias/comparar/cambridge-c1-advanced-vs-ielts-academic.html
 - guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html
+- guias/comparar/cils-uno-b1-vs-ap-italian-language-and-culture.html
+- guias/comparar/dele-b2-vs-ap-spanish-language-and-culture.html
 - guias/comparar/dele-b2-vs-siele-global.html
+- guias/comparar/delf-b2-vs-ap-french-language-and-culture.html
+- guias/comparar/eoi-certificado-vs-ap-spanish-language-and-culture.html
 - guias/comparar/eoi-certificado-vs-dele-b2.html
 - guias/comparar/eoi-certificado-vs-siele-global.html
+- guias/comparar/goethe-b1-vs-ap-german-language-and-culture.html
 - guias/comparar/ielts-academic-vs-duolingo-english-test.html
 - guias/comparar/index.html
+- guias/comparar/siele-global-vs-ap-spanish-language-and-culture.html
 - guias/comparar/toefl-ibt-vs-duolingo-english-test.html
+- guias/decir/como-se-dice-adios-en-frances.html
+- guias/decir/como-se-dice-adios-en-italiano.html
+- guias/decir/como-se-dice-adios-informal-en-aleman.html
+- guias/decir/como-se-dice-buenas-noches-en-portugues.html
 - guias/decir/como-se-dice-buenas-noches-saludo-en-japones.html
 - guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-frances.html
 - guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-italiano.html
@@ -38,6 +52,7 @@ Páginas con hreflang: 335; sin x-default: 334
 - guias/decir/como-se-dice-buenos-dias-buenas-tardes-en-aleman.html
 - guias/decir/como-se-dice-buenos-dias-en-aleman.html
 - guias/decir/como-se-dice-buenos-dias-en-chino-mandarin.html
+- guias/decir/como-se-dice-buenos-dias-en-griego.html
 - guias/decir/como-se-dice-buenos-dias-en-italiano.html
 - guias/decir/como-se-dice-buenos-dias-en-japones.html
 - guias/decir/como-se-dice-buenos-dias-en-neerlandes.html
@@ -45,6 +60,7 @@ Páginas con hreflang: 335; sin x-default: 334
 - guias/decir/como-se-dice-buenos-dias-en-ruso.html
 - guias/decir/como-se-dice-buenos-dias-en-turco.html
 - guias/decir/como-se-dice-buenos-dias-hola-en-frances.html
+- guias/decir/como-se-dice-de-nada-en-chino-mandarin.html
 - guias/decir/como-se-dice-gracias-coloquial-en-hindi.html
 - guias/decir/como-se-dice-gracias-en-chino-mandarin.html
 - guias/decir/como-se-dice-gracias-en-coreano.html
@@ -67,6 +83,9 @@ Páginas con hreflang: 335; sin x-default: 334
 - guias/decir/como-se-dice-hola-informal-en-ruso.html
 - guias/decir/como-se-dice-hola-la-paz-sea-con-vosotros-en-arabe-estandar-moderno.html
 - guias/decir/como-se-dice-lo-siento-formal-en-coreano.html
+- guias/decir/como-se-dice-muchas-gracias-en-japones.html
+- guias/decir/como-se-dice-muchas-gracias-en-neerlandes.html
+- guias/decir/como-se-dice-perdon-menos-formal-en-coreano.html
 - guias/decir/como-se-dice-respuesta-al-saludo-en-arabe-estandar-moderno.html
 - guias/decir/index.html
 - guias/dele-b2.html
@@ -79,30 +98,11 @@ Páginas con hreflang: 335; sin x-default: 334
 - guias/estructuras/c-e-ci-sono-en-italiano.html
 - guias/estructuras/eu-quero-infinitivo-sustantivo-en-portugues.html
 - guias/estructuras/eu-sou-origen-profesion-en-portugues.html
+- guias/estructuras/hay-no-hay-tengo-no-tengo-n-en-coreano.html
 - guias/estructuras/ich-mochte-akkusativ-infinitiv-en-aleman.html
 - guias/estructuras/index.html
+- guias/estructuras/infinitivo-en-ruso.html
 - guias/estructuras/je-vais-infinitif-en-frances.html
 - guias/estructuras/je-voudrais-nom-infinitif-en-frances.html
 - guias/estructuras/modalverb-infinitiv-al-final-en-aleman.html
-- guias/estructuras/pregunta-de-si-no-se-anade-ma-al-en-chino-mandarin.html
-- guias/estructuras/pronombre-sustantivo-adjetivo-en-arabe-estandar-moderno.html
-- guias/estructuras/sujeto-objeto-verbo-en-hindi.html
-- guias/estructuras/tengo-literalmente-junto-a-mi-hay-en-ruso.html
-- guias/estructuras/var-yok-en-turco.html
-- guias/estructuras/verbo-en-griego.html
-- guias/estructuras/verbo-en-segunda-posicion-en-neerlandes.html
-- guias/estructuras/vorrei-nome-infinito-en-italiano.html
-- guias/goethe-b1.html
-- guias/hsk-4-hsk30.html
-- guias/idiomas-mas-faciles.html
-- guias/ielts-academic.html
-- guias/ielts-o-toefl.html
-- guias/index.html
-- guias/jlpt-n3.html
-- guias/numeros/index.html
-- guias/numeros/los-numeros-en-aleman.html
-- guias/numeros/los-numeros-en-arabe-estandar-moderno.html
-- guias/numeros/los-numeros-en-chino-mandarin.html
-- guias/numeros/los-numeros-en-coreano.html
-- guias/numeros/los-numeros-en-frances.html
-- guias/numeros/los-numeros-en-griego.html
+- guias/estructuras/necesito-quiero-literalmente-a-mi-en-hindi.html

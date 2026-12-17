@@ -1,6 +1,6 @@
 # Evolución de los motores
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Propone, no ejecuta: ningún motor se borra ni se apaga solo. El director decide.
 
@@ -54,11 +54,11 @@ Sustituto propuesto: **Mensajes de error útiles** — Revisa los textos de erro
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sustituto propuesto: **Prueba del enlace de pago** — Comprueba cada día que el enlace de pago abre sin llamar a Stripe.
 
-## Reemplazar `q18_contenido_duplicado` (nota 40.0)
+## Reemplazar `q21_correo_marca` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
-## Reemplazar `q21_correo_marca` (nota 40.0)
+## Reemplazar `q22_legal_avisos` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 

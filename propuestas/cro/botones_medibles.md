@@ -1,13 +1,17 @@
 # Botones medibles
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Enlaces de conversión: 1237; sin marca de medición: 1237.
+Enlaces de conversión: 1512; sin marca de medición: 1512.
 
 Convención: `data-cta="<página>-<posición>"` (por ejemplo `resumen-usmle-cabecera`) y `utm_content` igual en los enlaces de correo.
 
+- guias/ap-french-language-and-culture.html: 5
+- guias/ap-german-language-and-culture.html: 5
+- guias/ap-italian-language-and-culture.html: 5
+- guias/ap-spanish-language-and-culture.html: 5
 - guias/cambridge-b2-first.html: 5
 - guias/cambridge-c1-advanced.html: 5
 - guias/celpe-bras.html: 5
@@ -25,6 +29,10 @@ Convención: `data-cta="<página>-<posición>"` (por ejemplo `resumen-usmle-cabe
 - guias/tarjetas/index.html: 5
 - guias/toefl-ibt.html: 5
 - guias/topik-ii.html: 5
+- guides/ap-french-language-and-culture.html: 5
+- guides/ap-german-language-and-culture.html: 5
+- guides/ap-italian-language-and-culture.html: 5
+- guides/ap-spanish-language-and-culture.html: 5
 - guides/cambridge-b2-first.html: 5
 - guides/cambridge-c1-advanced.html: 5
 - guides/celpe-bras.html: 5
@@ -40,11 +48,3 @@ Convención: `data-cta="<página>-<posición>"` (por ejemplo `resumen-usmle-cabe
 - guides/ielts-academic.html: 5
 - guides/jlpt-n3.html: 5
 - guides/siele-global.html: 5
-- guides/toefl-ibt.html: 5
-- guides/topik-ii.html: 5
-- aleman.html: 4
-- arabe.html: 4
-- chino.html: 4
-- coreano.html: 4
-- espanol.html: 4
-- frances.html: 4

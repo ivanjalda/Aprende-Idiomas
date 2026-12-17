@@ -1,60 +1,60 @@
 # Carruseles listos
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo fotos de aspecto real y con el logo.
 
-## 🇮🇹 Aprende Italiano rápido y gratis (lista)
-Diapositiva 1: título «🇮🇹 Aprende Italiano rápido y gratis» + logo logo.svg
-Diapositiva 2: CILS (Certificazione di Italiano come Lingua Straniera) (Università per Stranieri di Siena) · A1, A2, B1, B2, 
-Diapositiva 3: CELI (Certificati di Conoscenza della Lingua Italiana) (Università per Stranieri di Perugia) · A1, A2, B1, B2,
-Diapositiva 4: PLIDA (Progetto Lingua Italiana Dante Alighieri) (Società Dante Alighieri) · A1, A2, B1, B2, C1, C2 · web ofic
-Diapositiva 5: Certificado de la Escuela Oficial de Idiomas (EOI) - Italiano (Escuelas Oficiales de Idiomas (Ministerio de Ed
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/italiano.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## «Eu sou + [origen/profesión]» en portugués: estructura gramatical y ejemplos (tabla)
+Diapositiva 1: título ««Eu sou + [origen/profesión]» en portugués: estructura gramatical y ejemplos» + logo logo.svg
+Diapositiva 2: Eu quero + [infinitivo/sustantivo] · Quiero + [infinitivo/sustantivo] · Eu quero comprar um bilhete.
+Diapositiva 3: Você pode + [infinitivo]? · ¿Puede(s) + [infinitivo]? · Você pode me ajudar?
+Diapositiva 4: Onde fica...? · ¿Dónde está...? · Onde fica a estação?
+Diapositiva 5: Eu vou + [infinitivo] · Voy a + [infinitivo] (futuro próximo, sin 'a') · Eu vou viajar amanhã.
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guias/estructuras/eu-sou-origen-profesion-en-portugues.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## 🇮🇹 Aprende Italiano rápido y gratis (lista)
-Diapositiva 1: título «🇮🇹 Aprende Italiano rápido y gratis» + logo logo.svg
-Diapositiva 2: Las consonantes dobles se pronuncian más largas y cambian el significado: "sete" (sed) y "sette" (siete).
-Diapositiva 3: Ojo con la c y la g: delante de e/i suenan "ch" y "y" suave (ciao, gelato); "ch" suena "k" (chiesa), "gn" suen
-Diapositiva 4: Los plurales no llevan -s: libro → libri, casa → case.
-Diapositiva 5: El pasado más usado es el passato prossimo con avere o essere: "ho mangiato", "sono andato".
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/italiano.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## «[N]이/가 있어요 / 없어요» en coreano: estructura gramatical y ejemplos (tabla)
+Diapositiva 1: título ««[N]이/가 있어요 / 없어요» en coreano: estructura gramatical y ejemplos» + logo logo.svg
+Diapositiva 2: [N]은/는 [N]이에요/예요 · [A] es [B] · 저는 마리아예요. (Jeoneun Mariayeyo.)
+Diapositiva 3: [N] 주세요 · Deme [N], por favor · 커피 주세요. (Keopi juseyo.)
+Diapositiva 4: [V]-고 싶어요 · Quiero + [verbo] · 한국에 가고 싶어요. (Hanguge gago sipeoyo.)
+Diapositiva 5: [N]이/가 어디예요? · ¿Dónde está [N]? · 역이 어디예요? (Yeogi eodiyeyo?)
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guias/estructuras/hay-no-hay-tengo-no-tengo-n-en-coreano.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## 🇯🇵 Aprende Japonés rápido y gratis (tabla)
-Diapositiva 1: título «🇯🇵 Aprende Japonés rápido y gratis» + logo logo.svg
-Diapositiva 2: する · suru · hacer
-Diapositiva 3: ある · aru · haber, existir (cosas)
-Diapositiva 4: いる · iru · haber, estar (personas y animales)
-Diapositiva 5: なる · naru · convertirse en, llegar a ser
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/japones.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## «I want to + verb» en inglés: estructura gramatical y ejemplos (tabla)
+Diapositiva 1: título ««I want to + verb» en inglés: estructura gramatical y ejemplos» + logo logo.svg
+Diapositiva 2: Can I + verb...? · Para pedir permiso o algo con educación: "Can I" + verbo. · Can I pay by card?
+Diapositiva 3: I'm going to + verb · Futuro de planes: "I'm going to" + verbo (equivale a "voy a"). · I'm going to travel tom
+Diapositiva 4: There is / There are · Equivale a "hay": "there is" para singular y "there are" para plural. · There is a bank
+Diapositiva 5: Do you + verb...? · Las preguntas en presente necesitan el auxiliar "do" (o "does" con he/she/it). · Do you li
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guias/estructuras/i-want-to-verb-en-ingles.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## 🇯🇵 Aprende Japonés rápido y gratis (tabla)
-Diapositiva 1: título «🇯🇵 Aprende Japonés rápido y gratis» + logo logo.svg
-Diapositiva 2: こんにちは · konnichiwa · Hola / Buenas tardes
-Diapositiva 3: おはようございます · ohayō gozaimasu · Buenos días
-Diapositiva 4: こんばんは · konbanwa · Buenas noches (saludo)
-Diapositiva 5: ありがとうございます · arigatō gozaimasu · Muchas gracias
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/japones.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## «Ich möchte + Akkusativ / Infinitiv» en alemán: estructura gramatical y ejemplos (tabla)
+Diapositiva 1: título ««Ich möchte + Akkusativ / Infinitiv» en alemán: estructura gramatical y ejemplos» + logo logo.svg
+Diapositiva 2: Modalverb + ... + Infinitiv (al final) · Con können, müssen, wollen... el segundo verbo va al final de la fras
+Diapositiva 3: Es gibt + Akkusativ · Equivale a "hay". · Gibt es hier ein Restaurant?
+Diapositiva 4: Verbo en segunda posición · En las frases principales, el verbo conjugado siempre ocupa el segundo lugar. · He
+Diapositiva 5: haben / sein + Partizip (Perfekt) · El pasado hablado más común: auxiliar en segunda posición y participio al 
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guias/estructuras/ich-mochte-akkusativ-infinitiv-en-aleman.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## 🇯🇵 Aprende Japonés rápido y gratis (lista)
-Diapositiva 1: título «🇯🇵 Aprende Japonés rápido y gratis» + logo logo.svg
-Diapositiva 2: Aprovecha tu ventaja: el japonés tiene las mismas cinco vocales que el español (a, i, u, e, o), así que la pro
-Diapositiva 3: Aprende primero hiragana y luego katakana (unas dos semanas cada uno) antes de empezar con los kanji.
-Diapositiva 4: Acostúmbrate al orden sujeto–objeto–verbo y a las partículas は, が, を y に: son la clave de la gramática.
-Diapositiva 5: Busca palabras prestadas en katakana: muchas vienen del inglés y algunas del portugués, como パン (pan).
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/japones.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## «Я хочу + infinitivo» en ruso: estructura gramatical y ejemplos (tabla)
+Diapositiva 1: título ««Я хочу + infinitivo» en ruso: estructura gramatical y ejemplos» + logo logo.svg
+Diapositiva 2: У меня есть … · «Tengo…» (literalmente: «junto a mí hay…»). · У меня есть брат.
+Diapositiva 3: Где …? · «¿Dónde está…?» Sin verbo «estar». · Где метро?
+Diapositiva 4: Мне нравится … · «Me gusta…», igual que en español: la cosa es el sujeto. · Мне нравится Москва.
+Diapositiva 5: Можно + infinitivo? · «¿Se puede…? / ¿Puedo…?» para pedir permiso. · Можно войти?
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guias/estructuras/infinitivo-en-ruso.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 
-## Mapa del sitio · Site map (lista)
-Diapositiva 1: título «Mapa del sitio · Site map» + logo logo.svg
-Diapositiva 2: LinguaTurbo · Learn 15 Languages & Pass TOEFL, IELTS, DELE
-Diapositiva 3: Aprende Alemán rápido y gratis: verbos, frases y exámenes
-Diapositiva 4: Aprende Chino mandarín rápido y gratis: verbos, frases y exámenes
-Diapositiva 5: Aprende Coreano rápido y gratis: verbos, frases y exámenes
-Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/mapa-web.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
+## «Je vais + infinitif» en francés: estructura gramatical y ejemplos (tabla)
+Diapositiva 1: título ««Je vais + infinitif» en francés: estructura gramatical y ejemplos» + logo logo.svg
+Diapositiva 2: Je voudrais + nom / infinitif · Forma educada de pedir algo o decir lo que quieres hacer ("quisiera"). · Je vo
+Diapositiva 3: Il y a + nom · Equivale a "hay". · Il y a une pharmacie près d'ici ?
+Diapositiva 4: Est-ce que + frase ? · Convierte cualquier frase en pregunta sin cambiar el orden. · Est-ce que vous avez une 
+Diapositiva 5: Ne + verbe + pas · Negación: el verbo va entre "ne" y "pas". · Je ne parle pas allemand.
+Diapositiva 6: «Más en linguaturbo.com» + https://linguaturbo.com/guias/estructuras/je-vais-infinitif-en-frances.html?utm_source=instagram&utm_medium=social&utm_campaign=carrusel
 Foto o fondo real con el logo; nada de renders planos.
 

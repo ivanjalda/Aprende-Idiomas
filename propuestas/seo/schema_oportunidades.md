@@ -1,10 +1,10 @@
 # Datos estructurados que faltan
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-16
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (63)
+## Article (73)
 - aleman.html
 - arabe.html
 - chino.html
@@ -12,6 +12,10 @@
 - espanol.html
 - frances.html
 - griego.html
+- guias/ap-french-language-and-culture.html
+- guias/ap-german-language-and-culture.html
+- guias/ap-italian-language-and-culture.html
+- guias/ap-spanish-language-and-culture.html
 - guias/cambridge-b2-first.html
 - guias/cambridge-c1-advanced.html
 - guias/celpe-bras.html
@@ -28,6 +32,11 @@
 - guias/tarjetas/index.html
 - guias/toefl-ibt.html
 - guias/topik-ii.html
+- guias/verbos/index.html
+- guides/ap-french-language-and-culture.html
+- guides/ap-german-language-and-culture.html
+- guides/ap-italian-language-and-culture.html
+- guides/ap-spanish-language-and-culture.html
 - guides/cambridge-b2-first.html
 - guides/cambridge-c1-advanced.html
 - guides/celpe-bras.html
@@ -36,13 +45,4 @@
 - guides/delf-b2.html
 - guides/duolingo-english-test.html
 - guides/eoi-certificado.html
-- guides/goethe-b1.html
-- guides/hsk-4-hsk30.html
-- guides/ielts-academic.html
-- guides/jlpt-n3.html
-- guides/learn-arabic-modern-standard.html
-- guides/learn-dutch.html
-- guides/learn-english.html
-- guides/learn-french.html
-- guides/learn-german.html
 

@@ -13,8 +13,15 @@
    "cifras": [],
    "f": "propuestas/comunidad/foros.md",
    "promesas": [],
-   "puntos": 35,
+   "puntos": 38,
    "repeticiones": 10
+  },
+  {
+   "cifras": [],
+   "f": "propuestas/comunidad/quora.md",
+   "promesas": [],
+   "puntos": 30,
+   "repeticiones": 7
   },
   {
    "cifras": [
@@ -31,7 +38,7 @@
    "cifras": [],
    "f": "propuestas/contenido/senales_confianza.md",
    "promesas": [],
-   "puntos": 47,
+   "puntos": 54,
    "repeticiones": 56
   },
   {
@@ -43,10 +50,10 @@
   },
   {
    "cifras": [],
-   "f": "propuestas/email/bienvenida.md",
+   "f": "propuestas/cro/siguiente_paso.md",
    "promesas": [],
-   "puntos": 25,
-   "repeticiones": 8
+   "puntos": 28,
+   "repeticiones": 22
   },
   {
    "cifras": [
@@ -1397,10 +1404,10 @@
    "cifras": [],
    "f": "propuestas/seo/clusters.md",
    "promesas": [],
-   "puntos": 27,
+   "puntos": 25,
    "repeticiones": 5
   }
  ],
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "revisados": 213
 }

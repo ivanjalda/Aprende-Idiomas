@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-12-17 03:21 UTC",
+ "ultima_ejecucion": "2026-12-17 12:54 UTC",
  "web": "https://linguaturbo.com/",
  "motores": [
   {
@@ -104,6 +104,11 @@
   }
  ],
  "ejecuciones": [
+  {
+   "cuando": "2026-12-17 12:54 UTC",
+   "ok": true,
+   "avisos": 5
+  },
   {
    "cuando": "2026-12-17 03:21 UTC",
    "ok": true,
@@ -248,11 +253,6 @@
    "cuando": "2026-12-08 15:55 UTC",
    "ok": true,
    "avisos": 3
-  },
-  {
-   "cuando": "2026-12-08 06:17 UTC",
-   "ok": true,
-   "avisos": 4
   }
  ]
 }

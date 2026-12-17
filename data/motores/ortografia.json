@@ -1,7 +1,7 @@
 {
  "motor": "ortografia",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 03:27 UTC",
+ "generado": "2026-12-17 14:34 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -11,8 +11,8 @@
  "detalle": {
   "revisados": {
    "textos_js": 477,
-   "paginas": 404,
-   "textos_pagina": 8453
+   "paginas": 412,
+   "textos_pagina": 8620
   },
   "por_tipo": {
    "signo ¿ ? sin cerrar": 16

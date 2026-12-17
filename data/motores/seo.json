@@ -1,15 +1,15 @@
 {
  "motor": "seo",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 03:26 UTC",
+ "generado": "2026-12-17 14:34 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "nota_media_0_100",
-  "valor": 91.3
+  "valor": 91.2
  },
  "detalle": {
-  "paginas": 536,
+  "paginas": 538,
   "peores_10": [
    {
     "pagina": "propuestas/cro/exit_intent.html",
@@ -68,6 +68,14 @@
     ]
    },
    {
+    "pagina": "guias/ap-spanish-language-and-culture.html",
+    "nota": 60,
+    "problemas": [
+     "título de 97 caracteres (debe tener 30-65)",
+     "descripción de 170 caracteres (debe tener 70-160)"
+    ]
+   },
+   {
     "pagina": "guias/cambridge-b2-first.html",
     "nota": 60,
     "problemas": [
@@ -89,14 +97,6 @@
     "problemas": [
      "título de 76 caracteres (debe tener 30-65)",
      "descripción de 176 caracteres (debe tener 70-160)"
-    ]
-   },
-   {
-    "pagina": "guias/cils-uno-b1.html",
-    "nota": 60,
-    "problemas": [
-     "título de 77 caracteres (debe tener 30-65)",
-     "descripción de 170 caracteres (debe tener 70-160)"
     ]
    }
   ],
@@ -127,6 +127,7 @@
    "data/boletin/2026-W50-es.html": 50,
    "data/boletin/2026-W51-en.html": 50,
    "data/boletin/2026-W51-es.html": 50,
+   "guias/ap-spanish-language-and-culture.html": 60,
    "guias/cambridge-b2-first.html": 60,
    "guias/cambridge-c1-advanced.html": 60,
    "guias/celpe-bras.html": 60,
@@ -314,6 +315,7 @@
    "guias/verbos/tener-haber-en-italiano.html": 100,
    "guias/verbos/tener-haber-en-neerlandes.html": 100,
    "guias/verbos/volverse-llegar-a-ser-y-auxiliar-del-en-aleman.html": 100,
+   "guides/ap-spanish-language-and-culture.html": 60,
    "guides/cambridge-b2-first.html": 60,
    "guides/cambridge-c1-advanced.html": 60,
    "guides/celpe-bras.html": 80,

@@ -1,7 +1,7 @@
 {
  "motor": "resumen",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 03:29 UTC",
+ "generado": "2026-12-17 14:37 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -80,7 +80,7 @@
    },
    "botones_compartir": {
     "nombre": "paginas_con_botones",
-    "valor": 404
+    "valor": 412
    },
    "calendario_contenido": {
     "nombre": "dias_planificados",
@@ -100,7 +100,7 @@
    },
    "comparativas_examenes": {
     "nombre": "comparativas_totales",
-    "valor": 13
+    "valor": 16
    },
    "datos": {
     "nombre": "problemas_en_datos",
@@ -116,7 +116,7 @@
    },
    "enlaces": {
     "nombre": "enlaces_revisados",
-    "valor": 12996
+    "valor": 13198
    },
    "enlaces_externos": {
     "nombre": "rotos",
@@ -136,7 +136,7 @@
    },
    "hreflang_pares": {
     "nombre": "pares_correctos",
-    "valor": 191
+    "valor": 195
    },
    "huecos": {
     "nombre": "huecos",
@@ -208,11 +208,11 @@
    },
    "schema_completar": {
     "nombre": "campos_completados",
-    "valor": 40
+    "valor": 0
    },
    "seo": {
     "nombre": "nota_media_0_100",
-    "valor": 91.3
+    "valor": 91.2
    },
    "sitemap_imagenes": {
     "nombre": "imagenes_listadas",
@@ -220,7 +220,7 @@
    },
    "tamano_repo": {
     "nombre": "mb_totales",
-    "valor": 23.02
+    "valor": 23.17
    },
    "tarjetas_repaso": {
     "nombre": "mazos_disponibles",
@@ -277,12 +277,12 @@
     "fecha": null,
     "hoy": false,
     "datos": {
-     "elementos": 8
+     "elementos": 9
     }
    }
   },
   "motor_diario": {
-   "ultima_ejecucion": "2026-12-17 03:21 UTC",
+   "ultima_ejecucion": "2026-12-17 12:54 UTC",
    "motores": [
     {
      "id": "contenido",

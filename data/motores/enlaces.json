@@ -1,15 +1,15 @@
 {
  "motor": "enlaces",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 03:26 UTC",
+ "generado": "2026-12-17 14:34 UTC",
  "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "enlaces_revisados",
-  "valor": 12996
+  "valor": 13198
  },
  "detalle": {
-  "paginas": 537,
+  "paginas": 539,
   "enlaces_rotos": 121,
   "rotos": [
    {
@@ -618,6 +618,6 @@
     "busca": "que-examen-de-espanol-necesito.html"
    }
   ],
-  "externos_sin_comprobar": 1470
+  "externos_sin_comprobar": 1760
  }
 }

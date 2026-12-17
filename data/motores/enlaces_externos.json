@@ -1,7 +1,7 @@
 {
  "motor": "enlaces_externos",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 03:29 UTC",
+ "generado": "2026-12-17 14:37 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,9 +9,9 @@
   "valor": 0
  },
  "detalle": {
-  "enlaces_externos_totales": 52,
-  "con_resultado": 50,
-  "revisados_hoy": 52,
+  "enlaces_externos_totales": 53,
+  "con_resultado": 51,
+  "revisados_hoy": 53,
   "limite_por_ejecucion": 60,
   "rotos": [],
   "no_comprobables": [
@@ -369,6 +369,13 @@
     "error": null,
     "clase": "ok",
     "pagina": "turco.html"
+   },
+   "https://apcentral.collegeboard.org/courses/ap-spanish-language-and-culture/exam": {
+    "fecha": "2026-12-17",
+    "codigo": 200,
+    "error": null,
+    "clase": "ok",
+    "pagina": "guides/ap-spanish-language-and-culture.html"
    }
   },
   "regla": "404, 410 y errores 5xx (salvo 503) o un nombre que no existe cuentan como roto; 401, 403, 405, 429 y 503 suelen ser bloqueo a robots y no se cuentan."

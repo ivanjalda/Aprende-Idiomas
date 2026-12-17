@@ -1,7 +1,7 @@
 {
  "motor": "vigilancia_examenes",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 03:26 UTC",
+ "generado": "2026-12-17 14:34 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -54,9 +54,9 @@
     "id": "duolingo-english-test",
     "nombre": "Duolingo English Test (DET)",
     "url": "https://englishtest.duolingo.com/",
-    "hash": "4bcf4b3794a773d57ed9ccb15c59661ebc748505b9122cdb4e14ecea66f0d303",
-    "hash_estable": "a28718a94a06cbdc266c4021df24482343cc47989805c94261fa4bf826fac971",
-    "longitud": 5315,
+    "hash": "069cfc7275c219a7205dac22b82c0c1f69d54660dded4bf28f8c81f797979084",
+    "hash_estable": "9d90d0d590f159b728fe0fb808db556747bc47665115bdb3e6ea7f9de896152d",
+    "longitud": 4710,
     "visto": "2026-12-17",
     "estado": "ok",
     "cambio": true
@@ -154,10 +154,20 @@
     "url": "https://celpebras.inep.gov.br/celpebras/",
     "estado": "sin_red",
     "error": "<urlopen error [Errno 104] Connection reset by peer>"
+   },
+   "ap-spanish-language-and-culture": {
+    "id": "ap-spanish-language-and-culture",
+    "nombre": "AP Spanish Language and Culture",
+    "url": "https://apcentral.collegeboard.org/courses/ap-spanish-language-and-culture/exam",
+    "estado": "ok",
+    "hash": "e3ca492fd014a04913677782c0083ef18629f055b58015ae754b7cc9e2c80f0d",
+    "hash_estable": "fd753667f702a0cf4d08b6216618068d288ae460601fd812c24444a7aaf02b6e",
+    "longitud": 3404,
+    "visto": "2026-12-17"
    }
   },
-  "fuentes_totales": 15,
-  "fuentes_leidas_hoy": 13,
+  "fuentes_totales": 16,
+  "fuentes_leidas_hoy": 14,
   "errores": 2,
   "cambios": [
    {
@@ -223,6 +233,13 @@
     "id": "duolingo-english-test",
     "url": "https://englishtest.duolingo.com/",
     "visto_antes": "2026-12-16",
+    "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
+   },
+   {
+    "fecha": "2026-12-17",
+    "id": "duolingo-english-test",
+    "url": "https://englishtest.duolingo.com/",
+    "visto_antes": "2026-12-17",
     "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
    },
    {

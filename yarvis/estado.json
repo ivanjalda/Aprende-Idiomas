@@ -3,7 +3,7 @@
  "repo": "Aprende-Idiomas",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-16T23:57:56+00:00",
+ "actualizado": "2026-12-17T05:41:18+00:00",
  "dominio": "linguaturbo.com",
  "web": {
   "responde": true,
@@ -61,9 +61,24 @@
   ]
  },
  "ejecuciones": {
+  "motores-extra.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T03:29:37Z",
+   "fallos_recientes": 6
+  },
   "kit-motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-16T21:54:48Z",
+   "fecha": "2026-12-17T03:21:45Z",
+   "fallos_recientes": 0
+  },
+  "motor.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T03:21:33Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T23:58:01Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
@@ -76,21 +91,6 @@
    "fecha": "2026-12-16T19:28:51Z",
    "fallos_recientes": 0
   },
-  "motores-extra.yml": {
-   "resultado": "cancelled",
-   "fecha": "2026-12-16T18:25:23Z",
-   "fallos_recientes": 8
-  },
-  "motor.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T17:06:34Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T17:03:46Z",
-   "fallos_recientes": 0
-  },
   "asistente.yml": {
    "resultado": "success",
    "fecha": "2026-12-16T16:17:39Z",
@@ -101,7 +101,7 @@
   {
    "gravedad": "medio",
    "codigo": "inestable_motores-extra.yml",
-   "texto": "motores-extra.yml falló 8 de sus 10 últimas ejecuciones"
+   "texto": "motores-extra.yml falló 6 de sus 10 últimas ejecuciones"
   }
  ],
  "pendientes": [

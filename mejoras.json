@@ -1,9 +1,6 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "ideas": [
-  "Lanza un reto gratuito de 7 días en Instagram o TikTok sorteando una cuenta Premium entre los participantes para captar leads masivos.",
-  "Publica un post en Reddit y LinkedIn ofreciendo plantillas de estudio descargables a cambio del correo electrónico.",
-  "Integra un test de nivel rápido y gratuito en la página principal con un lead magnet al final para revelar los resultados completos.",
   "Ampliar las frases de Inglés (ahora 25)",
   "Ampliar las frases de Español (ahora 20)",
   "Ampliar las frases de Francés (ahora 20)",
@@ -12,9 +9,18 @@
   "Ampliar las frases de Portugués (ahora 20)",
   "Ampliar las frases de Chino mandarín (ahora 20)",
   "Ampliar las frases de Japonés (ahora 20)",
-  "Ampliar las frases de Coreano (ahora 20)"
+  "Ampliar las frases de Coreano (ahora 20)",
+  "Ampliar las frases de Árabe (estándar moderno) (ahora 20)",
+  "Ampliar las frases de Ruso (ahora 20)",
+  "Ampliar las frases de Hindi (ahora 20)"
  ],
  "hechas": [
+  {
+   "fecha": "2026-12-17",
+   "hecho": [
+    "Reto del día nuevo (5 preguntas)"
+   ]
+  },
   {
    "fecha": "2026-12-16",
    "hecho": [
@@ -182,12 +188,6 @@
   },
   {
    "fecha": "2026-12-08",
-   "hecho": [
-    "Reto del día nuevo (5 preguntas)"
-   ]
-  },
-  {
-   "fecha": "2026-12-07",
    "hecho": [
     "Reto del día nuevo (5 preguntas)"
    ]
@@ -403,6 +403,10 @@
   {
    "fecha": "2026-12-16",
    "articulos": 20
+  },
+  {
+   "fecha": "2026-12-17",
+   "articulos": 21
   }
  ]
 }

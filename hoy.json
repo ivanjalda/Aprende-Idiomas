@@ -1,161 +1,161 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "pildora": {
-  "idioma": "it",
-  "flag": "🇮🇹",
+  "idioma": "pt",
+  "flag": "🇵🇹",
   "nombre": {
-   "es": "Italiano",
-   "en": "Italian"
+   "es": "Portugués",
+   "en": "Portuguese"
   },
   "verbo": {
-   "w": "venire",
-   "pron": "veníre",
-   "es": "venir",
-   "en": "to come",
-   "ex": "Vieni con me?",
-   "ex_es": "¿Vienes conmigo?",
-   "ex_en": "Are you coming with me?",
-   "pron_en": "veh-NEE-reh"
+   "w": "fazer",
+   "pron": "fasér (s suave, como zumbido)",
+   "es": "hacer",
+   "en": "to do, to make",
+   "ex": "O que você faz?",
+   "ex_es": "¿Qué haces?",
+   "ex_en": "What do you do?",
+   "pron_en": "fah-ZEHR"
   },
   "frase": {
-   "w": "Sì / No",
-   "pron": "si / no",
-   "es": "Sí / No",
-   "en": "Yes / No",
-   "pron_en": "SEE, NOH"
+   "w": "De nada",
+   "pron": "de náda",
+   "es": "De nada",
+   "en": "You're welcome",
+   "pron_en": "jee NAH-dah"
   },
   "truco": {
-   "es": "El pasado más usado es el passato prossimo con avere o essere: \"ho mangiato\", \"sono andato\".",
-   "en": "The most common past tense is the passato prossimo with avere or essere: \"ho mangiato\", \"sono andato\"."
+   "es": "Elige una variante (Brasil o Portugal) para empezar y escucha música, pódcast y series de esa variante.",
+   "en": "Pick one variety (Brazil or Portugal) to start and listen to music, podcasts and shows in that variety."
   },
   "tecnica": {
-   "id": "frecuencia",
+   "id": "palabra-clave",
    "titulo": {
-    "es": "Lo más usado primero (80/20)",
-    "en": "Most frequent first (80/20)"
+    "es": "Palabra clave (asociación)",
+    "en": "Keyword method"
    },
    "resumen": {
-    "es": "Unas pocas palabras forman la mayor parte de lo que se dice cada día. Apréndelas primero y entenderás mucho muy rápido.",
-    "en": "A few words make up most of what people say every day. Learn them first and you'll understand a lot very fast."
+    "es": "Une la palabra extranjera con una palabra de tu idioma que suene parecido y crea una imagen con las dos.",
+    "en": "Link the foreign word to a word in your language that sounds similar and create an image with both."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "know",
-   "pron": "nóu",
-   "es": "saber / conocer",
-   "en": "to know"
+   "w": "use",
+   "pron": "iús",
+   "es": "usar",
+   "en": "to use"
   },
   "es": {
-   "w": "¿Cómo te llamas?",
-   "pron": "KOH-moh teh YAH-mahs",
-   "es": "¿Cómo te llamas?",
-   "en": "What's your name?"
+   "w": "Mucho gusto",
+   "pron": "MOO-choh GOOS-toh",
+   "es": "Mucho gusto / Encantado",
+   "en": "Nice to meet you"
   },
   "fr": {
-   "w": "S'il vous plaît",
-   "pron": "sil vu plé",
-   "es": "Por favor",
-   "en": "Please",
-   "pron_en": "seel voo PLAY"
+   "w": "faire",
+   "pron": "fer",
+   "es": "hacer",
+   "en": "to do / to make",
+   "pron_en": "FEHR"
   },
   "de": {
-   "w": "können",
-   "pron": "kœnen (o con labios redondeados)",
-   "es": "poder / saber hacer",
-   "en": "can / to be able to",
-   "pron_en": "KUH-nen (o-umlaut: say 'eh' with rounded lips)"
+   "w": "Ich brauche Hilfe",
+   "pron": "ij bráuje jílfe",
+   "es": "Necesito ayuda",
+   "en": "I need help",
+   "pron_en": "ikh BROW-kheh HIL-feh"
   },
   "it": {
-   "w": "Buonasera",
-   "pron": "buonaséra",
-   "es": "Buenas tardes / Buenas noches",
-   "en": "Good evening",
-   "pron_en": "bwoh-nah-SEH-rah"
-  },
-  "pt": {
-   "w": "Por favor",
-   "pron": "por favór",
-   "es": "Por favor",
-   "en": "Please",
-   "pron_en": "poor fah-VOHR"
-  },
-  "zh": {
-   "w": "我是西班牙人",
-   "pron": "wǒ shì Xībānyá rén",
-   "es": "Soy español / española",
-   "en": "I'm Spanish",
-   "pron_en": "woh shr shee-bahn-yah run"
-  },
-  "ja": {
-   "w": "食べる",
-   "pron": "taberu",
-   "es": "comer",
-   "en": "to eat",
-   "pron_en": "ta-be-ru"
-  },
-  "ko": {
-   "w": "알다",
-   "pron": "alda",
-   "es": "saber, conocer",
-   "en": "to know",
-   "pron_en": "al-dah"
-  },
-  "ar": {
-   "w": "جَاءَ",
-   "pron": "jaa'a",
+   "w": "venire",
+   "pron": "veníre",
    "es": "venir",
    "en": "to come",
-   "pron_en": "JAH-ah"
+   "pron_en": "veh-NEE-reh"
   },
-  "ru": {
-   "w": "знать",
-   "pron": "znat",
-   "es": "saber / conocer",
-   "en": "to know",
-   "pron_en": "ZNAHT"
-  },
-  "hi": {
-   "w": "चाहना",
-   "pron": "chaahnaa",
-   "es": "querer / desear",
-   "en": "to want / to wish",
-   "pron_en": "CHAH-nah"
-  },
-  "tr": {
-   "w": "Ne kadar?",
-   "pron": "ne kadár",
-   "es": "¿Cuánto cuesta?",
-   "en": "How much is it?",
-   "pron_en": "neh kah-DAHR"
-  },
-  "nl": {
-   "w": "zien",
-   "pron": "zin",
+  "pt": {
+   "w": "ver",
+   "pron": "ver",
    "es": "ver",
    "en": "to see",
-   "pron_en": "ZEEN"
+   "pron_en": "VEHR"
+  },
+  "zh": {
+   "w": "对不起",
+   "pron": "duìbuqǐ",
+   "es": "Lo siento / Perdón",
+   "en": "I'm sorry",
+   "pron_en": "dway-boo-chee"
+  },
+  "ja": {
+   "w": "来る",
+   "pron": "kuru",
+   "es": "venir",
+   "en": "to come",
+   "pron_en": "ku-ru"
+  },
+  "ko": {
+   "w": "모르다",
+   "pron": "moreuda",
+   "es": "no saber, no conocer",
+   "en": "not to know",
+   "pron_en": "moh-reu-dah"
+  },
+  "ar": {
+   "w": "أَكَلَ",
+   "pron": "akala",
+   "es": "comer",
+   "en": "to eat",
+   "pron_en": "AH-kah-lah"
+  },
+  "ru": {
+   "w": "любить",
+   "pron": "liubít",
+   "es": "amar / encantar",
+   "en": "to love / to like",
+   "pron_en": "lyoo-BEET"
+  },
+  "hi": {
+   "w": "खाना",
+   "pron": "khaanaa",
+   "es": "comer",
+   "en": "to eat",
+   "pron_en": "KHAH-nah"
+  },
+  "tr": {
+   "w": "Evet",
+   "pron": "evét",
+   "es": "Sí",
+   "en": "Yes",
+   "pron_en": "eh-VET"
+  },
+  "nl": {
+   "w": "Hallo",
+   "pron": "hálo",
+   "es": "Hola",
+   "en": "Hello",
+   "pron_en": "hah-LOH"
   },
   "el": {
-   "w": "Με λένε …",
-   "pron": "me léne",
-   "es": "Me llamo…",
-   "en": "My name is…",
-   "pron_en": "meh LEH-neh"
+   "w": "τρώω",
+   "pron": "tróo",
+   "es": "comer",
+   "en": "to eat",
+   "pron_en": "TRO-o"
   }
  },
  "articulo": {
-  "fecha": "2026-12-16",
-  "idioma": "it",
-  "flag": "🇮🇹",
+  "fecha": "2026-12-17",
+  "idioma": "pt",
+  "flag": "🇵🇹",
   "titulo": {
-   "es": "Italiano en 3 velocidades: tu plan para empezar hoy",
-   "en": "Italian at 3 speeds: your plan to start today"
+   "es": "Portugués en 3 velocidades: tu plan para empezar hoy",
+   "en": "Portuguese at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇮🇹 Hoy toca Italiano. El italiano es la lengua del arte, la música, la moda y la gastronomía, y es oficial en Italia, Suiza, San Marino y el Vaticano. Lo hablan aproximadamente 70 millones de personas (cifra aproximada). Es probablemente el idioma más fácil para un hispanohablante por su vocabulario y pronunciación tan parecidos.\n\nEmpieza por los verbos que más se usan: essere, avere, fare, dire, potere. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente de essere, avere y los verbos en -are/-ere/-ire; semana 3: passato prossimo y plurales y frases de supervivencia; semana 4: 15-20 minutos de conversación diaria en italiano y repaso con tarjetas.\n\nPlan medio (90 días): Plan de 90 días con 45-60 minutos al día. Mes 1: base (unas 500 palabras frecuentes, presente y presente de essere, avere y los verbos en -are/-ere/-ire); mes 2: passato prossimo y plurales, podcasts y audios lentos; mes 3: intercambio de idiomas o clases de conversación una o dos veces por semana y series con subtítulos en italiano.\n\nPlan tranquilo (6 meses): Plan tranquilo de 6 meses con 20-30 minutos al día, 5 días por semana. Un tema por semana (comida, viajes, trabajo...) con repaso espaciado de vocabulario; desde el mes 3, audios y vídeos cortos en italiano; en los meses 5 y 6, hablar al menos una vez por semana.\n\nExámenes oficiales: CILS (Certificazione di Italiano come Lingua Straniera), CELI (Certificati di Conoscenza della Lingua Italiana), PLIDA (Progetto Lingua Italiana Dante Alighieri), Certificado de la Escuela Oficial de Idiomas (EOI) - Italiano.",
-   "en": "🇮🇹 Today's language is Italian. Italian is the language of art, music, fashion and food, and is official in Italy, Switzerland, San Marino and Vatican City. It is spoken by approximately 70 million people (approximate figure). It is probably the easiest language for Spanish speakers thanks to very similar vocabulary and pronunciation.\n\nStart with the most used verbs: essere, avere, fare, dire, potere. With them you can already build hundreds of sentences.\n\nFast plan (30 days): Intensive 30-day plan with 1.5-2 hours a day. Week 1: pronunciation, greetings and the 15 key verbs; week 2: present tense of essere, avere and -are/-ere/-ire verbs; week 3: the passato prossimo and plurals and survival phrases; week 4: 15-20 minutes of daily conversation in Italian and flashcard review.\n\nMedium plan (90 days): 90-day plan with 45-60 minutes a day. Month 1: foundations (about 500 frequent words, present tense and present tense of essere, avere and -are/-ere/-ire verbs); month 2: the passato prossimo and plurals, podcasts and slow audio; month 3: language exchange or conversation classes once or twice a week and series with Italian subtitles.\n\nRelaxed plan (6 months): Relaxed 6-month plan with 20-30 minutes a day, 5 days a week. One topic per week (food, travel, work...) with spaced vocabulary review; from month 3, short audio and videos in Italian; in months 5 and 6, speak at least once a week.\n\nOfficial exams: CILS (Certificazione di Italiano come Lingua Straniera), CELI (Certificati di Conoscenza della Lingua Italiana), PLIDA (Progetto Lingua Italiana Dante Alighieri), Certificado de la Escuela Oficial de Idiomas (EOI) - Italiano."
+   "es": "🇵🇹 Hoy toca Portugués. El portugués es la lengua más cercana al español: comparte gran parte del vocabulario y casi toda la gramática. Se habla en cuatro continentes y Brasil es su país con más hablantes. El reto principal para un hispanohablante es la pronunciación, con vocales nasales y sonidos más suaves.\n\nEmpieza por los verbos que más se usan: ser, estar, ter, haver, fazer. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, pronunciación y falsos amigos; semanas 2–3, verbos frecuentes y frases de viaje; semana 4, conversación diaria con nativos o un tutor.\n\nPlan medio (90 días): 90 días: 45 minutos al día. Primer mes, base de pronunciación y vocabulario; segundo mes, tiempos verbales y lectura sencilla; tercer mes, series y conversación para llegar a un nivel B1.\n\nPlan tranquilo (6 meses): 6 meses: 20–30 minutos al día. Avanza un tema por semana, repasa con tarjetas y añade una conversación semanal; al final podrás preparar el CAPLE o el Celpe-Bras.\n\nExámenes oficiales: CAPLE (ACESSO, CIPLE, DEPLE, DIPLE, DAPLE, DUPLE), Celpe-Bras, Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT.",
+   "en": "🇵🇹 Today's language is Portuguese. Portuguese is the language closest to Spanish: it shares much of the vocabulary and almost all of the grammar. It is spoken on four continents, and Brazil has the most speakers. The main challenge for Spanish speakers is pronunciation, with nasal vowels and softer sounds.\n\nStart with the most used verbs: ser, estar, ter, haver, fazer. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 intensive days: 1–2 hours daily. Week 1, pronunciation and false friends; weeks 2–3, frequent verbs and travel phrases; week 4, daily conversation with natives or a tutor.\n\nMedium plan (90 days): 90 days: 45 minutes a day. Month one, pronunciation and core vocabulary; month two, verb tenses and simple reading; month three, TV shows and conversation to reach a B1 level.\n\nRelaxed plan (6 months): 6 months: 20–30 minutes a day. Cover one topic per week, review with flashcards and add one weekly conversation; by the end you can prepare for CAPLE or Celpe-Bras.\n\nOfficial exams: CAPLE (ACESSO, CIPLE, DEPLE, DIPLE, DAPLE, DUPLE), Celpe-Bras, Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT."
   }
  }
 }

@@ -102,7 +102,7 @@ jobs:
           done
           git diff --cached --quiet && exit 0
           git commit -q -m "Motores extra: resultados del dia"
-          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 10; done
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 10; done
           exit 1
       # El Motor diario rehace las 15 páginas de idiomas y las guías y borra los bloques que ponen estos motores
       # (botón «Crear mi cuenta gratis», compartir, enlaces internos, datos para Google). Si hoy ya se hicieron los
@@ -120,5 +120,5 @@ jobs:
           done
           git diff --cached --quiet && exit 0
           git commit -q -m "Motores extra: bloques de las páginas repuestos tras el Motor diario"
-          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 10; done
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs && git push && exit 0; git rebase --abort 2>/dev/null; sleep 10; done
           exit 1

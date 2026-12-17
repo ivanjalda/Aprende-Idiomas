@@ -1,7 +1,7 @@
 {
  "motor": "como_se_dice",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 00:40 UTC",
+ "generado": "2026-12-17 03:26 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,14 +10,14 @@
  },
  "detalle": {
   "nuevas_hoy": 20,
-  "nuevas_en_esta_ejecucion": 20,
+  "nuevas_en_esta_ejecucion": 0,
   "maximo_por_dia": 20,
   "creadas_en_el_dia": {
    "fecha": "2026-12-17",
    "n": 20
   },
   "pendientes_por_crear": 251,
-  "anadidas_al_sitemap": 20,
+  "anadidas_al_sitemap": 0,
   "nuevas": [
    "guides/say/how-to-say-thank-you-very-much-in-dutch.html",
    "guias/decir/como-se-dice-muchas-gracias-en-neerlandes.html",

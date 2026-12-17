@@ -1,7 +1,7 @@
 {
  "motor": "vigilancia_examenes",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 00:40 UTC",
+ "generado": "2026-12-17 03:26 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -54,9 +54,9 @@
     "id": "duolingo-english-test",
     "nombre": "Duolingo English Test (DET)",
     "url": "https://englishtest.duolingo.com/",
-    "hash": "f043600ee934cae0a8ee9938cf53d34b8b7c035f21246fcbc0f481f6a12af550",
-    "hash_estable": "1604cf7a5508a49019ae581a54cbdb970ac20d252ac507abee94b5148170d739",
-    "longitud": 5202,
+    "hash": "4bcf4b3794a773d57ed9ccb15c59661ebc748505b9122cdb4e14ecea66f0d303",
+    "hash_estable": "a28718a94a06cbdc266c4021df24482343cc47989805c94261fa4bf826fac971",
+    "longitud": 5315,
     "visto": "2026-12-17",
     "estado": "ok",
     "cambio": true
@@ -164,7 +164,7 @@
     "fecha": "2026-12-17",
     "id": "duolingo-english-test",
     "url": "https://englishtest.duolingo.com/",
-    "visto_antes": "2026-12-16",
+    "visto_antes": "2026-12-17",
     "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
    }
   ],
@@ -223,6 +223,13 @@
     "id": "duolingo-english-test",
     "url": "https://englishtest.duolingo.com/",
     "visto_antes": "2026-12-16",
+    "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
+   },
+   {
+    "fecha": "2026-12-17",
+    "id": "duolingo-english-test",
+    "url": "https://englishtest.duolingo.com/",
+    "visto_antes": "2026-12-17",
     "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
    }
   ],

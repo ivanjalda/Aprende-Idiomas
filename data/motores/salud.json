@@ -1,12 +1,11 @@
 {
  "fecha": "2026-12-17",
- "motores_sanos": 38,
+ "motores_sanos": 39,
  "motores_total": 42,
  "en_peligro": [
   "accesibilidad",
   "duplicados",
-  "enlaces",
-  "schema_completar"
+  "enlaces"
  ],
  "regla": "en peligro = 2 fallos seguidos o 2 días sin ejecutarse",
  "fuera_de_la_vigilancia": [
@@ -617,22 +616,20 @@
    }
   },
   "schema_completar": {
-   "estado": "en_peligro",
+   "estado": "sano",
    "ultima_ejecucion": "2026-12-17",
-   "ok_ultima": false,
-   "dias_ok_seguidos": 0,
-   "dias_fallo_seguidos": 3,
+   "ok_ultima": true,
+   "dias_ok_seguidos": 1,
+   "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
-   "motivos": [
-    "3 fallos seguidos"
-   ],
+   "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
     "2026-12-08": true,
     "2026-12-09": true,
     "2026-12-10": false,
     "2026-12-16": false,
-    "2026-12-17": false
+    "2026-12-17": true
    }
   },
   "ortografia": {
@@ -722,18 +719,19 @@
   },
   "kit:mantenimiento": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-16",
+   "ultima_ejecucion": "2026-12-17",
    "ok_ultima": true,
-   "dias_ok_seguidos": 4,
+   "dias_ok_seguidos": 5,
    "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 1,
+   "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
    "historial": {
     "2026-12-08": true,
     "2026-12-09": true,
     "2026-12-10": true,
-    "2026-12-16": true
+    "2026-12-16": true,
+    "2026-12-17": true
    }
   }
  }

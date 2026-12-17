@@ -1,33 +1,24 @@
 {
  "motor": "schema_completar",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 00:40 UTC",
- "ok": false,
+ "generado": "2026-12-17 03:27 UTC",
+ "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "campos_completados",
-  "valor": 44
+  "valor": 40
  },
  "detalle": {
   "articulos_revisados": 324,
-  "paginas_modificadas": 28,
+  "paginas_modificadas": 20,
   "por_campo": {
    "author": 0,
-   "datePublished": 22,
-   "dateModified": 22
+   "datePublished": 20,
+   "dateModified": 20
   },
-  "fechas_actualizadas": 6,
-  "sin_fecha_por_falta_de_git": [
-   "guias/decir/como-se-dice-adios-en-frances.html",
-   "guias/decir/como-se-dice-adios-en-italiano.html",
-   "guias/decir/como-se-dice-adios-informal-en-aleman.html",
-   "guias/decir/como-se-dice-buenas-noches-en-portugues.html",
-   "guias/decir/como-se-dice-buenos-dias-en-griego.html",
-   "guias/decir/como-se-dice-de-nada-en-chino-mandarin.html",
-   "guias/decir/como-se-dice-hasta-luego-en-ingles.html",
-   "guias/decir/como-se-dice-muchas-gracias-en-japones.html",
-   "guias/decir/como-se-dice-muchas-gracias-en-neerlandes.html",
-   "guias/decir/como-se-dice-perdon-menos-formal-en-coreano.html",
+  "fechas_actualizadas": 0,
+  "sin_fecha_por_falta_de_git": [],
+  "ejemplos": [
    "guides/say/how-to-say-bye-in-german.html",
    "guides/say/how-to-say-good-evening-good-night-in-portuguese.html",
    "guides/say/how-to-say-good-morning-in-greek.html",
@@ -38,18 +29,6 @@
    "guides/say/how-to-say-thank-you-very-much-in-dutch.html",
    "guides/say/how-to-say-thank-you-very-much-in-japanese.html",
    "guides/say/how-to-say-you-re-welcome-in-mandarin-chinese.html"
-  ],
-  "ejemplos": [
-   "guides/easiest-languages-to-learn.html",
-   "guides/how-to-learn-a-language.html",
-   "guides/how-to-think-in-another-language.html",
-   "guides/ielts-vs-toefl.html",
-   "guides/say/how-to-say-good-afternoon-in-portuguese.html",
-   "guides/say/how-to-say-good-day-hello-in-german.html",
-   "guides/say/how-to-say-good-evening-in-italian.html",
-   "guides/say/how-to-say-good-evening-in-japanese.html",
-   "guides/say/how-to-say-good-morning-in-russian.html",
-   "guides/say/how-to-say-hi-in-arabic-modern-standard.html"
   ],
   "registro": "data/fechas_paginas.json",
   "regla": "Solo se rellena lo que falta en los JSON-LD Article: author (Organization LinguaTurbo), datePublished (primer commit de la página en git) y dateModified (último commit; después, el día en que cambia el contenido). Course no recibe offers."

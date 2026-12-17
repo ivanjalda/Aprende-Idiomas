@@ -1,7 +1,7 @@
 {
  "motor": "paginas_estructuras",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 00:40 UTC",
+ "generado": "2026-12-17 03:27 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,14 +10,14 @@
  },
  "detalle": {
   "nuevas_hoy": 10,
-  "nuevas_en_esta_ejecucion": 10,
+  "nuevas_en_esta_ejecucion": 0,
   "maximo_por_dia": 10,
   "creadas_en_el_dia": {
    "fecha": "2026-12-17",
    "n": 10
   },
   "pendientes_por_crear": 63,
-  "anadidas_al_sitemap": 10,
+  "anadidas_al_sitemap": 0,
   "nuevas": [
    "guides/patterns/question-add-ka-at-the-end-in-japanese.html",
    "guias/estructuras/pregunta-se-anade-ka-al-final-en-japones.html",

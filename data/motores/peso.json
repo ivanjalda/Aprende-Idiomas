@@ -1,7 +1,7 @@
 {
  "motor": "peso",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 00:40 UTC",
+ "generado": "2026-12-17 03:26 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,7 +10,7 @@
  },
  "detalle": {
   "presupuesto_kb": 300,
-  "paginas": 505,
+  "paginas": 537,
   "sobre_presupuesto": [],
   "mas_pesadas": [
    {
@@ -29,14 +29,6 @@
     "recursos": []
    },
    {
-    "pagina": "guias/verbos/index.html",
-    "kb": 51.3,
-    "recursos": [
-     "style.css",
-     "asistente/asistente.js"
-    ]
-   },
-   {
     "pagina": "guias/comparar/toefl-ibt-vs-duolingo-english-test.html",
     "kb": 51.1,
     "recursos": [
@@ -46,14 +38,6 @@
    },
    {
     "pagina": "guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html",
-    "kb": 51.0,
-    "recursos": [
-     "style.css",
-     "asistente/asistente.js"
-    ]
-   },
-   {
-    "pagina": "guides/verbs/index.html",
     "kb": 51.0,
     "recursos": [
      "style.css",
@@ -91,8 +75,24 @@
      "style.css",
      "asistente/asistente.js"
     ]
+   },
+   {
+    "pagina": "guias/comparar/cambridge-b2-first-vs-toefl-ibt.html",
+    "kb": 50.8,
+    "recursos": [
+     "style.css",
+     "asistente/asistente.js"
+    ]
+   },
+   {
+    "pagina": "guias/comparar/eoi-certificado-vs-siele-global.html",
+    "kb": 50.8,
+    "recursos": [
+     "style.css",
+     "asistente/asistente.js"
+    ]
    }
   ],
-  "media_kb": 37.5
+  "media_kb": 36.2
  }
 }

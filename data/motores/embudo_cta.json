@@ -1,7 +1,7 @@
 {
  "motor": "embudo_cta",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 00:40 UTC",
+ "generado": "2026-12-17 03:27 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -13,7 +13,7 @@
   "con_llamada_antes": 265,
   "pct_antes": 65.6,
   "con_llamada_despues": 404,
-  "bloques_anadidos": 59,
+  "bloques_anadidos": 39,
   "bloques_actualizados": 0,
   "sin_estructura": [],
   "anadidas_ejemplo": [

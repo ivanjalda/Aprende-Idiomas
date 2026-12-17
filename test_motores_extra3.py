@@ -159,7 +159,8 @@ def prueba_comparativas():
     d = res(r, "comparativas_examenes")
     det = d["detalle"]
     ex = {e["id"]: e for e in json.loads(leer(r, "examenes_resumen.json"))["examenes"]}
-    assert d["metrica"]["valor"] == 13 and len(det["nuevas"]) == 24, (d["metrica"], len(det["nuevas"]))
+    # 16 comparativas: las 13 de antes + AP Spanish frente a DELE B2, SIELE y EOI (mismo idioma)
+    assert d["metrica"]["valor"] == 16 and len(det["nuevas"]) == 30, (d["metrica"], len(det["nuevas"]))
     for c in det["comparativas"]:
         assert ex[c["a"]]["idioma"] == ex[c["b"]]["idioma"] == c["idioma"], c            # solo del mismo idioma
         if c["origen"] == "comparativas_examenes":

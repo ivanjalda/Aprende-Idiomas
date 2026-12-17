@@ -1,16 +1,16 @@
 {
  "motor": "hreflang_pares",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 03:27 UTC",
+ "generado": "2026-12-17 12:55 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "pares_correctos",
-  "valor": 191
+  "valor": 192
  },
  "detalle": {
-  "pares_en_total": 191,
-  "pares_correctos_antes": 191,
+  "pares_en_total": 192,
+  "pares_correctos_antes": 192,
   "pares_arreglados": 0,
   "paginas_modificadas": [],
   "paginas_con_pareja_rota": [],
@@ -39,8 +39,8 @@
    "guias/verbos/ser-estar-en-ingles.html",
    "guias/verbos/tener-haber-en-ingles.html"
   ],
-  "paginas_en": 202,
-  "paginas_es": 187,
+  "paginas_en": 203,
+  "paginas_es": 188,
   "nota": "Sin pareja = esa página solo existe en un idioma (p. ej. una frase en inglés no tiene versión EN)."
  }
 }

@@ -1,16 +1,16 @@
 {
  "motor": "botones_compartir",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 03:27 UTC",
+ "generado": "2026-12-17 12:55 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_con_botones",
-  "valor": 404
+  "valor": 406
  },
  "detalle": {
-  "paginas": 404,
-  "bloques_nuevos": 88,
+  "paginas": 406,
+  "bloques_nuevos": 72,
   "bloques_actualizados": 0,
   "sin_estructura": [],
   "redes": [

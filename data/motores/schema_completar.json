@@ -1,35 +1,24 @@
 {
  "motor": "schema_completar",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 03:27 UTC",
+ "generado": "2026-12-17 12:55 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "campos_completados",
-  "valor": 40
+  "valor": 0
  },
  "detalle": {
   "articulos_revisados": 324,
-  "paginas_modificadas": 20,
+  "paginas_modificadas": 0,
   "por_campo": {
    "author": 0,
-   "datePublished": 20,
-   "dateModified": 20
+   "datePublished": 0,
+   "dateModified": 0
   },
   "fechas_actualizadas": 0,
   "sin_fecha_por_falta_de_git": [],
-  "ejemplos": [
-   "guides/say/how-to-say-bye-in-german.html",
-   "guides/say/how-to-say-good-evening-good-night-in-portuguese.html",
-   "guides/say/how-to-say-good-morning-in-greek.html",
-   "guides/say/how-to-say-goodbye-in-french.html",
-   "guides/say/how-to-say-goodbye-in-italian.html",
-   "guides/say/how-to-say-goodbye-in-spanish.html",
-   "guides/say/how-to-say-sorry-less-formal-in-korean.html",
-   "guides/say/how-to-say-thank-you-very-much-in-dutch.html",
-   "guides/say/how-to-say-thank-you-very-much-in-japanese.html",
-   "guides/say/how-to-say-you-re-welcome-in-mandarin-chinese.html"
-  ],
+  "ejemplos": [],
   "registro": "data/fechas_paginas.json",
   "regla": "Solo se rellena lo que falta en los JSON-LD Article: author (Organization LinguaTurbo), datePublished (primer commit de la página en git) y dateModified (último commit; después, el día en que cambia el contenido). Course no recibe offers."
  }

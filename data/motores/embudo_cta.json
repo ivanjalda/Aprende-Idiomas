@@ -1,7 +1,7 @@
 {
  "motor": "embudo_cta",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "generado": "2026-12-17 22:29 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,24 +9,24 @@
   "valor": 100.0
  },
  "detalle": {
-  "paginas": 412,
-  "con_llamada_antes": 273,
-  "pct_antes": 66.3,
-  "con_llamada_despues": 412,
-  "bloques_anadidos": 16,
+  "paginas": 424,
+  "con_llamada_antes": 285,
+  "pct_antes": 67.2,
+  "con_llamada_despues": 424,
+  "bloques_anadidos": 23,
   "bloques_actualizados": 0,
   "sin_estructura": [],
   "anadidas_ejemplo": [
-   "guides/compare/index.html",
-   "guides/flashcards/index.html",
-   "guides/numbers/index.html",
-   "guides/patterns/index.html",
-   "guides/quiz/index.html",
-   "guides/say/index.html",
-   "guides/verbs/index.html",
-   "guides/word-of-the-day/index.html",
-   "guias/comparar/index.html",
-   "guias/decir/index.html"
+   "guides/easiest-languages-to-learn.html",
+   "guides/how-to-think-in-another-language.html",
+   "guides/ielts-vs-toefl.html",
+   "guides/index.html",
+   "guides/learn-arabic-modern-standard.html",
+   "guides/learn-dutch.html",
+   "guides/learn-english.html",
+   "guides/learn-french.html",
+   "guides/learn-german.html",
+   "guides/learn-greek.html"
   ],
   "regla": "Una página cuenta si enlaza a #cuenta (registro gratis) y a #simulacro (test con reloj). Si falta algo se añade <!-- cta --> ... <!-- /cta --> sin precios."
  }

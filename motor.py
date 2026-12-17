@@ -315,14 +315,14 @@ def pagina_idioma(c, d):
 <div class="card" style="border-color:var(--pri);margin-bottom:18px"><h2>🚀 Empieza gratis hoy</h2><p>Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta.</p><p class="muted">Premium añade guías PDF, audios propios, plan para tu examen y Telegram personal.</p><a class="btn pri" href="./?lang=es#cuenta">Crear mi cuenta gratis</a> <a class="btn" href="./?lang=es#simulacro">⏱️ Hacer el test con reloj</a> <a class="btn" href="./?lang=es#premium">⭐ Ver Premium</a></div>
 <div class="grid2"><div>
 <div class="card"><h2>Por qué aprender %s</h2><p>%s</p></div>
-<div class="card"><h2>Los verbos clave de %s</h2><table class="t"><tr><th>Verbo</th><th>Pronunciación</th><th>Significado</th></tr>%s</table></div>
-<div class="card"><h2>Frases útiles en %s</h2><table class="t"><tr><th>Frase</th><th>Pronunciación</th><th>Significado</th></tr>%s</table></div>
-<div class="card"><h2>Plan de estudio</h2><p><b>⚡ Rápido (30 días):</b> %s</p><p><b>⚖️ Medio (90 días):</b> %s</p><p><b>🌱 Tranquilo (6 meses):</b> %s</p><p><a class="btn pri" href="./?lang=es#cuenta">Empezar mi plan gratis</a></p></div>
+<div class="card"><h2>Verbos clave de %s para principiantes</h2><table class="t"><tr><th>Verbo</th><th>Pronunciación</th><th>Significado</th></tr>%s</table></div>
+<div class="card"><h2>Las frases más usadas en %s</h2><table class="t"><tr><th>Frase</th><th>Pronunciación</th><th>Significado</th></tr>%s</table></div>
+<div class="card"><h2>Cómo aprender %s desde cero: plan de estudio</h2><p><b>⚡ Rápido (30 días):</b> %s</p><p><b>⚖️ Medio (90 días):</b> %s</p><p><b>🌱 Tranquilo (6 meses):</b> %s</p><p><a class="btn pri" href="./?lang=es#cuenta">Empezar mi plan gratis</a></p></div>
 </div><aside><div class="card" style="border-color:var(--pri)"><h3>👤 Únete gratis</h3><p class="muted">Guarda favoritos, sigue tu progreso y entrena con repaso inteligente.</p><a class="btn pri" href="./?lang=es#cuenta">Crear mi cuenta gratis</a></div><div class="card"><h2>Exámenes oficiales</h2><ul>%s</ul></div><div class="card"><h2>Trucos</h2><ul>%s</ul></div>
 <div class="card"><h2>Más idiomas</h2>%s</div></aside></div></div></main>
 <footer><div class="wrap"><div class="copy">© Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="mailto:info@linguaturbo.com">info@linguaturbo.com</a> · <a href="privacidad.html">Privacidad</a> · <a href="legal.html">Aviso legal</a> · <a href="cookies.html">Cookies</a></div></div></footer></body></html>""" % (
         h(titulo), h(desc), url, alternas(c, d, url), h(titulo), h(desc), og_url, url, ld, c, c, d.get("flag", ""), h(n), h(desc), c, c, enlace_ingles(d),
-        h(n), h((d.get("intro") or {}).get("es")), h(n), filas(d.get("verbs", [])), h(n), filas(d.get("phrases", [])),
+        h(n), h((d.get("intro") or {}).get("es")), h(n), filas(d.get("verbs", [])), h(n), filas(d.get("phrases", [])), h(n),
         h((pl.get("rapido") or {}).get("es")), h((pl.get("medio") or {}).get("es")), h((pl.get("lento") or {}).get("es")), ex, trucos,
         " ".join('<a class="tag" href="%s.html">%s</a>' % (SLUG[k], h(v.get("name", {}).get("es"))) for k, v in sorted(IDIOMAS_ACT.items()) if k != c))
 

@@ -214,12 +214,12 @@ def paginas_idioma(langs, salida):
         pl = d.get("plans", {})
         cuerpo = '<div class="card"><h2>Why learn %s</h2><p>%s</p>%s</div>' % (h(n), h(d["intro"]["en"]),
             ('<p><b>How long does it take?</b> The US Foreign Service Institute (FSI) estimates about <b>%d class hours</b> for an English speaker to reach professional working proficiency.</p>' % fsi) if fsi else "")
-        cuerpo += '<div class="card"><h2>The %d %s verbs you need first</h2>%s</div>' % (len(d.get("verbs", [])), h(n),
+        cuerpo += '<div class="card"><h2>The %d %s verbs beginners need first</h2>%s</div>' % (len(d.get("verbs", [])), h(n),
             tabla([(v.get("w"), v.get("pron_en") or v.get("pron"), v.get("en"), v.get("ex")) for v in d.get("verbs", [])], ["Verb", "Say it", "Meaning", "Example"]))
-        cuerpo += '<div class="card"><h2>Everyday %s phrases</h2>%s</div>' % (h(n),
+        cuerpo += '<div class="card"><h2>The most used everyday %s phrases</h2>%s</div>' % (h(n),
             tabla([(p.get("w"), p.get("pron_en") or p.get("pron"), p.get("en")) for p in d.get("phrases", [])], ["Phrase", "Say it", "Meaning"]))
-        cuerpo += '<div class="card"><h2>Your study plan</h2><p><b>⚡ Fast (30 days):</b> %s</p><p><b>⚖️ Medium (90 days):</b> %s</p><p><b>🌱 Relaxed (6 months):</b> %s</p></div>' % (
-            h((pl.get("rapido") or {}).get("en", "")), h((pl.get("medio") or {}).get("en", "")), h((pl.get("lento") or {}).get("en", "")))
+        cuerpo += '<div class="card"><h2>How to learn %s from scratch: your study plan</h2><p><b>⚡ Fast (30 days):</b> %s</p><p><b>⚖️ Medium (90 days):</b> %s</p><p><b>🌱 Relaxed (6 months):</b> %s</p></div>' % (
+            h(n), h((pl.get("rapido") or {}).get("en", "")), h((pl.get("medio") or {}).get("en", "")), h((pl.get("lento") or {}).get("en", "")))
         tips = d.get("tips", [])
         if tips:
             cuerpo += '<div class="card"><h2>Tips to learn %s faster</h2><ul>%s</ul></div>' % (h(n), "".join("<li>%s</li>" % h(x.get("en", "")) for x in tips))

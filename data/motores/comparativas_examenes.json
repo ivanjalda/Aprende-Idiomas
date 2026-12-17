@@ -1,25 +1,25 @@
 {
  "motor": "comparativas_examenes",
  "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "generado": "2026-12-17 17:25 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "comparativas_totales",
-  "valor": 16
+  "valor": 19
  },
  "detalle": {
-  "paginas_html": 32,
+  "paginas_html": 38,
   "nuevas": [
-   "guides/compare/eoi-certificado-vs-ap-spanish-language-and-culture.html",
-   "guias/comparar/eoi-certificado-vs-ap-spanish-language-and-culture.html",
-   "guides/compare/dele-b2-vs-ap-spanish-language-and-culture.html",
-   "guias/comparar/dele-b2-vs-ap-spanish-language-and-culture.html",
-   "guides/compare/siele-global-vs-ap-spanish-language-and-culture.html",
-   "guias/comparar/siele-global-vs-ap-spanish-language-and-culture.html"
+   "guides/compare/delf-b2-vs-ap-french-language-and-culture.html",
+   "guias/comparar/delf-b2-vs-ap-french-language-and-culture.html",
+   "guides/compare/goethe-b1-vs-ap-german-language-and-culture.html",
+   "guias/comparar/goethe-b1-vs-ap-german-language-and-culture.html",
+   "guides/compare/cils-uno-b1-vs-ap-italian-language-and-culture.html",
+   "guias/comparar/cils-uno-b1-vs-ap-italian-language-and-culture.html"
   ],
   "nuevas_en_esta_ejecucion": 6,
-  "ya_existian": 25,
+  "ya_existian": 31,
   "regla": "solo entre exámenes del mismo idioma de examenes_resumen.json; ielts-vs-toefl ya existía y no se duplica",
   "anadidas_al_sitemap": 6,
   "comparativas": [
@@ -149,6 +149,30 @@
     "idioma": "es",
     "en": "guides/compare/siele-global-vs-ap-spanish-language-and-culture.html",
     "es": "guias/comparar/siele-global-vs-ap-spanish-language-and-culture.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "delf-b2",
+    "b": "ap-french-language-and-culture",
+    "idioma": "fr",
+    "en": "guides/compare/delf-b2-vs-ap-french-language-and-culture.html",
+    "es": "guias/comparar/delf-b2-vs-ap-french-language-and-culture.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "goethe-b1",
+    "b": "ap-german-language-and-culture",
+    "idioma": "de",
+    "en": "guides/compare/goethe-b1-vs-ap-german-language-and-culture.html",
+    "es": "guias/comparar/goethe-b1-vs-ap-german-language-and-culture.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cils-uno-b1",
+    "b": "ap-italian-language-and-culture",
+    "idioma": "it",
+    "en": "guides/compare/cils-uno-b1-vs-ap-italian-language-and-culture.html",
+    "es": "guias/comparar/cils-uno-b1-vs-ap-italian-language-and-culture.html",
     "origen": "comparativas_examenes"
    }
   ],

@@ -1,9 +1,6 @@
 {
  "fecha": "2026-12-17",
  "ideas": [
-  "Crea un post en grupos de Facebook sobre idiomas ofreciendo acceso gratuito a tu examen de nivel a cambio de registrarse en la plataforma.",
-  "Publica un hilo en X o LinkedIn analizando un error común de un idioma y redirige a los usuarios a una lección específica de tu entrenador.",
-  "Contacta por mensaje directo a micro-influencers de idiomas proponiéndoles un código de descuento exclusivo para que lo compartan con sus seguidores.",
   "Ampliar las frases de Inglés (ahora 25)",
   "Ampliar las frases de Español (ahora 20)",
   "Ampliar las frases de Francés (ahora 20)",
@@ -12,9 +9,18 @@
   "Ampliar las frases de Portugués (ahora 20)",
   "Ampliar las frases de Chino mandarín (ahora 20)",
   "Ampliar las frases de Japonés (ahora 20)",
-  "Ampliar las frases de Coreano (ahora 20)"
+  "Ampliar las frases de Coreano (ahora 20)",
+  "Ampliar las frases de Árabe (estándar moderno) (ahora 20)",
+  "Ampliar las frases de Ruso (ahora 20)",
+  "Ampliar las frases de Hindi (ahora 20)"
  ],
  "hechas": [
+  {
+   "fecha": "2026-12-17",
+   "hecho": [
+    "Reto del día nuevo (5 preguntas)"
+   ]
+  },
   {
    "fecha": "2026-12-17",
    "hecho": [
@@ -170,12 +176,6 @@
   },
   {
    "fecha": "2026-12-09",
-   "hecho": [
-    "Reto del día nuevo (5 preguntas)"
-   ]
-  },
-  {
-   "fecha": "2026-12-08",
    "hecho": [
     "Reto del día nuevo (5 preguntas)"
    ]
@@ -403,6 +403,10 @@
   {
    "fecha": "2026-12-16",
    "articulos": 20
+  },
+  {
+   "fecha": "2026-12-17",
+   "articulos": 21
   },
   {
    "fecha": "2026-12-17",

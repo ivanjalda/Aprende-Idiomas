@@ -22,6 +22,12 @@
    ]
   },
   {
+   "fecha": "2026-12-17",
+   "hecho": [
+    "Reto del día nuevo (5 preguntas)"
+   ]
+  },
+  {
    "fecha": "2026-12-16",
    "hecho": [
     "Reto del día nuevo (5 preguntas)",
@@ -188,12 +194,6 @@
   },
   {
    "fecha": "2026-12-08",
-   "hecho": [
-    "Reto del día nuevo (5 preguntas)"
-   ]
-  },
-  {
-   "fecha": "2026-12-07",
    "hecho": [
     "Reto del día nuevo (5 preguntas)"
    ]
@@ -403,6 +403,10 @@
   {
    "fecha": "2026-12-16",
    "articulos": 20
+  },
+  {
+   "fecha": "2026-12-17",
+   "articulos": 21
   },
   {
    "fecha": "2026-12-17",

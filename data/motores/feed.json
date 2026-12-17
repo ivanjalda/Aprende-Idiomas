@@ -1,7 +1,7 @@
 {
  "motor": "feed",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,14 +9,14 @@
   "valor": 30
  },
  "detalle": {
-  "paginas_candidatas": 281,
+  "paginas_candidatas": 337,
   "origen_de_las_fechas": {
-   "git": 261,
+   "git": 317,
    "feed_anterior": 0,
    "archivo": 20
   },
   "portadas_con_enlace_al_feed": 2,
-  "mas_reciente": "guides/say/how-to-say-thanks-in-hindi.html",
-  "actualizado": "2026-12-16T13:32:32Z"
+  "mas_reciente": "guides/say/how-to-say-you-re-welcome-in-mandarin-chinese.html",
+  "actualizado": "2026-12-17T00:40:31Z"
  }
 }

@@ -1,7 +1,7 @@
 {
  "motor": "pdf_gancho",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,23 +10,8 @@
  },
  "detalle": {
   "semana": "2026-W51",
-  "regenerados": [
-   "descargas/pdf/es-en.pdf",
-   "descargas/pdf/fr-en.pdf",
-   "descargas/pdf/de-en.pdf",
-   "descargas/pdf/it-en.pdf",
-   "descargas/pdf/pt-en.pdf",
-   "descargas/pdf/zh-en.pdf",
-   "descargas/pdf/ja-en.pdf",
-   "descargas/pdf/ko-en.pdf",
-   "descargas/pdf/ar-en.pdf",
-   "descargas/pdf/ru-en.pdf",
-   "descargas/pdf/hi-en.pdf",
-   "descargas/pdf/tr-en.pdf",
-   "descargas/pdf/nl-en.pdf",
-   "descargas/pdf/el-en.pdf"
-  ],
-  "sin_cambios": 14,
+  "regenerados": [],
+  "sin_cambios": 28,
   "huellas": {
    "en-es": "c34be57df952e0f2",
    "es-en": "f1bbf8f727a055b6",
@@ -231,7 +216,7 @@
   },
   "errores": {},
   "frases_sin_dibujar_en_pdf": {},
-  "fuente_latina": "DejaVu Sans",
+  "fuente_latina": null,
   "indices": [
    "guides/free-pdfs/index.html",
    "guias/pdf-gratis/index.html"

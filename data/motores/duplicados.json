@@ -1,15 +1,15 @@
 {
  "motor": "duplicados",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "grupos_de_duplicados",
-  "valor": 10
+  "valor": 15
  },
  "detalle": {
-  "paginas_revisadas": 449,
+  "paginas_revisadas": 505,
   "grupos": [
    {
     "tipo": "titulo",
@@ -27,6 +27,24 @@
     "paginas": [
      "data/boletin/2026-W50-es.html",
      "data/boletin/2026-W51-es.html"
+    ]
+   },
+   {
+    "tipo": "descripcion",
+    "texto": "Ponte a prueba con 10 preguntas de opción múltiple sacadas de verbos y frases reales de 10 idiomas. Las respuestas salen al pulsar. Gratis con LinguaTurbo.",
+    "clase": "igual",
+    "paginas": [
+     "guias/test/2026-W50.html",
+     "guias/test/2026-W51.html"
+    ]
+   },
+   {
+    "tipo": "descripcion",
+    "texto": "Test yourself with 10 multiple-choice questions taken from real verbs and phrases of 10 languages. Answers show when you tap. Free with LinguaTurbo.",
+    "clase": "igual",
+    "paginas": [
+     "guides/quiz/2026-W50.html",
+     "guides/quiz/2026-W51.html"
     ]
    },
    {
@@ -94,6 +112,36 @@
     "parecido_minimo": 0.96
    },
    {
+    "tipo": "titulo",
+    "clase": "casi igual",
+    "texto": "Preparación del DELE B2: plan de 4 semanas, partes, puntuación y consejos",
+    "paginas": [
+     "guias/dele-b2.html",
+     "guias/delf-b2.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "titulo",
+    "clase": "casi igual",
+    "texto": "Test semanal de idiomas 2026-W50: 10 preguntas en 10 idiomas",
+    "paginas": [
+     "guias/test/2026-W50.html",
+     "guias/test/2026-W51.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "titulo",
+    "clase": "casi igual",
+    "texto": "Weekly language quiz 2026-W50: 10 questions, 10 languages",
+    "paginas": [
+     "guides/quiz/2026-W50.html",
+     "guides/quiz/2026-W51.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
     "tipo": "descripcion",
     "clase": "casi igual",
     "texto": "Chino mandarín Francés Hablantes (millones) 1100 320 Escritura Caracteres chinos (hanzi): simplificados en China continental y Singapur, tradicionales en T",
@@ -124,9 +172,9 @@
     "parecido_minimo": 0.96
    }
   ],
-  "grupos_totales": 10,
-  "iguales": 4,
-  "casi_iguales": 6,
+  "grupos_totales": 15,
+  "iguales": 6,
+  "casi_iguales": 9,
   "nota": "Solo informa: no cambia ninguna página. Los casi iguales se agrupan en bloques (varias páginas con la misma plantilla)."
  }
 }

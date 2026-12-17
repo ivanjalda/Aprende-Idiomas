@@ -1,0 +1,144 @@
+{
+ "fecha": "2026-12-17",
+ "idioma": "pt",
+ "nombre": {
+  "es": "Portugués",
+  "en": "Portuguese"
+ },
+ "frase": {
+  "w": "De nada",
+  "pron": "de náda",
+  "es": "De nada",
+  "en": "You're welcome"
+ },
+ "verbo_de_apoyo": {
+  "w": "fazer",
+  "pron": "fasér (s suave, como zumbido)",
+  "es": "hacer",
+  "en": "to do, to make",
+  "ex": "O que você faz?",
+  "ex_es": "¿Qué haces?",
+  "ex_en": "What do you do?"
+ },
+ "audio": "audios/pt/329997c41f.mp3",
+ "guiones": {
+  "es": {
+   "idioma_del_guion": "es",
+   "titulo": "Cómo se dice «De nada» en Portugués",
+   "duracion_estimada_s": 23,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "¿Cómo se dice «De nada» en Portugués?",
+     "pantalla": "De nada",
+     "segundos": 4,
+     "desde_s": 0,
+     "hasta_s": 4
+    },
+    {
+     "paso": "frase",
+     "voz": "Se dice: De nada.",
+     "pantalla": "De nada",
+     "segundos": 4,
+     "desde_s": 4,
+     "hasta_s": 8
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Se pronuncia así: de náda.",
+     "pantalla": "[de náda]",
+     "segundos": 4,
+     "desde_s": 8,
+     "hasta_s": 12
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "Y un verbo clave: fazer significa hacer. Ejemplo: O que você faz? Es decir: ¿Qué haces?",
+     "pantalla": "fazer = hacer\nO que você faz?",
+     "segundos": 8,
+     "desde_s": 12,
+     "hasta_s": 20
+    },
+    {
+     "paso": "llamada",
+     "voz": "Más frases gratis en linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 20,
+     "hasta_s": 23
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#AprendePortugues",
+    "#AprenderIdiomas"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  },
+  "en": {
+   "idioma_del_guion": "en",
+   "titulo": "How to say \"You're welcome\" in Portuguese",
+   "duracion_estimada_s": 26,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "How do you say \"You're welcome\" in Portuguese?",
+     "pantalla": "You're welcome",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "It is: De nada.",
+     "pantalla": "De nada",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Say it like this: de náda.",
+     "pantalla": "[de náda]",
+     "segundos": 4,
+     "desde_s": 9,
+     "hasta_s": 13
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "And a key verb: fazer means to do, to make. Example: O que você faz? That is: What do you do?",
+     "pantalla": "fazer = to do, to make\nO que você faz?",
+     "segundos": 10,
+     "desde_s": 13,
+     "hasta_s": 23
+    },
+    {
+     "paso": "llamada",
+     "voz": "More free phrases at linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 23,
+     "hasta_s": 26
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#LearnPortuguese",
+    "#LanguageLearning"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  }
+ },
+ "omitidos": {},
+ "nota": "Solo es el guion: no se publica nada. Los datos salen de lang_pt.json."
+}

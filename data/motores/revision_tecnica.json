@@ -1,7 +1,7 @@
 {
  "motor": "revision_tecnica",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -37,7 +37,7 @@
    {
     "comprobacion": "sitemap.xml bien formado",
     "ok": true,
-    "detalle": "320 URLs"
+    "detalle": "376 URLs"
    },
    {
     "comprobacion": "sitemap.xml sin URLs a archivos que no existen",

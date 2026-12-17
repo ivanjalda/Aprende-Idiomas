@@ -1,18 +1,18 @@
 {
  "motor": "palabra_dia_archivo",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "dias_archivados",
-  "valor": 4
+  "valor": 5
  },
  "detalle": {
-  "hoy": "2026-12-16",
+  "hoy": "2026-12-17",
   "creadas_hoy": [
-   "guides/word-of-the-day/2026-12-16.html",
-   "guias/palabra-del-dia/2026-12-16.html"
+   "guides/word-of-the-day/2026-12-17.html",
+   "guias/palabra-del-dia/2026-12-17.html"
   ],
   "paginas_de_indice": 1,
   "indices_reescritos": [
@@ -54,6 +54,14 @@
     "pron": "veníre",
     "es": "venir",
     "en": "to come"
+   },
+   {
+    "fecha": "2026-12-17",
+    "idioma": "pt",
+    "w": "fazer",
+    "pron": "fasér (s suave, como zumbido)",
+    "es": "hacer",
+    "en": "to do, to make"
    }
   ]
  }

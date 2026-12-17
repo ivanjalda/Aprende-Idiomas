@@ -1,7 +1,7 @@
 {
  "motor": "calendario_contenido",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,8 +9,8 @@
   "valor": 30
  },
  "detalle": {
-  "desde": "2026-12-16",
-  "hasta": "2027-01-14",
+  "desde": "2026-12-17",
+  "hasta": "2027-01-15",
   "archivo": "data/calendario.json",
   "temas": [
    "examen",

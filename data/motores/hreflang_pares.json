@@ -1,42 +1,46 @@
 {
  "motor": "hreflang_pares",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "pares_correctos",
-  "valor": 164
+  "valor": 190
  },
  "detalle": {
-  "pares_en_total": 164,
-  "pares_correctos_antes": 164,
+  "pares_en_total": 190,
+  "pares_correctos_antes": 190,
   "pares_arreglados": 0,
   "paginas_modificadas": [],
   "paginas_con_pareja_rota": [],
-  "sin_pareja_total": 18,
+  "sin_pareja_total": 22,
   "sin_pareja": [
    "guides/numbers/numbers-in-spanish.html",
    "guides/patterns/quiero-infinitivo-in-spanish.html",
    "guides/patterns/voy-a-infinitivo-in-spanish.html",
    "guides/say/how-to-say-good-afternoon-in-spanish.html",
    "guides/say/how-to-say-good-morning-in-spanish.html",
+   "guides/say/how-to-say-goodbye-in-spanish.html",
    "guides/say/how-to-say-hello-in-spanish.html",
    "guides/verbs/be-identity-origin-in-spanish.html",
    "guides/verbs/be-state-location-in-spanish.html",
+   "guides/verbs/do-to-make-in-spanish.html",
    "guides/verbs/have-in-spanish.html",
    "guias/decir/como-se-dice-adios-en-ingles.html",
    "guias/decir/como-se-dice-buenos-dias-en-ingles.html",
+   "guias/decir/como-se-dice-hasta-luego-en-ingles.html",
    "guias/decir/como-se-dice-hola-en-ingles.html",
    "guias/estructuras/can-i-verb-en-ingles.html",
    "guias/estructuras/i-want-to-verb-en-ingles.html",
    "guias/numeros/los-numeros-en-ingles.html",
+   "guias/verbos/decir-en-ingles.html",
    "guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html",
    "guias/verbos/ser-estar-en-ingles.html",
    "guias/verbos/tener-haber-en-ingles.html"
   ],
-  "paginas_en": 173,
-  "paginas_es": 158,
+  "paginas_en": 201,
+  "paginas_es": 186,
   "nota": "Sin pareja = esa página solo existe en un idioma (p. ej. una frase en inglés no tiene versión EN)."
  }
 }

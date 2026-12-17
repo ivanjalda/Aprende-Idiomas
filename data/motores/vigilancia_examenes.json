@@ -1,12 +1,12 @@
 {
  "motor": "vigilancia_examenes",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "cambios_detectados",
-  "valor": 3
+  "valor": 1
  },
  "detalle": {
   "fuentes": {
@@ -17,7 +17,7 @@
     "hash": "2a2737f3af670a116f757c1a68cc2a61e262824a5837a8c744bce5d97ce31f05",
     "hash_estable": "8edc4719b78888ac297145f179625464e48f6467f60d22adcfb4aeed94d83829",
     "longitud": 2532,
-    "visto": "2026-12-16",
+    "visto": "2026-12-17",
     "estado": "ok"
    },
    "cambridge-c1-advanced": {
@@ -27,7 +27,7 @@
     "hash": "c8d6194c57d5cda49a87f26c4e3a85290d76334512747f009ab815c369b80918",
     "hash_estable": "3ee3cde002cff0fa4ff492bdc519210ea4992db351201fe52aec73328bf06323",
     "longitud": 2027,
-    "visto": "2026-12-16",
+    "visto": "2026-12-17",
     "estado": "ok"
    },
    "ielts-academic": {
@@ -37,7 +37,7 @@
     "hash": "2b0893de41458a8049f8f94d4d35dd31ef66b62a3ec7e76c1ff9afd1d90e046c",
     "hash_estable": "1e578514b8b6049ffd5cdcccaec9be18845a56936592f3411fc3ab71e0d4b39a",
     "longitud": 838,
-    "visto": "2026-12-16",
+    "visto": "2026-12-17",
     "estado": "ok"
    },
    "toefl-ibt": {
@@ -47,17 +47,17 @@
     "hash": "a4ea224c8f97fe967b29d7fa94d5cee68e01b993d9cbe5c31fdf7f8ed92575d6",
     "hash_estable": "5977fddef90dcc8ae67912cee5b769b4bf6dd4f9e97ee5771db7abada6938e2a",
     "longitud": 3010,
-    "visto": "2026-12-16",
+    "visto": "2026-12-17",
     "estado": "ok"
    },
    "duolingo-english-test": {
     "id": "duolingo-english-test",
     "nombre": "Duolingo English Test (DET)",
     "url": "https://englishtest.duolingo.com/",
-    "hash": "a25b1457dfc44f1fac061acaf4a440778df18642331ae2d2ce67029ca5ec1ba6",
-    "hash_estable": "915e7f184bb7020665334e4d7722f8ccc62ee1b69899ac6d4f75afc18f1bd8db",
-    "longitud": 4832,
-    "visto": "2026-12-16",
+    "hash": "f043600ee934cae0a8ee9938cf53d34b8b7c035f21246fcbc0f481f6a12af550",
+    "hash_estable": "1604cf7a5508a49019ae581a54cbdb970ac20d252ac507abee94b5148170d739",
+    "longitud": 5202,
+    "visto": "2026-12-17",
     "estado": "ok",
     "cambio": true
    },
@@ -68,7 +68,7 @@
     "hash": "ef1a8a629cf7881ffc30cf11733007ee9ab864d65b492c5d05b58502eaba77ec",
     "hash_estable": "0e54c2dbc9dcfc614eef82ce93087989558300de3f1440a2dbe28c47726136e1",
     "longitud": 36414,
-    "visto": "2026-12-16",
+    "visto": "2026-12-17",
     "estado": "ok"
    },
    "dele-b2": {
@@ -78,7 +78,7 @@
     "hash": "456b059e55c3b7ba099774068886d6572e8e3c2865332d876b8e2cc067baf693",
     "hash_estable": "0ceae7abada8aa555cd14386b970dfab890887e1b7b284a7d7f26052d0bf8e88",
     "longitud": 4152,
-    "visto": "2026-12-16",
+    "visto": "2026-12-17",
     "estado": "ok"
    },
    "siele-global": {
@@ -88,7 +88,7 @@
     "hash": "1250c2ea6b7eae065791e67b6863f58d7622cc74de272c5691ab557b064df4ec",
     "hash_estable": "2411bb97e974fb9c0d70bd1d3ba9fe0f7362aa3f972d3dd6b5a58a3624fc9bd3",
     "longitud": 3826,
-    "visto": "2026-12-16",
+    "visto": "2026-12-17",
     "estado": "ok"
    },
    "delf-b2": {
@@ -98,7 +98,7 @@
     "hash": "a56007c4bd2d8f5f6f63fbdd9aa97cd0e3bec8815c2320416526fe1a43d2247c",
     "hash_estable": "8a9c08369561460f0443af09fc45575272aaf550deb696ebbe0cb293ca78033f",
     "longitud": 197,
-    "visto": "2026-12-16",
+    "visto": "2026-12-17",
     "estado": "ok"
    },
    "goethe-b1": {
@@ -115,7 +115,7 @@
     "hash": "e3315ca2f8701324706601e50d7e0b8809c1e7f2213e11484038a5d5d1aacec7",
     "hash_estable": "a52e70141f2b6947e1e20e2fa375b50b59ec658da2e97db40553f86ceb1efe1d",
     "longitud": 334,
-    "visto": "2026-12-16",
+    "visto": "2026-12-17",
     "estado": "ok"
    },
    "jlpt-n3": {
@@ -125,9 +125,8 @@
     "hash": "8cbdf49acd33d86b487e1a91b44dcc2795e0acad01a9fae6a88084f0fa4fb37f",
     "hash_estable": "04954df4b54c76fceeb587aa19da82f7f763dc9eaed275c79385c29c73f3d3be",
     "longitud": 2043,
-    "visto": "2026-12-16",
-    "estado": "ok",
-    "cambio": true
+    "visto": "2026-12-17",
+    "estado": "ok"
    },
    "hsk-4-hsk30": {
     "id": "hsk-4-hsk30",
@@ -136,9 +135,8 @@
     "hash": "e71a49be7b715b6c2e8f1d002733b0f20d6b31d59a61cdfed8af661b59e15703",
     "hash_estable": "116940203d197d38f5f2b9a319143069777d0a3c026042eed22cfa7a9e140ba0",
     "longitud": 2771,
-    "visto": "2026-12-16",
-    "estado": "ok",
-    "cambio": true
+    "visto": "2026-12-17",
+    "estado": "ok"
    },
    "topik-ii": {
     "id": "topik-ii",
@@ -147,7 +145,7 @@
     "hash": "9c606a6246a8dda03e78ba3f33ae3b50d177f6bc36ce595ebf1c742597b74452",
     "hash_estable": "2d9f88258ab39546c4634bd1c2652d6977b9e07c054b9eea459afeca864d7298",
     "longitud": 13,
-    "visto": "2026-12-16",
+    "visto": "2026-12-17",
     "estado": "ok"
    },
    "celpe-bras": {
@@ -163,24 +161,10 @@
   "errores": 2,
   "cambios": [
    {
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "id": "duolingo-english-test",
     "url": "https://englishtest.duolingo.com/",
-    "visto_antes": "2026-12-10",
-    "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
-   },
-   {
-    "fecha": "2026-12-16",
-    "id": "jlpt-n3",
-    "url": "https://www.jlpt.jp/e/",
-    "visto_antes": "2026-12-10",
-    "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
-   },
-   {
-    "fecha": "2026-12-16",
-    "id": "hsk-4-hsk30",
-    "url": "https://www.chinesetest.cn/HSK/4",
-    "visto_antes": "2026-12-10",
+    "visto_antes": "2026-12-16",
     "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
    }
   ],
@@ -232,6 +216,13 @@
     "id": "hsk-4-hsk30",
     "url": "https://www.chinesetest.cn/HSK/4",
     "visto_antes": "2026-12-10",
+    "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
+   },
+   {
+    "fecha": "2026-12-17",
+    "id": "duolingo-english-test",
+    "url": "https://englishtest.duolingo.com/",
+    "visto_antes": "2026-12-16",
     "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
    }
   ],

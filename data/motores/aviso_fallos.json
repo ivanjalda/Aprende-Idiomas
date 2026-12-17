@@ -1,7 +1,7 @@
 {
  "motor": "aviso_fallos",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:35 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:43 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -11,6 +11,7 @@
  "detalle": {
   "titulo": "Motores en peligro (LinguaTurbo)",
   "en_peligro": [
+   "accesibilidad",
    "duplicados",
    "enlaces",
    "schema_completar"
@@ -21,6 +22,6 @@
   "error": null,
   "modo": "real",
   "diria": null,
-  "cuerpo": "Estos motores de LinguaTurbo llevan 2 fallos seguidos o 2 días sin ejecutarse (revisado el 2026-12-16):\n\n- `duplicados`: 2 fallos seguidos\n- `enlaces`: 3 fallos seguidos\n- `schema_completar`: 2 fallos seguidos\n\nDetalle por motor en `data/motores/salud.json`. Esta incidencia se actualiza sola y se cierra cuando todo vuelve a estar sano.\n<!-- lista:f0520ef7b782 -->"
+  "cuerpo": "Estos motores de LinguaTurbo llevan 2 fallos seguidos o 2 días sin ejecutarse (revisado el 2026-12-17):\n\n- `accesibilidad`: 2 fallos seguidos\n- `duplicados`: 3 fallos seguidos\n- `enlaces`: 4 fallos seguidos\n- `schema_completar`: 3 fallos seguidos\n\nDetalle por motor en `data/motores/salud.json`. Esta incidencia se actualiza sola y se cierra cuando todo vuelve a estar sano.\n<!-- lista:93f4cb7c5b81 -->"
  }
 }

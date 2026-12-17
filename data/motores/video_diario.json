@@ -1,39 +1,41 @@
 {
  "motor": "video_diario",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "videos_guardados",
-  "valor": 4
+  "valor": 5
  },
  "detalle": {
-  "video": "video/diario/2026-12-16.mp4",
+  "video": "video/diario/2026-12-17.mp4",
   "ancho": 1080,
   "alto": 1920,
   "duracion_s": 6.96,
-  "bytes": 119170,
+  "bytes": 123971,
   "codecs": "H.264 (-preset veryfast) + AAC",
-  "audio": "audios/it/762ede717b.mp3",
+  "audio": "audios/pt/329997c41f.mp3",
   "audio_segundos": 1.87,
   "repeticiones_del_audio": 2,
   "imagen": "img/pin (lote 2)",
-  "idioma": "it",
-  "frase": "Sì / No",
-  "pronunciacion": "si / no",
+  "idioma": "pt",
+  "frase": "De nada",
+  "pronunciacion": "de náda",
   "conservados": [
    "2026-12-08.mp4",
    "2026-12-09.mp4",
    "2026-12-10.mp4",
-   "2026-12-16.mp4"
+   "2026-12-16.mp4",
+   "2026-12-17.mp4"
   ],
   "borrados": [],
   "pesos_bytes": {
    "2026-12-08.mp4": 134582,
    "2026-12-09.mp4": 133527,
    "2026-12-10.mp4": 113759,
-   "2026-12-16.mp4": 119170
+   "2026-12-16.mp4": 119170,
+   "2026-12-17.mp4": 123971
   },
   "limite_bytes": 2097152,
   "nota": "No publica nada: el video queda en el repositorio."

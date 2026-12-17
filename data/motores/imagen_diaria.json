@@ -1,32 +1,33 @@
 {
  "motor": "imagen_diaria",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "imagenes_guardadas",
-  "valor": 4
+  "valor": 5
  },
  "detalle": {
   "motor_grafico": "Pillow",
   "fuente": "DejaVuSans-Bold.ttf",
   "palabra_dibujada": true,
-  "imagen": "img/diaria/2026-12-16.png",
+  "imagen": "img/diaria/2026-12-17.png",
   "ancho": 1080,
   "alto": 1080,
-  "bytes": 59216,
-  "idioma": "it",
-  "palabra": "venire",
-  "pronunciacion": "veníre",
-  "es": "venir",
-  "en": "to come",
+  "bytes": 71388,
+  "idioma": "pt",
+  "palabra": "fazer",
+  "pronunciacion": "fasér (s suave, como zumbido)",
+  "es": "hacer",
+  "en": "to do, to make",
   "borradas": [],
   "conservadas": [
    "2026-12-08.png",
    "2026-12-09.png",
    "2026-12-10.png",
-   "2026-12-16.png"
+   "2026-12-16.png",
+   "2026-12-17.png"
   ]
  }
 }

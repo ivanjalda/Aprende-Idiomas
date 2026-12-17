@@ -1,4 +1,9 @@
 {
+ "guias/como-aprender-idiomas.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "361b50aeb61285c2"
+ },
  "guias/comparar/cambridge-b2-first-vs-cambridge-c1-advanced.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
@@ -64,10 +69,30 @@
   "modificada": "2026-12-10",
   "huella": "9909c9f627f6349d"
  },
+ "guias/decir/como-se-dice-buenas-noches-saludo-en-japones.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "9e966b1c45b9df36"
+ },
  "guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-frances.html": {
   "publicada": "2026-12-09",
   "modificada": "2026-12-09",
   "huella": "eddf5da884011276"
+ },
+ "guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-italiano.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "c83197408a99edc8"
+ },
+ "guias/decir/como-se-dice-buenas-tardes-en-portugues.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "2f39e4f1db2e24ba"
+ },
+ "guias/decir/como-se-dice-buenos-dias-buenas-tardes-en-aleman.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "3ab99d8989e44f41"
  },
  "guias/decir/como-se-dice-buenos-dias-en-aleman.html": {
   "publicada": "2026-12-09",
@@ -104,6 +129,11 @@
   "modificada": "2026-12-09",
   "huella": "f5f6b1bdc5d971ef"
  },
+ "guias/decir/como-se-dice-buenos-dias-en-ruso.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "e71f80690bb1e83d"
+ },
  "guias/decir/como-se-dice-buenos-dias-en-turco.html": {
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
@@ -114,6 +144,16 @@
   "modificada": "2026-12-09",
   "huella": "a3ac278c059a97c0"
  },
+ "guias/decir/como-se-dice-gracias-coloquial-en-hindi.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "2221c7b6578783a6"
+ },
+ "guias/decir/como-se-dice-gracias-en-chino-mandarin.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "cdc901958b4d28ed"
+ },
  "guias/decir/como-se-dice-gracias-en-coreano.html": {
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
@@ -123,6 +163,11 @@
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
   "huella": "8156f0d3c2ccbf2e"
+ },
+ "guias/decir/como-se-dice-gracias-en-turco.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "eeef8b2e3f942c53"
  },
  "guias/decir/como-se-dice-hola-adios-en-hindi.html": {
   "publicada": "2026-12-09",
@@ -153,6 +198,11 @@
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
   "huella": "2efeedcf69e9ef1c"
+ },
+ "guias/decir/como-se-dice-hola-en-arabe-estandar-moderno.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "d27f27cffffe591b"
  },
  "guias/decir/como-se-dice-hola-en-chino-mandarin.html": {
   "publicada": "2026-12-08",
@@ -204,6 +254,11 @@
   "modificada": "2026-12-09",
   "huella": "feb3fdb066ce12f8"
  },
+ "guias/decir/como-se-dice-lo-siento-formal-en-coreano.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "47b21f23ffa5597b"
+ },
  "guias/decir/como-se-dice-respuesta-al-saludo-en-arabe-estandar-moderno.html": {
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
@@ -224,10 +279,20 @@
   "modificada": "2026-12-09",
   "huella": "a28821bceea5b787"
  },
+ "guias/estructuras/c-e-ci-sono-en-italiano.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "eb47892a2112a4c4"
+ },
  "guias/estructuras/can-i-verb-en-ingles.html": {
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
   "huella": "df61dfa27c9abb9e"
+ },
+ "guias/estructuras/eu-quero-infinitivo-sustantivo-en-portugues.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "045765f88ec79ead"
  },
  "guias/estructuras/eu-sou-origen-profesion-en-portugues.html": {
   "publicada": "2026-12-08",
@@ -244,10 +309,25 @@
   "modificada": "2026-12-09",
   "huella": "5ee3c9dcd1a7d0b9"
  },
+ "guias/estructuras/je-vais-infinitif-en-frances.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "61416cc5ea145a3f"
+ },
  "guias/estructuras/je-voudrais-nom-infinitif-en-frances.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
   "huella": "76b2489200bbdf9d"
+ },
+ "guias/estructuras/modalverb-infinitiv-al-final-en-aleman.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "2f4a897750b39649"
+ },
+ "guias/estructuras/pregunta-de-si-no-se-anade-ma-al-en-chino-mandarin.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "56134a6786d59223"
  },
  "guias/estructuras/pronombre-sustantivo-adjetivo-en-arabe-estandar-moderno.html": {
   "publicada": "2026-12-09",
@@ -286,13 +366,13 @@
  },
  "guias/idiomas-mas-faciles.html": {
   "publicada": "2026-12-06",
-  "modificada": "2026-12-06",
-  "huella": "ce98c14e52dfe176"
+  "modificada": "2026-12-17",
+  "huella": "c5d6919f290112a4"
  },
  "guias/ielts-o-toefl.html": {
   "publicada": "2026-12-06",
-  "modificada": "2026-12-06",
-  "huella": "f4924544e681ac19"
+  "modificada": "2026-12-17",
+  "huella": "f69bae1a0de5b130"
  },
  "guias/numeros/los-numeros-en-aleman.html": {
   "publicada": "2026-12-08",
@@ -379,15 +459,25 @@
   "modificada": "2026-12-10",
   "huella": "0a39e2ba02287c76"
  },
+ "guias/palabra-del-dia/2026-12-16.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "f82e25df30d1be8f"
+ },
  "guias/pensar-en-otro-idioma.html": {
   "publicada": "2026-12-06",
-  "modificada": "2026-12-06",
-  "huella": "4fee3e046200333d"
+  "modificada": "2026-12-17",
+  "huella": "02ee23fc21fa5ab0"
  },
  "guias/test/2026-W50.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-16",
   "huella": "a3004d0c92b569c3"
+ },
+ "guias/test/2026-W51.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "9c556fd82f5b82a0"
  },
  "guias/verbos/decir-en-arabe-estandar-moderno.html": {
   "publicada": "2026-12-10",
@@ -398,6 +488,16 @@
   "publicada": "2026-12-09",
   "modificada": "2026-12-09",
   "huella": "04ba41bf0e8b87dc"
+ },
+ "guias/verbos/estar-en-un-lugar-en-chino-mandarin.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "660aa01333e9811d"
+ },
+ "guias/verbos/haber-estar-personas-y-animales-en-japones.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "48825063cf7f6b4d"
  },
  "guias/verbos/haber-existir-cosas-en-japones.html": {
   "publicada": "2026-12-10",
@@ -429,6 +529,11 @@
   "modificada": "2026-12-10",
   "huella": "18390fdb2fd77156"
  },
+ "guias/verbos/hacer-en-italiano.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "cc2019deab38ca2b"
+ },
  "guias/verbos/hacer-en-japones.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
@@ -439,10 +544,35 @@
   "modificada": "2026-12-10",
   "huella": "675bd6d5a183b03d"
  },
+ "guias/verbos/hacer-verbo-auxiliar-en-turco.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "d1b53beefc1e1fb6"
+ },
  "guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html": {
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
   "huella": "ad7887e8fabc75c4"
+ },
+ "guias/verbos/ir-en-arabe-estandar-moderno.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "1c99904d5be7144e"
+ },
+ "guias/verbos/ir-en-hindi.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "861116ef547cbdb9"
+ },
+ "guias/verbos/no-haber-no-tener-en-coreano.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "34ac08e1770d3914"
+ },
+ "guias/verbos/saber-conocer-en-ruso.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "b5121aa0726611f7"
  },
  "guias/verbos/ser-en-chino-mandarin.html": {
   "publicada": "2026-12-08",
@@ -509,6 +639,11 @@
   "modificada": "2026-12-10",
   "huella": "8d508d2598fd6d54"
  },
+ "guias/verbos/tener-en-portugues.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "615f888e0b7b4bd1"
+ },
  "guias/verbos/tener-haber-en-aleman.html": {
   "publicada": "2026-12-09",
   "modificada": "2026-12-09",
@@ -538,6 +673,11 @@
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
   "huella": "3a0dd6f1499b2915"
+ },
+ "guias/verbos/volverse-llegar-a-ser-y-auxiliar-del-en-aleman.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "ec7422c973d3d7b1"
  },
  "guides/compare/cambridge-b2-first-vs-cambridge-c1-advanced.html": {
   "publicada": "2026-12-08",
@@ -601,18 +741,23 @@
  },
  "guides/easiest-languages-to-learn.html": {
   "publicada": "2026-12-06",
-  "modificada": "2026-12-06",
-  "huella": "f33ec5313b9e416b"
+  "modificada": "2026-12-17",
+  "huella": "3c27d7b18e479f11"
+ },
+ "guides/how-to-learn-a-language.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "4913ca0c61d7041a"
  },
  "guides/how-to-think-in-another-language.html": {
   "publicada": "2026-12-06",
-  "modificada": "2026-12-06",
-  "huella": "caecce9da1d19fc2"
+  "modificada": "2026-12-17",
+  "huella": "146f84fd2bdc13ae"
  },
  "guides/ielts-vs-toefl.html": {
   "publicada": "2026-12-06",
-  "modificada": "2026-12-07",
-  "huella": "1171bc85635b9ada"
+  "modificada": "2026-12-17",
+  "huella": "96c79e5f2736282f"
  },
  "guides/numbers/numbers-in-arabic-modern-standard.html": {
   "publicada": "2026-12-08",
@@ -699,6 +844,16 @@
   "modificada": "2026-12-09",
   "huella": "8ef4bf4920abcde0"
  },
+ "guides/patterns/c-e-ci-sono-in-italian.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "fd9fd9262f41115a"
+ },
+ "guides/patterns/eu-quero-infinitivo-sustantivo-in-portuguese.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "3c508830b089fc5d"
+ },
  "guides/patterns/eu-sou-origen-profesion-in-portuguese.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
@@ -714,10 +869,20 @@
   "modificada": "2026-12-09",
   "huella": "99702270abcc69e2"
  },
+ "guides/patterns/je-vais-infinitif-in-french.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "a3bb930e821ff318"
+ },
  "guides/patterns/je-voudrais-nom-infinitif-in-french.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
   "huella": "3d1f5c08abf90256"
+ },
+ "guides/patterns/modalverb-infinitiv-al-final-in-german.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "d92b141b94149562"
  },
  "guides/patterns/pronombre-sustantivo-adjetivo-in-arabic-modern-standard.html": {
   "publicada": "2026-12-09",
@@ -759,20 +924,50 @@
   "modificada": "2026-12-10",
   "huella": "6f30767845a23e6d"
  },
+ "guides/patterns/yes-no-question-add-ma-at-the-end-in-mandarin-chinese.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "3c089222f89113c5"
+ },
  "guides/quiz/2026-W50.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-16",
   "huella": "06a9b604c675c55a"
+ },
+ "guides/quiz/2026-W51.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "aa9a38cb045ad973"
+ },
+ "guides/say/how-to-say-good-afternoon-in-portuguese.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "4cb81718e68aae61"
  },
  "guides/say/how-to-say-good-afternoon-in-spanish.html": {
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
   "huella": "e12a255c9af9a8f4"
  },
+ "guides/say/how-to-say-good-day-hello-in-german.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "4280685b33ea8bdf"
+ },
  "guides/say/how-to-say-good-evening-in-french.html": {
   "publicada": "2026-12-09",
   "modificada": "2026-12-16",
   "huella": "11002f8d77345f51"
+ },
+ "guides/say/how-to-say-good-evening-in-italian.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "8993ef2cdb1cb490"
+ },
+ "guides/say/how-to-say-good-evening-in-japanese.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "f0ef68fdde803423"
  },
  "guides/say/how-to-say-good-morning-in-dutch.html": {
   "publicada": "2026-12-10",
@@ -803,6 +998,11 @@
   "publicada": "2026-12-09",
   "modificada": "2026-12-16",
   "huella": "547c2e77bd5854c1"
+ },
+ "guides/say/how-to-say-good-morning-in-russian.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "bbacbab0b31a3e32"
  },
  "guides/say/how-to-say-good-morning-in-spanish.html": {
   "publicada": "2026-12-09",
@@ -889,6 +1089,11 @@
   "modificada": "2026-12-15",
   "huella": "2e8dd5bca4af9fda"
  },
+ "guides/say/how-to-say-hi-in-arabic-modern-standard.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "46138099ab853cca"
+ },
  "guides/say/how-to-say-hi-in-french.html": {
   "publicada": "2026-12-10",
   "modificada": "2026-12-15",
@@ -898,6 +1103,11 @@
   "publicada": "2026-12-10",
   "modificada": "2026-12-15",
   "huella": "c36722e2cf9e0dd4"
+ },
+ "guides/say/how-to-say-i-m-sorry-formal-in-korean.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "cc65af884d5c9703"
  },
  "guides/say/how-to-say-reply-to-the-greeting-in-arabic-modern-standard.html": {
   "publicada": "2026-12-10",
@@ -913,6 +1123,26 @@
   "publicada": "2026-12-10",
   "modificada": "2026-12-15",
   "huella": "ca4fff4f862b4fc8"
+ },
+ "guides/say/how-to-say-thank-you-in-mandarin-chinese.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "9a47f31516708eea"
+ },
+ "guides/say/how-to-say-thank-you-in-turkish.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "06e10343f76d52dc"
+ },
+ "guides/say/how-to-say-thanks-in-hindi.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "f9c1ce3a3c3362e7"
+ },
+ "guides/verbs/be-at-in-in-mandarin-chinese.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "b60be7cbbcf57ea3"
  },
  "guides/verbs/be-identity-in-mandarin-chinese.html": {
   "publicada": "2026-12-08",
@@ -984,6 +1214,16 @@
   "modificada": "2026-12-16",
   "huella": "57daf6f488b34ac1"
  },
+ "guides/verbs/become-and-future-auxiliary-in-german.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "faa07d98499e3524"
+ },
+ "guides/verbs/do-auxiliary-verb-in-turkish.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "60c999f251f8ba50"
+ },
  "guides/verbs/do-in-hindi.html": {
   "publicada": "2026-12-10",
   "modificada": "2026-12-15",
@@ -1004,6 +1244,11 @@
   "modificada": "2026-12-15",
   "huella": "9176942a8a716e1f"
  },
+ "guides/verbs/do-to-make-in-italian.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "4b081496df061e28"
+ },
  "guides/verbs/do-to-make-in-turkish.html": {
   "publicada": "2026-12-10",
   "modificada": "2026-12-15",
@@ -1013,6 +1258,21 @@
   "publicada": "2026-12-10",
   "modificada": "2026-12-15",
   "huella": "9a2dd7e58d7500a5"
+ },
+ "guides/verbs/exist-to-be-people-and-animals-in-japanese.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "b01da0bd605ac7e1"
+ },
+ "guides/verbs/go-in-arabic-modern-standard.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "5bc928a811089c40"
+ },
+ "guides/verbs/go-in-hindi.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "0ebbcbd9004aab35"
  },
  "guides/verbs/have-in-dutch.html": {
   "publicada": "2026-12-10",
@@ -1039,6 +1299,11 @@
   "modificada": "2026-12-16",
   "huella": "43bf0d841e613a0b"
  },
+ "guides/verbs/have-in-portuguese.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "68cb5a0eb1cd9bbc"
+ },
  "guides/verbs/have-in-spanish.html": {
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
@@ -1048,6 +1313,11 @@
   "publicada": "2026-12-09",
   "modificada": "2026-12-16",
   "huella": "2a8e2c832761b2f5"
+ },
+ "guides/verbs/know-in-russian.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "9172a09a2d67e455"
  },
  "guides/verbs/say-in-arabic-modern-standard.html": {
   "publicada": "2026-12-10",
@@ -1064,6 +1334,11 @@
   "modificada": "2026-12-15",
   "huella": "60862870c37d9084"
  },
+ "guides/verbs/there-isn-t-not-to-have-in-korean.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "3754feaebe3b670a"
+ },
  "guides/word-of-the-day/2026-12-08.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
@@ -1078,5 +1353,10 @@
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
   "huella": "c38eb0bf22cb70c8"
+ },
+ "guides/word-of-the-day/2026-12-16.html": {
+  "publicada": "2026-12-16",
+  "modificada": "2026-12-16",
+  "huella": "7be8588f06fd3381"
  }
 }

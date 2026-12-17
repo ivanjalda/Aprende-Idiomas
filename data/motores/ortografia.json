@@ -1,21 +1,21 @@
 {
  "motor": "ortografia",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "avisos",
-  "valor": 10
+  "valor": 16
  },
  "detalle": {
   "revisados": {
    "textos_js": 477,
-   "paginas": 350,
-   "textos_pagina": 7146
+   "paginas": 404,
+   "textos_pagina": 8453
   },
   "por_tipo": {
-   "signo ¿ ? sin cerrar": 10
+   "signo ¿ ? sin cerrar": 16
   },
   "lista": [
    {
@@ -67,6 +67,36 @@
     "donde": "guias/estructuras/pregunta-de-si-no-se-anade-ma-al-en-chino-mandarin.html",
     "tipo": "signo ¿ ? sin cerrar",
     "texto": "你忙吗？(Nǐ máng ma?)"
+   },
+   {
+    "donde": "guias/estructuras/pregunta-de-si-no-se-empieza-con-hal-en-arabe-estandar-moderno.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Pregunta de sí/no: se empieza con هل (hal) Ejemplo en árabe (estándar "
+   },
+   {
+    "donde": "guias/estructuras/pregunta-de-si-no-se-empieza-con-hal-en-arabe-estandar-moderno.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Pregunta de sí/no: se empieza con هل (hal) Ejemplo: هل أنت مصري؟ (hal "
+   },
+   {
+    "donde": "guias/estructuras/pregunta-de-si-no-se-empieza-con-hal-en-arabe-estandar-moderno.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "هل أنت مصري؟ (hal anta misrii?)"
+   },
+   {
+    "donde": "guias/estructuras/pregunta-se-anade-ka-al-final-en-japones.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Pregunta: se añade か (ka) al final Ejemplo en japonés: これは何ですか。(Kore w"
+   },
+   {
+    "donde": "guias/estructuras/pregunta-se-anade-ka-al-final-en-japones.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Pregunta: se añade か (ka) al final Ejemplo: これは何ですか。(Kore wa nan desu "
+   },
+   {
+    "donde": "guias/estructuras/pregunta-se-anade-ka-al-final-en-japones.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "これは何ですか。(Kore wa nan desu ka?)"
    }
   ],
   "lista_completa": true,

@@ -1,16 +1,16 @@
 {
  "motor": "enlazado",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "enlaces_internos_anadidos",
-  "valor": 1000
+  "valor": 1250
  },
  "detalle": {
-  "paginas_con_bloque": 200,
-  "paginas_modificadas_hoy": 120,
+  "paginas_con_bloque": 250,
+  "paginas_modificadas_hoy": 147,
   "ambito_huerfanas": "guides/ y guias/ (incluidas subcarpetas)",
   "huerfanas_antes": 0,
   "huerfanas_despues": 0,

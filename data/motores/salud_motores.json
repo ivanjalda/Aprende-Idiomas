@@ -1,7 +1,7 @@
 {
  "motor": "salud_motores",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:35 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:43 UTC",
  "ok": false,
  "seco": false,
  "metrica": {
@@ -12,13 +12,12 @@
   "motores_total": 42,
   "pct_sanos": 90.5,
   "en_peligro": [
+   "accesibilidad",
    "duplicados",
    "enlaces",
    "schema_completar"
   ],
-  "con_aviso": [
-   "accesibilidad"
-  ],
+  "con_aviso": [],
   "sin_datos": [],
   "archivo": "data/motores/salud.json",
   "historial_leido_de_git": 0

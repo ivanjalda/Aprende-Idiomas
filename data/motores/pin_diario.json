@@ -1,7 +1,7 @@
 {
  "motor": "pin_diario",
- "fecha": "2026-12-16",
- "generado": "2026-12-16 13:32 UTC",
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 00:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -13,20 +13,21 @@
   "fuente": "DejaVuSans-Bold.ttf",
   "frase_dibujada": true,
   "logo": true,
-  "imagen": "img/pin/2026-12-16.png",
+  "imagen": "img/pin/2026-12-17.png",
   "ancho": 1000,
   "alto": 1500,
-  "bytes": 64084,
-  "idioma": "it",
-  "frase": "Sì / No",
-  "pronunciacion": "si / no",
-  "es": "Sí / No",
-  "en": "Yes / No",
+  "bytes": 70244,
+  "idioma": "pt",
+  "frase": "De nada",
+  "pronunciacion": "de náda",
+  "es": "De nada",
+  "en": "You're welcome",
   "conservadas": [
    "2026-12-08.png",
    "2026-12-09.png",
    "2026-12-10.png",
-   "2026-12-16.png"
+   "2026-12-16.png",
+   "2026-12-17.png"
   ],
   "borradas": []
  }

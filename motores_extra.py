@@ -95,10 +95,16 @@ def resultado(motor, metrica, valor, detalle, ok=True):
     return r
 
 
+NO_PUBLICAS = ("propuestas", "data")
+
+
 def archivos_html():
     out = []
     for base, dirs, files in os.walk(RAIZ):
         dirs[:] = sorted(d for d in dirs if not d.startswith(".") and d not in ("__pycache__", "node_modules", "dist"))
+        if base == RAIZ:
+            # no son páginas públicas: borradores sin indexar (propuestas/) y correos y resultados de motores (data/)
+            dirs[:] = [d for d in dirs if d not in NO_PUBLICAS]
         for n in sorted(files):
             if n.endswith(".html"):
                 out.append(os.path.relpath(os.path.join(base, n), RAIZ).replace(os.sep, "/"))

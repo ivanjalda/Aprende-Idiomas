@@ -556,10 +556,10 @@ def _pagina_quiz(gb, ui, semana, preguntas, idiomas, rel, rel_alt, url):
     titulo = M.ajustar(["Weekly language quiz {s}: {n} questions, {n} languages", "Weekly language quiz {s}: {n} questions", "Language quiz {s}"] if en else
                        ["Test semanal de idiomas {s}: {n} preguntas en {n} idiomas", "Test semanal de idiomas {s}: {n} preguntas", "Test de idiomas {s}"],
                        30, 65, s=semana, n=str(n))
-    desc = M.ajustar(["Test yourself with {n} multiple-choice questions taken from real verbs and phrases of {n} languages. Answers show when you tap. Free with LinguaTurbo.",
-                      "{n} multiple-choice questions from real verbs and phrases. Tap to see each answer. Free with LinguaTurbo."] if en else
-                     ["Ponte a prueba con {n} preguntas de opción múltiple sacadas de verbos y frases reales de {n} idiomas. Las respuestas salen al pulsar. Gratis con LinguaTurbo.",
-                      "{n} preguntas de opción múltiple con verbos y frases reales. Pulsa para ver cada respuesta. Gratis con LinguaTurbo."], 70, 160, n=str(n))
+    desc = M.ajustar(["Quiz {s}: test yourself with {n} multiple-choice questions taken from real verbs and phrases of {n} languages. Answers show when you tap. Free with LinguaTurbo.",
+                      "Quiz {s}: {n} multiple-choice questions from real verbs and phrases. Tap to see each answer. Free."] if en else
+                     ["Test {s}: ponte a prueba con {n} preguntas de opción múltiple sacadas de verbos y frases reales de {n} idiomas. Las respuestas salen al pulsar. Gratis con LinguaTurbo.",
+                      "Test {s}: {n} preguntas de opción múltiple con verbos y frases reales. Pulsa para ver cada respuesta. Gratis."], 70, 160, n=str(n), s=semana)
     h1 = ("Weekly quiz %s: %d questions in %d languages" if en else "Test semanal %s: %d preguntas en %d idiomas") % (semana, n, n)
     cuerpo = '<div class="card"><p>%s</p></div>' % (
         "Pick the right meaning for each word or phrase. Tap <b>Show answer</b> to check. The questions change every week." if en

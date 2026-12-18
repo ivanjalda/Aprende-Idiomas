@@ -747,6 +747,22 @@ def og_idiomas():
     return 0
 
 
+def _misma_cosa(a, b):
+    """Dos textos casi iguales tratan de lo mismo si solo cambian plurales o terminaciones
+    (prueba/pruebas); si cambia una palabra entera, un número o un nombre (DELE/DELF, W50/W51,
+    formal/informal, chino/japonés) son páginas distintas."""
+    sa, sb = set(a.split()), set(b.split())
+    da, db = sa - sb, sb - sa
+    if not da and not db:
+        return True
+    if len(da) != len(db):
+        return False
+    for x in da:
+        if not any((y.startswith(x) or x.startswith(y)) and min(len(x), len(y)) >= 5 and not any(c.isdigit() for c in x + y) for y in db):
+            return False
+    return True
+
+
 # ================================================================== 18. duplicados
 def duplicados():
     paginas = M.archivos_html()
@@ -785,7 +801,8 @@ def duplicados():
                 if s.real_quick_ratio() < 0.96 or s.quick_ratio() < 0.96:
                     continue
                 r = s.ratio()
-                if r >= 0.96:
+                # si cambia alguna palabra (DELE/DELF, formal/informal, otra semana) es otra página, no un duplicado
+                if r >= 0.96 and _misma_cosa(a, b):
                     padre[raiz_de(b)] = raiz_de(a)
                     mejor[raiz_de(a)] = max(mejor.get(raiz_de(a), 0), r)
         bloques = {}

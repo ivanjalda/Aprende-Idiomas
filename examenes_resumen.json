@@ -2,6 +2,121 @@
  "actualizado": "2026-12-18",
  "examenes": [
   {
+   "id": "cambridge-b1-preliminary",
+   "idioma": "en",
+   "nombre": "B1 Preliminary (PET)",
+   "organismo": "Cambridge University Press & Assessment",
+   "url": "https://www.cambridgeenglish.org/exams-and-tests/preliminary/",
+   "nivel": "B1",
+   "region": [
+    "ES",
+    "INT"
+   ],
+   "duracion_min": null,
+   "puntuacion": {
+    "es": "Escala Cambridge English: 140–159 = aprobado de nivel B1 (140–152 nota C, 153–159 nota B); 160–170 = nota A, que acredita nivel B2; 120–139 = nivel A2. Cada una de las 4 pruebas pesa lo mismo y la nota final sale del conjunto.",
+    "en": "Cambridge English Scale: 140–159 = B1 level pass (140–152 grade C, 153–159 grade B); 160–170 = grade A, which shows B2 level; 120–139 = A2 level. The four papers carry equal weight and the final result comes from the total."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Reading",
+      "en": "Reading"
+     },
+     "peso": 25,
+     "minutos": 45,
+     "tareas": {
+      "es": "6 partes, 32 preguntas: carteles y mensajes cortos, emparejar personas con textos, textos más largos, frases que faltan en un texto, huecos con opciones y huecos abiertos.",
+      "en": "6 parts, 32 questions: short notices and messages, matching people to texts, longer texts, missing sentences in a text, multiple-choice cloze and open cloze."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Writing",
+      "en": "Writing"
+     },
+     "peso": 25,
+     "minutos": 45,
+     "tareas": {
+      "es": "2 textos de unas 100 palabras: un email obligatorio y, a elegir, un artículo o un relato.",
+      "en": "2 texts of about 100 words: a compulsory email and, as a choice, an article or a story."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Listening",
+      "en": "Listening"
+     },
+     "peso": 25,
+     "minutos": null,
+     "tareas": {
+      "es": "4 partes, 25 preguntas: opción múltiple, completar huecos con datos del audio y otros ejercicios de comprensión. Cada audio se oye dos veces.",
+      "en": "4 parts, 25 questions: multiple choice, gap-fill with details from the audio and other comprehension tasks. Each recording is heard twice."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Speaking",
+      "en": "Speaking"
+     },
+     "peso": 25,
+     "minutos": null,
+     "tareas": {
+      "es": "4 partes, normalmente en pareja con otro candidato y dos examinadores: entrevista personal, tarea de colaboración con imágenes, descripción de una foto y conversación sobre un tema.",
+      "en": "4 parts, normally in pairs with another candidate and two examiners: personal interview, collaborative task with pictures, describing a photo and a conversation on a topic."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Estudiantes de inglés de nivel intermedio que necesitan un certificado de B1 para estudios, trabajo o para dar el paso hacia B2 First. Es un examen de Cambridge reconocido en muchos países; comprueba siempre qué nivel y qué certificado te pide tu centro, universidad o empresa.",
+    "en": "Intermediate English learners who need a B1 certificate for study or work, or as a step towards B2 First. It is a Cambridge exam recognised in many countries; always check which level and certificate your school, university or employer asks for."
+   },
+   "consejos": {
+    "es": [
+     "Reparte el tiempo entre Reading y Writing: tienes 45 minutos para cada prueba, así que no te quedes atascado en una sola pregunta.",
+     "En el email de Writing responde a todos los puntos que te piden y mantén un tono adecuado (amistoso o formal según la situación).",
+     "En Listening lee las preguntas antes del audio y usa la segunda escucha para confirmar tus respuestas.",
+     "En Speaking habla con tu compañero, no solo con el examinador: pregúntale su opinión y reacciona a lo que dice.",
+     "Haz exámenes modelo completos y cronometrados para acostumbrarte al ritmo real."
+    ],
+    "en": [
+     "Share your time between Reading and Writing: each paper is 45 minutes, so do not get stuck on a single question.",
+     "In the Writing email, answer every point you are asked about and keep an appropriate tone (friendly or formal for the situation).",
+     "In Listening, read the questions before the recording and use the second play to check your answers.",
+     "In Speaking, talk to your partner, not only the examiner: ask for their opinion and react to what they say.",
+     "Do full timed sample papers to get used to the real pace."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Dejar preguntas en blanco: no se resta nada por fallar.",
+     "Escribir menos o muchísimo más de lo que pide la tarea de Writing, o dejar sin contestar algún punto del email.",
+     "Responder en Speaking con una sola palabra en vez de explicar y dar ejemplos."
+    ],
+    "en": [
+     "Leaving questions blank: there is no penalty for wrong answers.",
+     "Writing far less or far more than the Writing task asks for, or leaving one of the email points unanswered.",
+     "Answering in Speaking with a single word instead of explaining and giving examples."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: haz un examen modelo completo para ver tu nivel y repasa lo básico: tiempos verbales, condicionales y vocabulario cotidiano.",
+     "Semana 2: practica los huecos y los textos de Reading cada día y escribe 2 emails y 1 artículo o relato, corrigiéndolos después.",
+     "Semana 3: Listening y Reading cronometrados, y Speaking en voz alta con grabación o con un compañero.",
+     "Semana 4: 2 simulacros completos, repaso solo de tus errores repetidos y descanso el día antes."
+    ],
+    "en": [
+     "Week 1: take a full sample test to check your level and review the basics: verb tenses, conditionals and everyday vocabulary.",
+     "Week 2: practise Reading gap-fills and texts every day and write 2 emails and 1 article or story, then correct them.",
+     "Week 3: timed Listening and Reading, and Speaking out loud with a recording or a partner.",
+     "Week 4: 2 full mock exams, review only your repeated mistakes and rest the day before."
+    ]
+   },
+   "verificado": false,
+   "fuente": "https://www.cambridgeenglish.org/exams-and-tests/preliminary/exam-format/"
+  },
+  {
    "id": "cambridge-b2-first",
    "idioma": "en",
    "nombre": "B2 First (FCE)",

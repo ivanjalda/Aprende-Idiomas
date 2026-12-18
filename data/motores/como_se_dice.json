@@ -1,44 +1,44 @@
 {
  "motor": "como_se_dice",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:37 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 100
+  "valor": 120
  },
  "detalle": {
   "nuevas_hoy": 20,
-  "nuevas_en_esta_ejecucion": 0,
+  "nuevas_en_esta_ejecucion": 20,
   "maximo_por_dia": 20,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-18",
    "n": 20
   },
-  "pendientes_por_crear": 251,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 245,
+  "anadidas_al_sitemap": 20,
   "nuevas": [
-   "guides/say/how-to-say-thank-you-very-much-in-dutch.html",
-   "guias/decir/como-se-dice-muchas-gracias-en-neerlandes.html",
-   "guides/say/how-to-say-good-morning-in-greek.html",
-   "guias/decir/como-se-dice-buenos-dias-en-griego.html",
-   "guias/decir/como-se-dice-hasta-luego-en-ingles.html",
-   "guides/say/how-to-say-goodbye-in-spanish.html",
-   "guides/say/how-to-say-goodbye-in-french.html",
-   "guias/decir/como-se-dice-adios-en-frances.html",
-   "guides/say/how-to-say-bye-in-german.html",
-   "guias/decir/como-se-dice-adios-informal-en-aleman.html",
-   "guides/say/how-to-say-goodbye-in-italian.html",
-   "guias/decir/como-se-dice-adios-en-italiano.html",
-   "guides/say/how-to-say-good-evening-good-night-in-portuguese.html",
-   "guias/decir/como-se-dice-buenas-noches-en-portugues.html",
-   "guides/say/how-to-say-you-re-welcome-in-mandarin-chinese.html",
-   "guias/decir/como-se-dice-de-nada-en-chino-mandarin.html",
-   "guides/say/how-to-say-thank-you-very-much-in-japanese.html",
-   "guias/decir/como-se-dice-muchas-gracias-en-japones.html",
-   "guides/say/how-to-say-sorry-less-formal-in-korean.html",
-   "guias/decir/como-se-dice-perdon-menos-formal-en-coreano.html"
+   "guides/say/how-to-say-good-morning-in-arabic-modern-standard.html",
+   "guias/decir/como-se-dice-buenos-dias-en-arabe-estandar-moderno.html",
+   "guides/say/how-to-say-thank-you-in-russian.html",
+   "guias/decir/como-se-dice-gracias-en-ruso.html",
+   "guides/say/how-to-say-yes-in-hindi.html",
+   "guias/decir/como-se-dice-si-en-hindi.html",
+   "guides/say/how-to-say-please-in-turkish.html",
+   "guias/decir/como-se-dice-por-favor-en-turco.html",
+   "guides/say/how-to-say-please-here-you-are-in-dutch.html",
+   "guias/decir/como-se-dice-por-favor-aqui-tienes-en-neerlandes.html",
+   "guides/say/how-to-say-good-evening-in-greek.html",
+   "guias/decir/como-se-dice-buenas-tardes-en-griego.html",
+   "guias/decir/como-se-dice-por-favor-en-ingles.html",
+   "guides/say/how-to-say-see-you-later-in-spanish.html",
+   "guides/say/how-to-say-see-you-soon-in-french.html",
+   "guias/decir/como-se-dice-hasta-pronto-en-frances.html",
+   "guides/say/how-to-say-goodbye-in-german.html",
+   "guias/decir/como-se-dice-adios-formal-en-aleman.html",
+   "guides/say/how-to-say-see-you-later-in-italian.html",
+   "guias/decir/como-se-dice-hasta-luego-en-italiano.html"
   ],
   "paginas": [
    {
@@ -418,6 +418,83 @@
     "w": "미안해요",
     "en": "guides/say/how-to-say-sorry-less-formal-in-korean.html",
     "es": "guias/decir/como-se-dice-perdon-menos-formal-en-coreano.html"
+   },
+   {
+    "k": "ar:صباح الخير",
+    "lang": "ar",
+    "w": "صباح الخير",
+    "en": "guides/say/how-to-say-good-morning-in-arabic-modern-standard.html",
+    "es": "guias/decir/como-se-dice-buenos-dias-en-arabe-estandar-moderno.html"
+   },
+   {
+    "k": "ru:Спасибо",
+    "lang": "ru",
+    "w": "Спасибо",
+    "en": "guides/say/how-to-say-thank-you-in-russian.html",
+    "es": "guias/decir/como-se-dice-gracias-en-ruso.html"
+   },
+   {
+    "k": "hi:हाँ",
+    "lang": "hi",
+    "w": "हाँ",
+    "en": "guides/say/how-to-say-yes-in-hindi.html",
+    "es": "guias/decir/como-se-dice-si-en-hindi.html"
+   },
+   {
+    "k": "tr:Lütfen",
+    "lang": "tr",
+    "w": "Lütfen",
+    "en": "guides/say/how-to-say-please-in-turkish.html",
+    "es": "guias/decir/como-se-dice-por-favor-en-turco.html"
+   },
+   {
+    "k": "nl:Alsjeblieft",
+    "lang": "nl",
+    "w": "Alsjeblieft",
+    "en": "guides/say/how-to-say-please-here-you-are-in-dutch.html",
+    "es": "guias/decir/como-se-dice-por-favor-aqui-tienes-en-neerlandes.html"
+   },
+   {
+    "k": "el:Καλησπέρα",
+    "lang": "el",
+    "w": "Καλησπέρα",
+    "en": "guides/say/how-to-say-good-evening-in-greek.html",
+    "es": "guias/decir/como-se-dice-buenas-tardes-en-griego.html"
+   },
+   {
+    "k": "en:Please",
+    "lang": "en",
+    "w": "Please",
+    "en": null,
+    "es": "guias/decir/como-se-dice-por-favor-en-ingles.html"
+   },
+   {
+    "k": "es:Hasta luego",
+    "lang": "es",
+    "w": "Hasta luego",
+    "en": "guides/say/how-to-say-see-you-later-in-spanish.html",
+    "es": null
+   },
+   {
+    "k": "fr:À bientôt",
+    "lang": "fr",
+    "w": "À bientôt",
+    "en": "guides/say/how-to-say-see-you-soon-in-french.html",
+    "es": "guias/decir/como-se-dice-hasta-pronto-en-frances.html"
+   },
+   {
+    "k": "de:Auf Wiedersehen",
+    "lang": "de",
+    "w": "Auf Wiedersehen",
+    "en": "guides/say/how-to-say-goodbye-in-german.html",
+    "es": "guias/decir/como-se-dice-adios-formal-en-aleman.html"
+   },
+   {
+    "k": "it:A dopo",
+    "lang": "it",
+    "w": "A dopo",
+    "en": "guides/say/how-to-say-see-you-later-in-italian.html",
+    "es": "guias/decir/como-se-dice-hasta-luego-en-italiano.html"
    }
   ],
   "indices": [

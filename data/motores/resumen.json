@@ -1,12 +1,12 @@
 {
  "motor": "resumen",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:37 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "motores_que_funcionaron_hoy",
-  "valor": 42
+  "valor": 41
  },
  "detalle": {
   "motores_total": 70,
@@ -49,7 +49,6 @@
    "precios_competencia",
    "quiz_semanal",
    "revision_tecnica",
-   "schema_completar",
    "seo",
    "sitemap_imagenes",
    "tamano_repo",
@@ -62,7 +61,8 @@
    "accesibilidad",
    "duplicados",
    "enlaces",
-   "salud_motores"
+   "salud_motores",
+   "schema_completar"
   ],
   "sin_ejecutar_hoy": [],
   "metricas_nuevos": {
@@ -80,7 +80,7 @@
    },
    "botones_compartir": {
     "nombre": "paginas_con_botones",
-    "valor": 412
+    "valor": 494
    },
    "calendario_contenido": {
     "nombre": "dias_planificados",
@@ -92,15 +92,15 @@
    },
    "cobertura_audio": {
     "nombre": "pct_total_con_audio",
-    "valor": 100.0
+    "valor": 99.3
    },
    "como_se_dice": {
     "nombre": "paginas_totales",
-    "valor": 100
+    "valor": 120
    },
    "comparativas_examenes": {
     "nombre": "comparativas_totales",
-    "valor": 16
+    "valor": 25
    },
    "datos": {
     "nombre": "problemas_en_datos",
@@ -108,7 +108,7 @@
    },
    "duplicados": {
     "nombre": "grupos_de_duplicados",
-    "valor": 15
+    "valor": 19
    },
    "embudo_cta": {
     "nombre": "pct_paginas_con_llamada",
@@ -116,15 +116,15 @@
    },
    "enlaces": {
     "nombre": "enlaces_revisados",
-    "valor": 13198
+    "valor": 14716
    },
    "enlaces_externos": {
     "nombre": "rotos",
-    "valor": 0
+    "valor": 1
    },
    "enlazado": {
     "nombre": "enlaces_internos_anadidos",
-    "valor": 1250
+    "valor": 1500
    },
    "feed": {
     "nombre": "entradas",
@@ -136,15 +136,15 @@
    },
    "hreflang_pares": {
     "nombre": "pares_correctos",
-    "valor": 195
+    "valor": 232
    },
    "huecos": {
     "nombre": "huecos",
-    "valor": 14
+    "valor": 13
    },
    "imagen_diaria": {
     "nombre": "imagenes_guardadas",
-    "valor": 5
+    "valor": 6
    },
    "imagenes_optimizar": {
     "nombre": "kb_ahorrados",
@@ -156,11 +156,11 @@
    },
    "ortografia": {
     "nombre": "avisos",
-    "valor": 16
+    "valor": 25
    },
    "paginas_estructuras": {
     "nombre": "paginas_totales",
-    "valor": 50
+    "valor": 60
    },
    "paginas_numeros": {
     "nombre": "paginas_totales",
@@ -168,11 +168,11 @@
    },
    "paginas_verbos": {
     "nombre": "paginas_totales",
-    "valor": 100
+    "valor": 120
    },
    "palabra_dia_archivo": {
     "nombre": "dias_archivados",
-    "valor": 5
+    "valor": 6
    },
    "pdf_gancho": {
     "nombre": "pdfs",
@@ -188,7 +188,7 @@
    },
    "podcast": {
     "nombre": "episodios_en_el_feed",
-    "valor": 5
+    "valor": 6
    },
    "precios_competencia": {
     "nombre": "cambios_detectados",
@@ -204,7 +204,7 @@
    },
    "salud_motores": {
     "nombre": "motores_sanos",
-    "valor": 39
+    "valor": 38
    },
    "schema_completar": {
     "nombre": "campos_completados",
@@ -212,15 +212,15 @@
    },
    "seo": {
     "nombre": "nota_media_0_100",
-    "valor": 91.2
+    "valor": 91.0
    },
    "sitemap_imagenes": {
     "nombre": "imagenes_listadas",
-    "valor": 25
+    "valor": 27
    },
    "tamano_repo": {
     "nombre": "mb_totales",
-    "valor": 23.17
+    "valor": 23.93
    },
    "tarjetas_repaso": {
     "nombre": "mazos_disponibles",
@@ -232,7 +232,7 @@
    },
    "video_diario": {
     "nombre": "videos_guardados",
-    "valor": 5
+    "valor": 6
    },
    "vigilancia_examenes": {
     "nombre": "cambios_detectados",
@@ -241,7 +241,7 @@
   },
   "kit": {
    "kit_mantenimiento": {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "hoy": true,
     "datos": {
      "json_correctos": 13,
@@ -249,7 +249,7 @@
     }
    },
    "competencia": {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "hoy": true,
     "datos": {
      "fuentes": "solo paginas publicas"
@@ -261,7 +261,7 @@
     "datos": {}
    },
    "viralidad": {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "hoy": true,
     "datos": {
      "fuente": "sin_datos",
@@ -277,12 +277,12 @@
     "fecha": null,
     "hoy": false,
     "datos": {
-     "elementos": 9
+     "elementos": 10
     }
    }
   },
   "motor_diario": {
-   "ultima_ejecucion": "2026-12-17 12:54 UTC",
+   "ultima_ejecucion": "2026-12-18 12:34 UTC",
    "motores": [
     {
      "id": "contenido",
@@ -292,12 +292,12 @@
     {
      "id": "revisor",
      "ok": true,
-     "dato": "5 avisos"
+     "dato": "6 avisos"
     },
     {
      "id": "pildora",
      "ok": true,
-     "dato": "2026-12-17"
+     "dato": "2026-12-18"
     },
     {
      "id": "redes",
@@ -317,7 +317,7 @@
     {
      "id": "mejora",
      "ok": true,
-     "dato": "Reto del día nuevo (5 preguntas)"
+     "dato": "5 frases nuevas de Español, Reto del día nuevo (5 preguntas), Artículo nuevo escrito por IA"
     },
     {
      "id": "seo",

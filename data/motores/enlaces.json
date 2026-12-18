@@ -1,16 +1,16 @@
 {
  "motor": "enlaces",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:37 UTC",
  "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "enlaces_revisados",
-  "valor": 13198
+  "valor": 14716
  },
  "detalle": {
-  "paginas": 539,
-  "enlaces_rotos": 121,
+  "paginas": 609,
+  "enlaces_rotos": 135,
   "rotos": [
    {
     "pagina": "propuestas/landings/aprender-alem-n-para-principiantes.html",
@@ -83,6 +83,16 @@
     "busca": "espanol-o-arabe-estandar-moderno-cual-es-mas-facil-de-aprender.html"
    },
    {
+    "pagina": "propuestas/landings/comparar-es-fr-en.html",
+    "enlace": "https://linguaturbo.com/spanish-or-french-which-is-easier-to-learn.html",
+    "busca": "spanish-or-french-which-is-easier-to-learn.html"
+   },
+   {
+    "pagina": "propuestas/landings/comparar-es-fr-es.html",
+    "enlace": "https://linguaturbo.com/espanol-o-frances-cual-es-mas-facil-de-aprender.html",
+    "busca": "espanol-o-frances-cual-es-mas-facil-de-aprender.html"
+   },
+   {
     "pagina": "propuestas/landings/comparar-es-hi-en.html",
     "enlace": "https://linguaturbo.com/spanish-or-hindi-which-is-easier-to-learn.html",
     "busca": "spanish-or-hindi-which-is-easier-to-learn.html"
@@ -91,6 +101,16 @@
     "pagina": "propuestas/landings/comparar-es-hi-es.html",
     "enlace": "https://linguaturbo.com/espanol-o-hindi-cual-es-mas-facil-de-aprender.html",
     "busca": "espanol-o-hindi-cual-es-mas-facil-de-aprender.html"
+   },
+   {
+    "pagina": "propuestas/landings/comparar-es-pt-en.html",
+    "enlace": "https://linguaturbo.com/spanish-or-portuguese-which-is-easier-to-learn.html",
+    "busca": "spanish-or-portuguese-which-is-easier-to-learn.html"
+   },
+   {
+    "pagina": "propuestas/landings/comparar-es-pt-es.html",
+    "enlace": "https://linguaturbo.com/espanol-o-portugues-cual-es-mas-facil-de-aprender.html",
+    "busca": "espanol-o-portugues-cual-es-mas-facil-de-aprender.html"
    },
    {
     "pagina": "propuestas/landings/comparar-zh-ar-en.html",
@@ -211,6 +231,16 @@
     "pagina": "propuestas/landings/falsos-amigos-en-es.html",
     "enlace": "https://linguaturbo.com/falsos-amigos-entre-el-espanol-y-el-ingles.html",
     "busca": "falsos-amigos-entre-el-espanol-y-el-ingles.html"
+   },
+   {
+    "pagina": "propuestas/landings/falsos-amigos-es-en.html",
+    "enlace": "https://linguaturbo.com/spanish-false-friends-for-spanish-speakers.html",
+    "busca": "spanish-false-friends-for-spanish-speakers.html"
+   },
+   {
+    "pagina": "propuestas/landings/falsos-amigos-es-es.html",
+    "enlace": "https://linguaturbo.com/falsos-amigos-entre-el-espanol-y-el-espanol.html",
+    "busca": "falsos-amigos-entre-el-espanol-y-el-espanol.html"
    },
    {
     "pagina": "propuestas/landings/falsos-amigos-fr-en.html",
@@ -498,6 +528,16 @@
     "busca": "plan-para-aprender-ingles-30-90-y-180-dias.html"
    },
    {
+    "pagina": "propuestas/landings/plan-es-en.html",
+    "enlace": "https://linguaturbo.com/how-to-learn-spanish-30-90-and-180-day-plans.html",
+    "busca": "how-to-learn-spanish-30-90-and-180-day-plans.html"
+   },
+   {
+    "pagina": "propuestas/landings/plan-es-es.html",
+    "enlace": "https://linguaturbo.com/plan-para-aprender-espanol-30-90-y-180-dias.html",
+    "busca": "plan-para-aprender-espanol-30-90-y-180-dias.html"
+   },
+   {
     "pagina": "propuestas/landings/plan-fr-en.html",
     "enlace": "https://linguaturbo.com/how-to-learn-french-30-90-and-180-day-plans.html",
     "busca": "how-to-learn-french-30-90-and-180-day-plans.html"
@@ -598,6 +638,16 @@
     "busca": "plan-para-aprender-chino-mandarin-30-90-y-180-dias.html"
    },
    {
+    "pagina": "propuestas/landings/que-examen-de-en.html",
+    "enlace": "https://linguaturbo.com/which-german-exam-do-i-need.html",
+    "busca": "which-german-exam-do-i-need.html"
+   },
+   {
+    "pagina": "propuestas/landings/que-examen-de-es.html",
+    "enlace": "https://linguaturbo.com/que-examen-de-aleman-necesito.html",
+    "busca": "que-examen-de-aleman-necesito.html"
+   },
+   {
     "pagina": "propuestas/landings/que-examen-en-en.html",
     "enlace": "https://linguaturbo.com/which-english-exam-do-i-need.html",
     "busca": "which-english-exam-do-i-need.html"
@@ -616,8 +666,28 @@
     "pagina": "propuestas/landings/que-examen-es-es.html",
     "enlace": "https://linguaturbo.com/que-examen-de-espanol-necesito.html",
     "busca": "que-examen-de-espanol-necesito.html"
+   },
+   {
+    "pagina": "propuestas/landings/que-examen-fr-en.html",
+    "enlace": "https://linguaturbo.com/which-french-exam-do-i-need.html",
+    "busca": "which-french-exam-do-i-need.html"
+   },
+   {
+    "pagina": "propuestas/landings/que-examen-fr-es.html",
+    "enlace": "https://linguaturbo.com/que-examen-de-frances-necesito.html",
+    "busca": "que-examen-de-frances-necesito.html"
+   },
+   {
+    "pagina": "propuestas/landings/que-examen-it-en.html",
+    "enlace": "https://linguaturbo.com/which-italian-exam-do-i-need.html",
+    "busca": "which-italian-exam-do-i-need.html"
+   },
+   {
+    "pagina": "propuestas/landings/que-examen-it-es.html",
+    "enlace": "https://linguaturbo.com/que-examen-de-italiano-necesito.html",
+    "busca": "que-examen-de-italiano-necesito.html"
    }
   ],
-  "externos_sin_comprobar": 1760
+  "externos_sin_comprobar": 1628
  }
 }

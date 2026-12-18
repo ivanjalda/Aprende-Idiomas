@@ -1,7 +1,7 @@
 {
  "motor": "tarjetas_repaso",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:38 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,12 +9,14 @@
   "valor": 28
  },
  "detalle": {
-  "tarjetas_totales": 1153,
-  "regeneradas": [],
-  "sin_cambios": 28,
+  "tarjetas_totales": 1158,
+  "regeneradas": [
+   "descargas/tarjetas/es-en.csv"
+  ],
+  "sin_cambios": 27,
   "huellas": {
    "en": "c9cedab868ca292f",
-   "es": "f4b5cffb50598373",
+   "es": "84e563ef4853d207",
    "fr": "3521a46bef5f94c4",
    "de": "fcb772bf653eb5c9",
    "it": "147a7da942f4ea8f",
@@ -40,8 +42,8 @@
    "es": {
     "en": {
      "ruta": "descargas/tarjetas/es-en.csv",
-     "tarjetas": 41,
-     "bytes": 3949
+     "tarjetas": 46,
+     "bytes": 4622
     }
    },
    "fr": {

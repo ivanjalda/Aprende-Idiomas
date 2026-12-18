@@ -1,7 +1,7 @@
 {
  "motor": "feed",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:38 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,14 +9,14 @@
   "valor": 30
  },
  "detalle": {
-  "paginas_candidatas": 371,
+  "paginas_candidatas": 427,
   "origen_de_las_fechas": {
-   "git": 371,
+   "git": 407,
    "feed_anterior": 0,
-   "archivo": 0
+   "archivo": 20
   },
   "portadas_con_enlace_al_feed": 2,
-  "mas_reciente": "guides/topik-ii.html",
-  "actualizado": "2026-12-17T12:55:59Z"
+  "mas_reciente": "guides/say/how-to-say-yes-in-hindi.html",
+  "actualizado": "2026-12-18T12:38:05Z"
  }
 }

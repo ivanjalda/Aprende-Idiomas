@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-17",
- "motores_sanos": 39,
+ "fecha": "2026-12-18",
+ "motores_sanos": 38,
  "motores_total": 42,
  "en_peligro": [
   "accesibilidad",
@@ -16,9 +16,9 @@
  "motores": {
   "como_se_dice": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -28,14 +28,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "podcast": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -45,14 +46,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "imagen_diaria": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -62,18 +64,19 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "enlaces": {
    "estado": "en_peligro",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": false,
    "dias_ok_seguidos": 0,
-   "dias_fallo_seguidos": 4,
+   "dias_fallo_seguidos": 5,
    "dias_sin_ejecutar": 0,
    "motivos": [
-    "4 fallos seguidos"
+    "5 fallos seguidos"
    ],
    "primera_vez_visto": "2026-12-08",
    "historial": {
@@ -81,14 +84,15 @@
     "2026-12-09": false,
     "2026-12-10": false,
     "2026-12-16": false,
-    "2026-12-17": false
+    "2026-12-17": false,
+    "2026-12-18": false
    }
   },
   "seo": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -98,14 +102,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "peso": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -115,14 +120,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "datos": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -132,167 +138,13 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "accesibilidad": {
    "estado": "en_peligro",
-   "ultima_ejecucion": "2026-12-17",
-   "ok_ultima": false,
-   "dias_ok_seguidos": 0,
-   "dias_fallo_seguidos": 2,
-   "dias_sin_ejecutar": 0,
-   "motivos": [
-    "2 fallos seguidos"
-   ],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true,
-    "2026-12-09": true,
-    "2026-12-10": true,
-    "2026-12-16": false,
-    "2026-12-17": false
-   }
-  },
-  "vigilancia_examenes": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 5,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true,
-    "2026-12-09": true,
-    "2026-12-10": true,
-    "2026-12-16": true,
-    "2026-12-17": true
-   }
-  },
-  "boletin": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 5,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true,
-    "2026-12-09": true,
-    "2026-12-10": true,
-    "2026-12-16": true,
-    "2026-12-17": true
-   }
-  },
-  "pin_diario": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 5,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true,
-    "2026-12-09": true,
-    "2026-12-10": true,
-    "2026-12-16": true,
-    "2026-12-17": true
-   }
-  },
-  "og_idiomas": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 5,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true,
-    "2026-12-09": true,
-    "2026-12-10": true,
-    "2026-12-16": true,
-    "2026-12-17": true
-   }
-  },
-  "revision_tecnica": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 5,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true,
-    "2026-12-09": true,
-    "2026-12-10": true,
-    "2026-12-16": true,
-    "2026-12-17": true
-   }
-  },
-  "enlazado": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 5,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true,
-    "2026-12-09": true,
-    "2026-12-10": true,
-    "2026-12-16": true,
-    "2026-12-17": true
-   }
-  },
-  "feed": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 5,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true,
-    "2026-12-09": true,
-    "2026-12-10": true,
-    "2026-12-16": true,
-    "2026-12-17": true
-   }
-  },
-  "huecos": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 5,
-   "dias_fallo_seguidos": 0,
-   "dias_sin_ejecutar": 0,
-   "motivos": [],
-   "primera_vez_visto": "2026-12-08",
-   "historial": {
-    "2026-12-08": true,
-    "2026-12-09": true,
-    "2026-12-10": true,
-    "2026-12-16": true,
-    "2026-12-17": true
-   }
-  },
-  "duplicados": {
-   "estado": "en_peligro",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": false,
    "dias_ok_seguidos": 0,
    "dias_fallo_seguidos": 3,
@@ -302,18 +154,183 @@
    ],
    "primera_vez_visto": "2026-12-08",
    "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true,
+    "2026-12-10": true,
+    "2026-12-16": false,
+    "2026-12-17": false,
+    "2026-12-18": false
+   }
+  },
+  "vigilancia_examenes": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-18",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 6,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true,
+    "2026-12-10": true,
+    "2026-12-16": true,
+    "2026-12-17": true,
+    "2026-12-18": true
+   }
+  },
+  "boletin": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-18",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 6,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true,
+    "2026-12-10": true,
+    "2026-12-16": true,
+    "2026-12-17": true,
+    "2026-12-18": true
+   }
+  },
+  "pin_diario": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-18",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 6,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true,
+    "2026-12-10": true,
+    "2026-12-16": true,
+    "2026-12-17": true,
+    "2026-12-18": true
+   }
+  },
+  "og_idiomas": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-18",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 6,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true,
+    "2026-12-10": true,
+    "2026-12-16": true,
+    "2026-12-17": true,
+    "2026-12-18": true
+   }
+  },
+  "revision_tecnica": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-18",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 6,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true,
+    "2026-12-10": true,
+    "2026-12-16": true,
+    "2026-12-17": true,
+    "2026-12-18": true
+   }
+  },
+  "enlazado": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-18",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 6,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true,
+    "2026-12-10": true,
+    "2026-12-16": true,
+    "2026-12-17": true,
+    "2026-12-18": true
+   }
+  },
+  "feed": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-18",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 6,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true,
+    "2026-12-10": true,
+    "2026-12-16": true,
+    "2026-12-17": true,
+    "2026-12-18": true
+   }
+  },
+  "huecos": {
+   "estado": "sano",
+   "ultima_ejecucion": "2026-12-18",
+   "ok_ultima": true,
+   "dias_ok_seguidos": 6,
+   "dias_fallo_seguidos": 0,
+   "dias_sin_ejecutar": 0,
+   "motivos": [],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
+    "2026-12-08": true,
+    "2026-12-09": true,
+    "2026-12-10": true,
+    "2026-12-16": true,
+    "2026-12-17": true,
+    "2026-12-18": true
+   }
+  },
+  "duplicados": {
+   "estado": "en_peligro",
+   "ultima_ejecucion": "2026-12-18",
+   "ok_ultima": false,
+   "dias_ok_seguidos": 0,
+   "dias_fallo_seguidos": 4,
+   "dias_sin_ejecutar": 0,
+   "motivos": [
+    "4 fallos seguidos"
+   ],
+   "primera_vez_visto": "2026-12-08",
+   "historial": {
     "2026-12-08": false,
     "2026-12-09": true,
     "2026-12-10": false,
     "2026-12-16": false,
-    "2026-12-17": false
+    "2026-12-17": false,
+    "2026-12-18": false
    }
   },
   "claves_traduccion": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -323,14 +340,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "tamano_repo": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -340,14 +358,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "paginas_verbos": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -357,14 +376,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "paginas_estructuras": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -374,14 +394,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "paginas_numeros": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -391,14 +412,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "comparativas_examenes": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -408,14 +430,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "tarjetas_repaso": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -425,14 +448,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "guion_video": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -442,14 +466,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "video_diario": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -459,14 +484,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "sitemap_imagenes": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -476,14 +502,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "hreflang_pares": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -493,14 +520,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "tipos_schema": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -510,14 +538,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "pdf_gancho": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -527,14 +556,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "quiz_semanal": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -544,14 +574,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "palabra_dia_archivo": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -561,14 +592,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "calendario_contenido": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -578,14 +610,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "embudo_cta": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -595,14 +628,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "botones_compartir": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -612,15 +646,16 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "schema_completar": {
-   "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
-   "ok_ultima": true,
-   "dias_ok_seguidos": 1,
-   "dias_fallo_seguidos": 0,
+   "estado": "con_aviso",
+   "ultima_ejecucion": "2026-12-18",
+   "ok_ultima": false,
+   "dias_ok_seguidos": 0,
+   "dias_fallo_seguidos": 1,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
@@ -629,14 +664,15 @@
     "2026-12-09": true,
     "2026-12-10": false,
     "2026-12-16": false,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": false
    }
   },
   "ortografia": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -646,14 +682,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "enlaces_externos": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -663,14 +700,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "cobertura_audio": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -680,14 +718,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "precios_competencia": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -697,14 +736,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "imagenes_optimizar": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -714,14 +754,15 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   },
   "kit:mantenimiento": {
    "estado": "sano",
-   "ultima_ejecucion": "2026-12-17",
+   "ultima_ejecucion": "2026-12-18",
    "ok_ultima": true,
-   "dias_ok_seguidos": 5,
+   "dias_ok_seguidos": 6,
    "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
@@ -731,7 +772,8 @@
     "2026-12-09": true,
     "2026-12-10": true,
     "2026-12-16": true,
-    "2026-12-17": true
+    "2026-12-17": true,
+    "2026-12-18": true
    }
   }
  }

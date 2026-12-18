@@ -1,34 +1,34 @@
 {
  "motor": "paginas_estructuras",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:38 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 50
+  "valor": 60
  },
  "detalle": {
   "nuevas_hoy": 10,
-  "nuevas_en_esta_ejecucion": 0,
+  "nuevas_en_esta_ejecucion": 10,
   "maximo_por_dia": 10,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-18",
    "n": 10
   },
-  "pendientes_por_crear": 63,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 57,
+  "anadidas_al_sitemap": 10,
   "nuevas": [
-   "guides/patterns/question-add-ka-at-the-end-in-japanese.html",
-   "guias/estructuras/pregunta-se-anade-ka-al-final-en-japones.html",
-   "guides/patterns/there-is-isn-t-i-have-don-t-have-n-in-korean.html",
-   "guias/estructuras/hay-no-hay-tengo-no-tengo-n-en-coreano.html",
-   "guides/patterns/yes-no-question-start-with-hal-in-arabic-modern-standard.html",
-   "guias/estructuras/pregunta-de-si-no-se-empieza-con-hal-en-arabe-estandar-moderno.html",
-   "guides/patterns/infinitivo-in-russian.html",
-   "guias/estructuras/infinitivo-en-ruso.html",
-   "guides/patterns/i-need-want-literally-to-me-is-in-hindi.html",
-   "guias/estructuras/necesito-quiero-literalmente-a-mi-en-hindi.html"
+   "guides/patterns/istiyorum-in-turkish.html",
+   "guias/estructuras/istiyorum-en-turco.html",
+   "guides/patterns/ik-wil-infinitivo-in-dutch.html",
+   "guias/estructuras/ik-wil-infinitivo-en-neerlandes.html",
+   "guides/patterns/where-is-note-the-greek-question-in-greek.html",
+   "guias/estructuras/donde-esta-ojo-en-griego-el-signo-en-griego.html",
+   "guias/estructuras/i-m-going-to-verb-en-ingles.html",
+   "guides/patterns/hay-sustantivo-in-spanish.html",
+   "guides/patterns/il-y-a-nom-in-french.html",
+   "guias/estructuras/il-y-a-nom-en-frances.html"
   ],
   "paginas": [
    {
@@ -273,6 +273,60 @@
     "es": "guias/estructuras/necesito-quiero-literalmente-a-mi-en-hindi.html",
     "txt_en": "मुझे … चाहिए",
     "txt_es": "मुझे … चाहिए"
+   },
+   {
+    "k": "tr:… istiyorum",
+    "lang": "tr",
+    "w": "… istiyorum",
+    "en": "guides/patterns/istiyorum-in-turkish.html",
+    "es": "guias/estructuras/istiyorum-en-turco.html",
+    "txt_en": "… istiyorum",
+    "txt_es": "… istiyorum"
+   },
+   {
+    "k": "nl:Ik wil + … + infinitivo",
+    "lang": "nl",
+    "w": "Ik wil + … + infinitivo",
+    "en": "guides/patterns/ik-wil-infinitivo-in-dutch.html",
+    "es": "guias/estructuras/ik-wil-infinitivo-en-neerlandes.html",
+    "txt_en": "Ik wil + … + infinitivo",
+    "txt_es": "Ik wil + … + infinitivo"
+   },
+   {
+    "k": "el:Πού είναι …;",
+    "lang": "el",
+    "w": "Πού είναι …;",
+    "en": "guides/patterns/where-is-note-the-greek-question-in-greek.html",
+    "es": "guias/estructuras/donde-esta-ojo-en-griego-el-signo-en-griego.html",
+    "txt_en": "Πού είναι …;",
+    "txt_es": "Πού είναι …;"
+   },
+   {
+    "k": "en:I'm going to + verb",
+    "lang": "en",
+    "w": "I'm going to + verb",
+    "en": null,
+    "es": "guias/estructuras/i-m-going-to-verb-en-ingles.html",
+    "txt_en": "I'm going to + verb",
+    "txt_es": "I'm going to + verb"
+   },
+   {
+    "k": "es:Hay + sustantivo",
+    "lang": "es",
+    "w": "Hay + sustantivo",
+    "en": "guides/patterns/hay-sustantivo-in-spanish.html",
+    "es": null,
+    "txt_en": "Hay + sustantivo",
+    "txt_es": "Hay + sustantivo"
+   },
+   {
+    "k": "fr:Il y a + nom",
+    "lang": "fr",
+    "w": "Il y a + nom",
+    "en": "guides/patterns/il-y-a-nom-in-french.html",
+    "es": "guias/estructuras/il-y-a-nom-en-frances.html",
+    "txt_en": "Il y a + nom",
+    "txt_es": "Il y a + nom"
    }
   ],
   "indices": [

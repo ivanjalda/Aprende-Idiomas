@@ -7,7 +7,7 @@
   <language>en-us</language>
   <copyright>© 2026 Community16 LLC</copyright>
   <description>A tiny daily language pill: one real verb or phrase from LinguaTurbo's 15 languages, spoken by a native-quality neural voice. Una píldora diaria de idiomas: un verbo o frase real de los 15 idiomas de LinguaTurbo, con voz neuronal.</description>
-  <lastBuildDate>Thu, 17 Dec 2026 14:34:13 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 12:37:41 +0000</lastBuildDate>
   <itunes:author>LinguaTurbo</itunes:author>
   <itunes:summary>A tiny daily language pill: one real verb or phrase from LinguaTurbo's 15 languages, spoken by a native-quality neural voice. Una píldora diaria de idiomas: un verbo o frase real de los 15 idiomas de LinguaTurbo, con voz neuronal.</itunes:summary>
   <itunes:subtitle>One verb or phrase a day / Un verbo o frase al día</itunes:subtitle>
@@ -17,6 +17,22 @@
   <itunes:image href="https://linguaturbo.com/img/podcast-1400.png"/>
   <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
   <image><url>https://linguaturbo.com/img/podcast-1400.png</url><title>LinguaTurbo Daily Pill</title><link>https://linguaturbo.com/</link></image>
+  <item>
+   <title>Daily Pill 2026-12-18 · Mandarin Chinese verb: 在 = to be at/in / estar en (un lugar)</title>
+   <link>https://linguaturbo.com/guides/learn-mandarin-chinese.html</link>
+   <guid isPermaLink="false">linguaturbo-daily-pill-2026-12-18</guid>
+   <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+   <description>Mandarin Chinese verb of the day: 在 (zài) means "to be at/in". Example: 我在家。(Wǒ zài jiā.) (I'm at home.)
+
+Verbo del día en chino mandarín: 在 (zài) significa "estar en (un lugar)". Ejemplo: 我在家。(Wǒ zài jiā.) (Estoy en casa.)</description>
+   <enclosure url="https://linguaturbo.com/audios/zh/686b703f41.mp3" length="11232" type="audio/mpeg"/>
+   <itunes:title>Daily Pill 2026-12-18 · Mandarin Chinese verb: 在 = to be at/in / estar en (un lugar)</itunes:title>
+   <itunes:summary>Mandarin Chinese verb of the day: 在 (zài) means "to be at/in". Example: 我在家。(Wǒ zài jiā.) (I'm at home.)
+
+Verbo del día en chino mandarín: 在 (zài) significa "estar en (un lugar)". Ejemplo: 我在家。(Wǒ zài jiā.) (Estoy en casa.)</itunes:summary>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Daily Pill 2026-12-17 · Portuguese verb: fazer = to do, to make / hacer</title>
    <link>https://linguaturbo.com/guides/learn-portuguese.html</link>

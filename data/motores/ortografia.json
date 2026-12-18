@@ -1,23 +1,39 @@
 {
  "motor": "ortografia",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:38 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "avisos",
-  "valor": 16
+  "valor": 25
  },
  "detalle": {
   "revisados": {
    "textos_js": 477,
-   "paginas": 412,
-   "textos_pagina": 8620
+   "paginas": 494,
+   "textos_pagina": 10332
   },
   "por_tipo": {
-   "signo ¿ ? sin cerrar": 16
+   "espacio antes de signo": 6,
+   "signo ¿ ? sin cerrar": 19
   },
   "lista": [
+   {
+    "donde": "guides/patterns/il-y-a-nom-in-french.html",
+    "tipo": "espacio antes de signo",
+    "texto": "ie près d'ici ? Free"
+   },
+   {
+    "donde": "guides/patterns/il-y-a-nom-in-french.html",
+    "tipo": "espacio antes de signo",
+    "texto": "ie près d'ici ?"
+   },
+   {
+    "donde": "guides/patterns/il-y-a-nom-in-french.html",
+    "tipo": "espacio antes de signo",
+    "texto": "ie près d'ici ?"
+   },
    {
     "donde": "guias/estructuras/c-e-ci-sono-en-italiano.html",
     "tipo": "signo ¿ ? sin cerrar",
@@ -52,6 +68,36 @@
     "donde": "guias/estructuras/can-i-verb-en-ingles.html",
     "tipo": "signo ¿ ? sin cerrar",
     "texto": "Can I pay by card?"
+   },
+   {
+    "donde": "guias/estructuras/il-y-a-nom-en-frances.html",
+    "tipo": "espacio antes de signo",
+    "texto": "ie près d'ici ? Grati"
+   },
+   {
+    "donde": "guias/estructuras/il-y-a-nom-en-frances.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Equivale a §. Ejemplo en francés: Il y a une pharmacie près d'ici ? Gr"
+   },
+   {
+    "donde": "guias/estructuras/il-y-a-nom-en-frances.html",
+    "tipo": "espacio antes de signo",
+    "texto": "ie près d'ici ?"
+   },
+   {
+    "donde": "guias/estructuras/il-y-a-nom-en-frances.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Equivale a §. Ejemplo: Il y a une pharmacie près d'ici ?"
+   },
+   {
+    "donde": "guias/estructuras/il-y-a-nom-en-frances.html",
+    "tipo": "espacio antes de signo",
+    "texto": "ie près d'ici ?"
+   },
+   {
+    "donde": "guias/estructuras/il-y-a-nom-en-frances.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Il y a une pharmacie près d'ici ?"
    },
    {
     "donde": "guias/estructuras/pregunta-de-si-no-se-anade-ma-al-en-chino-mandarin.html",

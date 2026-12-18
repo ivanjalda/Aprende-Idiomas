@@ -1,7 +1,7 @@
 {
  "motor": "comparativas_examenes",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 07:25 UTC",
+ "generado": "2026-12-18 12:38 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,20 +10,11 @@
  },
  "detalle": {
   "paginas_html": 50,
-  "nuevas": [
-   "guides/compare/eoi-certificado-vs-actfl-opi-opic.html",
-   "guias/comparar/eoi-certificado-vs-actfl-opi-opic.html",
-   "guides/compare/dele-b2-vs-actfl-opi-opic.html",
-   "guias/comparar/dele-b2-vs-actfl-opi-opic.html",
-   "guides/compare/siele-global-vs-actfl-opi-opic.html",
-   "guias/comparar/siele-global-vs-actfl-opi-opic.html",
-   "guides/compare/ap-spanish-language-and-culture-vs-actfl-opi-opic.html",
-   "guias/comparar/ap-spanish-language-and-culture-vs-actfl-opi-opic.html"
-  ],
-  "nuevas_en_esta_ejecucion": 8,
-  "ya_existian": 41,
+  "nuevas": [],
+  "nuevas_en_esta_ejecucion": 0,
+  "ya_existian": 49,
   "regla": "solo entre exámenes del mismo idioma de examenes_resumen.json; ielts-vs-toefl ya existía y no se duplica",
-  "anadidas_al_sitemap": 8,
+  "anadidas_al_sitemap": 0,
   "comparativas": [
    {
     "a": "cambridge-b2-first",

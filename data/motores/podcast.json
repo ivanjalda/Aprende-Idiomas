@@ -1,31 +1,44 @@
 {
  "motor": "podcast",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:37 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "episodios_en_el_feed",
-  "valor": 5
+  "valor": 6
  },
  "detalle": {
   "episodio_de_hoy": {
-   "fecha": "2026-12-17",
-   "guid": "linguaturbo-daily-pill-2026-12-17",
-   "idioma": "pt",
+   "fecha": "2026-12-18",
+   "guid": "linguaturbo-daily-pill-2026-12-18",
+   "idioma": "zh",
    "tipo": "verbo",
-   "w": "fazer",
-   "titulo": "Daily Pill 2026-12-17 · Portuguese verb: fazer = to do, to make / hacer",
-   "descripcion_en": "Portuguese verb of the day: fazer (fasér (s suave, como zumbido)) means \"to do, to make\". Example: O que você faz? (What do you do?)",
-   "descripcion_es": "Verbo del día en portugués: fazer (fasér (s suave, como zumbido)) significa \"hacer\". Ejemplo: O que você faz? (¿Qué haces?)",
-   "audio": "audios/pt/82a426517e.mp3",
+   "w": "在",
+   "titulo": "Daily Pill 2026-12-18 · Mandarin Chinese verb: 在 = to be at/in / estar en (un lugar)",
+   "descripcion_en": "Mandarin Chinese verb of the day: 在 (zài) means \"to be at/in\". Example: 我在家。(Wǒ zài jiā.) (I'm at home.)",
+   "descripcion_es": "Verbo del día en chino mandarín: 在 (zài) significa \"estar en (un lugar)\". Ejemplo: 我在家。(Wǒ zài jiā.) (Estoy en casa.)",
+   "audio": "audios/zh/686b703f41.mp3",
    "bytes": 11232,
-   "enlace": "https://linguaturbo.com/guides/learn-portuguese.html"
+   "enlace": "https://linguaturbo.com/guides/learn-mandarin-chinese.html"
   },
   "imagen": "https://linguaturbo.com/img/podcast-1400.png",
   "imagen_1400": "ya existe",
   "nota": null,
   "episodios": [
+   {
+    "fecha": "2026-12-18",
+    "guid": "linguaturbo-daily-pill-2026-12-18",
+    "idioma": "zh",
+    "tipo": "verbo",
+    "w": "在",
+    "titulo": "Daily Pill 2026-12-18 · Mandarin Chinese verb: 在 = to be at/in / estar en (un lugar)",
+    "descripcion_en": "Mandarin Chinese verb of the day: 在 (zài) means \"to be at/in\". Example: 我在家。(Wǒ zài jiā.) (I'm at home.)",
+    "descripcion_es": "Verbo del día en chino mandarín: 在 (zài) significa \"estar en (un lugar)\". Ejemplo: 我在家。(Wǒ zài jiā.) (Estoy en casa.)",
+    "audio": "audios/zh/686b703f41.mp3",
+    "bytes": 11232,
+    "enlace": "https://linguaturbo.com/guides/learn-mandarin-chinese.html"
+   },
    {
     "fecha": "2026-12-17",
     "guid": "linguaturbo-daily-pill-2026-12-17",

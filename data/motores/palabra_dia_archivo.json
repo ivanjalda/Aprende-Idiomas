@@ -1,25 +1,25 @@
 {
  "motor": "palabra_dia_archivo",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:38 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "dias_archivados",
-  "valor": 5
+  "valor": 6
  },
  "detalle": {
-  "hoy": "2026-12-17",
+  "hoy": "2026-12-18",
   "creadas_hoy": [
-   "guides/word-of-the-day/2026-12-17.html",
-   "guias/palabra-del-dia/2026-12-17.html"
+   "guides/word-of-the-day/2026-12-18.html",
+   "guias/palabra-del-dia/2026-12-18.html"
   ],
   "paginas_de_indice": 1,
   "indices_reescritos": [
    "guides/word-of-the-day/index.html",
    "guias/palabra-del-dia/index.html"
   ],
-  "anadidas_al_sitemap": 0,
+  "anadidas_al_sitemap": 2,
   "nota": null,
   "fuente": "la misma que imagen_diaria (verbo del día de hoy.json) y frase_del_dia de pin_diario",
   "dias": [
@@ -62,6 +62,14 @@
     "pron": "fasér (s suave, como zumbido)",
     "es": "hacer",
     "en": "to do, to make"
+   },
+   {
+    "fecha": "2026-12-18",
+    "idioma": "zh",
+    "w": "在",
+    "pron": "zài",
+    "es": "estar en (un lugar)",
+    "en": "to be at/in"
    }
   ]
  }

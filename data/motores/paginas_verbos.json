@@ -1,44 +1,44 @@
 {
  "motor": "paginas_verbos",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:38 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 100
+  "valor": 120
  },
  "detalle": {
   "nuevas_hoy": 20,
-  "nuevas_en_esta_ejecucion": 0,
+  "nuevas_en_esta_ejecucion": 20,
   "maximo_por_dia": 20,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-18",
    "n": 20
   },
-  "pendientes_por_crear": 171,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 160,
+  "anadidas_al_sitemap": 20,
   "nuevas": [
-   "guides/verbs/become-in-dutch.html",
-   "guias/verbos/llegar-a-ser-volverse-en-neerlandes.html",
-   "guides/verbs/do-to-make-in-greek.html",
-   "guias/verbos/hacer-en-griego.html",
-   "guias/verbos/decir-en-ingles.html",
-   "guides/verbs/do-to-make-in-spanish.html",
-   "guides/verbs/say-in-french.html",
-   "guias/verbos/decir-en-frances.html",
-   "guides/verbs/can-to-be-able-to-in-german.html",
-   "guias/verbos/poder-saber-hacer-en-aleman.html",
-   "guides/verbs/say-in-italian.html",
-   "guias/verbos/decir-en-italiano.html",
-   "guides/verbs/there-to-be-in-portuguese.html",
-   "guias/verbos/haber-en-portugues.html",
-   "guides/verbs/go-in-mandarin-chinese.html",
-   "guias/verbos/ir-en-chino-mandarin.html",
-   "guides/verbs/become-in-japanese.html",
-   "guias/verbos/convertirse-en-llegar-a-ser-en-japones.html",
-   "guides/verbs/be-identity-in-korean.html",
-   "guias/verbos/ser-en-coreano.html"
+   "guides/verbs/come-in-arabic-modern-standard.html",
+   "guias/verbos/venir-en-arabe-estandar-moderno.html",
+   "guides/verbs/can-to-be-able-to-in-russian.html",
+   "guias/verbos/poder-en-ruso.html",
+   "guides/verbs/come-in-hindi.html",
+   "guias/verbos/venir-en-hindi.html",
+   "guides/verbs/go-in-turkish.html",
+   "guias/verbos/ir-en-turco.html",
+   "guides/verbs/can-to-be-able-to-in-dutch.html",
+   "guias/verbos/poder-en-neerlandes.html",
+   "guides/verbs/want-in-greek.html",
+   "guias/verbos/querer-en-griego.html",
+   "guias/verbos/ir-en-ingles.html",
+   "guides/verbs/can-to-be-able-to-in-spanish.html",
+   "guides/verbs/go-in-french.html",
+   "guias/verbos/ir-en-frances.html",
+   "guides/verbs/must-to-have-to-in-german.html",
+   "guias/verbos/tener-que-deber-en-aleman.html",
+   "guides/verbs/can-to-be-able-to-in-italian.html",
+   "guias/verbos/poder-en-italiano.html"
   ],
   "paginas": [
    {
@@ -526,6 +526,105 @@
     "es": "guias/verbos/ser-en-coreano.html",
     "txt_en": "이다: to be (identity)",
     "txt_es": "이다: ser"
+   },
+   {
+    "k": "ar:جَاءَ",
+    "lang": "ar",
+    "w": "جَاءَ",
+    "en": "guides/verbs/come-in-arabic-modern-standard.html",
+    "es": "guias/verbos/venir-en-arabe-estandar-moderno.html",
+    "txt_en": "جَاءَ: to come",
+    "txt_es": "جَاءَ: venir"
+   },
+   {
+    "k": "ru:мочь",
+    "lang": "ru",
+    "w": "мочь",
+    "en": "guides/verbs/can-to-be-able-to-in-russian.html",
+    "es": "guias/verbos/poder-en-ruso.html",
+    "txt_en": "мочь: can / to be able to",
+    "txt_es": "мочь: poder"
+   },
+   {
+    "k": "hi:आना",
+    "lang": "hi",
+    "w": "आना",
+    "en": "guides/verbs/come-in-hindi.html",
+    "es": "guias/verbos/venir-en-hindi.html",
+    "txt_en": "आना: to come",
+    "txt_es": "आना: venir"
+   },
+   {
+    "k": "tr:gitmek",
+    "lang": "tr",
+    "w": "gitmek",
+    "en": "guides/verbs/go-in-turkish.html",
+    "es": "guias/verbos/ir-en-turco.html",
+    "txt_en": "gitmek: to go",
+    "txt_es": "gitmek: ir"
+   },
+   {
+    "k": "nl:kunnen",
+    "lang": "nl",
+    "w": "kunnen",
+    "en": "guides/verbs/can-to-be-able-to-in-dutch.html",
+    "es": "guias/verbos/poder-en-neerlandes.html",
+    "txt_en": "kunnen: can / to be able to",
+    "txt_es": "kunnen: poder"
+   },
+   {
+    "k": "el:θέλω",
+    "lang": "el",
+    "w": "θέλω",
+    "en": "guides/verbs/want-in-greek.html",
+    "es": "guias/verbos/querer-en-griego.html",
+    "txt_en": "θέλω: to want",
+    "txt_es": "θέλω: querer"
+   },
+   {
+    "k": "en:go",
+    "lang": "en",
+    "w": "go",
+    "en": null,
+    "es": "guias/verbos/ir-en-ingles.html",
+    "txt_en": "go: to go",
+    "txt_es": "go: ir"
+   },
+   {
+    "k": "es:poder",
+    "lang": "es",
+    "w": "poder",
+    "en": "guides/verbs/can-to-be-able-to-in-spanish.html",
+    "es": null,
+    "txt_en": "poder: can / to be able to",
+    "txt_es": "poder: poder"
+   },
+   {
+    "k": "fr:aller",
+    "lang": "fr",
+    "w": "aller",
+    "en": "guides/verbs/go-in-french.html",
+    "es": "guias/verbos/ir-en-frances.html",
+    "txt_en": "aller: to go",
+    "txt_es": "aller: ir"
+   },
+   {
+    "k": "de:müssen",
+    "lang": "de",
+    "w": "müssen",
+    "en": "guides/verbs/must-to-have-to-in-german.html",
+    "es": "guias/verbos/tener-que-deber-en-aleman.html",
+    "txt_en": "müssen: must / to have to",
+    "txt_es": "müssen: tener que / deber"
+   },
+   {
+    "k": "it:potere",
+    "lang": "it",
+    "w": "potere",
+    "en": "guides/verbs/can-to-be-able-to-in-italian.html",
+    "es": "guias/verbos/poder-en-italiano.html",
+    "txt_en": "potere: can / to be able to",
+    "txt_es": "potere: poder"
    }
   ],
   "indices": [

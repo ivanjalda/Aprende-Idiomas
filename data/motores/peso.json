@@ -1,7 +1,7 @@
 {
  "motor": "peso",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:37 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,12 +10,12 @@
  },
  "detalle": {
   "presupuesto_kb": 300,
-  "paginas": 539,
+  "paginas": 609,
   "sobre_presupuesto": [],
   "mas_pesadas": [
    {
     "pagina": "index.html",
-    "kb": 148.2,
+    "kb": 149.8,
     "recursos": [
      "style.css",
      "app.js",
@@ -25,14 +25,38 @@
    },
    {
     "pagina": "mapa-web.html",
-    "kb": 77.2,
+    "kb": 87.0,
     "recursos": [
+     "asistente/asistente.js"
+    ]
+   },
+   {
+    "pagina": "guias/comparar/ap-spanish-language-and-culture-vs-actfl-opi-opic.html",
+    "kb": 52.5,
+    "recursos": [
+     "style.css",
      "asistente/asistente.js"
     ]
    },
    {
     "pagina": "guias/verbos/index.html",
     "kb": 52.3,
+    "recursos": [
+     "style.css",
+     "asistente/asistente.js"
+    ]
+   },
+   {
+    "pagina": "guides/compare/ap-spanish-language-and-culture-vs-actfl-opi-opic.html",
+    "kb": 52.2,
+    "recursos": [
+     "style.css",
+     "asistente/asistente.js"
+    ]
+   },
+   {
+    "pagina": "guias/comparar/eoi-certificado-vs-actfl-opi-opic.html",
+    "kb": 52.1,
     "recursos": [
      "style.css",
      "asistente/asistente.js"
@@ -47,54 +71,30 @@
     ]
    },
    {
-    "pagina": "guias/comparar/toefl-ibt-vs-duolingo-english-test.html",
-    "kb": 51.1,
+    "pagina": "guias/comparar/hsk-4-hsk30-vs-ap-chinese-language-and-culture.html",
+    "kb": 52.0,
     "recursos": [
      "style.css",
      "asistente/asistente.js"
     ]
    },
    {
-    "pagina": "guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html",
-    "kb": 51.0,
+    "pagina": "guides/compare/eoi-certificado-vs-actfl-opi-opic.html",
+    "kb": 52.0,
     "recursos": [
      "style.css",
      "asistente/asistente.js"
     ]
    },
    {
-    "pagina": "guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html",
-    "kb": 50.9,
-    "recursos": [
-     "style.css",
-     "asistente/asistente.js"
-    ]
-   },
-   {
-    "pagina": "guias/comparar/ielts-academic-vs-duolingo-english-test.html",
-    "kb": 50.9,
-    "recursos": [
-     "style.css",
-     "asistente/asistente.js"
-    ]
-   },
-   {
-    "pagina": "guides/compare/toefl-ibt-vs-duolingo-english-test.html",
-    "kb": 50.9,
-    "recursos": [
-     "style.css",
-     "asistente/asistente.js"
-    ]
-   },
-   {
-    "pagina": "guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html",
-    "kb": 50.8,
+    "pagina": "guias/comparar/eoi-certificado-vs-ap-spanish-language-and-culture.html",
+    "kb": 51.8,
     "recursos": [
      "style.css",
      "asistente/asistente.js"
     ]
    }
   ],
-  "media_kb": 40.5
+  "media_kb": 39.6
  }
 }

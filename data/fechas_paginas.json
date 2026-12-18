@@ -4,6 +4,11 @@
   "modificada": "2026-12-16",
   "huella": "361b50aeb61285c2"
  },
+ "guias/comparar/ap-spanish-language-and-culture-vs-actfl-opi-opic.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "80053e0ddd23a4a5"
+ },
  "guias/comparar/cambridge-b2-first-vs-cambridge-c1-advanced.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
@@ -41,13 +46,18 @@
  },
  "guias/comparar/cils-uno-b1-vs-ap-italian-language-and-culture.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "4ca7696c390a07dc"
+  "modificada": "2026-12-18",
+  "huella": "53e9b7a27ac245d0"
+ },
+ "guias/comparar/dele-b2-vs-actfl-opi-opic.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "c1939ae4a0a7d21f"
  },
  "guias/comparar/dele-b2-vs-ap-spanish-language-and-culture.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "203d9b227f7d05da"
+  "modificada": "2026-12-18",
+  "huella": "a87f96da9e213ebb"
  },
  "guias/comparar/dele-b2-vs-siele-global.html": {
   "publicada": "2026-12-08",
@@ -56,13 +66,18 @@
  },
  "guias/comparar/delf-b2-vs-ap-french-language-and-culture.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "89077f2ce3c924a6"
+  "modificada": "2026-12-18",
+  "huella": "8a5d15271cce6145"
+ },
+ "guias/comparar/eoi-certificado-vs-actfl-opi-opic.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "a69ba229b1283525"
  },
  "guias/comparar/eoi-certificado-vs-ap-spanish-language-and-culture.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "8507db7bd9fdd1d6"
+  "modificada": "2026-12-18",
+  "huella": "fca289a61500d2ff"
  },
  "guias/comparar/eoi-certificado-vs-dele-b2.html": {
   "publicada": "2026-12-08",
@@ -76,13 +91,13 @@
  },
  "guias/comparar/goethe-b1-vs-ap-german-language-and-culture.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "16555b67632826ec"
+  "modificada": "2026-12-18",
+  "huella": "b0b137f0849aa333"
  },
  "guias/comparar/hsk-4-hsk30-vs-ap-chinese-language-and-culture.html": {
   "publicada": "2026-12-18",
   "modificada": "2026-12-18",
-  "huella": "bb524667fb2a761e"
+  "huella": "a6e4e0dd1c2976cb"
  },
  "guias/comparar/ielts-academic-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
@@ -92,12 +107,17 @@
  "guias/comparar/jlpt-n3-vs-ap-japanese-language-and-culture.html": {
   "publicada": "2026-12-18",
   "modificada": "2026-12-18",
-  "huella": "b2ae092ceb8962f8"
+  "huella": "be300d51bff142c1"
+ },
+ "guias/comparar/siele-global-vs-actfl-opi-opic.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "22c1e6d786150cf0"
  },
  "guias/comparar/siele-global-vs-ap-spanish-language-and-culture.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "b1a34af18d494783"
+  "modificada": "2026-12-18",
+  "huella": "1b5503fee96507cc"
  },
  "guias/comparar/toefl-ibt-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
@@ -581,8 +601,8 @@
  },
  "guias/palabra-del-dia/2026-12-17.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "dfce2fc28332028a"
+  "modificada": "2026-12-18",
+  "huella": "aa8d57dd032293f4"
  },
  "guias/pensar-en-otro-idioma.html": {
   "publicada": "2026-12-06",
@@ -849,6 +869,11 @@
   "modificada": "2026-12-16",
   "huella": "ec7422c973d3d7b1"
  },
+ "guides/compare/ap-spanish-language-and-culture-vs-actfl-opi-opic.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "4f07e466a792fcaa"
+ },
  "guides/compare/cambridge-b2-first-vs-cambridge-c1-advanced.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
@@ -886,13 +911,18 @@
  },
  "guides/compare/cils-uno-b1-vs-ap-italian-language-and-culture.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "73485da83e2d5fd6"
+  "modificada": "2026-12-18",
+  "huella": "3466196f2fb3680c"
+ },
+ "guides/compare/dele-b2-vs-actfl-opi-opic.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "6c003af3d7637601"
  },
  "guides/compare/dele-b2-vs-ap-spanish-language-and-culture.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "84802fa934174420"
+  "modificada": "2026-12-18",
+  "huella": "bddf665c796fe641"
  },
  "guides/compare/dele-b2-vs-siele-global.html": {
   "publicada": "2026-12-08",
@@ -901,13 +931,18 @@
  },
  "guides/compare/delf-b2-vs-ap-french-language-and-culture.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "8af155d57241170a"
+  "modificada": "2026-12-18",
+  "huella": "9100b2b82388a97f"
+ },
+ "guides/compare/eoi-certificado-vs-actfl-opi-opic.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "c23ccbf10a3f0459"
  },
  "guides/compare/eoi-certificado-vs-ap-spanish-language-and-culture.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "d12e45e3fcc07ec4"
+  "modificada": "2026-12-18",
+  "huella": "568c0924572f4e20"
  },
  "guides/compare/eoi-certificado-vs-dele-b2.html": {
   "publicada": "2026-12-08",
@@ -921,13 +956,13 @@
  },
  "guides/compare/goethe-b1-vs-ap-german-language-and-culture.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "2cd1f79a708f18ae"
+  "modificada": "2026-12-18",
+  "huella": "f7a78e11322033a0"
  },
  "guides/compare/hsk-4-hsk30-vs-ap-chinese-language-and-culture.html": {
   "publicada": "2026-12-18",
   "modificada": "2026-12-18",
-  "huella": "ec12f22e696f6979"
+  "huella": "24303f0b7e7e647c"
  },
  "guides/compare/ielts-academic-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
@@ -937,12 +972,17 @@
  "guides/compare/jlpt-n3-vs-ap-japanese-language-and-culture.html": {
   "publicada": "2026-12-18",
   "modificada": "2026-12-18",
-  "huella": "d5481928f5b2005a"
+  "huella": "ba29b761b6dc2c2e"
+ },
+ "guides/compare/siele-global-vs-actfl-opi-opic.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "da7d5f1d72dcf7bd"
  },
  "guides/compare/siele-global-vs-ap-spanish-language-and-culture.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "43aad65085044e02"
+  "modificada": "2026-12-18",
+  "huella": "ce485336c8013bb3"
  },
  "guides/compare/toefl-ibt-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
@@ -1696,7 +1736,7 @@
  },
  "guides/word-of-the-day/2026-12-17.html": {
   "publicada": "2026-12-17",
-  "modificada": "2026-12-17",
-  "huella": "1d66645d8605f6b5"
+  "modificada": "2026-12-18",
+  "huella": "b894a0b0cf318410"
  }
 }

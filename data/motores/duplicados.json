@@ -1,15 +1,15 @@
 {
  "motor": "duplicados",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:38 UTC",
  "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "grupos_de_duplicados",
-  "valor": 15
+  "valor": 19
  },
  "detalle": {
-  "paginas_revisadas": 539,
+  "paginas_revisadas": 609,
   "grupos": [
    {
     "tipo": "titulo",
@@ -84,6 +84,16 @@
    {
     "tipo": "titulo",
     "clase": "casi igual",
+    "texto": "Cómo se dice «Adiós (formal)» en alemán (con pronunciación)",
+    "paginas": [
+     "guias/decir/como-se-dice-adios-formal-en-aleman.html",
+     "guias/decir/como-se-dice-adios-informal-en-aleman.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "titulo",
+    "clase": "casi igual",
     "texto": "Cómo se dice «Hola (formal)» en ruso (con pronunciación)",
     "paginas": [
      "guias/decir/como-se-dice-hola-formal-en-ruso.html",
@@ -108,6 +118,17 @@
     "paginas": [
      "propuestas/landings/frases-viaje-fr-es.html",
      "propuestas/landings/frases-viaje-ja-es.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "titulo",
+    "clase": "casi igual",
+    "texto": "Preparación del AP Chinese Language and Culture: plan de 4 semanas, partes, puntuación y consejos",
+    "paginas": [
+     "guias/ap-chinese-language-and-culture.html",
+     "guias/ap-japanese-language-and-culture.html",
+     "guias/ap-spanish-language-and-culture.html"
     ],
     "parecido_minimo": 0.96
    },
@@ -154,6 +175,34 @@
    {
     "tipo": "descripcion",
     "clase": "casi igual",
+    "texto": "Cómo preparar el AP Chinese Language and Culture de College Board: cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 semanas par",
+    "paginas": [
+     "guias/ap-chinese-language-and-culture.html",
+     "guias/ap-french-language-and-culture.html",
+     "guias/ap-german-language-and-culture.html",
+     "guias/ap-italian-language-and-culture.html",
+     "guias/ap-japanese-language-and-culture.html",
+     "guias/ap-spanish-language-and-culture.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "descripcion",
+    "clase": "casi igual",
+    "texto": "How to prepare for the AP Chinese Language and Culture by College Board: each part and its official weight, timing, scoring, common mistakes and a 4-week plan t",
+    "paginas": [
+     "guides/ap-chinese-language-and-culture.html",
+     "guides/ap-french-language-and-culture.html",
+     "guides/ap-german-language-and-culture.html",
+     "guides/ap-italian-language-and-culture.html",
+     "guides/ap-japanese-language-and-culture.html",
+     "guides/ap-spanish-language-and-culture.html"
+    ],
+    "parecido_minimo": 0.96
+   },
+   {
+    "tipo": "descripcion",
+    "clase": "casi igual",
     "texto": "Mandarin Chinese French Speakers (millions) 1100 320 Script Chinese characters (hanzi): simplified in mainland China and Singapore, traditional in Taiwan.",
     "paginas": [
      "propuestas/landings/comparar-zh-fr-en.html",
@@ -172,9 +221,9 @@
     "parecido_minimo": 0.96
    }
   ],
-  "grupos_totales": 15,
+  "grupos_totales": 19,
   "iguales": 6,
-  "casi_iguales": 9,
+  "casi_iguales": 13,
   "nota": "Solo informa: no cambia ninguna página. Los casi iguales se agrupan en bloques (varias páginas con la misma plantilla)."
  }
 }

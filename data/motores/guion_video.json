@@ -1,7 +1,7 @@
 {
  "motor": "guion_video",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:38 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,15 +9,15 @@
   "valor": 2
  },
  "detalle": {
-  "archivo": "data/guiones/2026-12-17.json",
-  "idioma": "pt",
-  "frase": "De nada",
+  "archivo": "data/guiones/2026-12-18.json",
+  "idioma": "zh",
+  "frase": "太贵了",
   "duracion_estimada_s": {
-   "es": 23,
-   "en": 26
+   "es": 25,
+   "en": 24
   },
   "fuera_de_15_30_s": {},
   "omitidos": {},
-  "guiones_guardados": 5
+  "guiones_guardados": 6
  }
 }

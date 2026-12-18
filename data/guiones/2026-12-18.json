@@ -1,0 +1,144 @@
+{
+ "fecha": "2026-12-18",
+ "idioma": "zh",
+ "nombre": {
+  "es": "Chino mandarín",
+  "en": "Mandarin Chinese"
+ },
+ "frase": {
+  "w": "太贵了",
+  "pron": "tài guì le",
+  "es": "Es demasiado caro",
+  "en": "It's too expensive"
+ },
+ "verbo_de_apoyo": {
+  "w": "在",
+  "pron": "zài",
+  "es": "estar en (un lugar)",
+  "en": "to be at/in",
+  "ex": "我在家。(Wǒ zài jiā.)",
+  "ex_es": "Estoy en casa.",
+  "ex_en": "I'm at home."
+ },
+ "audio": "audios/zh/8c9110d90c.mp3",
+ "guiones": {
+  "es": {
+   "idioma_del_guion": "es",
+   "titulo": "Cómo se dice «Es demasiado caro» en Chino mandarín",
+   "duracion_estimada_s": 25,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "¿Cómo se dice «Es demasiado caro» en Chino mandarín?",
+     "pantalla": "Es demasiado caro",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "Se dice: 太贵了.",
+     "pantalla": "太贵了",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Se pronuncia así: tài guì le.",
+     "pantalla": "[tài guì le]",
+     "segundos": 4,
+     "desde_s": 9,
+     "hasta_s": 13
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "Y un verbo clave: 在 significa estar en (un lugar). Ejemplo: 我在家。(Wǒ zài jiā.) Es decir: Estoy en casa.",
+     "pantalla": "在 = estar en (un lugar)\n我在家。(Wǒ zài jiā.)",
+     "segundos": 9,
+     "desde_s": 13,
+     "hasta_s": 22
+    },
+    {
+     "paso": "llamada",
+     "voz": "Más frases gratis en linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 22,
+     "hasta_s": 25
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#AprendeChinoMandarin",
+    "#AprenderIdiomas"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  },
+  "en": {
+   "idioma_del_guion": "en",
+   "titulo": "How to say \"It's too expensive\" in Mandarin Chinese",
+   "duracion_estimada_s": 24,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "How do you say \"It's too expensive\" in Mandarin Chinese?",
+     "pantalla": "It's too expensive",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "It is: 太贵了.",
+     "pantalla": "太贵了",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Say it like this: tài guì le.",
+     "pantalla": "[tài guì le]",
+     "segundos": 4,
+     "desde_s": 9,
+     "hasta_s": 13
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "And a key verb: 在 means to be at/in. Example: 我在家。(Wǒ zài jiā.) That is: I'm at home.",
+     "pantalla": "在 = to be at/in\n我在家。(Wǒ zài jiā.)",
+     "segundos": 8,
+     "desde_s": 13,
+     "hasta_s": 21
+    },
+    {
+     "paso": "llamada",
+     "voz": "More free phrases at linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 21,
+     "hasta_s": 24
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#LearnMandarinChinese",
+    "#LanguageLearning"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  }
+ },
+ "omitidos": {},
+ "nota": "Solo es el guion: no se publica nada. Los datos salen de lang_zh.json."
+}

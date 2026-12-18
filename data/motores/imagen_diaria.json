@@ -1,33 +1,34 @@
 {
  "motor": "imagen_diaria",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 14:34 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 12:37 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "imagenes_guardadas",
-  "valor": 5
+  "valor": 6
  },
  "detalle": {
   "motor_grafico": "Pillow",
-  "fuente": "DejaVuSans-Bold.ttf",
+  "fuente": "NotoSansCJK-Bold.ttc",
   "palabra_dibujada": true,
-  "imagen": "img/diaria/2026-12-17.png",
+  "imagen": "img/diaria/2026-12-18.png",
   "ancho": 1080,
   "alto": 1080,
-  "bytes": 71388,
-  "idioma": "pt",
-  "palabra": "fazer",
-  "pronunciacion": "fasér (s suave, como zumbido)",
-  "es": "hacer",
-  "en": "to do, to make",
+  "bytes": 60939,
+  "idioma": "zh",
+  "palabra": "在",
+  "pronunciacion": "zài",
+  "es": "estar en (un lugar)",
+  "en": "to be at/in",
   "borradas": [],
   "conservadas": [
    "2026-12-08.png",
    "2026-12-09.png",
    "2026-12-10.png",
    "2026-12-16.png",
-   "2026-12-17.png"
+   "2026-12-17.png",
+   "2026-12-18.png"
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17",
+ "generado": "2026-12-18",
  "dias_planificados": 30,
  "temas_de_la_semana": [
   "palabras",
@@ -13,42 +13,6 @@
  "fuente": "motor.py (contenido_del_dia y tema_del_dia): lo mismo que publicarán preparar, imagen_diaria y podcast",
  "red_principal": "la recomendación de data/viralidad.json si ya hay datos; si no, rotación por día de la semana",
  "dias": [
-  {
-   "fecha": "2026-12-17",
-   "dia_semana": "Thursday",
-   "idioma": "pt",
-   "nombre": {
-    "es": "Portugués",
-    "en": "Portuguese"
-   },
-   "frase": {
-    "w": "De nada",
-    "pron": "de náda",
-    "es": "De nada",
-    "en": "You're welcome"
-   },
-   "verbo": {
-    "w": "fazer",
-    "pron": "fasér (s suave, como zumbido)",
-    "es": "hacer",
-    "en": "to do, to make"
-   },
-   "tema": "pensar",
-   "tema_texto_es": "🧠 Piensa en el idioma: Diario de emociones. Escribe cada noche 3 frases sobre cómo te sientes y por qué. Las emociones ayudan a que las palabras se queden.",
-   "tema_texto_en": "🧠 Think in the language: Emotional journal. Each night, write 3 sentences about how you feel and why. Emotions help words stick.",
-   "enlace_es": "https://linguaturbo.com/guias/pensar-en-otro-idioma.html",
-   "enlace_en": "https://linguaturbo.com/guides/how-to-think-in-another-language.html",
-   "red_principal": "facebook",
-   "pieza_principal": "publicación del kit con veto de 2 horas (preparar y salir)",
-   "tambien_sale": [
-    "píldora (Telegram)",
-    "imagen (imagen_diaria)",
-    "pin (pin_diario)",
-    "vídeo (video_diario)",
-    "podcast (podcast)",
-    "palabra del día (palabra_dia_archivo)"
-   ]
-  },
   {
    "fecha": "2026-12-18",
    "dia_semana": "Friday",
@@ -178,8 +142,8 @@
     "en": "to know"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 do = hacer (y auxiliar de preguntas)\n🇪🇸 ver = ver\n🇫🇷 pouvoir = poder\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Il conto, per favore = La cuenta, por favor\n🇵🇹 Como você se chama? = ¿Cómo te llamas?\n🇨🇳 去 = ir\n🇯🇵 これをください = Deme esto, por favor",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 do = to do\n🇪🇸 ver = to see / to watch\n🇫🇷 pouvoir = can / to be able to\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Il conto, per favore = The bill, please\n🇵🇹 Como você se chama? = What's your name?\n🇨🇳 去 = to go\n🇯🇵 これをください = This one, please",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 do = hacer (y auxiliar de preguntas)\n🇪🇸 Me duele la cabeza desde ayer. = Describir un síntoma médico.\n🇫🇷 pouvoir = poder\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Il conto, per favore = La cuenta, por favor\n🇵🇹 Como você se chama? = ¿Cómo te llamas?\n🇨🇳 去 = ir\n🇯🇵 これを",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 do = to do\n🇪🇸 Me duele la cabeza desde ayer. = My head has been hurting since yesterday.\n🇫🇷 pouvoir = can / to be able to\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Il conto, per favore = The bill, please\n🇵🇹 Como você se chama? = What's your name?\n🇨🇳 去 = to go\n🇯🇵 これ",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -214,10 +178,10 @@
     "en": "to understand"
    },
    "tema": "examen",
-   "tema_texto_es": "🎓 Así es el Celpe-Bras (200 min).\nGuía completa gratis 👇",
-   "tema_texto_en": "🎓 This is the Celpe-Bras (200 min).\nFree full guide 👇",
-   "enlace_es": "https://linguaturbo.com/guias/celpe-bras.html",
-   "enlace_en": "https://linguaturbo.com/guides/celpe-bras.html",
+   "tema_texto_es": "🎓 Así es el B2 First (FCE) (209 min). Peso oficial: Reading and Use of English 40%, Writing 20%, Listening 20%, Speaking 20%.\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the B2 First (FCE) (209 min). Official weight: Reading and Use of English 40%, Writing 20%, Listening 20%, Speaking 20%.\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/cambridge-b2-first.html",
+   "enlace_en": "https://linguaturbo.com/guides/cambridge-b2-first.html",
    "red_principal": "tiktok",
    "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
    "tambien_sale": [
@@ -250,8 +214,8 @@
     "en": "to do"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇹🇷: ¿qué significa «Affedersiniz» (afedersinís)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇹🇷: what does «Affedersiniz» (ahf-feh-der-see-NEEZ) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇳🇱: ¿qué significa «Alsjeblieft» (álsheblift)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇳🇱: what does «Alsjeblieft» (AHL-suh-bleeft) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -418,10 +382,10 @@
     "en": "Spanish"
    },
    "frase": {
-    "w": "Me llamo...",
-    "pron": "meh YAH-moh",
-    "es": "Me llamo...",
-    "en": "My name is..."
+    "w": "Perdón",
+    "pron": "pehr-DOHN",
+    "es": "Perdón / Disculpe",
+    "en": "Excuse me / Sorry"
    },
    "verbo": {
     "w": "dar",
@@ -430,8 +394,8 @@
     "en": "to give"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 go = ir\n🇪🇸 Gracias = Gracias\n🇫🇷 De rien = De nada\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Ciao = Hola / Adiós (informal)\n🇵🇹 ver = ver\n🇨🇳 你好 = Hola\n🇯🇵 食べる = comer",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 go = to go\n🇪🇸 Gracias = Thank you\n🇫🇷 De rien = You're welcome\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Ciao = Hi / Bye\n🇵🇹 ver = to see\n🇨🇳 你好 = Hello\n🇯🇵 食べる = to eat",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 go = ir\n🇪🇸 Buenos días = Buenos días\n🇫🇷 De rien = De nada\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Ciao = Hola / Adiós (informal)\n🇵🇹 ver = ver\n🇨🇳 你好 = Hola\n🇯🇵 食べる = comer",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 go = to go\n🇪🇸 Buenos días = Good morning\n🇫🇷 De rien = You're welcome\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Ciao = Hi / Bye\n🇵🇹 ver = to see\n🇨🇳 你好 = Hello\n🇯🇵 食べる = to eat",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -466,10 +430,10 @@
     "en": "to speak"
    },
    "tema": "examen",
-   "tema_texto_es": "🎓 Así es el AP Spanish Language and Culture (150 min). Peso oficial: P1 · Presentación del proyecto 20%, P2 · Preguntas sobre el proyecto 15%, P3 · Ensayo argumentativo 15%, Parte A · Audición (opción múltiple) 25%, Parte B · Lectura (opción múltiple) 25%.\nGuía completa gratis 👇",
-   "tema_texto_en": "🎓 This is the AP Spanish Language and Culture (150 min). Official weight: Q1 · Project Presentation 20%, Q2 · Project Q&A 15%, Q3 · Argumentative Essay 15%, Part A · Listening (multiple-choice) 25%, Part B · Reading (multiple-choice) 25%.\nFree full guide 👇",
-   "enlace_es": "https://linguaturbo.com/guias/ap-spanish-language-and-culture.html",
-   "enlace_en": "https://linguaturbo.com/guides/ap-spanish-language-and-culture.html",
+   "tema_texto_es": "🎓 Así es el C1 Advanced (CAE) (235 min). Peso oficial: Reading and Use of English 40%, Writing 20%, Listening 20%, Speaking 20%.\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the C1 Advanced (CAE) (235 min). Official weight: Reading and Use of English 40%, Writing 20%, Listening 20%, Speaking 20%.\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/cambridge-c1-advanced.html",
+   "enlace_en": "https://linguaturbo.com/guides/cambridge-c1-advanced.html",
    "red_principal": "tiktok",
    "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
    "tambien_sale": [
@@ -502,8 +466,8 @@
     "en": "to have"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇹🇷: ¿qué significa «Affedersiniz» (afedersinís)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇹🇷: what does «Affedersiniz» (ahf-feh-der-see-NEEZ) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇳🇱: ¿qué significa «Alsjeblieft» (álsheblift)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇳🇱: what does «Alsjeblieft» (AHL-suh-bleeft) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -682,8 +646,8 @@
     "en": "there is; to have; to be (somewhere)"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 know = saber / conocer\n🇪🇸 ¿Cómo te llamas? = ¿Cómo te llamas?\n🇫🇷 être = ser / estar\n🇩🇪 gehen = ir (a pie)\n🇮🇹 andare = ir\n🇵🇹 Fala espanhol? = ¿Habla español?\n🇨🇳 很高兴认识你 = Encantado de conocerte\n🇯🇵 もう一度お願いします = Otra vez, por favor",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 know = to know\n🇪🇸 ¿Cómo te llamas? = What's your name?\n🇫🇷 être = to be\n🇩🇪 gehen = to go\n🇮🇹 andare = to go\n🇵🇹 Fala espanhol? = Do you speak Spanish?\n🇨🇳 很高兴认识你 = Nice to meet you\n🇯🇵 もう一度お願いします = Once more, please",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 know = saber / conocer\n🇪🇸 Me duele la cabeza desde ayer. = Describir un síntoma médico.\n🇫🇷 être = ser / estar\n🇩🇪 gehen = ir (a pie)\n🇮🇹 andare = ir\n🇵🇹 Fala espanhol? = ¿Habla español?\n🇨🇳 很高兴认识你 = Encantado de conocerte\n🇯🇵 もう一度お願いします = Otra vez, por favor",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 know = to know\n🇪🇸 Me duele la cabeza desde ayer. = My head has been hurting since yesterday.\n🇫🇷 être = to be\n🇩🇪 gehen = to go\n🇮🇹 andare = to go\n🇵🇹 Fala espanhol? = Do you speak Spanish?\n🇨🇳 很高兴认识你 = Nice to meet you\n🇯🇵 もう一度お願いします = Once more, please",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -718,10 +682,10 @@
     "en": "to love, to like"
    },
    "tema": "examen",
-   "tema_texto_es": "🎓 Así es el B2 First (FCE) (209 min). Peso oficial: Reading and Use of English 40%, Writing 20%, Listening 20%, Speaking 20%.\nGuía completa gratis 👇",
-   "tema_texto_en": "🎓 This is the B2 First (FCE) (209 min). Official weight: Reading and Use of English 40%, Writing 20%, Listening 20%, Speaking 20%.\nFree full guide 👇",
-   "enlace_es": "https://linguaturbo.com/guias/cambridge-b2-first.html",
-   "enlace_en": "https://linguaturbo.com/guides/cambridge-b2-first.html",
+   "tema_texto_es": "🎓 Así es el IELTS Academic (165 min). Peso oficial: Listening 25%, Reading 25%, Writing 25%, Speaking 25%.\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the IELTS Academic (165 min). Official weight: Listening 25%, Reading 25%, Writing 25%, Speaking 25%.\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/ielts-academic.html",
+   "enlace_en": "https://linguaturbo.com/guides/ielts-academic.html",
    "red_principal": "tiktok",
    "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
    "tambien_sale": [
@@ -754,8 +718,8 @@
     "en": "to speak / to say"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇹🇷: ¿qué significa «Affedersiniz» (afedersinís)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇹🇷: what does «Affedersiniz» (ahf-feh-der-see-NEEZ) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇳🇱: ¿qué significa «Alsjeblieft» (álsheblift)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇳🇱: what does «Alsjeblieft» (AHL-suh-bleeft) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -934,8 +898,8 @@
     "en": "to use"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 know = saber / conocer\n🇪🇸 ¿Puede hablar más despacio? = ¿Puede hablar más despacio?\n🇫🇷 devoir = deber / tener que\n🇩🇪 Die Rechnung, bitte = La cuenta, por favor\n🇮🇹 volere = querer\n🇵🇹 poder = poder\n🇨🇳 要 = querer; necesitar\n🇯🇵 なる = convertirse en, llegar a ser",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 know = to know\n🇪🇸 ¿Puede hablar más despacio? = Can you speak more slowly?\n🇫🇷 devoir = must / to have to\n🇩🇪 Die Rechnung, bitte = The bill, please\n🇮🇹 volere = to want\n🇵🇹 poder = can, to be able to\n🇨🇳 要 = to want; to need\n🇯🇵 なる = to become",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 know = saber / conocer\n🇪🇸 De nada = De nada\n🇫🇷 devoir = deber / tener que\n🇩🇪 Die Rechnung, bitte = La cuenta, por favor\n🇮🇹 volere = querer\n🇵🇹 poder = poder\n🇨🇳 要 = querer; necesitar\n🇯🇵 なる = convertirse en, llegar a ser",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 know = to know\n🇪🇸 De nada = You're welcome\n🇫🇷 devoir = must / to have to\n🇩🇪 Die Rechnung, bitte = The bill, please\n🇮🇹 volere = to want\n🇵🇹 poder = can, to be able to\n🇨🇳 要 = to want; to need\n🇯🇵 なる = to become",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -958,10 +922,10 @@
     "en": "Spanish"
    },
    "frase": {
-    "w": "No entiendo",
-    "pron": "noh ehn-TYEHN-doh",
-    "es": "No entiendo",
-    "en": "I don't understand"
+    "w": "Voy con un poco de retraso.",
+    "pron": "Boy kon un poko de retraso.",
+    "es": "Avisar que vas tarde al trabajo o a una cita.",
+    "en": "I'm running a little late."
    },
    "verbo": {
     "w": "tener",
@@ -970,10 +934,10 @@
     "en": "to have"
    },
    "tema": "examen",
-   "tema_texto_es": "🎓 Así es el C1 Advanced (CAE) (235 min). Peso oficial: Reading and Use of English 40%, Writing 20%, Listening 20%, Speaking 20%.\nGuía completa gratis 👇",
-   "tema_texto_en": "🎓 This is the C1 Advanced (CAE) (235 min). Official weight: Reading and Use of English 40%, Writing 20%, Listening 20%, Speaking 20%.\nFree full guide 👇",
-   "enlace_es": "https://linguaturbo.com/guias/cambridge-c1-advanced.html",
-   "enlace_en": "https://linguaturbo.com/guides/cambridge-c1-advanced.html",
+   "tema_texto_es": "🎓 Así es el TOEFL iBT (formato 2026) (90 min). Peso oficial: Reading 25%, Listening 25%, Writing 25%, Speaking 25%.\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the TOEFL iBT (formato 2026) (90 min). Official weight: Reading 25%, Listening 25%, Writing 25%, Speaking 25%.\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/toefl-ibt.html",
+   "enlace_en": "https://linguaturbo.com/guides/toefl-ibt.html",
    "red_principal": "tiktok",
    "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
    "tambien_sale": [
@@ -1006,8 +970,8 @@
     "en": "to speak"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇹🇷: ¿qué significa «Affedersiniz» (afedersinís)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇹🇷: what does «Affedersiniz» (ahf-feh-der-see-NEEZ) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇳🇱: ¿qué significa «Alsjeblieft» (álsheblift)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇳🇱: what does «Alsjeblieft» (AHL-suh-bleeft) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -1084,6 +1048,42 @@
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "x",
    "pieza_principal": "texto corto de publicaciones.json",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-16",
+   "dia_semana": "Saturday",
+   "idioma": "pt",
+   "nombre": {
+    "es": "Portugués",
+    "en": "Portuguese"
+   },
+   "frase": {
+    "w": "Quanto custa?",
+    "pron": "kuántu kústa",
+    "es": "¿Cuánto cuesta?",
+    "en": "How much is it?"
+   },
+   "verbo": {
+    "w": "fazer",
+    "pron": "fasér (s suave, como zumbido)",
+    "es": "hacer",
+    "en": "to do, to make"
+   },
+   "tema": "premium",
+   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
+   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
+   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
+   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
+   "red_principal": "instagram",
+   "pieza_principal": "imagen cuadrada (imagen_diaria)",
    "tambien_sale": [
     "píldora (Telegram)",
     "imagen (imagen_diaria)",

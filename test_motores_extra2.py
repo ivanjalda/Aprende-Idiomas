@@ -273,8 +273,8 @@ def prueba_duplicados():
     pag = lambda t, d: '<html lang="es"><head><title>%s</title><meta name="description" content="%s"></head><body><h1>x</h1></body></html>' % (t, d)  # noqa: E731
     escribir(r, "guias/rep1.html", pag("Cómo aprender italiano rápido en casa", "Una descripción única número uno que nadie más tiene en la web de prueba."))
     escribir(r, "guias/rep2.html", pag("COMO APRENDER ITALIANO, RAPIDO EN CASA!", "Otra descripción totalmente distinta para esta página de prueba dos."))
-    escribir(r, "guias/rep3.html", pag("Guía de la prueba casi igual número 1234 de la serie", "Texto raro de descripción casi igual numero 1234 de la serie de pruebas."))
-    escribir(r, "guias/rep4.html", pag("Guía de la prueba casi igual número 1235 de la serie", "Texto raro de descripción casi igual numero 1235 de la serie de pruebas."))
+    escribir(r, "guias/rep3.html", pag("Guía de la prueba casi igual número uno de la serie larga", "Texto raro de descripción casi igual numero uno de la serie de pruebas largas."))
+    escribir(r, "guias/rep4.html", pag("Guía de la pruebas casi igual número uno de la serie larga", "Texto raro de descripción casi igual numero uno de la series de pruebas largas."))
     correr(r, "duplicados")
     d = res(r, "duplicados")
     assert d["metrica"]["nombre"] == "grupos_de_duplicados" and d["metrica"]["valor"] >= base_n + 3, (base_n, d["metrica"])

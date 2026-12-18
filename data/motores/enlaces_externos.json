@@ -1,26 +1,19 @@
 {
  "motor": "enlaces_externos",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 12:40 UTC",
+ "generado": "2026-12-18 14:17 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "rotos",
-  "valor": 1
+  "valor": 0
  },
  "detalle": {
   "enlaces_externos_totales": 60,
   "con_resultado": 58,
   "revisados_hoy": 60,
   "limite_por_ejecucion": 60,
-  "rotos": [
-   {
-    "url": "https://www.france-education-international.fr",
-    "codigo": 500,
-    "error": null,
-    "pagina": "frances.html"
-   }
-  ],
+  "rotos": [],
   "no_comprobables": [
    "https://www.goethe.de",
    "https://www.goethe.de/b1"
@@ -225,9 +218,9 @@
    },
    "https://www.france-education-international.fr": {
     "fecha": "2026-12-18",
-    "codigo": 500,
+    "codigo": 200,
     "error": null,
-    "clase": "roto",
+    "clase": "ok",
     "pagina": "frances.html"
    },
    "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-b2": {

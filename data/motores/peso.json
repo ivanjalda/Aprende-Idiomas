@@ -1,7 +1,7 @@
 {
  "motor": "peso",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 12:37 UTC",
+ "generado": "2026-12-18 14:12 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,7 +10,7 @@
  },
  "detalle": {
   "presupuesto_kb": 300,
-  "paginas": 609,
+  "paginas": 641,
   "sobre_presupuesto": [],
   "mas_pesadas": [
    {
@@ -39,14 +39,6 @@
     ]
    },
    {
-    "pagina": "guias/verbos/index.html",
-    "kb": 52.3,
-    "recursos": [
-     "style.css",
-     "asistente/asistente.js"
-    ]
-   },
-   {
     "pagina": "guides/compare/ap-spanish-language-and-culture-vs-actfl-opi-opic.html",
     "kb": 52.2,
     "recursos": [
@@ -56,14 +48,6 @@
    },
    {
     "pagina": "guias/comparar/eoi-certificado-vs-actfl-opi-opic.html",
-    "kb": 52.1,
-    "recursos": [
-     "style.css",
-     "asistente/asistente.js"
-    ]
-   },
-   {
-    "pagina": "guides/verbs/index.html",
     "kb": 52.1,
     "recursos": [
      "style.css",
@@ -93,8 +77,24 @@
      "style.css",
      "asistente/asistente.js"
     ]
+   },
+   {
+    "pagina": "guias/comparar/delf-b2-vs-ap-french-language-and-culture.html",
+    "kb": 51.7,
+    "recursos": [
+     "style.css",
+     "asistente/asistente.js"
+    ]
+   },
+   {
+    "pagina": "guias/comparar/siele-global-vs-ap-spanish-language-and-culture.html",
+    "kb": 51.7,
+    "recursos": [
+     "style.css",
+     "asistente/asistente.js"
+    ]
    }
   ],
-  "media_kb": 39.6
+  "media_kb": 38.6
  }
 }

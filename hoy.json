@@ -1,161 +1,161 @@
 {
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "pildora": {
-  "idioma": "pt",
-  "flag": "🇵🇹",
+  "idioma": "zh",
+  "flag": "🇨🇳",
   "nombre": {
-   "es": "Portugués",
-   "en": "Portuguese"
+   "es": "Chino mandarín",
+   "en": "Mandarin Chinese"
   },
   "verbo": {
-   "w": "fazer",
-   "pron": "fasér (s suave, como zumbido)",
-   "es": "hacer",
-   "en": "to do, to make",
-   "ex": "O que você faz?",
-   "ex_es": "¿Qué haces?",
-   "ex_en": "What do you do?",
-   "pron_en": "fah-ZEHR"
+   "w": "在",
+   "pron": "zài",
+   "es": "estar en (un lugar)",
+   "en": "to be at/in",
+   "ex": "我在家。(Wǒ zài jiā.)",
+   "ex_es": "Estoy en casa.",
+   "ex_en": "I'm at home.",
+   "pron_en": "dzai"
   },
   "frase": {
-   "w": "De nada",
-   "pron": "de náda",
-   "es": "De nada",
-   "en": "You're welcome",
-   "pron_en": "jee NAH-dah"
+   "w": "太贵了",
+   "pron": "tài guì le",
+   "es": "Es demasiado caro",
+   "en": "It's too expensive",
+   "pron_en": "tai gway luh"
   },
   "truco": {
-   "es": "Elige una variante (Brasil o Portugal) para empezar y escucha música, pódcast y series de esa variante.",
-   "en": "Pick one variety (Brazil or Portugal) to start and listen to music, podcasts and shows in that variety."
+   "es": "Aprende cada palabra con su tono desde el primer día (hay 4 tonos y uno neutro): mā 妈 'madre' y mǎ 马 'caballo' son palabras distintas.",
+   "en": "Learn every word with its tone from day one (there are 4 tones plus a neutral one): mā 妈 'mother' and mǎ 马 'horse' are different words."
   },
   "tecnica": {
-   "id": "palabra-clave",
+   "id": "palacio-memoria",
    "titulo": {
-    "es": "Palabra clave (asociación)",
-    "en": "Keyword method"
+    "es": "Palacio de la memoria",
+    "en": "Memory palace"
    },
    "resumen": {
-    "es": "Une la palabra extranjera con una palabra de tu idioma que suene parecido y crea una imagen con las dos.",
-    "en": "Link the foreign word to a word in your language that sounds similar and create an image with both."
+    "es": "Coloca cada palabra nueva en un lugar de tu casa con una imagen exagerada. Luego recorre la casa con la mente y aparecen solas.",
+    "en": "Place each new word in a spot in your home with an exaggerated image. Then walk through the house in your mind and they pop up."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "use",
-   "pron": "iús",
-   "es": "usar",
-   "en": "to use"
+   "w": "See you later",
+   "pron": "si iu léiter",
+   "es": "Hasta luego",
+   "en": "See you later"
   },
   "es": {
-   "w": "Mucho gusto",
-   "pron": "MOO-choh GOOS-toh",
-   "es": "Mucho gusto / Encantado",
-   "en": "Nice to meet you"
+   "w": "deber",
+   "pron": "deh-BEHR",
+   "es": "deber",
+   "en": "must / should / to owe"
   },
   "fr": {
-   "w": "faire",
-   "pron": "fer",
-   "es": "hacer",
-   "en": "to do / to make",
-   "pron_en": "FEHR"
+   "w": "Je m'appelle...",
+   "pron": "ye mapél",
+   "es": "Me llamo...",
+   "en": "My name is...",
+   "pron_en": "zhuh mah-PEL"
   },
   "de": {
-   "w": "Ich brauche Hilfe",
-   "pron": "ij bráuje jílfe",
-   "es": "Necesito ayuda",
-   "en": "I need help",
-   "pron_en": "ikh BROW-kheh HIL-feh"
+   "w": "wissen",
+   "pron": "vísen",
+   "es": "saber",
+   "en": "to know (facts)",
+   "pron_en": "VIH-sen"
   },
   "it": {
-   "w": "venire",
-   "pron": "veníre",
-   "es": "venir",
-   "en": "to come",
-   "pron_en": "veh-NEE-reh"
+   "w": "Ciao",
+   "pron": "chao",
+   "es": "Hola / Adiós (informal)",
+   "en": "Hi / Bye",
+   "pron_en": "CHOW"
   },
   "pt": {
-   "w": "ver",
-   "pron": "ver",
-   "es": "ver",
-   "en": "to see",
-   "pron_en": "VEHR"
-  },
-  "zh": {
-   "w": "对不起",
-   "pron": "duìbuqǐ",
-   "es": "Lo siento / Perdón",
-   "en": "I'm sorry",
-   "pron_en": "dway-boo-chee"
-  },
-  "ja": {
-   "w": "来る",
-   "pron": "kuru",
-   "es": "venir",
-   "en": "to come",
-   "pron_en": "ku-ru"
-  },
-  "ko": {
-   "w": "모르다",
-   "pron": "moreuda",
-   "es": "no saber, no conocer",
-   "en": "not to know",
-   "pron_en": "moh-reu-dah"
-  },
-  "ar": {
-   "w": "أَكَلَ",
-   "pron": "akala",
-   "es": "comer",
-   "en": "to eat",
-   "pron_en": "AH-kah-lah"
-  },
-  "ru": {
-   "w": "любить",
-   "pron": "liubít",
-   "es": "amar / encantar",
-   "en": "to love / to like",
-   "pron_en": "lyoo-BEET"
-  },
-  "hi": {
-   "w": "खाना",
-   "pron": "khaanaa",
-   "es": "comer",
-   "en": "to eat",
-   "pron_en": "KHAH-nah"
-  },
-  "tr": {
-   "w": "Evet",
-   "pron": "evét",
-   "es": "Sí",
-   "en": "Yes",
-   "pron_en": "eh-VET"
-  },
-  "nl": {
-   "w": "Hallo",
-   "pron": "hálo",
+   "w": "Olá",
+   "pron": "olá",
    "es": "Hola",
    "en": "Hello",
-   "pron_en": "hah-LOH"
+   "pron_en": "oh-LAH"
   },
-  "el": {
-   "w": "τρώω",
-   "pron": "tróo",
+  "zh": {
+   "w": "谢谢",
+   "pron": "xièxie",
+   "es": "Gracias",
+   "en": "Thank you",
+   "pron_en": "shyeh-shyeh"
+  },
+  "ja": {
+   "w": "いる",
+   "pron": "iru",
+   "es": "haber, estar (personas y animales)",
+   "en": "to exist, to be (people and animals)",
+   "pron_en": "i-ru"
+  },
+  "ko": {
+   "w": "오다",
+   "pron": "oda",
+   "es": "venir",
+   "en": "to come",
+   "pron_en": "oh-dah"
+  },
+  "ar": {
+   "w": "هل تتكلم الإنجليزية؟",
+   "pron": "hal tatakallam al-injliiziyya?",
+   "es": "¿Habla inglés?",
+   "en": "Do you speak English?",
+   "pron_en": "hal tah-tah-KAL-lahm al-in-glee-ZEE-yah"
+  },
+  "ru": {
+   "w": "есть",
+   "pron": "iest",
    "es": "comer",
    "en": "to eat",
-   "pron_en": "TRO-o"
+   "pron_en": "YEST"
+  },
+  "hi": {
+   "w": "ठीक है",
+   "pron": "thiik hai",
+   "es": "Vale / De acuerdo",
+   "en": "OK",
+   "pron_en": "TEEK hay"
+  },
+  "tr": {
+   "w": "Hayır",
+   "pron": "háyer (h suave)",
+   "es": "No",
+   "en": "No",
+   "pron_en": "hah-YUHR"
+  },
+  "nl": {
+   "w": "Help!",
+   "pron": "help",
+   "es": "¡Ayuda!",
+   "en": "Help!",
+   "pron_en": "HELP"
+  },
+  "el": {
+   "w": "μιλάω",
+   "pron": "miláo",
+   "es": "hablar",
+   "en": "to speak",
+   "pron_en": "mee-LAH-o"
   }
  },
  "articulo": {
-  "fecha": "2026-12-17",
-  "idioma": "pt",
-  "flag": "🇵🇹",
+  "fecha": "2026-12-18",
+  "idioma": "zh",
+  "flag": "🇨🇳",
   "titulo": {
-   "es": "Portugués en 3 velocidades: tu plan para empezar hoy",
-   "en": "Portuguese at 3 speeds: your plan to start today"
+   "es": "Chino mandarín en 3 velocidades: tu plan para empezar hoy",
+   "en": "Mandarin Chinese at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇵🇹 Hoy toca Portugués. El portugués es la lengua más cercana al español: comparte gran parte del vocabulario y casi toda la gramática. Se habla en cuatro continentes y Brasil es su país con más hablantes. El reto principal para un hispanohablante es la pronunciación, con vocales nasales y sonidos más suaves.\n\nEmpieza por los verbos que más se usan: ser, estar, ter, haver, fazer. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, pronunciación y falsos amigos; semanas 2–3, verbos frecuentes y frases de viaje; semana 4, conversación diaria con nativos o un tutor.\n\nPlan medio (90 días): 90 días: 45 minutos al día. Primer mes, base de pronunciación y vocabulario; segundo mes, tiempos verbales y lectura sencilla; tercer mes, series y conversación para llegar a un nivel B1.\n\nPlan tranquilo (6 meses): 6 meses: 20–30 minutos al día. Avanza un tema por semana, repasa con tarjetas y añade una conversación semanal; al final podrás preparar el CAPLE o el Celpe-Bras.\n\nExámenes oficiales: CAPLE (ACESSO, CIPLE, DEPLE, DIPLE, DAPLE, DUPLE), Celpe-Bras, Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT.",
-   "en": "🇵🇹 Today's language is Portuguese. Portuguese is the language closest to Spanish: it shares much of the vocabulary and almost all of the grammar. It is spoken on four continents, and Brazil has the most speakers. The main challenge for Spanish speakers is pronunciation, with nasal vowels and softer sounds.\n\nStart with the most used verbs: ser, estar, ter, haver, fazer. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 intensive days: 1–2 hours daily. Week 1, pronunciation and false friends; weeks 2–3, frequent verbs and travel phrases; week 4, daily conversation with natives or a tutor.\n\nMedium plan (90 days): 90 days: 45 minutes a day. Month one, pronunciation and core vocabulary; month two, verb tenses and simple reading; month three, TV shows and conversation to reach a B1 level.\n\nRelaxed plan (6 months): 6 months: 20–30 minutes a day. Cover one topic per week, review with flashcards and add one weekly conversation; by the end you can prepare for CAPLE or Celpe-Bras.\n\nOfficial exams: CAPLE (ACESSO, CIPLE, DEPLE, DIPLE, DAPLE, DUPLE), Celpe-Bras, Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT."
+   "es": "🇨🇳 Hoy toca Chino mandarín. El chino mandarín es la lengua con más hablantes nativos del mundo. Es tonal: el tono de cada sílaba cambia su significado. A cambio, los verbos no se conjugan y la gramática básica es muy directa.\n\nEmpieza por los verbos que más se usan: 是, 有, 在, 去, 来. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, pinyin y tonos; semanas 2–3, las 20 frases y los 15 verbos clave con sus caracteres; semana 4, diálogos de viaje y nivel HSK 1.\n\nPlan medio (90 días): 90 días: 45 minutos al día. Primer mes, pinyin, tonos y frases; segundo mes, clasificadores y unos 150 caracteres; tercer mes, conversaciones sencillas y preparación del HSK 2.\n\nPlan tranquilo (6 meses): 6 meses: 20–30 minutos al día. Aprende unos 5 caracteres nuevos al día con repaso espaciado y añade audio diario; al final podrás preparar el HSK 3.\n\nExámenes oficiales: HSK (Hanyu Shuiping Kaoshi), HSKK (examen oral), Certificado de la Escuela Oficial de Idiomas (EOI), AP Chinese Language and Culture.",
+   "en": "🇨🇳 Today's language is Mandarin Chinese. Mandarin Chinese is the language with the most native speakers in the world. It is tonal: the tone of each syllable changes its meaning. In return, verbs are not conjugated and basic grammar is very straightforward.\n\nStart with the most used verbs: 是, 有, 在, 去, 来. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 intensive days: 1–2 hours daily. Week 1, pinyin and tones; weeks 2–3, the 20 key phrases and 15 verbs with their characters; week 4, travel dialogues and HSK 1 level.\n\nMedium plan (90 days): 90 days: 45 minutes a day. Month one, pinyin, tones and phrases; month two, measure words and about 150 characters; month three, simple conversations and HSK 2 preparation.\n\nRelaxed plan (6 months): 6 months: 20–30 minutes a day. Learn about 5 new characters a day with spaced review and add daily audio; by the end you can prepare for HSK 3.\n\nOfficial exams: HSK (Hanyu Shuiping Kaoshi), HSKK (examen oral), Certificado de la Escuela Oficial de Idiomas (EOI), AP Chinese Language and Culture."
   }
  }
 }

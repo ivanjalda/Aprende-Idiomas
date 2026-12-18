@@ -1,146 +1,146 @@
 {
- "fecha": "2026-12-17",
- "idioma": "tr",
- "flag": "🇹🇷",
+ "fecha": "2026-12-18",
+ "idioma": "nl",
+ "flag": "🇳🇱",
  "nombre": {
-  "es": "Turco",
-  "en": "Turkish"
+  "es": "Neerlandés",
+  "en": "Dutch"
  },
  "preguntas": [
   {
-   "w": "Affedersiniz",
-   "pron": "afedersinís",
+   "w": "Alsjeblieft",
+   "pron": "álsheblift",
    "opciones": [
     {
-     "es": "hablar",
-     "en": "to speak",
+     "es": "¡Que aproveche!",
+     "en": "Enjoy your meal",
      "ok": false
     },
-    {
-     "es": "venir",
-     "en": "to come",
-     "ok": false
-    },
-    {
-     "es": "Disculpe",
-     "en": "Excuse me",
-     "ok": true
-    },
-    {
-     "es": "querer",
-     "en": "to want",
-     "ok": false
-    }
-   ],
-   "pron_en": "ahf-feh-der-see-NEEZ"
-  },
-  {
-   "w": "Memnun oldum",
-   "pron": "memnún oldúm",
-   "opciones": [
-    {
-     "es": "entender",
-     "en": "to understand",
-     "ok": false
-    },
-    {
-     "es": "¡Ayuda!",
-     "en": "Help!",
-     "ok": false
-    },
-    {
-     "es": "Encantado / Encantada",
-     "en": "Nice to meet you",
-     "ok": true
-    },
-    {
-     "es": "comer",
-     "en": "to eat",
-     "ok": false
-    }
-   ],
-   "pron_en": "mem-NOON ol-DOOM"
-  },
-  {
-   "w": "Evet",
-   "pron": "evét",
-   "opciones": [
     {
      "es": "ver",
      "en": "to see",
      "ok": false
     },
     {
-     "es": "Sí",
-     "en": "Yes",
+     "es": "Por favor / Aquí tienes",
+     "en": "Please / Here you are",
      "ok": true
     },
     {
-     "es": "¿Cómo está usted?",
-     "en": "How are you?",
-     "ok": false
-    },
-    {
-     "es": "dar",
-     "en": "to give",
+     "es": "¿Puede repetirlo?",
+     "en": "Could you repeat that?",
      "ok": false
     }
    ],
-   "pron_en": "eh-VET"
+   "pron_en": "AHL-suh-bleeft"
   },
   {
-   "w": "Affedersiniz",
-   "pron": "afedersinís",
+   "w": "zien",
+   "pron": "zin",
    "opciones": [
+    {
+     "es": "¿Dónde está el baño?",
+     "en": "Where is the toilet?",
+     "ok": false
+    },
     {
      "es": "ver",
      "en": "to see",
+     "ok": true
+    },
+    {
+     "es": "No lo entiendo",
+     "en": "I don't understand",
      "ok": false
     },
     {
-     "es": "Adiós (lo dice quien se va)",
-     "en": "Goodbye (said by the one leaving)",
+     "es": "futuro (auxiliar)",
+     "en": "shall / will",
+     "ok": false
+    }
+   ],
+   "pron_en": "ZEEN"
+  },
+  {
+   "w": "Waar is het toilet?",
+   "pron": "waar is et tualét",
+   "opciones": [
+    {
+     "es": "¡Que aproveche!",
+     "en": "Enjoy your meal",
      "ok": false
     },
     {
-     "es": "¿Cuánto cuesta?",
-     "en": "How much is it?",
+     "es": "¿Dónde está el baño?",
+     "en": "Where is the toilet?",
+     "ok": true
+    },
+    {
+     "es": "Perdón / Disculpe",
+     "en": "Excuse me / Sorry",
      "ok": false
     },
     {
-     "es": "Disculpe",
-     "en": "Excuse me",
+     "es": "saber",
+     "en": "to know",
+     "ok": false
+    }
+   ],
+   "pron_en": "vahr is uht too-ah-LET"
+  },
+  {
+   "w": "Help!",
+   "pron": "help",
+   "opciones": [
+    {
+     "es": "decir",
+     "en": "to say",
+     "ok": false
+    },
+    {
+     "es": "Por favor / Aquí tienes",
+     "en": "Please / Here you are",
+     "ok": false
+    },
+    {
+     "es": "No lo entiendo",
+     "en": "I don't understand",
+     "ok": false
+    },
+    {
+     "es": "¡Ayuda!",
+     "en": "Help!",
      "ok": true
     }
    ],
-   "pron_en": "ahf-feh-der-see-NEEZ"
+   "pron_en": "HELP"
   },
   {
-   "w": "vermek",
-   "pron": "vermék",
+   "w": "weten",
+   "pron": "wéten",
    "opciones": [
-    {
-     "es": "Bien, gracias",
-     "en": "I'm fine, thanks",
-     "ok": false
-    },
     {
      "es": "¡Ayuda!",
      "en": "Help!",
      "ok": false
     },
     {
-     "es": "Hola",
-     "en": "Hello",
+     "es": "saber",
+     "en": "to know",
+     "ok": true
+    },
+    {
+     "es": "Buenos días",
+     "en": "Good morning",
      "ok": false
     },
     {
-     "es": "dar",
-     "en": "to give",
-     "ok": true
+     "es": "tener / haber",
+     "en": "to have",
+     "ok": false
     }
    ],
-   "pron_en": "ver-MEHK"
+   "pron_en": "VAY-ten"
   }
  ]
 }

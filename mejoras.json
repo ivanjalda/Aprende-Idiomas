@@ -1,7 +1,6 @@
 {
  "fecha": "2026-12-18",
  "ideas": [
-  "Lanza un test gratuito de nivel en Instagram Stories con enlace",
   "Ampliar las frases de Inglés (ahora 25)",
   "Ampliar las frases de Español (ahora 25)",
   "Ampliar las frases de Francés (ahora 20)",
@@ -12,9 +11,16 @@
   "Ampliar las frases de Japonés (ahora 20)",
   "Ampliar las frases de Coreano (ahora 20)",
   "Ampliar las frases de Árabe (estándar moderno) (ahora 20)",
-  "Ampliar las frases de Ruso (ahora 20)"
+  "Ampliar las frases de Ruso (ahora 20)",
+  "Ampliar las frases de Hindi (ahora 20)"
  ],
  "hechas": [
+  {
+   "fecha": "2026-12-18",
+   "hecho": [
+    "Reto del día nuevo (5 preguntas)"
+   ]
+  },
   {
    "fecha": "2026-12-18",
    "hecho": [
@@ -184,12 +190,6 @@
   },
   {
    "fecha": "2026-12-09",
-   "hecho": [
-    "Reto del día nuevo (5 preguntas)"
-   ]
-  },
-  {
-   "fecha": "2026-12-08",
    "hecho": [
     "Reto del día nuevo (5 preguntas)"
    ]
@@ -421,6 +421,10 @@
   {
    "fecha": "2026-12-17",
    "articulos": 21
+  },
+  {
+   "fecha": "2026-12-18",
+   "articulos": 23
   },
   {
    "fecha": "2026-12-18",

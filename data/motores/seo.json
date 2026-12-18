@@ -1,7 +1,7 @@
 {
  "motor": "seo",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 14:47 UTC",
+ "generado": "2026-12-18 15:01 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,7 +9,7 @@
   "valor": 95.8
  },
  "detalle": {
-  "paginas": 526,
+  "paginas": 532,
   "peores_10": [
    {
     "pagina": "404.html",
@@ -93,7 +93,7 @@
     ]
    }
   ],
-  "perfectas": 457,
+  "perfectas": 461,
   "notas": {
    "404.html": 50,
    "aleman.html": 100,
@@ -130,6 +130,7 @@
    "guias/celpe-bras.html": 60,
    "guias/cils-uno-b1.html": 60,
    "guias/como-aprender-idiomas.html": 60,
+   "guias/dalf-c1.html": 60,
    "guias/dele-b2.html": 80,
    "guias/delf-b2.html": 60,
    "guias/duolingo-english-test.html": 60,
@@ -145,6 +146,7 @@
    "guias/siele-global.html": 60,
    "guias/toefl-ibt.html": 80,
    "guias/topik-ii.html": 60,
+   "guias/comparar/ap-french-language-and-culture-vs-dalf-c1.html": 100,
    "guias/comparar/ap-spanish-language-and-culture-vs-actfl-opi-opic.html": 100,
    "guias/comparar/cambridge-b1-preliminary-vs-cambridge-c2-proficiency.html": 100,
    "guias/comparar/cambridge-b2-first-vs-cambridge-b1-preliminary.html": 100,
@@ -163,6 +165,7 @@
    "guias/comparar/dele-b2-vs-ap-spanish-language-and-culture.html": 100,
    "guias/comparar/dele-b2-vs-siele-global.html": 100,
    "guias/comparar/delf-b2-vs-ap-french-language-and-culture.html": 100,
+   "guias/comparar/delf-b2-vs-dalf-c1.html": 100,
    "guias/comparar/duolingo-english-test-vs-cambridge-b1-preliminary.html": 100,
    "guias/comparar/duolingo-english-test-vs-cambridge-c2-proficiency.html": 100,
    "guias/comparar/eoi-certificado-vs-actfl-opi-opic.html": 100,
@@ -374,6 +377,7 @@
    "guides/cambridge-c2-proficiency.html": 60,
    "guides/celpe-bras.html": 80,
    "guides/cils-uno-b1.html": 60,
+   "guides/dalf-c1.html": 80,
    "guides/dele-b2.html": 100,
    "guides/delf-b2.html": 80,
    "guides/duolingo-english-test.html": 80,
@@ -405,6 +409,7 @@
    "guides/siele-global.html": 60,
    "guides/toefl-ibt.html": 80,
    "guides/topik-ii.html": 80,
+   "guides/compare/ap-french-language-and-culture-vs-dalf-c1.html": 100,
    "guides/compare/ap-spanish-language-and-culture-vs-actfl-opi-opic.html": 100,
    "guides/compare/cambridge-b1-preliminary-vs-cambridge-c2-proficiency.html": 100,
    "guides/compare/cambridge-b2-first-vs-cambridge-b1-preliminary.html": 100,
@@ -423,6 +428,7 @@
    "guides/compare/dele-b2-vs-ap-spanish-language-and-culture.html": 100,
    "guides/compare/dele-b2-vs-siele-global.html": 100,
    "guides/compare/delf-b2-vs-ap-french-language-and-culture.html": 100,
+   "guides/compare/delf-b2-vs-dalf-c1.html": 100,
    "guides/compare/duolingo-english-test-vs-cambridge-b1-preliminary.html": 100,
    "guides/compare/duolingo-english-test-vs-cambridge-c2-proficiency.html": 100,
    "guides/compare/eoi-certificado-vs-actfl-opi-opic.html": 100,

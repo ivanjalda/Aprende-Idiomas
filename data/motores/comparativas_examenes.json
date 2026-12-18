@@ -1,43 +1,25 @@
 {
  "motor": "comparativas_examenes",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 14:13 UTC",
+ "generado": "2026-12-18 15:01 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "comparativas_totales",
-  "valor": 36
+  "valor": 38
  },
  "detalle": {
-  "paginas_html": 72,
+  "paginas_html": 76,
   "nuevas": [
-   "guides/compare/cambridge-b2-first-vs-cambridge-b1-preliminary.html",
-   "guias/comparar/cambridge-b2-first-vs-cambridge-b1-preliminary.html",
-   "guides/compare/cambridge-b2-first-vs-cambridge-c2-proficiency.html",
-   "guias/comparar/cambridge-b2-first-vs-cambridge-c2-proficiency.html",
-   "guides/compare/cambridge-c1-advanced-vs-cambridge-b1-preliminary.html",
-   "guias/comparar/cambridge-c1-advanced-vs-cambridge-b1-preliminary.html",
-   "guides/compare/cambridge-c1-advanced-vs-cambridge-c2-proficiency.html",
-   "guias/comparar/cambridge-c1-advanced-vs-cambridge-c2-proficiency.html",
-   "guides/compare/ielts-academic-vs-cambridge-b1-preliminary.html",
-   "guias/comparar/ielts-academic-vs-cambridge-b1-preliminary.html",
-   "guides/compare/ielts-academic-vs-cambridge-c2-proficiency.html",
-   "guias/comparar/ielts-academic-vs-cambridge-c2-proficiency.html",
-   "guides/compare/toefl-ibt-vs-cambridge-b1-preliminary.html",
-   "guias/comparar/toefl-ibt-vs-cambridge-b1-preliminary.html",
-   "guides/compare/toefl-ibt-vs-cambridge-c2-proficiency.html",
-   "guias/comparar/toefl-ibt-vs-cambridge-c2-proficiency.html",
-   "guides/compare/duolingo-english-test-vs-cambridge-b1-preliminary.html",
-   "guias/comparar/duolingo-english-test-vs-cambridge-b1-preliminary.html",
-   "guides/compare/duolingo-english-test-vs-cambridge-c2-proficiency.html",
-   "guias/comparar/duolingo-english-test-vs-cambridge-c2-proficiency.html",
-   "guides/compare/cambridge-b1-preliminary-vs-cambridge-c2-proficiency.html",
-   "guias/comparar/cambridge-b1-preliminary-vs-cambridge-c2-proficiency.html"
+   "guides/compare/delf-b2-vs-dalf-c1.html",
+   "guias/comparar/delf-b2-vs-dalf-c1.html",
+   "guides/compare/ap-french-language-and-culture-vs-dalf-c1.html",
+   "guias/comparar/ap-french-language-and-culture-vs-dalf-c1.html"
   ],
-  "nuevas_en_esta_ejecucion": 22,
-  "ya_existian": 49,
+  "nuevas_en_esta_ejecucion": 4,
+  "ya_existian": 71,
   "regla": "solo entre exámenes del mismo idioma de examenes_resumen.json; ielts-vs-toefl ya existía y no se duplica",
-  "anadidas_al_sitemap": 22,
+  "anadidas_al_sitemap": 4,
   "comparativas": [
    {
     "a": "cambridge-b2-first",
@@ -293,6 +275,22 @@
     "idioma": "fr",
     "en": "guides/compare/delf-b2-vs-ap-french-language-and-culture.html",
     "es": "guias/comparar/delf-b2-vs-ap-french-language-and-culture.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "delf-b2",
+    "b": "dalf-c1",
+    "idioma": "fr",
+    "en": "guides/compare/delf-b2-vs-dalf-c1.html",
+    "es": "guias/comparar/delf-b2-vs-dalf-c1.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "ap-french-language-and-culture",
+    "b": "dalf-c1",
+    "idioma": "fr",
+    "en": "guides/compare/ap-french-language-and-culture-vs-dalf-c1.html",
+    "es": "guias/comparar/ap-french-language-and-culture-vs-dalf-c1.html",
     "origen": "comparativas_examenes"
    },
    {

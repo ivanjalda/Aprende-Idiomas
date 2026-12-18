@@ -1,7 +1,7 @@
 {
  "motor": "feed",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 12:38 UTC",
+ "generado": "2026-12-18 14:13 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,14 +9,14 @@
   "valor": 30
  },
  "detalle": {
-  "paginas_candidatas": 427,
+  "paginas_candidatas": 459,
   "origen_de_las_fechas": {
-   "git": 407,
+   "git": 459,
    "feed_anterior": 0,
-   "archivo": 20
+   "archivo": 0
   },
   "portadas_con_enlace_al_feed": 2,
-  "mas_reciente": "guides/say/how-to-say-yes-in-hindi.html",
-  "actualizado": "2026-12-18T12:38:05Z"
+  "mas_reciente": "guides/word-of-the-day/2026-12-18.html",
+  "actualizado": "2026-12-18T12:41:00Z"
  }
 }

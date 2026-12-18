@@ -1,12 +1,12 @@
 {
  "motor": "resumen",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 12:40 UTC",
+ "generado": "2026-12-18 14:17 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "motores_que_funcionaron_hoy",
-  "valor": 41
+  "valor": 42
  },
  "detalle": {
   "motores_total": 70,
@@ -49,6 +49,7 @@
    "precios_competencia",
    "quiz_semanal",
    "revision_tecnica",
+   "schema_completar",
    "seo",
    "sitemap_imagenes",
    "tamano_repo",
@@ -61,8 +62,7 @@
    "accesibilidad",
    "duplicados",
    "enlaces",
-   "salud_motores",
-   "schema_completar"
+   "salud_motores"
   ],
   "sin_ejecutar_hoy": [],
   "metricas_nuevos": {
@@ -116,11 +116,11 @@
    },
    "enlaces": {
     "nombre": "enlaces_revisados",
-    "valor": 14716
+    "valor": 15836
    },
    "enlaces_externos": {
     "nombre": "rotos",
-    "valor": 1
+    "valor": 0
    },
    "enlazado": {
     "nombre": "enlaces_internos_anadidos",
@@ -136,7 +136,7 @@
    },
    "hreflang_pares": {
     "nombre": "pares_correctos",
-    "valor": 232
+    "valor": 233
    },
    "huecos": {
     "nombre": "huecos",
@@ -204,15 +204,15 @@
    },
    "salud_motores": {
     "nombre": "motores_sanos",
-    "valor": 38
+    "valor": 39
    },
    "schema_completar": {
     "nombre": "campos_completados",
-    "valor": 0
+    "valor": 40
    },
    "seo": {
     "nombre": "nota_media_0_100",
-    "valor": 91.0
+    "valor": 91.5
    },
    "sitemap_imagenes": {
     "nombre": "imagenes_listadas",
@@ -220,7 +220,7 @@
    },
    "tamano_repo": {
     "nombre": "mb_totales",
-    "valor": 23.93
+    "valor": 24.52
    },
    "tarjetas_repaso": {
     "nombre": "mazos_disponibles",
@@ -236,7 +236,7 @@
    },
    "vigilancia_examenes": {
     "nombre": "cambios_detectados",
-    "valor": 1
+    "valor": 2
    }
   },
   "kit": {

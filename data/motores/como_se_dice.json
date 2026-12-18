@@ -1,7 +1,7 @@
 {
  "motor": "como_se_dice",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 12:37 UTC",
+ "generado": "2026-12-18 14:12 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,14 +10,14 @@
  },
  "detalle": {
   "nuevas_hoy": 20,
-  "nuevas_en_esta_ejecucion": 20,
+  "nuevas_en_esta_ejecucion": 0,
   "maximo_por_dia": 20,
   "creadas_en_el_dia": {
    "fecha": "2026-12-18",
    "n": 20
   },
   "pendientes_por_crear": 245,
-  "anadidas_al_sitemap": 20,
+  "anadidas_al_sitemap": 0,
   "nuevas": [
    "guides/say/how-to-say-good-morning-in-arabic-modern-standard.html",
    "guias/decir/como-se-dice-buenos-dias-en-arabe-estandar-moderno.html",

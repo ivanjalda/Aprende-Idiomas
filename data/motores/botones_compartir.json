@@ -6,11 +6,11 @@
  "seco": false,
  "metrica": {
   "nombre": "paginas_con_botones",
-  "valor": 520
+  "valor": 494
  },
  "detalle": {
-  "paginas": 520,
-  "bloques_nuevos": 97,
+  "paginas": 494,
+  "bloques_nuevos": 18,
   "bloques_actualizados": 0,
   "sin_estructura": [],
   "redes": [

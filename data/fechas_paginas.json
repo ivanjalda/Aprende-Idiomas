@@ -39,10 +39,30 @@
   "modificada": "2026-12-09",
   "huella": "ac504d7a6c6613d1"
  },
+ "guias/comparar/cils-uno-b1-vs-ap-italian-language-and-culture.html": {
+  "publicada": "2026-12-17",
+  "modificada": "2026-12-17",
+  "huella": "4ca7696c390a07dc"
+ },
+ "guias/comparar/dele-b2-vs-ap-spanish-language-and-culture.html": {
+  "publicada": "2026-12-17",
+  "modificada": "2026-12-17",
+  "huella": "203d9b227f7d05da"
+ },
  "guias/comparar/dele-b2-vs-siele-global.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
   "huella": "d6f5d4bf7bf44e10"
+ },
+ "guias/comparar/delf-b2-vs-ap-french-language-and-culture.html": {
+  "publicada": "2026-12-17",
+  "modificada": "2026-12-17",
+  "huella": "89077f2ce3c924a6"
+ },
+ "guias/comparar/eoi-certificado-vs-ap-spanish-language-and-culture.html": {
+  "publicada": "2026-12-17",
+  "modificada": "2026-12-17",
+  "huella": "8507db7bd9fdd1d6"
  },
  "guias/comparar/eoi-certificado-vs-dele-b2.html": {
   "publicada": "2026-12-08",
@@ -54,10 +74,20 @@
   "modificada": "2026-12-09",
   "huella": "d5f1357b1d74fa74"
  },
+ "guias/comparar/goethe-b1-vs-ap-german-language-and-culture.html": {
+  "publicada": "2026-12-17",
+  "modificada": "2026-12-17",
+  "huella": "16555b67632826ec"
+ },
  "guias/comparar/ielts-academic-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
   "huella": "ae982544919595ef"
+ },
+ "guias/comparar/siele-global-vs-ap-spanish-language-and-culture.html": {
+  "publicada": "2026-12-17",
+  "modificada": "2026-12-17",
+  "huella": "b1a34af18d494783"
  },
  "guias/comparar/toefl-ibt-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
@@ -844,10 +874,30 @@
   "modificada": "2026-12-09",
   "huella": "0185f20833c75cf8"
  },
+ "guides/compare/cils-uno-b1-vs-ap-italian-language-and-culture.html": {
+  "publicada": "2026-12-17",
+  "modificada": "2026-12-17",
+  "huella": "73485da83e2d5fd6"
+ },
+ "guides/compare/dele-b2-vs-ap-spanish-language-and-culture.html": {
+  "publicada": "2026-12-17",
+  "modificada": "2026-12-17",
+  "huella": "84802fa934174420"
+ },
  "guides/compare/dele-b2-vs-siele-global.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
   "huella": "634501680bdfcd18"
+ },
+ "guides/compare/delf-b2-vs-ap-french-language-and-culture.html": {
+  "publicada": "2026-12-17",
+  "modificada": "2026-12-17",
+  "huella": "8af155d57241170a"
+ },
+ "guides/compare/eoi-certificado-vs-ap-spanish-language-and-culture.html": {
+  "publicada": "2026-12-17",
+  "modificada": "2026-12-17",
+  "huella": "d12e45e3fcc07ec4"
  },
  "guides/compare/eoi-certificado-vs-dele-b2.html": {
   "publicada": "2026-12-08",
@@ -859,10 +909,20 @@
   "modificada": "2026-12-09",
   "huella": "61880713ac2887a7"
  },
+ "guides/compare/goethe-b1-vs-ap-german-language-and-culture.html": {
+  "publicada": "2026-12-17",
+  "modificada": "2026-12-17",
+  "huella": "2cd1f79a708f18ae"
+ },
  "guides/compare/ielts-academic-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
   "huella": "c8331be0388c0f5d"
+ },
+ "guides/compare/siele-global-vs-ap-spanish-language-and-culture.html": {
+  "publicada": "2026-12-17",
+  "modificada": "2026-12-17",
+  "huella": "43aad65085044e02"
  },
  "guides/compare/toefl-ibt-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",

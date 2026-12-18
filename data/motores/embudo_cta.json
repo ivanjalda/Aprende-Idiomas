@@ -1,7 +1,7 @@
 {
  "motor": "embudo_cta",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 23:09 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 00:22 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,14 +9,17 @@
   "valor": 100.0
  },
  "detalle": {
-  "paginas": 424,
-  "con_llamada_antes": 285,
-  "pct_antes": 67.2,
-  "con_llamada_despues": 424,
-  "bloques_anadidos": 0,
+  "paginas": 432,
+  "con_llamada_antes": 293,
+  "pct_antes": 67.8,
+  "con_llamada_despues": 432,
+  "bloques_anadidos": 2,
   "bloques_actualizados": 0,
   "sin_estructura": [],
-  "anadidas_ejemplo": [],
+  "anadidas_ejemplo": [
+   "guides/compare/index.html",
+   "guias/comparar/index.html"
+  ],
   "regla": "Una página cuenta si enlaza a #cuenta (registro gratis) y a #simulacro (test con reloj). Si falta algo se añade <!-- cta --> ... <!-- /cta --> sin precios."
  }
 }

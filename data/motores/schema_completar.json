@@ -1,7 +1,7 @@
 {
  "motor": "schema_completar",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 23:09 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 00:21 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,7 +9,7 @@
   "valor": 0
  },
  "detalle": {
-  "articulos_revisados": 336,
+  "articulos_revisados": 340,
   "paginas_modificadas": 0,
   "por_campo": {
    "author": 0,

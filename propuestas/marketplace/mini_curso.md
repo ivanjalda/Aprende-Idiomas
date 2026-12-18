@@ -1,6 +1,6 @@
 # Mini curso
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Plataformas: Gumroad, Hotmart, Amazon KDP, Udemy, Etsy
 
@@ -10,15 +10,15 @@
 - Pregunta de repaso: ¿Qué es lo más importante de «How to learn a language»?
 - Fuente: https://linguaturbo.com/guides/how-to-learn-a-language.html
 
-## Lección 2: Learn English fast
+## Lección 2: Learn Spanish fast
+- Objetivo: Learn Spanish fast: 15 key verbs and 25 phrases with pronunciation, about 600 FSI class hours, and the DELE exam.
+- Pregunta de repaso: ¿Qué es lo más importante de «Learn Spanish fast»?
+- Fuente: https://linguaturbo.com/guides/learn-spanish.html
+
+## Lección 3: Learn English fast
 - Objetivo: Learn English fast: 15 key verbs and 25 phrases with pronunciation, and the B1 Preliminary exam.
 - Pregunta de repaso: ¿Qué es lo más importante de «Learn English fast»?
 - Fuente: https://linguaturbo.com/guides/learn-english.html
-
-## Lección 3: Learn Spanish fast
-- Objetivo: Learn Spanish fast: 15 key verbs and 20 phrases with pronunciation, about 600 FSI class hours, and the DELE exam.
-- Pregunta de repaso: ¿Qué es lo más importante de «Learn Spanish fast»?
-- Fuente: https://linguaturbo.com/guides/learn-spanish.html
 
 ## Lección 4: Learn French fast
 - Objetivo: Learn French fast: 15 key verbs and 20 phrases with pronunciation, about 750 FSI class hours, and the DELF exam.

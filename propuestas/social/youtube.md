@@ -1,58 +1,57 @@
 # YouTube
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## する in Japanese: meaning, examples and pronunciation
-"する" is a key Japanese verb: it means "to do". See its pronunciation (su-ru), an example with translation and more Japanese verbs. Free with LinguaTurbo.
+## Cómo se dice «Hola / Adiós (informal)» en griego
+«Hola / Adiós (informal)» en griego se dice «Γεια σου». Mira qué significa y aprende más frases de griego de cada día. Gratis con LinguaTurbo.
+
+Capítulos:
+00:00 La respuesta
+02:00 Más frases de griego de cada día
+04:00 Preguntas frecuentes
+
+Más: https://linguaturbo.com/guias/decir/como-se-dice-hola-adios-informal-en-griego.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## Cómo se dice «Muchas gracias» en japonés
+«Muchas gracias» en japonés se dice «ありがとうございます». Mira qué significa y aprende más frases de japonés de cada día. Gratis con LinguaTurbo.
+
+Capítulos:
+00:00 La respuesta
+02:00 Más frases de japonés de cada día
+04:00 Preguntas frecuentes
+
+Más: https://linguaturbo.com/guias/decir/como-se-dice-muchas-gracias-en-japones.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## ter in Portuguese: meaning, examples and pronunciation
+"ter" is a key Portuguese verb: it means "to have". See its pronunciation (TEHR), an example with translation and more Portuguese verbs. Free with LinguaTurbo.
 
 Capítulos:
 00:00 Meaning
 02:00 Example
-04:00 More Japanese verbs
+04:00 More Portuguese verbs
 06:00 Frequently asked questions
 
-Más: https://linguaturbo.com/guides/verbs/do-in-japanese.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://linguaturbo.com/guides/verbs/have-in-portuguese.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## faire in French: meaning, examples and pronunciation
-"faire" is a key French verb: "to do / to make". See an example with translation and more French verbs. Free with LinguaTurbo.
+## знать in Russian: meaning, examples and pronunciation
+"знать" is a key Russian verb: it means "to know". See its pronunciation (ZNAHT), an example with translation and more Russian verbs. Free with LinguaTurbo.
 
 Capítulos:
 00:00 Meaning
 02:00 Example
-04:00 More French verbs
+04:00 More Russian verbs
 06:00 Frequently asked questions
 
-Más: https://linguaturbo.com/guides/verbs/do-to-make-in-french.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://linguaturbo.com/guides/verbs/know-in-russian.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Numbers in Korean
-Learn the numbers 1 to 10 in Korean: 하나 / 일, 둘 / 이, 셋 / 삼, 넷 / 사.... Free with LinguaTurbo.
-
-Capítulos:
-00:00 1 to 10
-02:00 Frequently asked questions
-
-Más: https://linguaturbo.com/guides/numbers/numbers-in-korean.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## "A 是 B" in Mandarin Chinese: grammar pattern and examples
-A is B Example in Mandarin Chinese: 我是学生。(Wǒ shì xuésheng.) Free with LinguaTurbo.
+## How to say "Hello" in Portuguese
+"Hello" in Portuguese is "Olá" (oh-LAH). Hear how to say it, what it means and more everyday Portuguese phrases. Free with LinguaTurbo.
 
 Capítulos:
-00:00 The pattern
-02:00 Example
-04:00 More Mandarin Chinese patterns
-06:00 Frequently asked questions
+00:00 The answer
+02:00 More everyday Portuguese phrases
+04:00 Frequently asked questions
 
-Más: https://linguaturbo.com/guides/patterns/a-is-b-in-mandarin-chinese.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## "Я хочу + infinitivo" in Russian: grammar pattern and exam
-«I want to + verb». Example in Russian: Я хочу пить. Free with LinguaTurbo.
-
-Capítulos:
-00:00 The pattern
-02:00 Example
-04:00 More Russian patterns
-06:00 Frequently asked questions
-
-Más: https://linguaturbo.com/guides/patterns/infinitivo-in-russian.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://linguaturbo.com/guides/say/how-to-say-hello-in-portuguese.html?utm_source=youtube&utm_medium=social&utm_campaign=video

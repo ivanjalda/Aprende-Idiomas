@@ -1,8 +1,16 @@
 {
  "pares": [
   [
+   "guias/ap-chinese-language-and-culture.html",
+   "guias/ap-japanese-language-and-culture.html"
+  ],
+  [
    "guias/ap-german-language-and-culture.html",
    "guias/ap-italian-language-and-culture.html"
+  ],
+  [
+   "guides/ap-chinese-language-and-culture.html",
+   "guides/ap-japanese-language-and-culture.html"
   ],
   [
    "guides/ap-french-language-and-culture.html",

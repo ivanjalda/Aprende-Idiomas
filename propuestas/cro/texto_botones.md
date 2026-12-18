@@ -1,10 +1,10 @@
 # Texto de los botones
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Botones revisados: 1939. Flojos: 3.
+Botones revisados: 2391. Flojos: 3.
 Ejemplos de texto mejor: «Empieza gratis», «Ver Premium», «Crear mi cuenta gratis».
 
 - index.html: «🤖»

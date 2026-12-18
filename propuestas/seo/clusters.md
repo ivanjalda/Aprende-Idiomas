@@ -1,44 +1,44 @@
 # Grupos de contenido
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## ejemplos (75 páginas)
-Eje sugerido: guias/estructuras/hay-no-hay-tengo-no-tengo-n-en-coreano.html
+## ejemplos (90 páginas)
+Eje sugerido: guias/estructuras/donde-esta-ojo-en-griego-el-signo-en-griego.html
 
-## examples (75 páginas)
-Eje sugerido: guides/patterns/i-need-want-literally-to-me-is-in-hindi.html
+## examples (90 páginas)
+Eje sugerido: guides/patterns/hay-sustantivo-in-spanish.html
 
-## significado (50 páginas)
-Eje sugerido: guias/verbos/convertirse-en-llegar-a-ser-en-japones.html
+## significado (60 páginas)
+Eje sugerido: guias/verbos/ir-en-frances.html
 
-## pronunciación (50 páginas)
-Eje sugerido: guias/verbos/convertirse-en-llegar-a-ser-en-japones.html
+## pronunciación (60 páginas)
+Eje sugerido: guias/verbos/ir-en-frances.html
 
-## meaning (50 páginas)
-Eje sugerido: guides/verbs/become-in-japanese.html
+## pronunciation (60 páginas)
+Eje sugerido: guides/verbs/can-to-be-able-to-in-dutch.html
 
-## pronunciation (50 páginas)
-Eje sugerido: guides/verbs/become-in-japanese.html
+## meaning (60 páginas)
+Eje sugerido: guides/verbs/can-to-be-able-to-in-dutch.html
 
-## grammar (26 páginas)
-Eje sugerido: guides/patterns/index.html
-
-## estructura (25 páginas)
-Eje sugerido: guias/estructuras/hay-no-hay-tengo-no-tengo-n-en-coreano.html
-
-## gramatical (25 páginas)
-Eje sugerido: guias/estructuras/hay-no-hay-tengo-no-tengo-n-en-coreano.html
-
-## pattern (25 páginas)
-Eje sugerido: guides/patterns/i-need-want-literally-to-me-is-in-hindi.html
-
-## language (24 páginas)
+## language (36 páginas)
 Eje sugerido: guides/how-to-learn-a-language.html
 
-## hindi (22 páginas)
-Eje sugerido: hindi.html
+## culture (32 páginas)
+Eje sugerido: guias/ap-spanish-language-and-culture.html
+
+## grammar (31 páginas)
+Eje sugerido: guides/patterns/index.html
+
+## estructura (30 páginas)
+Eje sugerido: guias/estructuras/donde-esta-ojo-en-griego-el-signo-en-griego.html
+
+## gramatical (30 páginas)
+Eje sugerido: guias/estructuras/donde-esta-ojo-en-griego-el-signo-en-griego.html
+
+## pattern (30 páginas)
+Eje sugerido: guides/patterns/hay-sustantivo-in-spanish.html
 
 ## Páginas huérfanas (0)
 

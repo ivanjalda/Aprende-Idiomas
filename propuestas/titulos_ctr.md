@@ -1,21 +1,27 @@
 # Títulos propuestos
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Revisar y aplicar a mano o con el revisor.
 
 | Página | Problema | Propuesta |
 |---|---|---|
 | cookies.html | corto (21) | Cookies · LinguaTurbo | LinguaTurbo |
+| guias/actfl-opi-opic.html | largo (82) | Preparación del ACTFL OPI y OPIc: plan de 4 semanas, | LinguaTurb |
+| guias/ap-chinese-language-and-culture.html | largo (97) | Preparación del AP Chinese Language and Culture: plan de | Lingua |
 | guias/ap-french-language-and-culture.html | largo (96) | Preparación del AP French Language and Culture: plan de 4 | Lingu |
 | guias/ap-german-language-and-culture.html | largo (96) | Preparación del AP German Language and Culture: plan de 4 | Lingu |
 | guias/ap-italian-language-and-culture.html | largo (97) | Preparación del AP Italian Language and Culture: plan de | Lingua |
+| guias/ap-japanese-language-and-culture.html | largo (98) | Preparación del AP Japanese Language and Culture: plan de | Lingu |
 | guias/ap-spanish-language-and-culture.html | largo (97) | Preparación del AP Spanish Language and Culture: plan de | Lingua |
+| guias/cambridge-b1-preliminary.html | largo (86) | Preparación del B1 Preliminary (PET): plan de 4 semanas, | Lingua |
 | guias/cambridge-b2-first.html | largo (80) | Preparación del B2 First (FCE): plan de 4 semanas, | LinguaTurbo |
 | guias/cambridge-c1-advanced.html | largo (83) | Preparación del C1 Advanced (CAE): plan de 4 semanas, | LinguaTur |
+| guias/cambridge-c2-proficiency.html | largo (86) | Preparación del C2 Proficiency (CPE): plan de 4 semanas, | Lingua |
 | guias/celpe-bras.html | largo (76) | Preparación del Celpe-Bras: plan de 4 semanas, partes, | LinguaTu |
 | guias/cils-uno-b1.html | largo (77) | Preparación del CILS UNO-B1: plan de 4 semanas, partes, | LinguaT |
 | guias/como-aprender-idiomas.html | largo (73) | Cómo aprender idiomas: 12 técnicas con base científica y | Lingua |
+| guias/dalf-c1.html | largo (73) | Preparación del DALF C1: plan de 4 semanas, partes, | LinguaTurbo |
 | guias/dele-b2.html | largo (73) | Preparación del DELE B2: plan de 4 semanas, partes, | LinguaTurbo |
 | guias/delf-b2.html | largo (73) | Preparación del DELF B2: plan de 4 semanas, partes, | LinguaTurbo |
 | guias/duolingo-english-test.html | largo (93) | Preparación del Duolingo English Test (DET): plan de 4 | LinguaTu |
@@ -27,12 +33,17 @@
 | guias/siele-global.html | largo (78) | Preparación del SIELE Global: plan de 4 semanas, partes, | Lingua |
 | guias/toefl-ibt.html | largo (90) | Preparación del TOEFL iBT (formato 2026): plan de 4 | LinguaTurbo |
 | guias/topik-ii.html | largo (74) | Preparación del TOPIK II: plan de 4 semanas, partes, | LinguaTurb |
+| guides/actfl-opi-opic.html | largo (73) | ACTFL OPI and OPIc Preparation: 4-Week Study Plan, | LinguaTurbo |
+| guides/ap-chinese-language-and-culture.html | largo (86) | AP Chinese Language and Culture Preparation: 4-Week Study | Lingu |
 | guides/ap-french-language-and-culture.html | largo (85) | AP French Language and Culture Preparation: 4-Week Study | Lingua |
 | guides/ap-german-language-and-culture.html | largo (85) | AP German Language and Culture Preparation: 4-Week Study | Lingua |
 | guides/ap-italian-language-and-culture.html | largo (86) | AP Italian Language and Culture Preparation: 4-Week Study | Lingu |
+| guides/ap-japanese-language-and-culture.html | largo (87) | AP Japanese Language and Culture Preparation: 4-Week | LinguaTurb |
 | guides/ap-spanish-language-and-culture.html | largo (86) | AP Spanish Language and Culture Preparation: 4-Week Study | Lingu |
+| guides/cambridge-b1-preliminary.html | largo (75) | B1 Preliminary (PET) Preparation: 4-Week Study Plan, | LinguaTurb |
 | guides/cambridge-b2-first.html | largo (69) | B2 First (FCE) Preparation: 4-Week Study Plan, Format, | LinguaTu |
 | guides/cambridge-c1-advanced.html | largo (72) | C1 Advanced (CAE) Preparation: 4-Week Study Plan, Format, | Lingu |
+| guides/cambridge-c2-proficiency.html | largo (75) | C2 Proficiency (CPE) Preparation: 4-Week Study Plan, | LinguaTurb |
 | guides/cils-uno-b1.html | largo (66) | CILS UNO-B1 Preparation: 4-Week Study Plan, Format, | LinguaTurbo |
 | guides/duolingo-english-test.html | largo (82) | Duolingo English Test (DET) Preparation: 4-Week Study | LinguaTur |
 | guides/easiest-languages-to-learn.html | largo (68) | Easiest Languages to Learn for English Speakers (FSI | LinguaTurb |

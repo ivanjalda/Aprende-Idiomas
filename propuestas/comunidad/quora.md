@@ -1,20 +1,8 @@
 # Preguntas de Quora
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Leer las normas de cada espacio; respuesta útil primero, enlace después.
-
-## cómo aprender idiomas
-Buscar: https://www.quora.com/search?q=c%C3%B3mo+aprender+idiomas
-Respuesta: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta. … Más detalle en https://linguaturbo.com/turco.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
-
-## examen TOEFL 2026
-Buscar: https://www.quora.com/search?q=examen+TOEFL+2026
-Respuesta: Gratis para siempre: test con reloj, entrenador con repaso inteligente, verbos y frases clave con audio y resúmenes de exámenes oficiales. Sin tarjeta. … Más detalle en https://linguaturbo.com/guias/toefl-ibt.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
-
-## IELTS preparación
-Buscar: https://www.quora.com/search?q=IELTS+preparaci%C3%B3n
-Respuesta: Gratis para siempre: test con reloj, entrenador con repaso inteligente, verbos y frases clave con audio y resúmenes de exámenes oficiales. Sin tarjeta. … Más detalle en https://linguaturbo.com/guias/ielts-academic.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
 
 ## examen DELE
 Buscar: https://www.quora.com/search?q=examen+DELE
@@ -23,3 +11,15 @@ Respuesta: Gratis para siempre: test con reloj, entrenador con repaso inteligent
 ## frases más usadas en inglés
 Buscar: https://www.quora.com/search?q=frases+m%C3%A1s+usadas+en+ingl%C3%A9s
 Respuesta: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta. … Más detalle en https://linguaturbo.com/ingles.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
+
+## aprender francés desde cero
+Buscar: https://www.quora.com/search?q=aprender+franc%C3%A9s+desde+cero
+Respuesta: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta. … Más detalle en https://linguaturbo.com/frances.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
+
+## aprender alemán para principiantes
+Buscar: https://www.quora.com/search?q=aprender+alem%C3%A1n+para+principiantes
+Respuesta: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta. … Más detalle en https://linguaturbo.com/aleman.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).
+
+## aprender japonés
+Buscar: https://www.quora.com/search?q=aprender+japon%C3%A9s
+Respuesta: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta. … Más detalle en https://linguaturbo.com/japones.html?utm_source=quora&utm_medium=social&utm_campaign=respuesta (aviso: soy de LinguaTurbo).

@@ -1,10 +1,10 @@
 # Hreflang x-default
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Páginas con hreflang: 403; sin x-default: 402
+Páginas con hreflang: 499; sin x-default: 498
 
 - aleman.html
 - arabe.html
@@ -13,44 +13,72 @@ Páginas con hreflang: 403; sin x-default: 402
 - espanol.html
 - frances.html
 - griego.html
+- guias/actfl-opi-opic.html
+- guias/ap-chinese-language-and-culture.html
 - guias/ap-french-language-and-culture.html
 - guias/ap-german-language-and-culture.html
 - guias/ap-italian-language-and-culture.html
+- guias/ap-japanese-language-and-culture.html
 - guias/ap-spanish-language-and-culture.html
+- guias/cambridge-b1-preliminary.html
 - guias/cambridge-b2-first.html
 - guias/cambridge-c1-advanced.html
+- guias/cambridge-c2-proficiency.html
 - guias/celpe-bras.html
 - guias/cils-uno-b1.html
 - guias/como-aprender-idiomas.html
+- guias/comparar/ap-french-language-and-culture-vs-dalf-c1.html
+- guias/comparar/ap-spanish-language-and-culture-vs-actfl-opi-opic.html
+- guias/comparar/cambridge-b1-preliminary-vs-cambridge-c2-proficiency.html
+- guias/comparar/cambridge-b2-first-vs-cambridge-b1-preliminary.html
 - guias/comparar/cambridge-b2-first-vs-cambridge-c1-advanced.html
+- guias/comparar/cambridge-b2-first-vs-cambridge-c2-proficiency.html
 - guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html
 - guias/comparar/cambridge-b2-first-vs-ielts-academic.html
 - guias/comparar/cambridge-b2-first-vs-toefl-ibt.html
+- guias/comparar/cambridge-c1-advanced-vs-cambridge-b1-preliminary.html
+- guias/comparar/cambridge-c1-advanced-vs-cambridge-c2-proficiency.html
 - guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html
 - guias/comparar/cambridge-c1-advanced-vs-ielts-academic.html
 - guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html
 - guias/comparar/cils-uno-b1-vs-ap-italian-language-and-culture.html
+- guias/comparar/dele-b2-vs-actfl-opi-opic.html
 - guias/comparar/dele-b2-vs-ap-spanish-language-and-culture.html
 - guias/comparar/dele-b2-vs-siele-global.html
 - guias/comparar/delf-b2-vs-ap-french-language-and-culture.html
+- guias/comparar/delf-b2-vs-dalf-c1.html
+- guias/comparar/duolingo-english-test-vs-cambridge-b1-preliminary.html
+- guias/comparar/duolingo-english-test-vs-cambridge-c2-proficiency.html
+- guias/comparar/eoi-certificado-vs-actfl-opi-opic.html
 - guias/comparar/eoi-certificado-vs-ap-spanish-language-and-culture.html
 - guias/comparar/eoi-certificado-vs-dele-b2.html
 - guias/comparar/eoi-certificado-vs-siele-global.html
 - guias/comparar/goethe-b1-vs-ap-german-language-and-culture.html
+- guias/comparar/hsk-4-hsk30-vs-ap-chinese-language-and-culture.html
+- guias/comparar/ielts-academic-vs-cambridge-b1-preliminary.html
+- guias/comparar/ielts-academic-vs-cambridge-c2-proficiency.html
 - guias/comparar/ielts-academic-vs-duolingo-english-test.html
 - guias/comparar/index.html
+- guias/comparar/jlpt-n3-vs-ap-japanese-language-and-culture.html
+- guias/comparar/siele-global-vs-actfl-opi-opic.html
 - guias/comparar/siele-global-vs-ap-spanish-language-and-culture.html
+- guias/comparar/toefl-ibt-vs-cambridge-b1-preliminary.html
+- guias/comparar/toefl-ibt-vs-cambridge-c2-proficiency.html
 - guias/comparar/toefl-ibt-vs-duolingo-english-test.html
+- guias/dalf-c1.html
 - guias/decir/como-se-dice-adios-en-frances.html
 - guias/decir/como-se-dice-adios-en-italiano.html
+- guias/decir/como-se-dice-adios-formal-en-aleman.html
 - guias/decir/como-se-dice-adios-informal-en-aleman.html
 - guias/decir/como-se-dice-buenas-noches-en-portugues.html
 - guias/decir/como-se-dice-buenas-noches-saludo-en-japones.html
 - guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-frances.html
 - guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-italiano.html
+- guias/decir/como-se-dice-buenas-tardes-en-griego.html
 - guias/decir/como-se-dice-buenas-tardes-en-portugues.html
 - guias/decir/como-se-dice-buenos-dias-buenas-tardes-en-aleman.html
 - guias/decir/como-se-dice-buenos-dias-en-aleman.html
+- guias/decir/como-se-dice-buenos-dias-en-arabe-estandar-moderno.html
 - guias/decir/como-se-dice-buenos-dias-en-chino-mandarin.html
 - guias/decir/como-se-dice-buenos-dias-en-griego.html
 - guias/decir/como-se-dice-buenos-dias-en-italiano.html
@@ -65,7 +93,10 @@ Páginas con hreflang: 403; sin x-default: 402
 - guias/decir/como-se-dice-gracias-en-chino-mandarin.html
 - guias/decir/como-se-dice-gracias-en-coreano.html
 - guias/decir/como-se-dice-gracias-en-hindi.html
+- guias/decir/como-se-dice-gracias-en-ruso.html
 - guias/decir/como-se-dice-gracias-en-turco.html
+- guias/decir/como-se-dice-hasta-luego-en-italiano.html
+- guias/decir/como-se-dice-hasta-pronto-en-frances.html
 - guias/decir/como-se-dice-hola-adios-en-hindi.html
 - guias/decir/como-se-dice-hola-adios-formal-o-a-varios-en-griego.html
 - guias/decir/como-se-dice-hola-adios-informal-en-griego.html
@@ -75,34 +106,3 @@ Páginas con hreflang: 403; sin x-default: 402
 - guias/decir/como-se-dice-hola-en-arabe-estandar-moderno.html
 - guias/decir/como-se-dice-hola-en-chino-mandarin.html
 - guias/decir/como-se-dice-hola-en-coreano.html
-- guias/decir/como-se-dice-hola-en-neerlandes.html
-- guias/decir/como-se-dice-hola-en-portugues.html
-- guias/decir/como-se-dice-hola-en-turco.html
-- guias/decir/como-se-dice-hola-formal-en-ruso.html
-- guias/decir/como-se-dice-hola-informal-en-frances.html
-- guias/decir/como-se-dice-hola-informal-en-ruso.html
-- guias/decir/como-se-dice-hola-la-paz-sea-con-vosotros-en-arabe-estandar-moderno.html
-- guias/decir/como-se-dice-lo-siento-formal-en-coreano.html
-- guias/decir/como-se-dice-muchas-gracias-en-japones.html
-- guias/decir/como-se-dice-muchas-gracias-en-neerlandes.html
-- guias/decir/como-se-dice-perdon-menos-formal-en-coreano.html
-- guias/decir/como-se-dice-respuesta-al-saludo-en-arabe-estandar-moderno.html
-- guias/decir/index.html
-- guias/dele-b2.html
-- guias/delf-b2.html
-- guias/duolingo-english-test.html
-- guias/eoi-certificado.html
-- guias/estructuras/a-es-b-en-chino-mandarin.html
-- guias/estructuras/a-es-b-en-coreano.html
-- guias/estructuras/a-es-b-en-japones.html
-- guias/estructuras/c-e-ci-sono-en-italiano.html
-- guias/estructuras/eu-quero-infinitivo-sustantivo-en-portugues.html
-- guias/estructuras/eu-sou-origen-profesion-en-portugues.html
-- guias/estructuras/hay-no-hay-tengo-no-tengo-n-en-coreano.html
-- guias/estructuras/ich-mochte-akkusativ-infinitiv-en-aleman.html
-- guias/estructuras/index.html
-- guias/estructuras/infinitivo-en-ruso.html
-- guias/estructuras/je-vais-infinitif-en-frances.html
-- guias/estructuras/je-voudrais-nom-infinitif-en-frances.html
-- guias/estructuras/modalverb-infinitiv-al-final-en-aleman.html
-- guias/estructuras/necesito-quiero-literalmente-a-mi-en-hindi.html

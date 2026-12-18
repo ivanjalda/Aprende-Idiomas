@@ -1,12 +1,12 @@
 # Nota de prensa
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 **🇩🇪 Aprende Alemán rápido y gratis**
 
-LinguaTurbo publica 🇩🇪 aprende alemán rápido y gratis (2026-12-17). Alemán desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (Goethe-Zertifikat, TestDaF, telc Deutsch).
+LinguaTurbo publica 🇩🇪 aprende alemán rápido y gratis (2026-12-18). Alemán desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (Goethe-Zertifikat, TestDaF, telc Deutsch).
 
 Más: https://linguaturbo.com/aleman.html
 Contacto de prensa: info@linguaturbo.com

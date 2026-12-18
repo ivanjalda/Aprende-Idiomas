@@ -1,7 +1,13 @@
 {
  "faltan": [
+  "guias/cambridge-b1-preliminary.html",
+  "guias/cambridge-c2-proficiency.html",
+  "guias/dalf-c1.html",
+  "guides/cambridge-b1-preliminary.html",
+  "guides/cambridge-c2-proficiency.html",
+  "guides/dalf-c1.html",
   "mapa-web.html"
  ],
  "sobran": [],
- "total": 428
+ "total": 524
 }

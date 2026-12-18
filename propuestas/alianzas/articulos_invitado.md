@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «ter en portugués: significado, ejemplos y pronunciación» → enlazar a https://linguaturbo.com/guias/verbos/tener-en-portugues.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «estar en portugués: significado, ejemplos y pronunciación» → enlazar a https://linguaturbo.com/guias/verbos/estar-en-portugues.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Mapa del sitio · Site map» → enlazar a https://linguaturbo.com/mapa-web.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Cómo aprender idiomas» → enlazar a https://linguaturbo.com/guias/como-aprender-idiomas.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «How to learn a language» → enlazar a https://linguaturbo.com/guides/how-to-learn-a-language.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Preparación del AP Japanese Language and Culture: guía completa» → enlazar a https://linguaturbo.com/guias/ap-japanese-language-and-culture.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «🇩🇪 Aprende Alemán rápido y gratis» → enlazar a https://linguaturbo.com/aleman.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Preparación del AP French Language and Culture: guía completa» → enlazar a https://linguaturbo.com/guias/ap-french-language-and-culture.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «🇫🇷 Aprende Francés rápido y gratis» → enlazar a https://linguaturbo.com/frances.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «🇪🇸 Aprende Español rápido y gratis» → enlazar a https://linguaturbo.com/espanol.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: aprender inglés rápido](https://www.google.com/search?q=%22escribe+para+nosotros%22+aprender+ingl%C3%A9s+r%C3%A1pido)

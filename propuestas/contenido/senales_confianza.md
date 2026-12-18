@@ -1,10 +1,11 @@
 # Señales de confianza del contenido
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-17
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 - guias/cils-uno-b1.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guias/dalf-c1.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - guias/delf-b2.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - guias/duolingo-english-test.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - guias/goethe-b1.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
@@ -12,6 +13,7 @@
 - guias/jlpt-n3.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - guias/topik-ii.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - guides/cils-uno-b1.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
+- guides/dalf-c1.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - guides/delf-b2.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - guides/duolingo-english-test.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - guides/goethe-b1.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
@@ -33,7 +35,6 @@
 - guides/learn-spanish.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - guides/learn-turkish.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - guides/topik-ii.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
-- index.html (1/4): sin fecha en datos estructurados; sin enlace a fuente oficial; sin aviso legal o descargo
 - mapa-web.html (1/4): sin fecha en datos estructurados; sin autor u organización; sin enlace a fuente oficial
 - aleman.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - arabe.html (2/4): sin fecha en datos estructurados; sin autor u organización
@@ -43,12 +44,17 @@
 - espanol.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - frances.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - griego.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/actfl-opi-opic.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/ap-chinese-language-and-culture.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/ap-french-language-and-culture.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/ap-german-language-and-culture.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/ap-italian-language-and-culture.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/ap-japanese-language-and-culture.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/ap-spanish-language-and-culture.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/cambridge-b1-preliminary.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/cambridge-b2-first.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/cambridge-c1-advanced.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guias/cambridge-c2-proficiency.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/celpe-bras.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/decir/index.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
 - guias/dele-b2.html (2/4): sin fecha en datos estructurados; sin autor u organización
@@ -57,10 +63,4 @@
 - guias/index.html (2/4): sin fecha en datos estructurados; sin enlace a fuente oficial
 - guias/siele-global.html (2/4): sin fecha en datos estructurados; sin autor u organización
 - guias/toefl-ibt.html (2/4): sin fecha en datos estructurados; sin autor u organización
-- guides/ap-french-language-and-culture.html (2/4): sin fecha en datos estructurados; sin autor u organización
-- guides/ap-german-language-and-culture.html (2/4): sin fecha en datos estructurados; sin autor u organización
-- guides/ap-italian-language-and-culture.html (2/4): sin fecha en datos estructurados; sin autor u organización
-- guides/ap-spanish-language-and-culture.html (2/4): sin fecha en datos estructurados; sin autor u organización
-- guides/cambridge-b2-first.html (2/4): sin fecha en datos estructurados; sin autor u organización
-- guides/cambridge-c1-advanced.html (2/4): sin fecha en datos estructurados; sin autor u organización
-- guides/celpe-bras.html (2/4): sin fecha en datos estructurados; sin autor u organización
+- guides/actfl-opi-opic.html (2/4): sin fecha en datos estructurados; sin autor u organización

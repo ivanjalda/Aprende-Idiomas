@@ -1,7 +1,7 @@
 # Informe diario al director · LinguaTurbo
 
 — Equipo Babel, LinguaTurbo (reporta a ALTAIR)
-Fecha: 2026-12-17 · Para: ALTAIR
+Fecha: 2026-12-18 · Para: ALTAIR
 
 **Motores en servicio: 209** (existentes 70 + nuevos 139; de ventas 90) · meta 150
 
@@ -13,10 +13,10 @@ Fecha: 2026-12-17 · Para: ALTAIR
 ## 2. Las 5 acciones principales para ALTAIR
 
 1. [VENTAS] 4 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
-2. 1 automatizaciones fallan a menudo: Motores extra.
-3. [VENTAS] Reescribir 53 títulos (propuestas en propuestas/titulos_ctr.md).
-4. [VENTAS] 71 países sin página propia (lista en propuestas/seo/paginas_pais.md).
-5. [VENTAS] 40 búsquedas de cola larga sin página hoy (propuestas/seo/cola_larga.md).
+2. [VENTAS] Reescribir 64 títulos (propuestas en propuestas/titulos_ctr.md).
+3. [VENTAS] 71 países sin página propia (lista en propuestas/seo/paginas_pais.md).
+4. [VENTAS] 40 búsquedas de cola larga sin página hoy (propuestas/seo/cola_larga.md).
+5. [VENTAS] 3 botones de conversión con texto flojo (propuestas/cro/texto_botones.md).
 
 ## 3. Lo que necesita al dueño
 
@@ -27,7 +27,7 @@ Fecha: 2026-12-17 · Para: ALTAIR
 ## 4. Estado de los motores nuevos
 
 - Ejecutados hoy: 134 · bien: 132 · con aviso: 2 · con error: 0
-- Con aviso: i25_anual_vs_mensual, i36_calidad_borradores
+- Con aviso: i36_calidad_borradores, i25_anual_vs_mensual
 - Cambios aplicados hoy en la web (seguros, sin tocar precios ni pagos): 31
   - aleman.html: og:site_name para Rich Pins
   - arabe.html: og:site_name para Rich Pins
@@ -38,7 +38,7 @@ Fecha: 2026-12-17 · Para: ALTAIR
 
 ## 5. Autoaprendizaje
 
-- Nota media de utilidad: 67/100 · peores: v03_faq_schema, v15_embudo_mapa, v23_prueba_social
+- Nota media de utilidad: 68/100 · peores: v03_faq_schema, v15_embudo_mapa, v23_prueba_social
 - Evolución: 14 propuestas (ver `propuestas/EVOLUCION.md`)
 
 — Equipo Babel, LinguaTurbo (reporta a ALTAIR)

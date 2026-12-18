@@ -13,20 +13,20 @@
    "cifras": [],
    "f": "propuestas/comunidad/foros.md",
    "promesas": [],
-   "puntos": 38,
-   "repeticiones": 10
+   "puntos": 31,
+   "repeticiones": 14
   },
   {
    "cifras": [],
    "f": "propuestas/comunidad/quora.md",
    "promesas": [],
-   "puntos": 30,
+   "puntos": 26,
    "repeticiones": 7
   },
   {
    "cifras": [
-    "33 %",
-    "33 %",
+    "40 %",
+    "40 %",
     "40 %"
    ],
    "f": "propuestas/contenido/examenes_sin_guia.md",
@@ -53,7 +53,14 @@
    "f": "propuestas/cro/siguiente_paso.md",
    "promesas": [],
    "puntos": 28,
-   "repeticiones": 22
+   "repeticiones": 25
+  },
+  {
+   "cifras": [],
+   "f": "propuestas/email/bienvenida.md",
+   "promesas": [],
+   "puntos": 25,
+   "repeticiones": 9
   },
   {
    "cifras": [
@@ -213,6 +220,28 @@
    "cifras": [
     "100%"
    ],
+   "f": "propuestas/landings/comparar-es-fr-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-es-fr-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
    "f": "propuestas/landings/comparar-es-hi-en.html",
    "promesas": [
     "100%"
@@ -225,6 +254,28 @@
     "100%"
    ],
    "f": "propuestas/landings/comparar-es-hi-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-es-pt-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-es-pt-es.html",
    "promesas": [
     "100%"
    ],
@@ -489,6 +540,28 @@
     "100%"
    ],
    "f": "propuestas/landings/falsos-amigos-en-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/falsos-amigos-es-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/falsos-amigos-es-es.html",
    "promesas": [
     "100%"
    ],
@@ -1126,6 +1199,28 @@
    "cifras": [
     "100%"
    ],
+   "f": "propuestas/landings/plan-es-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/plan-es-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
    "f": "propuestas/landings/plan-fr-en.html",
    "promesas": [
     "100%"
@@ -1346,6 +1441,28 @@
    "cifras": [
     "100%"
    ],
+   "f": "propuestas/landings/que-examen-de-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/que-examen-de-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
    "f": "propuestas/landings/que-examen-en-en.html",
    "promesas": [
     "100%"
@@ -1387,11 +1504,55 @@
    "repeticiones": 0
   },
   {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/que-examen-fr-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/que-examen-fr-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/que-examen-it-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/que-examen-it-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
    "cifras": [],
    "f": "propuestas/marketplace/fichas.md",
    "promesas": [],
-   "puntos": 33,
-   "repeticiones": 24
+   "puntos": 35,
+   "repeticiones": 28
   },
   {
    "cifras": [],
@@ -1399,15 +1560,8 @@
    "promesas": [],
    "puntos": 48,
    "repeticiones": 27
-  },
-  {
-   "cifras": [],
-   "f": "propuestas/seo/clusters.md",
-   "promesas": [],
-   "puntos": 25,
-   "repeticiones": 5
   }
  ],
- "fecha": "2026-12-17",
- "revisados": 213
+ "fecha": "2026-12-18",
+ "revisados": 227
 }

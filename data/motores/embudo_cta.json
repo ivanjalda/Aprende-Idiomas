@@ -1,7 +1,7 @@
 {
  "motor": "embudo_cta",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 00:22 UTC",
+ "generado": "2026-12-18 07:25 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,10 +9,10 @@
   "valor": 100.0
  },
  "detalle": {
-  "paginas": 432,
-  "con_llamada_antes": 293,
-  "pct_antes": 67.8,
-  "con_llamada_despues": 432,
+  "paginas": 442,
+  "con_llamada_antes": 303,
+  "pct_antes": 68.6,
+  "con_llamada_despues": 442,
   "bloques_anadidos": 2,
   "bloques_actualizados": 0,
   "sin_estructura": [],

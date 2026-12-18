@@ -1,25 +1,29 @@
 {
  "motor": "comparativas_examenes",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 00:22 UTC",
+ "generado": "2026-12-18 07:25 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "comparativas_totales",
-  "valor": 21
+  "valor": 25
  },
  "detalle": {
-  "paginas_html": 42,
+  "paginas_html": 50,
   "nuevas": [
-   "guides/compare/jlpt-n3-vs-ap-japanese-language-and-culture.html",
-   "guias/comparar/jlpt-n3-vs-ap-japanese-language-and-culture.html",
-   "guides/compare/hsk-4-hsk30-vs-ap-chinese-language-and-culture.html",
-   "guias/comparar/hsk-4-hsk30-vs-ap-chinese-language-and-culture.html"
+   "guides/compare/eoi-certificado-vs-actfl-opi-opic.html",
+   "guias/comparar/eoi-certificado-vs-actfl-opi-opic.html",
+   "guides/compare/dele-b2-vs-actfl-opi-opic.html",
+   "guias/comparar/dele-b2-vs-actfl-opi-opic.html",
+   "guides/compare/siele-global-vs-actfl-opi-opic.html",
+   "guias/comparar/siele-global-vs-actfl-opi-opic.html",
+   "guides/compare/ap-spanish-language-and-culture-vs-actfl-opi-opic.html",
+   "guias/comparar/ap-spanish-language-and-culture-vs-actfl-opi-opic.html"
   ],
-  "nuevas_en_esta_ejecucion": 4,
-  "ya_existian": 37,
+  "nuevas_en_esta_ejecucion": 8,
+  "ya_existian": 41,
   "regla": "solo entre exámenes del mismo idioma de examenes_resumen.json; ielts-vs-toefl ya existía y no se duplica",
-  "anadidas_al_sitemap": 0,
+  "anadidas_al_sitemap": 8,
   "comparativas": [
    {
     "a": "cambridge-b2-first",
@@ -126,6 +130,14 @@
     "origen": "comparativas_examenes"
    },
    {
+    "a": "eoi-certificado",
+    "b": "actfl-opi-opic",
+    "idioma": "es",
+    "en": "guides/compare/eoi-certificado-vs-actfl-opi-opic.html",
+    "es": "guias/comparar/eoi-certificado-vs-actfl-opi-opic.html",
+    "origen": "comparativas_examenes"
+   },
+   {
     "a": "dele-b2",
     "b": "siele-global",
     "idioma": "es",
@@ -142,11 +154,35 @@
     "origen": "comparativas_examenes"
    },
    {
+    "a": "dele-b2",
+    "b": "actfl-opi-opic",
+    "idioma": "es",
+    "en": "guides/compare/dele-b2-vs-actfl-opi-opic.html",
+    "es": "guias/comparar/dele-b2-vs-actfl-opi-opic.html",
+    "origen": "comparativas_examenes"
+   },
+   {
     "a": "siele-global",
     "b": "ap-spanish-language-and-culture",
     "idioma": "es",
     "en": "guides/compare/siele-global-vs-ap-spanish-language-and-culture.html",
     "es": "guias/comparar/siele-global-vs-ap-spanish-language-and-culture.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "siele-global",
+    "b": "actfl-opi-opic",
+    "idioma": "es",
+    "en": "guides/compare/siele-global-vs-actfl-opi-opic.html",
+    "es": "guias/comparar/siele-global-vs-actfl-opi-opic.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "ap-spanish-language-and-culture",
+    "b": "actfl-opi-opic",
+    "idioma": "es",
+    "en": "guides/compare/ap-spanish-language-and-culture-vs-actfl-opi-opic.html",
+    "es": "guias/comparar/ap-spanish-language-and-culture-vs-actfl-opi-opic.html",
     "origen": "comparativas_examenes"
    },
    {

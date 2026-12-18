@@ -1,30 +1,72 @@
 {
  "motor": "comparativas_examenes",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 07:25 UTC",
+ "generado": "2026-12-18 08:50 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "comparativas_totales",
-  "valor": 25
+  "valor": 30
  },
  "detalle": {
-  "paginas_html": 50,
+  "paginas_html": 60,
   "nuevas": [
-   "guides/compare/eoi-certificado-vs-actfl-opi-opic.html",
-   "guias/comparar/eoi-certificado-vs-actfl-opi-opic.html",
-   "guides/compare/dele-b2-vs-actfl-opi-opic.html",
-   "guias/comparar/dele-b2-vs-actfl-opi-opic.html",
-   "guides/compare/siele-global-vs-actfl-opi-opic.html",
-   "guias/comparar/siele-global-vs-actfl-opi-opic.html",
-   "guides/compare/ap-spanish-language-and-culture-vs-actfl-opi-opic.html",
-   "guias/comparar/ap-spanish-language-and-culture-vs-actfl-opi-opic.html"
+   "guides/compare/cambridge-b1-preliminary-vs-cambridge-b2-first.html",
+   "guias/comparar/cambridge-b1-preliminary-vs-cambridge-b2-first.html",
+   "guides/compare/cambridge-b1-preliminary-vs-cambridge-c1-advanced.html",
+   "guias/comparar/cambridge-b1-preliminary-vs-cambridge-c1-advanced.html",
+   "guides/compare/cambridge-b1-preliminary-vs-ielts-academic.html",
+   "guias/comparar/cambridge-b1-preliminary-vs-ielts-academic.html",
+   "guides/compare/cambridge-b1-preliminary-vs-toefl-ibt.html",
+   "guias/comparar/cambridge-b1-preliminary-vs-toefl-ibt.html",
+   "guides/compare/cambridge-b1-preliminary-vs-duolingo-english-test.html",
+   "guias/comparar/cambridge-b1-preliminary-vs-duolingo-english-test.html"
   ],
-  "nuevas_en_esta_ejecucion": 8,
-  "ya_existian": 41,
+  "nuevas_en_esta_ejecucion": 10,
+  "ya_existian": 49,
   "regla": "solo entre exámenes del mismo idioma de examenes_resumen.json; ielts-vs-toefl ya existía y no se duplica",
-  "anadidas_al_sitemap": 8,
+  "anadidas_al_sitemap": 10,
   "comparativas": [
+   {
+    "a": "cambridge-b1-preliminary",
+    "b": "cambridge-b2-first",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-b1-preliminary-vs-cambridge-b2-first.html",
+    "es": "guias/comparar/cambridge-b1-preliminary-vs-cambridge-b2-first.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-b1-preliminary",
+    "b": "cambridge-c1-advanced",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-b1-preliminary-vs-cambridge-c1-advanced.html",
+    "es": "guias/comparar/cambridge-b1-preliminary-vs-cambridge-c1-advanced.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-b1-preliminary",
+    "b": "ielts-academic",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-b1-preliminary-vs-ielts-academic.html",
+    "es": "guias/comparar/cambridge-b1-preliminary-vs-ielts-academic.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-b1-preliminary",
+    "b": "toefl-ibt",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-b1-preliminary-vs-toefl-ibt.html",
+    "es": "guias/comparar/cambridge-b1-preliminary-vs-toefl-ibt.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-b1-preliminary",
+    "b": "duolingo-english-test",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-b1-preliminary-vs-duolingo-english-test.html",
+    "es": "guias/comparar/cambridge-b1-preliminary-vs-duolingo-english-test.html",
+    "origen": "comparativas_examenes"
+   },
    {
     "a": "cambridge-b2-first",
     "b": "cambridge-c1-advanced",

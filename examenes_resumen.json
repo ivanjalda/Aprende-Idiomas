@@ -2596,6 +2596,232 @@
    },
    "verificado": true,
    "fuente": "https://www.actfl.org/uploads/files/general/OPI_Familiarization_Guide_2024_FINAL.pdf"
+  },
+  {
+   "id": "cambridge-b1-preliminary",
+   "idioma": "en",
+   "nombre": "B1 Preliminary (PET)",
+   "organismo": "Cambridge University Press & Assessment",
+   "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/",
+   "nivel": "B1",
+   "region": [
+    "ES",
+    "INT"
+   ],
+   "duracion_min": 132,
+   "puntuacion": {
+    "es": "Escala Cambridge English: 160–170 = nota A (certificado B2), 140–159 = notas B y C (certificado B1), 120–139 = certificado de nivel A2. Cada destreza vale un 25 %.",
+    "en": "Cambridge English Scale: 160–170 = grade A (B2 certificate), 140–159 = grades B and C (B1 certificate), 120–139 = Level A2 certificate. Each skill is worth 25%."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Reading",
+      "en": "Reading"
+     },
+     "peso": 25,
+     "minutos": 45,
+     "tareas": {
+      "es": "6 partes, 32 preguntas: avisos y mensajes reales, emparejar descripciones con textos, texto largo con opción múltiple, texto con frases quitadas, huecos con opciones y huecos abiertos.",
+      "en": "6 parts, 32 questions: real-world notices and messages, matching descriptions to texts, a longer text with multiple choice, gapped text, multiple-choice cloze and open cloze."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Writing",
+      "en": "Writing"
+     },
+     "peso": 25,
+     "minutos": 45,
+     "tareas": {
+      "es": "2 partes de unas 100 palabras: un email de respuesta con las notas dadas y un artículo o una historia a elegir.",
+      "en": "2 parts of about 100 words: a reply email using the notes given and a choice of an article or a story."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Listening",
+      "en": "Listening"
+     },
+     "peso": 25,
+     "minutos": 30,
+     "tareas": {
+      "es": "4 partes, 25 preguntas (incluye 6 min para pasar respuestas): elegir la imagen correcta, idea general de diálogos, completar huecos y entrevista con opción múltiple. Cada audio se oye dos veces.",
+      "en": "4 parts, 25 questions (includes 6 min transfer time): choose the right picture, gist of dialogues, gap fill and an interview with multiple choice. Each recording is heard twice."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Speaking",
+      "en": "Speaking"
+     },
+     "peso": 25,
+     "minutos": 12,
+     "tareas": {
+      "es": "4 partes en pareja (10–12 min; 15–17 si sois tres): entrevista, describir una foto 1 min, debate para llegar a un acuerdo y conversación general.",
+      "en": "4 parts in pairs (10–12 min; 15–17 for groups of three): interview, describing a photo for 1 min, a discussion to reach agreement and a general conversation."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Acreditar un B1 para estudios, oposiciones y trabajo en España; paso previo al B2 First.",
+    "en": "Proving B1 for studies, public-sector exams and work, especially in Spain; the step before B2 First."
+   },
+   "consejos": {
+    "es": [
+     "En Writing Parte 1 contesta las 4 notas del email: si falta una, pierdes puntos de contenido.",
+     "Respeta las unas 100 palabras: más no da más nota.",
+     "En Speaking Parte 2 describe la foto entera durante el minuto: personas, lugar, acciones y lo que crees que pasa.",
+     "En Listening usa la segunda escucha para confirmar."
+    ],
+    "en": [
+     "In Writing Part 1 answer all 4 notes in the email: missing one costs content marks.",
+     "Keep to about 100 words: writing more does not score more.",
+     "In Speaking Part 2 describe the whole photo for the full minute: people, place, actions and what you think is happening.",
+     "In Listening use the second play to confirm."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Olvidar alguna de las notas del email de Writing.",
+     "No transferir bien las respuestas de Listening en los 6 minutos finales (en papel).",
+     "Contestar con una sola palabra en la entrevista de Speaking."
+    ],
+    "en": [
+     "Forgetting one of the notes in the Writing email.",
+     "Not transferring Listening answers correctly in the final 6 minutes (paper-based).",
+     "Giving one-word answers in the Speaking interview."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: examen modelo completo y lista de errores.",
+     "Semana 2: Reading Partes 5 y 6 a diario y 3 emails corregidos.",
+     "Semana 3: Listening cronometrado y Speaking grabado describiendo fotos.",
+     "Semana 4: 2 simulacros completos y repaso final."
+    ],
+    "en": [
+     "Week 1: full sample test and error list.",
+     "Week 2: daily Reading Parts 5 and 6 and 3 corrected emails.",
+     "Week 3: timed Listening and recorded Speaking describing photos.",
+     "Week 4: 2 full mock exams and a final review."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/format"
+  },
+  {
+   "id": "cambridge-c2-proficiency",
+   "idioma": "en",
+   "nombre": "C2 Proficiency (CPE)",
+   "organismo": "Cambridge University Press & Assessment",
+   "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/",
+   "nivel": "C2",
+   "region": [
+    "ES",
+    "INT"
+   ],
+   "duracion_min": 236,
+   "puntuacion": {
+    "es": "Escala Cambridge English: 220–230 = nota A, 213–219 = nota B, 200–212 = nota C (certificado C2); 180–199 = certificado de nivel C1. La nota global es la media de 5 puntuaciones: Reading, Use of English, Writing, Listening y Speaking.",
+    "en": "Cambridge English Scale: 220–230 = grade A, 213–219 = grade B, 200–212 = grade C (C2 certificate); 180–199 = Level C1 certificate. The overall score is the average of 5 scores: Reading, Use of English, Writing, Listening and Speaking."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Reading and Use of English",
+      "en": "Reading and Use of English"
+     },
+     "peso": 40,
+     "minutos": 90,
+     "tareas": {
+      "es": "7 partes, 53 preguntas (unas 3.000 palabras de texto): huecos con opciones, huecos abiertos, formación de palabras, 6 transformaciones de 3–8 palabras (hasta 2 puntos), opción múltiple, texto con párrafos quitados y emparejamiento.",
+      "en": "7 parts, 53 questions (about 3,000 words of text): multiple-choice cloze, open cloze, word formation, 6 key word transformations of 3–8 words (up to 2 marks), multiple choice, gapped text and multiple matching."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Writing",
+      "en": "Writing"
+     },
+     "peso": 20,
+     "minutos": 90,
+     "tareas": {
+      "es": "2 partes: ensayo obligatorio de 240–280 palabras que resume y valora dos textos de unas 100 palabras con tu opinión, y un texto a elegir entre tres (artículo, carta, informe o reseña) de 280–320 palabras.",
+      "en": "2 parts: a compulsory 240–280-word essay summarising and evaluating two texts of about 100 words with your own view, and one task out of three (article, letter, report or review) of 280–320 words."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Listening",
+      "en": "Listening"
+     },
+     "peso": 20,
+     "minutos": 40,
+     "tareas": {
+      "es": "4 partes, 30 preguntas: tres audios cortos con opción múltiple, completar frases (1–3 palabras), conversación con opción múltiple y doble emparejamiento con cinco monólogos. Cada audio se oye dos veces.",
+      "en": "4 parts, 30 questions: three short recordings with multiple choice, sentence completion (1–3 words), a conversation with multiple choice and a double matching task with five monologues. Each recording is heard twice."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Speaking",
+      "en": "Speaking"
+     },
+     "peso": 20,
+     "minutos": 16,
+     "tareas": {
+      "es": "3 partes en pareja (16 min; 24 si sois tres): entrevista (2 min), tarea en colaboración con imágenes (4 min) y turno largo de unos 2 min por persona más debate (10 min).",
+      "en": "3 parts in pairs (16 min; 24 for groups of three): interview (2 min), collaborative task with pictures (4 min) and a long turn of about 2 min each plus discussion (10 min)."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Posgrados, doctorados y puestos profesionales o académicos muy exigentes; el nivel más alto de los exámenes de Cambridge.",
+    "en": "Postgraduate and PhD programmes and very senior professional or academic roles; Cambridge's highest-level English qualification."
+   },
+   "consejos": {
+    "es": [
+     "En Writing, la Parte 1 pide resumir Y valorar los dos textos: nombra las ideas clave de ambos y da tu opinión razonada.",
+     "Practica las transformaciones de la Parte 4 cada día: dan hasta 2 puntos cada una.",
+     "En Listening Parte 4 hay dos tareas a la vez: lee las dos listas antes de empezar el audio.",
+     "En Speaking Parte 3 habla tus 2 minutos completos y amplía con ejemplos propios."
+    ],
+    "en": [
+     "In Writing Part 1 you must summarise AND evaluate both texts: name the key points of each and give a reasoned view.",
+     "Practise Part 4 key word transformations daily: each is worth up to 2 marks.",
+     "In Listening Part 4 there are two tasks at once: read both lists before the recording starts.",
+     "In Speaking Part 3 use your full 2 minutes and expand with your own examples."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Resumir los textos de la Parte 1 de Writing sin valorarlos.",
+     "Quedarse corto o pasarse del número de palabras (240–280 y 280–320).",
+     "Contestar solo al examinador en las tareas en pareja."
+    ],
+    "en": [
+     "Summarising the Writing Part 1 texts without evaluating them.",
+     "Writing under or over the word limits (240–280 and 280–320).",
+     "Talking only to the examiner in the paired tasks."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: examen modelo completo y lista de errores; repaso de colocaciones y expresiones idiomáticas.",
+     "Semana 2: Use of English diario y 2 ensayos de la Parte 1 corregidos.",
+     "Semana 3: Reading y Listening cronometrados; Speaking grabado con un compañero.",
+     "Semana 4: 2 simulacros completos de unas 4 horas y repaso final."
+    ],
+    "en": [
+     "Week 1: full sample test and error list; review collocations and idioms.",
+     "Week 2: daily Use of English and 2 corrected Part 1 essays.",
+     "Week 3: timed Reading and Listening; recorded Speaking with a partner.",
+     "Week 4: 2 full mock exams of about 4 hours and a final review."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/format"
   }
  ]
 }

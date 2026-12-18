@@ -839,6 +839,36 @@
     "pron": "DOHN-deh ehs-TAH ehl BAH-nyoh",
     "es": "¿Dónde está el baño?",
     "en": "Where is the bathroom?"
+   },
+   {
+    "w": "¿Me puedes pasar la cuenta, por favor?",
+    "pron": "Me pwedes pasar la kwenta, por favor?",
+    "es": "Pedir la cuenta en un restaurante.",
+    "en": "Can you bring me the check, please?"
+   },
+   {
+    "w": "Voy con un poco de retraso.",
+    "pron": "Boy kon un poko de retraso.",
+    "es": "Avisar que vas tarde al trabajo o a una cita.",
+    "en": "I'm running a little late."
+   },
+   {
+    "w": "Me duele la cabeza desde ayer.",
+    "pron": "Me dwele la kabesa desde ayer.",
+    "es": "Describir un síntoma médico.",
+    "en": "My head has been hurting since yesterday."
+   },
+   {
+    "w": "¿Tienen esto en una talla más grande?",
+    "pron": "¿Tienen esto en una talla mas grande?",
+    "es": "Preguntar por ropa en una tienda.",
+    "en": "Do you have this in a larger size?"
+   },
+   {
+    "w": "¿Quedamos este viernes para tomar algo?",
+    "pron": "¿Kedamos este byernes para tomar algo?",
+    "es": "Hacer planes con amigos.",
+    "en": "Shall we meet up this Friday for a drink?"
    }
   ],
   "patterns": [

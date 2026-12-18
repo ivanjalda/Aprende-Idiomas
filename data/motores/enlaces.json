@@ -1,15 +1,15 @@
 {
  "motor": "enlaces",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 12:37 UTC",
+ "generado": "2026-12-18 14:14 UTC",
  "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "enlaces_revisados",
-  "valor": 14716
+  "valor": 16524
  },
  "detalle": {
-  "paginas": 609,
+  "paginas": 667,
   "enlaces_rotos": 135,
   "rotos": [
    {
@@ -688,6 +688,6 @@
     "busca": "que-examen-de-italiano-necesito.html"
    }
   ],
-  "externos_sin_comprobar": 1628
+  "externos_sin_comprobar": 2332
  }
 }

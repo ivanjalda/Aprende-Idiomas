@@ -1,20 +1,43 @@
 {
  "motor": "comparativas_examenes",
  "fecha": "2026-12-18",
- "generado": "2026-12-18 12:38 UTC",
+ "generado": "2026-12-18 14:13 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "comparativas_totales",
-  "valor": 25
+  "valor": 36
  },
  "detalle": {
-  "paginas_html": 50,
-  "nuevas": [],
-  "nuevas_en_esta_ejecucion": 0,
+  "paginas_html": 72,
+  "nuevas": [
+   "guides/compare/cambridge-b2-first-vs-cambridge-b1-preliminary.html",
+   "guias/comparar/cambridge-b2-first-vs-cambridge-b1-preliminary.html",
+   "guides/compare/cambridge-b2-first-vs-cambridge-c2-proficiency.html",
+   "guias/comparar/cambridge-b2-first-vs-cambridge-c2-proficiency.html",
+   "guides/compare/cambridge-c1-advanced-vs-cambridge-b1-preliminary.html",
+   "guias/comparar/cambridge-c1-advanced-vs-cambridge-b1-preliminary.html",
+   "guides/compare/cambridge-c1-advanced-vs-cambridge-c2-proficiency.html",
+   "guias/comparar/cambridge-c1-advanced-vs-cambridge-c2-proficiency.html",
+   "guides/compare/ielts-academic-vs-cambridge-b1-preliminary.html",
+   "guias/comparar/ielts-academic-vs-cambridge-b1-preliminary.html",
+   "guides/compare/ielts-academic-vs-cambridge-c2-proficiency.html",
+   "guias/comparar/ielts-academic-vs-cambridge-c2-proficiency.html",
+   "guides/compare/toefl-ibt-vs-cambridge-b1-preliminary.html",
+   "guias/comparar/toefl-ibt-vs-cambridge-b1-preliminary.html",
+   "guides/compare/toefl-ibt-vs-cambridge-c2-proficiency.html",
+   "guias/comparar/toefl-ibt-vs-cambridge-c2-proficiency.html",
+   "guides/compare/duolingo-english-test-vs-cambridge-b1-preliminary.html",
+   "guias/comparar/duolingo-english-test-vs-cambridge-b1-preliminary.html",
+   "guides/compare/duolingo-english-test-vs-cambridge-c2-proficiency.html",
+   "guias/comparar/duolingo-english-test-vs-cambridge-c2-proficiency.html",
+   "guides/compare/cambridge-b1-preliminary-vs-cambridge-c2-proficiency.html",
+   "guias/comparar/cambridge-b1-preliminary-vs-cambridge-c2-proficiency.html"
+  ],
+  "nuevas_en_esta_ejecucion": 22,
   "ya_existian": 49,
   "regla": "solo entre exámenes del mismo idioma de examenes_resumen.json; ielts-vs-toefl ya existía y no se duplica",
-  "anadidas_al_sitemap": 0,
+  "anadidas_al_sitemap": 22,
   "comparativas": [
    {
     "a": "cambridge-b2-first",
@@ -49,6 +72,22 @@
     "origen": "comparativas_examenes"
    },
    {
+    "a": "cambridge-b2-first",
+    "b": "cambridge-b1-preliminary",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-b2-first-vs-cambridge-b1-preliminary.html",
+    "es": "guias/comparar/cambridge-b2-first-vs-cambridge-b1-preliminary.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-b2-first",
+    "b": "cambridge-c2-proficiency",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-b2-first-vs-cambridge-c2-proficiency.html",
+    "es": "guias/comparar/cambridge-b2-first-vs-cambridge-c2-proficiency.html",
+    "origen": "comparativas_examenes"
+   },
+   {
     "a": "cambridge-c1-advanced",
     "b": "ielts-academic",
     "idioma": "en",
@@ -73,6 +112,22 @@
     "origen": "comparativas_examenes"
    },
    {
+    "a": "cambridge-c1-advanced",
+    "b": "cambridge-b1-preliminary",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-c1-advanced-vs-cambridge-b1-preliminary.html",
+    "es": "guias/comparar/cambridge-c1-advanced-vs-cambridge-b1-preliminary.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-c1-advanced",
+    "b": "cambridge-c2-proficiency",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-c1-advanced-vs-cambridge-c2-proficiency.html",
+    "es": "guias/comparar/cambridge-c1-advanced-vs-cambridge-c2-proficiency.html",
+    "origen": "comparativas_examenes"
+   },
+   {
     "a": "ielts-academic",
     "b": "toefl-ibt",
     "idioma": "en",
@@ -89,11 +144,67 @@
     "origen": "comparativas_examenes"
    },
    {
+    "a": "ielts-academic",
+    "b": "cambridge-b1-preliminary",
+    "idioma": "en",
+    "en": "guides/compare/ielts-academic-vs-cambridge-b1-preliminary.html",
+    "es": "guias/comparar/ielts-academic-vs-cambridge-b1-preliminary.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "ielts-academic",
+    "b": "cambridge-c2-proficiency",
+    "idioma": "en",
+    "en": "guides/compare/ielts-academic-vs-cambridge-c2-proficiency.html",
+    "es": "guias/comparar/ielts-academic-vs-cambridge-c2-proficiency.html",
+    "origen": "comparativas_examenes"
+   },
+   {
     "a": "toefl-ibt",
     "b": "duolingo-english-test",
     "idioma": "en",
     "en": "guides/compare/toefl-ibt-vs-duolingo-english-test.html",
     "es": "guias/comparar/toefl-ibt-vs-duolingo-english-test.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "toefl-ibt",
+    "b": "cambridge-b1-preliminary",
+    "idioma": "en",
+    "en": "guides/compare/toefl-ibt-vs-cambridge-b1-preliminary.html",
+    "es": "guias/comparar/toefl-ibt-vs-cambridge-b1-preliminary.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "toefl-ibt",
+    "b": "cambridge-c2-proficiency",
+    "idioma": "en",
+    "en": "guides/compare/toefl-ibt-vs-cambridge-c2-proficiency.html",
+    "es": "guias/comparar/toefl-ibt-vs-cambridge-c2-proficiency.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "duolingo-english-test",
+    "b": "cambridge-b1-preliminary",
+    "idioma": "en",
+    "en": "guides/compare/duolingo-english-test-vs-cambridge-b1-preliminary.html",
+    "es": "guias/comparar/duolingo-english-test-vs-cambridge-b1-preliminary.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "duolingo-english-test",
+    "b": "cambridge-c2-proficiency",
+    "idioma": "en",
+    "en": "guides/compare/duolingo-english-test-vs-cambridge-c2-proficiency.html",
+    "es": "guias/comparar/duolingo-english-test-vs-cambridge-c2-proficiency.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "cambridge-b1-preliminary",
+    "b": "cambridge-c2-proficiency",
+    "idioma": "en",
+    "en": "guides/compare/cambridge-b1-preliminary-vs-cambridge-c2-proficiency.html",
+    "es": "guias/comparar/cambridge-b1-preliminary-vs-cambridge-c2-proficiency.html",
     "origen": "comparativas_examenes"
    },
    {

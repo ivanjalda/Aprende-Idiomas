@@ -246,12 +246,12 @@ def paginas_idioma(langs, salida):
 
 # ---------------------------------------------------------------- páginas de examen (inglés y español)
 EN_NOMBRE = {"toefl-ibt": "TOEFL iBT (2026 format)", "eoi-certificado": "Spain's EOI Certificate (B1, B2, C1, C2)",
-             "hsk-4-hsk30": "HSK 4 (HSK 3.0 format)"}
+             "hsk-4-hsk30": "HSK 4 (HSK 3.0 format)", "actfl-opi-opic": "ACTFL OPI and OPIc"}
 EN_ORG = {"ielts-academic": "British Council, IDP IELTS and Cambridge University Press & Assessment",
           "eoi-certificado": "Spain's Official Language Schools (Escuelas Oficiales de Idiomas)",
           "siele-global": "Instituto Cervantes, UNAM, University of Salamanca and University of Buenos Aires",
           "delf-b2": "France Éducation international (French Ministry of Education)", "jlpt-n3": "Japan Foundation and JEES",
-          "topik-ii": "NIIED (National Institute for International Education, Korea)", "celpe-bras": "Inep (Brazilian Ministry of Education)"}
+          "actfl-opi-opic": "ACTFL (delivered by LTI, Language Testing International)", "topik-ii": "NIIED (National Institute for International Education, Korea)", "celpe-bras": "Inep (Brazilian Ministry of Education)"}
 
 def paginas_examen(examenes, salida):
     out = {"en": [], "es": []}

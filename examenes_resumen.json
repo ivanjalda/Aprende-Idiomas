@@ -2468,6 +2468,134 @@
    },
    "verificado": true,
    "fuente": "https://apcentral.collegeboard.org/courses/ap-japanese-language-and-culture/exam"
+  },
+  {
+   "id": "actfl-opi-opic",
+   "idioma": "es",
+   "nombre": "ACTFL OPI y OPIc",
+   "organismo": "ACTFL (administra LTI, Language Testing International)",
+   "url": "https://www.actfl.org/assessments/postsecondary-assessments/oral-proficiency-interview-computer-opic",
+   "nivel": "Novice Low – Superior",
+   "region": [
+    "US"
+   ],
+   "duracion_min": null,
+   "puntuacion": {
+    "es": "Nota de nivel de la escala ACTFL: Novice, Intermediate y Advanced (cada uno Low, Mid o High) y Superior; el OPI no llega a Distinguished. En el OPI, dos evaluadores certificados por ACTFL ponen la nota por separado y tienen que coincidir exactamente en nivel y subnivel; entonces se emite el certificado ACTFL OPI. En el OPIc se valoran función, precisión, contenido y contexto, y tipo de texto.",
+    "en": "An ACTFL proficiency rating: Novice, Intermediate and Advanced (each Low, Mid or High) and Superior; the OPI does not go up to Distinguished. In the OPI, two ACTFL-certified testers rate the interview separately and must agree exactly on major level and sublevel; then the ACTFL OPI Certificate is issued. The OPIc is rated on function, accuracy, content/context and text type."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "OPI · Introducción y calentamiento",
+      "en": "OPI · Introduction and warm-up"
+     },
+     "peso": null,
+     "minutos": null,
+     "tareas": {
+      "es": "Entrevista en directo, uno a uno, con un evaluador certificado (de media 20-30 min en total). El evaluador confirma tu identidad, lee una explicación en inglés y empieza con temas generales a un nivel cómodo para ti.",
+      "en": "Live one-on-one interview with a certified tester (20-30 minutes on average in total). The tester confirms your identity, reads a statement in English and starts with general topics at a level that feels comfortable."
+     }
+    },
+    {
+     "nombre": {
+      "es": "OPI · Comprobaciones de nivel y sondeos",
+      "en": "OPI · Level checks and probes"
+     },
+     "peso": null,
+     "minutos": null,
+     "tareas": {
+      "es": "Las comprobaciones buscan el nivel que mantienes siempre (tu suelo) y los sondeos, el nivel en el que empiezas a fallar (tu techo). Puede haber un juego de rol.",
+      "en": "Level checks find the level you can always sustain (your floor) and probes find where you start to break down (your ceiling). There may be a role play."
+     }
+    },
+    {
+     "nombre": {
+      "es": "OPI · Cierre",
+      "en": "OPI · Wind-down"
+     },
+     "peso": null,
+     "minutos": null,
+     "tareas": {
+      "es": "Últimas preguntas más fáciles para terminar con comodidad.",
+      "en": "Final, easier questions so the interview ends comfortably."
+     }
+    },
+    {
+     "nombre": {
+      "es": "OPIc · Encuesta y autoevaluación",
+      "en": "OPIc · Background survey and self-assessment"
+     },
+     "peso": null,
+     "minutos": null,
+     "tareas": {
+      "es": "Versión por ordenador (de media 20-40 min). Una encuesta sobre trabajo, estudios, casa e intereses elige los temas, y tu autoevaluación elige uno de 5 formularios: 1 (Novice Low–Intermediate Low), 2 (hasta Intermediate High), 3 (hasta Advanced Low), 4 (Intermediate High–Advanced High) y 5 (Advanced Mid–Superior).",
+      "en": "Computer version (20-40 minutes on average). A survey on work, school, home and interests sets the topics, and your self-assessment picks one of 5 forms: 1 (Novice Low–Intermediate Low), 2 (up to Intermediate High), 3 (up to Advanced Low), 4 (Intermediate High–Advanced High) and 5 (Advanced Mid–Superior)."
+     }
+    },
+    {
+     "nombre": {
+      "es": "OPIc · Preguntas de Ava",
+      "en": "OPIc · Questions from Ava"
+     },
+     "peso": null,
+     "minutos": null,
+     "tareas": {
+      "es": "Un avatar, Ava, hace de evaluador: empieza pidiéndote que te presentes y sigue con preguntas grabadas que respondes hablando. Se puede hacer cuando quieras, sin cita con un evaluador.",
+      "en": "An avatar, Ava, acts as the tester: she starts by asking you to tell her about yourself and continues with recorded prompts you answer out loud. It can be taken on demand, with no tester appointment."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Quien necesita demostrar en EE. UU. cuánto habla un idioma: instituciones educativas, organismos públicos y empresas usan las pruebas de ACTFL, y LTI es su proveedor exclusivo. El OPIc existe en árabe, chino mandarín, inglés, francés, alemán, italiano, japonés, coreano, pastún, persa, portugués, ruso, español, tagalo y vietnamita. Mira siempre qué nota y qué prueba (OPI u OPIc) te pide tu escuela, estado o empresa.",
+    "en": "Anyone who needs to prove how well they speak a language in the U.S.: academic institutions, government agencies and private companies use ACTFL assessments, and LTI is the exclusive provider. The OPIc is offered in Arabic, Mandarin Chinese, English, French, German, Italian, Japanese, Korean, Pashto, Persian Farsi, Portuguese, Russian, Spanish, Tagalog and Vietnamese. Always check which rating and which test (OPI or OPIc) your school, state or employer asks for."
+   },
+   "consejos": {
+    "es": [
+     "En el OPIc, elige con sinceridad la autoevaluación: el formulario que te toca marca el techo de nota posible (para llegar a Superior hace falta el formulario 5).",
+     "Responde con párrafos, no con frases sueltas: el tipo de texto es uno de los criterios de la nota.",
+     "Practica contar y describir en pasado, presente y futuro con detalle, y dar y defender opiniones: es lo que separa Intermediate, Advanced y Superior en las directrices de ACTFL.",
+     "Cuando el evaluador sube la dificultad (los sondeos), no te bloquees: intenta la tarea aunque te cueste; buscar tu techo es parte normal de la entrevista.",
+     "Grábate respondiendo 20-30 minutos seguidos para acostumbrarte a la duración real."
+    ],
+    "en": [
+     "On the OPIc, answer the self-assessment honestly: the form you get sets the highest possible rating (Superior needs Form 5).",
+     "Answer in paragraphs, not single sentences: text type is one of the rating criteria.",
+     "Practice narrating and describing in detail in past, present and future, and giving and supporting opinions: that is what separates Intermediate, Advanced and Superior in the ACTFL guidelines.",
+     "When the tester makes it harder (the probes), keep going and try the task: finding your ceiling is a normal part of the interview.",
+     "Record yourself answering for 20-30 minutes in a row to get used to the real length."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Elegir en el OPIc una autoevaluación demasiado baja por miedo: limita la nota máxima.",
+     "Responder «sí» o «no» y callarse: no da material para valorar tu nivel.",
+     "Recitar respuestas memorizadas: el evaluador cambia de tema y sondea por encima de tu nivel.",
+     "Preparar solo vocabulario: la nota mide lo que sabes hacer al hablar, no listas de palabras."
+    ],
+    "en": [
+     "Choosing a self-assessment that is too low on the OPIc out of fear: it caps your rating.",
+     "Answering “yes” or “no” and stopping: it gives nothing to rate.",
+     "Reciting memorized answers: the tester changes topic and probes above your level.",
+     "Studying only vocabulary: the rating measures what you can do when you speak, not word lists."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: mira qué nota te piden y si es OPI u OPIc; grábate 10 minutos presentándote y hablando de tu trabajo, estudios y aficiones.",
+     "Semana 2: cuenta historias en pasado y planes en futuro con detalle (5 cada día); escucha tus grabaciones y anota lo que falla.",
+     "Semana 3: da y defiende opiniones sobre temas de actualidad y practica un juego de rol (resolver un problema en una tienda, un hotel o una oficina).",
+     "Semana 4: dos simulacros completos de 20-30 minutos con alguien que te haga preguntas cada vez más difíciles; repasa solo tus errores repetidos."
+    ],
+    "en": [
+     "Week 1: check the rating you need and whether it is the OPI or the OPIc; record yourself for 10 minutes introducing yourself and talking about work, school and hobbies.",
+     "Week 2: tell stories in the past and plans in the future in detail (5 a day); listen back and note what goes wrong.",
+     "Week 3: give and support opinions on current topics and practice a role play (solving a problem in a store, hotel or office).",
+     "Week 4: two full 20-30 minute mock interviews with someone who keeps raising the difficulty; review only your repeated mistakes."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://www.actfl.org/uploads/files/general/OPI_Familiarization_Guide_2024_FINAL.pdf"
   }
  ]
 }

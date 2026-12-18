@@ -192,6 +192,12 @@ def pagina(ui, ruta, titulo, desc, h1, cuerpo, faqs, alterna=None, tipo="Article
 LATERAL = {}
 
 
+def pct(peso, ui):
+    """Peso en %: entero como siempre (20%); con decimales, 7.5% en inglés y 7,5% en español."""
+    t = "%g%%" % peso
+    return t.replace(".", ",") if ui == "es" else t
+
+
 def tabla(filas, cab):
     return '<table class="t"><tr>%s</tr>%s</table>' % ("".join("<th>%s</th>" % h(c) for c in cab),
                                                        "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % h(str(x or "")) for x in f) for f in filas))
@@ -283,7 +289,7 @@ def paginas_examen(examenes, salida):
                            '<a class="btn pri" href="%s%s">⏱️ Hacer el test con reloj</a> <a class="btn" href="%s#cuenta">Crear mi cuenta gratis</a> '
                            '<a class="btn" href="%s#premium">⭐ Ver Premium</a></div>') % (h(nom), app, sim, app, app)
             cuerpo += '<div class="card"><h2>%s</h2>%s</div>' % ("Exam parts and official weight" if ui == "en" else "Partes del examen y peso oficial",
-                tabla([(P(p.get("nombre")), ("%d%%" % p["peso"]) if p.get("peso") else "—", p.get("minutos") or "—", P(p.get("tareas"))) for p in partes],
+                tabla([(P(p.get("nombre")), pct(p["peso"], ui) if p.get("peso") else "—", p.get("minutos") or "—", P(p.get("tareas"))) for p in partes],
                       ["Part", "Weight", "Min", "Tasks"] if ui == "en" else ["Parte", "Peso", "Min", "Tareas"]))
             for k, tit in (("consejos", ("Tips to pass", "Consejos para aprobar")), ("errores", ("Common mistakes", "Errores típicos"))):
                 lst = (e.get(k) or {}).get(ui, [])
@@ -300,7 +306,7 @@ def paginas_examen(examenes, salida):
                 faqs.append((("How is the %s scored?" if ui == "en" else "¿Cómo se puntúa el %s?") % nom, P(e.get("puntuacion"))))
             if partes:
                 faqs.append((("What are the parts of the %s?" if ui == "en" else "¿Qué partes tiene el %s?") % nom,
-                             "; ".join("%s%s" % (P(p.get("nombre")), (" (%d%%)" % p["peso"]) if p.get("peso") else "") for p in partes) + "."))
+                             "; ".join("%s%s" % (P(p.get("nombre")), (" (%s)" % pct(p["peso"], ui)) if p.get("peso") else "") for p in partes) + "."))
             if (e.get("consejos") or {}).get(ui):
                 faqs.append((("How do I prepare for the %s?" if ui == "en" else "¿Cómo preparo el %s?") % nom, " ".join(e["consejos"][ui][:3])))
             open(os.path.join(salida, ruta), "w", encoding="utf-8").write(pagina(ui, ruta, titulo, desc, h1, cuerpo, faqs, alterna=alt, tipo="Course"))

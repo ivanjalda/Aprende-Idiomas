@@ -1,27 +1,25 @@
 {
  "motor": "comparativas_examenes",
- "fecha": "2026-12-17",
- "generado": "2026-12-17 17:25 UTC",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 00:22 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "comparativas_totales",
-  "valor": 19
+  "valor": 21
  },
  "detalle": {
-  "paginas_html": 38,
+  "paginas_html": 42,
   "nuevas": [
-   "guides/compare/delf-b2-vs-ap-french-language-and-culture.html",
-   "guias/comparar/delf-b2-vs-ap-french-language-and-culture.html",
-   "guides/compare/goethe-b1-vs-ap-german-language-and-culture.html",
-   "guias/comparar/goethe-b1-vs-ap-german-language-and-culture.html",
-   "guides/compare/cils-uno-b1-vs-ap-italian-language-and-culture.html",
-   "guias/comparar/cils-uno-b1-vs-ap-italian-language-and-culture.html"
+   "guides/compare/jlpt-n3-vs-ap-japanese-language-and-culture.html",
+   "guias/comparar/jlpt-n3-vs-ap-japanese-language-and-culture.html",
+   "guides/compare/hsk-4-hsk30-vs-ap-chinese-language-and-culture.html",
+   "guias/comparar/hsk-4-hsk30-vs-ap-chinese-language-and-culture.html"
   ],
-  "nuevas_en_esta_ejecucion": 6,
-  "ya_existian": 31,
+  "nuevas_en_esta_ejecucion": 4,
+  "ya_existian": 37,
   "regla": "solo entre exámenes del mismo idioma de examenes_resumen.json; ielts-vs-toefl ya existía y no se duplica",
-  "anadidas_al_sitemap": 6,
+  "anadidas_al_sitemap": 0,
   "comparativas": [
    {
     "a": "cambridge-b2-first",
@@ -173,6 +171,22 @@
     "idioma": "it",
     "en": "guides/compare/cils-uno-b1-vs-ap-italian-language-and-culture.html",
     "es": "guias/comparar/cils-uno-b1-vs-ap-italian-language-and-culture.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "jlpt-n3",
+    "b": "ap-japanese-language-and-culture",
+    "idioma": "ja",
+    "en": "guides/compare/jlpt-n3-vs-ap-japanese-language-and-culture.html",
+    "es": "guias/comparar/jlpt-n3-vs-ap-japanese-language-and-culture.html",
+    "origen": "comparativas_examenes"
+   },
+   {
+    "a": "hsk-4-hsk30",
+    "b": "ap-chinese-language-and-culture",
+    "idioma": "zh",
+    "en": "guides/compare/hsk-4-hsk30-vs-ap-chinese-language-and-culture.html",
+    "es": "guias/comparar/hsk-4-hsk30-vs-ap-chinese-language-and-culture.html",
     "origen": "comparativas_examenes"
    }
   ],

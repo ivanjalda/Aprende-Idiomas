@@ -591,7 +591,7 @@ def pagina_comparativa(gb, ui, a, b, ruta_pag, ruta_alt):
     def partes(e):
         out = []
         for p in e.get("partes", []):
-            out.append("%s%s" % (P(p.get("nombre")), (" (%d%%)" % p["peso"]) if p.get("peso") else ""))
+            out.append("%s%s" % (P(p.get("nombre")), (" (%s)" % ((("%g%%" % p["peso"]).replace(".", ",")) if not en else ("%g%%" % p["peso"]))) if p.get("peso") else ""))
         return ", ".join(out) or "—"
 
     def dur(e):

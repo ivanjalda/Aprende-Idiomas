@@ -2822,6 +2822,118 @@
    },
    "verificado": true,
    "fuente": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/format"
+  },
+  {
+   "id": "dalf-c1",
+   "idioma": "fr",
+   "nombre": "DALF C1",
+   "organismo": "France Éducation international (Ministerio de Educación de Francia)",
+   "url": "https://www.france-education-international.fr/en/article/dalf-c1",
+   "nivel": "C1",
+   "region": [
+    "INT"
+   ],
+   "duracion_min": 270,
+   "puntuacion": {
+    "es": "Cada prueba vale 25 puntos (100 en total). Se aprueba con 50/100 y un mínimo de 5/25 en cada prueba: menos de 5 en una prueba elimina.",
+    "en": "Each test is worth 25 points (100 in total). You pass with 50/100 and at least 5/25 in every test: below 5 in any test is eliminatory."
+   },
+   "partes": [
+    {
+     "nombre": {
+      "es": "Comprensión oral",
+      "en": "Listening"
+     },
+     "peso": 25,
+     "minutos": 40,
+     "tareas": {
+      "es": "2 ejercicios: escuchar documentos y responder preguntas (el ejercicio 1 se oye dos veces; el 2, una sola vez).",
+      "en": "2 exercises: listen to recordings and answer questions (exercise 1 is heard twice; exercise 2 only once)."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Comprensión escrita",
+      "en": "Reading"
+     },
+     "peso": 25,
+     "minutos": 50,
+     "tareas": {
+      "es": "1 ejercicio: leer documentos y responder preguntas.",
+      "en": "1 exercise: read documents and answer questions."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Expresión escrita",
+      "en": "Writing"
+     },
+     "peso": 25,
+     "minutos": 150,
+     "tareas": {
+      "es": "2 ejercicios en 2 h 30 min: una síntesis de documentos de 220–240 palabras como máximo y un texto argumentado de al menos 250 palabras.",
+      "en": "2 exercises in 2 h 30 min: a synthesis of documents of 220–240 words maximum and an argued text of at least 250 words."
+     }
+    },
+    {
+     "nombre": {
+      "es": "Expresión oral",
+      "en": "Speaking"
+     },
+     "peso": 25,
+     "minutos": 30,
+     "tareas": {
+      "es": "2 partes ante el tribunal (30 min, con 1 hora de preparación): exposición (monólogo) seguida de un intercambio en interacción.",
+      "en": "2 parts with the examiners (30 min, after 1 hour of preparation): a presentation (monologue) followed by an interactive discussion."
+     }
+    }
+   ],
+   "para_quien": {
+    "es": "Universidades francesas y francófonas (el C1 exime de la prueba de idioma en muchas), empleos y trámites que piden un francés avanzado.",
+    "en": "French and French-speaking universities (C1 exempts you from the language test at many), jobs and procedures requiring advanced French."
+   },
+   "consejos": {
+    "es": [
+     "En comprensión oral, lee las preguntas antes de cada audio: el ejercicio 2 solo se oye una vez.",
+     "En la síntesis no des tu opinión ni copies frases: reformula las ideas de los documentos y respeta 220–240 palabras.",
+     "Reparte las 2 h 30 de expresión escrita: unos 75 min para cada ejercicio.",
+     "Usa la hora de preparación del oral para ordenar una exposición con introducción, 2–3 partes y conclusión."
+    ],
+    "en": [
+     "In listening, read the questions before each recording: exercise 2 is played only once.",
+     "In the synthesis, give no opinion and do not copy sentences: rephrase the documents' ideas and keep to 220–240 words.",
+     "Split the 2 h 30 of writing: about 75 min for each exercise.",
+     "Use the hour of oral preparation to build a presentation with an introduction, 2–3 parts and a conclusion."
+    ]
+   },
+   "errores": {
+    "es": [
+     "Sacar menos de 5/25 en una prueba, que elimina aunque la suma pase de 50.",
+     "Opinar en la síntesis o pasarse de 240 palabras.",
+     "Leer las notas en el oral en lugar de exponer y dialogar con el tribunal."
+    ],
+    "en": [
+     "Scoring under 5/25 in one test, which is eliminatory even if the total is over 50.",
+     "Giving opinions in the synthesis or going over 240 words.",
+     "Reading notes aloud in the oral instead of presenting and talking with the examiners."
+    ]
+   },
+   "plan_4_semanas": {
+    "es": [
+     "Semana 1: examen de muestra completo y lista de errores.",
+     "Semana 2: 2 síntesis y 2 textos argumentados corregidos.",
+     "Semana 3: comprensión oral con una sola escucha y lectura cronometrada.",
+     "Semana 4: 2 simulacros completos y 2 exposiciones orales grabadas con 1 hora de preparación."
+    ],
+    "en": [
+     "Week 1: full sample exam and error list.",
+     "Week 2: 2 syntheses and 2 argued texts corrected.",
+     "Week 3: single-play listening practice and timed reading.",
+     "Week 4: 2 full mock exams and 2 recorded oral presentations with 1 hour of preparation."
+    ]
+   },
+   "verificado": true,
+   "fuente": "https://www.france-education-international.fr/en/article/dalf-c1"
   }
  ]
 }

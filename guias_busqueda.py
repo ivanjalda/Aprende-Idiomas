@@ -250,7 +250,7 @@ EN_NOMBRE = {"toefl-ibt": "TOEFL iBT (2026 format)", "eoi-certificado": "Spain's
 EN_ORG = {"ielts-academic": "British Council, IDP IELTS and Cambridge University Press & Assessment",
           "eoi-certificado": "Spain's Official Language Schools (Escuelas Oficiales de Idiomas)",
           "siele-global": "Instituto Cervantes, UNAM, University of Salamanca and University of Buenos Aires",
-          "delf-b2": "France Éducation international (French Ministry of Education)", "jlpt-n3": "Japan Foundation and JEES",
+          "delf-b2": "France Éducation international (French Ministry of Education)", "dalf-c1": "France Éducation international (French Ministry of Education)", "jlpt-n3": "Japan Foundation and JEES",
           "actfl-opi-opic": "ACTFL (delivered by LTI, Language Testing International)", "topik-ii": "NIIED (National Institute for International Education, Korea)", "celpe-bras": "Inep (Brazilian Ministry of Education)"}
 
 def paginas_examen(examenes, salida):

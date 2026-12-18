@@ -9,10 +9,25 @@
   "modificada": "2026-12-18",
   "huella": "80053e0ddd23a4a5"
  },
+ "guias/comparar/cambridge-b1-preliminary-vs-cambridge-c2-proficiency.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "47c76744e94db654"
+ },
+ "guias/comparar/cambridge-b2-first-vs-cambridge-b1-preliminary.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "25775d012244a6db"
+ },
  "guias/comparar/cambridge-b2-first-vs-cambridge-c1-advanced.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
   "huella": "243295b373bee69d"
+ },
+ "guias/comparar/cambridge-b2-first-vs-cambridge-c2-proficiency.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "c5c07d8dbe5a2a61"
  },
  "guias/comparar/cambridge-b2-first-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
@@ -28,6 +43,16 @@
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
   "huella": "52d02a4f1e7da21a"
+ },
+ "guias/comparar/cambridge-c1-advanced-vs-cambridge-b1-preliminary.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "42168e98f2d1bb22"
+ },
+ "guias/comparar/cambridge-c1-advanced-vs-cambridge-c2-proficiency.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "a3470026aae225c3"
  },
  "guias/comparar/cambridge-c1-advanced-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
@@ -69,6 +94,16 @@
   "modificada": "2026-12-18",
   "huella": "8a5d15271cce6145"
  },
+ "guias/comparar/duolingo-english-test-vs-cambridge-b1-preliminary.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "8b42a2f33cf56e84"
+ },
+ "guias/comparar/duolingo-english-test-vs-cambridge-c2-proficiency.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "0fe1275f8b45fad1"
+ },
  "guias/comparar/eoi-certificado-vs-actfl-opi-opic.html": {
   "publicada": "2026-12-18",
   "modificada": "2026-12-18",
@@ -99,6 +134,16 @@
   "modificada": "2026-12-18",
   "huella": "a6e4e0dd1c2976cb"
  },
+ "guias/comparar/ielts-academic-vs-cambridge-b1-preliminary.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "1370fb2e1fbaa965"
+ },
+ "guias/comparar/ielts-academic-vs-cambridge-c2-proficiency.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "4af08594361293c9"
+ },
  "guias/comparar/ielts-academic-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
@@ -118,6 +163,16 @@
   "publicada": "2026-12-17",
   "modificada": "2026-12-18",
   "huella": "1b5503fee96507cc"
+ },
+ "guias/comparar/toefl-ibt-vs-cambridge-b1-preliminary.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "1316a179bcac7f81"
+ },
+ "guias/comparar/toefl-ibt-vs-cambridge-c2-proficiency.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "34022666dcb21327"
  },
  "guias/comparar/toefl-ibt-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
@@ -696,8 +751,8 @@
  },
  "guias/test/2026-W51.html": {
   "publicada": "2026-12-16",
-  "modificada": "2026-12-16",
-  "huella": "9c556fd82f5b82a0"
+  "modificada": "2026-12-18",
+  "huella": "fd0e52cfec79ad65"
  },
  "guias/verbos/convertirse-en-llegar-a-ser-en-japones.html": {
   "publicada": "2026-12-17",
@@ -1004,10 +1059,25 @@
   "modificada": "2026-12-18",
   "huella": "4f07e466a792fcaa"
  },
+ "guides/compare/cambridge-b1-preliminary-vs-cambridge-c2-proficiency.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "4bf03a326fae730a"
+ },
+ "guides/compare/cambridge-b2-first-vs-cambridge-b1-preliminary.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "0aa3a8c594c24b10"
+ },
  "guides/compare/cambridge-b2-first-vs-cambridge-c1-advanced.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
   "huella": "b7619bd38d8f3a54"
+ },
+ "guides/compare/cambridge-b2-first-vs-cambridge-c2-proficiency.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "3d9d100039701352"
  },
  "guides/compare/cambridge-b2-first-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
@@ -1023,6 +1093,16 @@
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
   "huella": "ac30c0b55fe2f35b"
+ },
+ "guides/compare/cambridge-c1-advanced-vs-cambridge-b1-preliminary.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "67be70998d2adc2d"
+ },
+ "guides/compare/cambridge-c1-advanced-vs-cambridge-c2-proficiency.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "2708161839c60d3b"
  },
  "guides/compare/cambridge-c1-advanced-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
@@ -1064,6 +1144,16 @@
   "modificada": "2026-12-18",
   "huella": "9100b2b82388a97f"
  },
+ "guides/compare/duolingo-english-test-vs-cambridge-b1-preliminary.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "6ea915107ffc72c6"
+ },
+ "guides/compare/duolingo-english-test-vs-cambridge-c2-proficiency.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "06567520b077ffd1"
+ },
  "guides/compare/eoi-certificado-vs-actfl-opi-opic.html": {
   "publicada": "2026-12-18",
   "modificada": "2026-12-18",
@@ -1094,6 +1184,16 @@
   "modificada": "2026-12-18",
   "huella": "24303f0b7e7e647c"
  },
+ "guides/compare/ielts-academic-vs-cambridge-b1-preliminary.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "b2d34e412c79fd0c"
+ },
+ "guides/compare/ielts-academic-vs-cambridge-c2-proficiency.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "5561524885655f09"
+ },
  "guides/compare/ielts-academic-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
   "modificada": "2026-12-09",
@@ -1113,6 +1213,16 @@
   "publicada": "2026-12-17",
   "modificada": "2026-12-18",
   "huella": "ce485336c8013bb3"
+ },
+ "guides/compare/toefl-ibt-vs-cambridge-b1-preliminary.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "1aaa7b11d7c4b2f2"
+ },
+ "guides/compare/toefl-ibt-vs-cambridge-c2-proficiency.html": {
+  "publicada": "2026-12-18",
+  "modificada": "2026-12-18",
+  "huella": "0de09ac26423fece"
  },
  "guides/compare/toefl-ibt-vs-duolingo-english-test.html": {
   "publicada": "2026-12-08",
@@ -1366,8 +1476,8 @@
  },
  "guides/quiz/2026-W51.html": {
   "publicada": "2026-12-16",
-  "modificada": "2026-12-16",
-  "huella": "aa9a38cb045ad973"
+  "modificada": "2026-12-18",
+  "huella": "feeeaafd20a1cefe"
  },
  "guides/say/how-to-say-bye-in-german.html": {
   "publicada": "2026-12-17",

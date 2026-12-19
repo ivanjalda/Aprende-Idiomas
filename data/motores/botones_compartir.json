@@ -1,7 +1,7 @@
 {
  "motor": "botones_compartir",
  "fecha": "2026-12-19",
- "generado": "2026-12-19 11:59 UTC",
+ "generado": "2026-12-19 13:30 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,7 +10,7 @@
  },
  "detalle": {
   "paginas": 578,
-  "bloques_nuevos": 158,
+  "bloques_nuevos": 18,
   "bloques_actualizados": 0,
   "sin_estructura": [],
   "redes": [

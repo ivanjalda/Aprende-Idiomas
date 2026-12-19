@@ -1,7 +1,7 @@
 {
  "motor": "paginas_estructuras",
  "fecha": "2026-12-19",
- "generado": "2026-12-19 11:59 UTC",
+ "generado": "2026-12-19 13:30 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,14 +10,14 @@
  },
  "detalle": {
   "nuevas_hoy": 10,
-  "nuevas_en_esta_ejecucion": 10,
+  "nuevas_en_esta_ejecucion": 0,
   "maximo_por_dia": 10,
   "creadas_en_el_dia": {
    "fecha": "2026-12-19",
    "n": 10
   },
   "pendientes_por_crear": 52,
-  "anadidas_al_sitemap": 10,
+  "anadidas_al_sitemap": 0,
   "nuevas": [
    "guides/patterns/es-gibt-akkusativ-in-german.html",
    "guias/estructuras/es-gibt-akkusativ-en-aleman.html",

@@ -1,12 +1,12 @@
 {
  "motor": "vigilancia_examenes",
  "fecha": "2026-12-19",
- "generado": "2026-12-19 11:59 UTC",
+ "generado": "2026-12-19 13:29 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "cambios_detectados",
-  "valor": 2
+  "valor": 1
  },
  "detalle": {
   "fuentes": {
@@ -54,9 +54,9 @@
     "id": "duolingo-english-test",
     "nombre": "Duolingo English Test (DET)",
     "url": "https://englishtest.duolingo.com/",
-    "hash": "3708cb732ac836181366e8efef8759d4eca1eae7dd959e61272e39503670b89e",
-    "hash_estable": "716ecd8418934a0f334ea97e841d02bd29c466ccff211a7dfe82d091daaef1c9",
-    "longitud": 4771,
+    "hash": "695815b83e3507b874c47aea1a5a78c3eea277bab44f5a7926e90d0c1fb89d97",
+    "hash_estable": "b4868718583e929c8600890f6c9ad3ada8ecbcccaeb7d721329e40806e187836",
+    "longitud": 5145,
     "visto": "2026-12-19",
     "estado": "ok",
     "cambio": true
@@ -223,38 +223,37 @@
     "hash_estable": "ec615bf2ac58c9cc01411ed8b6100cda909fe8f1c417417cc9ad20a72e59c208",
     "longitud": 6206,
     "visto": "2026-12-19",
-    "estado": "ok",
-    "cambio": true
+    "estado": "ok"
    },
    "cambridge-b1-preliminary": {
     "id": "cambridge-b1-preliminary",
     "nombre": "B1 Preliminary (PET)",
     "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/",
-    "estado": "ok",
     "hash": "f864970f22e4a39ccdfaf239ddfc090ba6a096985eedb0f0de8ae7172ba81616",
     "hash_estable": "0bc857a37a26ae7eee35924659e367af7eec6c94cb32601ea6d59844cc323365",
     "longitud": 2359,
-    "visto": "2026-12-19"
+    "visto": "2026-12-19",
+    "estado": "ok"
    },
    "cambridge-c2-proficiency": {
     "id": "cambridge-c2-proficiency",
     "nombre": "C2 Proficiency (CPE)",
     "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/",
-    "estado": "ok",
     "hash": "00d128fd50c951e28ed7b592633f86b541215edbdc0e7a10a5fb017461a15ef7",
     "hash_estable": "c8f53b565058f6be081ba6a23f9187d06b595874069304f72d3a547daff43905",
     "longitud": 2076,
-    "visto": "2026-12-19"
+    "visto": "2026-12-19",
+    "estado": "ok"
    },
    "dalf-c1": {
     "id": "dalf-c1",
     "nombre": "DALF C1",
     "url": "https://www.france-education-international.fr/en/article/dalf-c1",
-    "estado": "ok",
     "hash": "a56007c4bd2d8f5f6f63fbdd9aa97cd0e3bec8815c2320416526fe1a43d2247c",
     "hash_estable": "8a9c08369561460f0443af09fc45575272aaf550deb696ebbe0cb293ca78033f",
     "longitud": 197,
-    "visto": "2026-12-19"
+    "visto": "2026-12-19",
+    "estado": "ok"
    }
   },
   "fuentes_totales": 25,
@@ -265,14 +264,7 @@
     "fecha": "2026-12-19",
     "id": "duolingo-english-test",
     "url": "https://englishtest.duolingo.com/",
-    "visto_antes": "2026-12-18",
-    "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
-   },
-   {
-    "fecha": "2026-12-19",
-    "id": "actfl-opi-opic",
-    "url": "https://www.actfl.org/assessments/postsecondary-assessments/oral-proficiency-interview-computer-opic",
-    "visto_antes": "2026-12-18",
+    "visto_antes": "2026-12-19",
     "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
    }
   ],
@@ -380,6 +372,13 @@
     "id": "actfl-opi-opic",
     "url": "https://www.actfl.org/assessments/postsecondary-assessments/oral-proficiency-interview-computer-opic",
     "visto_antes": "2026-12-18",
+    "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
+   },
+   {
+    "fecha": "2026-12-19",
+    "id": "duolingo-english-test",
+    "url": "https://englishtest.duolingo.com/",
+    "visto_antes": "2026-12-19",
     "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
    }
   ],

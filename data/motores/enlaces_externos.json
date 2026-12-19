@@ -1,7 +1,7 @@
 {
  "motor": "enlaces_externos",
  "fecha": "2026-12-19",
- "generado": "2026-12-19 12:01 UTC",
+ "generado": "2026-12-19 13:32 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -336,35 +336,35 @@
     "pagina": "aleman.html"
    },
    "https://www.topik.go.kr": {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "codigo": 200,
     "error": null,
     "clase": "ok",
     "pagina": "coreano.html"
    },
    "https://www.topik.go.kr/": {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "codigo": 200,
     "error": null,
     "clase": "ok",
     "pagina": "guides/topik-ii.html"
    },
    "https://www.trinitycollege.com": {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "codigo": 200,
     "error": null,
     "clase": "ok",
     "pagina": "ingles.html"
    },
    "https://www.unistrasi.it": {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "codigo": 200,
     "error": null,
     "clase": "ok",
     "pagina": "italiano.html"
    },
    "https://www.yee.org.tr": {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "codigo": 200,
     "error": null,
     "clase": "ok",

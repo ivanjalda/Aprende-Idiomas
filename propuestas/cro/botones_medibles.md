@@ -1,10 +1,10 @@
 # Botones medibles
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Enlaces de conversión: 1862; sin marca de medición: 1862.
+Enlaces de conversión: 2038; sin marca de medición: 2038.
 
 Convención: `data-cta="<página>-<posición>"` (por ejemplo `resumen-usmle-cabecera`) y `utm_content` igual en los enlaces de correo.
 

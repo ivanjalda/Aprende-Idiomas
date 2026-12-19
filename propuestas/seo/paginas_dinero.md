@@ -1,11 +1,11 @@
 # Páginas de conversión con pocos enlaces
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- guias/numeros/los-numeros-en-ingles.html: 2 enlaces entrantes → enlazar desde guias/verbos/ir-en-ingles.html, guias/estructuras/i-m-going-to-verb-en-ingles.html, guias/verbos/tener-haber-en-ingles.html
-- guides/numbers/numbers-in-spanish.html: 2 enlaces entrantes → enlazar desde guides/learn-spanish.html, guides/verbs/can-to-be-able-to-in-spanish.html, guides/say/how-to-say-see-you-later-in-spanish.html
+- guias/numeros/los-numeros-en-ingles.html: 2 enlaces entrantes → enlazar desde guias/verbos/tener-haber-en-ingles.html, guias/verbos/ser-estar-en-ingles.html, guias/verbos/ir-en-ingles.html
+- guides/numbers/numbers-in-spanish.html: 2 enlaces entrantes → enlazar desde guides/learn-spanish.html, guides/verbs/have-in-spanish.html, guides/verbs/do-to-make-in-spanish.html
 - guias/celpe-bras.html: 3 enlaces entrantes → enlazar desde guias/cambridge-b2-first.html, guias/eoi-certificado.html, guias/toefl-ibt.html
 - guias/comparar/ap-french-language-and-culture-vs-dalf-c1.html: 3 enlaces entrantes → enlazar desde guias/comparar/delf-b2-vs-ap-french-language-and-culture.html, guias/ap-french-language-and-culture.html, guias/comparar/siele-global-vs-ap-spanish-language-and-culture.html
 - guias/comparar/ap-spanish-language-and-culture-vs-actfl-opi-opic.html: 3 enlaces entrantes → enlazar desde guias/comparar/siele-global-vs-ap-spanish-language-and-culture.html, guias/comparar/eoi-certificado-vs-ap-spanish-language-and-culture.html, guias/comparar/dele-b2-vs-ap-spanish-language-and-culture.html

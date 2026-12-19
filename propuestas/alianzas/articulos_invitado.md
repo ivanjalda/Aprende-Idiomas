@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «Preparación del AP Japanese Language and Culture: guía completa» → enlazar a https://linguaturbo.com/guias/ap-japanese-language-and-culture.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «🇩🇪 Aprende Alemán rápido y gratis» → enlazar a https://linguaturbo.com/aleman.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Preparación del AP French Language and Culture: guía completa» → enlazar a https://linguaturbo.com/guias/ap-french-language-and-culture.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «🇫🇷 Aprende Francés rápido y gratis» → enlazar a https://linguaturbo.com/frances.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «🇪🇸 Aprende Español rápido y gratis» → enlazar a https://linguaturbo.com/espanol.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «How to say "Good evening" in Greek» → enlazar a https://linguaturbo.com/guides/say/how-to-say-good-evening-in-greek.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «How to say "Good morning" in Greek» → enlazar a https://linguaturbo.com/guides/say/how-to-say-good-morning-in-greek.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Cómo se dice «Adiós» en inglés» → enlazar a https://linguaturbo.com/guias/decir/como-se-dice-adios-en-ingles.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Cómo se dice «Hola (informal)» en ruso» → enlazar a https://linguaturbo.com/guias/decir/como-se-dice-hola-informal-en-ruso.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «Cómo se dice «Por favor» en turco» → enlazar a https://linguaturbo.com/guias/decir/como-se-dice-por-favor-en-turco.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: aprender inglés rápido](https://www.google.com/search?q=%22escribe+para+nosotros%22+aprender+ingl%C3%A9s+r%C3%A1pido)

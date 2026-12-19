@@ -1,10 +1,10 @@
 # Hreflang x-default
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Páginas con hreflang: 499; sin x-default: 498
+Páginas con hreflang: 551; sin x-default: 550
 
 - aleman.html
 - arabe.html
@@ -70,12 +70,14 @@ Páginas con hreflang: 499; sin x-default: 498
 - guias/decir/como-se-dice-adios-en-italiano.html
 - guias/decir/como-se-dice-adios-formal-en-aleman.html
 - guias/decir/como-se-dice-adios-informal-en-aleman.html
+- guias/decir/como-se-dice-buenas-noches-al-despedirse-en-griego.html
 - guias/decir/como-se-dice-buenas-noches-en-portugues.html
 - guias/decir/como-se-dice-buenas-noches-saludo-en-japones.html
 - guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-frances.html
 - guias/decir/como-se-dice-buenas-tardes-buenas-noches-en-italiano.html
 - guias/decir/como-se-dice-buenas-tardes-en-griego.html
 - guias/decir/como-se-dice-buenas-tardes-en-portugues.html
+- guias/decir/como-se-dice-buenas-tardes-noches-en-arabe-estandar-moderno.html
 - guias/decir/como-se-dice-buenos-dias-buenas-tardes-en-aleman.html
 - guias/decir/como-se-dice-buenos-dias-en-aleman.html
 - guias/decir/como-se-dice-buenos-dias-en-arabe-estandar-moderno.html
@@ -95,6 +97,7 @@ Páginas con hreflang: 499; sin x-default: 498
 - guias/decir/como-se-dice-gracias-en-hindi.html
 - guias/decir/como-se-dice-gracias-en-ruso.html
 - guias/decir/como-se-dice-gracias-en-turco.html
+- guias/decir/como-se-dice-gracias-lo-dice-un-hombre-una-mujer-en-portugues.html
 - guias/decir/como-se-dice-hasta-luego-en-italiano.html
 - guias/decir/como-se-dice-hasta-pronto-en-frances.html
 - guias/decir/como-se-dice-hola-adios-en-hindi.html
@@ -103,6 +106,3 @@ Páginas con hreflang: 499; sin x-default: 498
 - guias/decir/como-se-dice-hola-adios-informal-en-italiano.html
 - guias/decir/como-se-dice-hola-buenas-tardes-en-japones.html
 - guias/decir/como-se-dice-hola-en-aleman.html
-- guias/decir/como-se-dice-hola-en-arabe-estandar-moderno.html
-- guias/decir/como-se-dice-hola-en-chino-mandarin.html
-- guias/decir/como-se-dice-hola-en-coreano.html

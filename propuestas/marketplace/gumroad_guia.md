@@ -1,24 +1,21 @@
 # Guía PDF para Gumroad
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-# Ficha: How to think in another language
+# Ficha: Preparación del AP Spanish Language and Culture: guía completa
 - Plataforma: Gumroad (o Hotmart/KDP)
-- Título: How to think in another language
-- Descripción corta: Stop translating in your head: 8 practical techniques, a few minutes a day, to start thinking in the language you are learning.
+- Título: Preparación del AP Spanish Language and Culture: guía completa
+- Descripción corta: Cómo preparar el AP Spanish Language and Culture de College Board: cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 semanas para aprobar.
 - Contenido del PDF (con el logo en portada y pie, orden de la guía original):
-  - 💭 Inner monologue
-  - 🏷️ Label your home
-  - 🎙️ Narrate your day
-  - 🚫 Translation detox
-  - 📱 Your phone in the language
-  - 📓 Emotional journal
-  - ⏱️ One-minute talks
-  - ❓ Ask yourself questions
-  - Frequently asked questions
+  - 🎯 Prepara el AP Spanish Language and Culture gratis
+  - Partes del examen y peso oficial
+  - Consejos para aprobar
+  - Errores típicos
+  - Plan de preparación de 4 semanas
+  - Preguntas frecuentes
 - Para quién: Estudiantes y adultos de EE. UU., España, Australia y Latinoamérica que quieren aprender un idioma rápido o aprobar un examen oficial (Cambridge, IELTS, TOEFL, EOI, DELE, DELF, Goethe, JLPT, HSK).
-- Gancho gratis: la versión web https://linguaturbo.com/guides/how-to-think-in-another-language.html
+- Gancho gratis: la versión web https://linguaturbo.com/guias/ap-spanish-language-and-culture.html
 - Precio: lo decide el dueño (este motor no fija precios)
 - Aviso: indicar que es material informativo y no oficial.

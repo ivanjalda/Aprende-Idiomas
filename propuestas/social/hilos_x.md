@@ -1,32 +1,8 @@
 # Hilos para X y Threads
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
-
-## italiano.html
-- 🇮🇹 Aprende Italiano rápido y gratis 🧵
-- 1/ 🚀 Empieza gratis hoy: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta.
-- 2/ Por qué aprender Italiano: El italiano es la lengua del arte, la música, la moda y la gastronomía, y es oficial en Italia, Suiza, San Marino y el Vaticano. Lo hablan aproximadamente 70 millones de personas (cifra aproximada). Es probablemente el idioma más fácil para un hisp
-- 3/ Cómo aprender Italiano desde cero: plan de estudio: ⚡ Rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: presente de essere, avere y los verbos en -are/-ere/-ire; semana 3: passato prossimo y 
-- 4/ Más idiomas: WhatsApp X Facebook Telegram Copiar enlace
-- Todo el detalle: https://linguaturbo.com/italiano.html?utm_source=x&utm_medium=social&utm_campaign=hilo
-
-## japones.html
-- 🇯🇵 Aprende Japonés rápido y gratis 🧵
-- 1/ 🚀 Empieza gratis hoy: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta.
-- 2/ Por qué aprender Japonés: El japonés es la lengua de Japón y la puerta al anime, el manga, la tecnología y una cultura milenaria. Su pronunciación es muy fácil para hispanohablantes, porque tiene las mismas cinco vocales. El reto está en la escritura y en el orden de la fras
-- 3/ Cómo aprender Japonés desde cero: plan de estudio: ⚡ Rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, hiragana; semana 2, katakana; semanas 3–4, las 20 frases clave, los 15 verbos en forma -masu y diálogos de viaje.
-- 4/ Más idiomas: WhatsApp X Facebook Telegram Copiar enlace
-- Todo el detalle: https://linguaturbo.com/japones.html?utm_source=x&utm_medium=social&utm_campaign=hilo
-
-## neerlandes.html
-- 🇳🇱 Aprende Neerlandés rápido y gratis 🧵
-- 1/ 🚀 Empieza gratis hoy: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta.
-- 2/ Por qué aprender Neerlandés: El neerlandés (u holandés) es la lengua oficial de los Países Bajos, de Flandes en Bélgica y de Surinam. Está muy emparentado con el inglés y el alemán, así que si sabes algo de inglés reconocerás muchas palabras. Es una lengua clave para trabaja
-- 3/ Cómo aprender Neerlandés desde cero: plan de estudio: ⚡ Rápido (30 días): 30 días: una hora diaria con pronunciación (g, ui, ij, oe), las 15 palabras clave, las 20 frases y el orden de la frase con el verbo en segunda posición. Al final podrás presentarte, comprar y orientar
-- 4/ Más idiomas: WhatsApp X Facebook Telegram Copiar enlace
-- Todo el detalle: https://linguaturbo.com/neerlandes.html?utm_source=x&utm_medium=social&utm_campaign=hilo
 
 ## portugues.html
 - 🇵🇹 Aprende Portugués rápido y gratis 🧵
@@ -43,4 +19,28 @@
 - 3/ Cómo aprender Ruso desde cero: plan de estudio: ⚡ Rápido (30 días): 30 días: semana 1, alfabeto cirílico y sonidos; semanas 2-4, una hora diaria con las 15 palabras clave, las 20 frases de supervivencia y audios cortos. Al final podrás leer carteles, presentarte y resolver s
 - 4/ Más idiomas: WhatsApp X Facebook Telegram Copiar enlace
 - Todo el detalle: https://linguaturbo.com/ruso.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+
+## turco.html
+- 🇹🇷 Aprende Turco rápido y gratis 🧵
+- 1/ 🚀 Empieza gratis hoy: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta.
+- 2/ Por qué aprender Turco: El turco es la lengua oficial de Turquía y de Chipre, y lo hablan grandes comunidades en Alemania y el resto de Europa. Usa el alfabeto latino y se lee tal como se escribe, sin excepciones. Su gramática es muy regular: las palabras se forman añadiendo
+- 3/ Cómo aprender Turco desde cero: plan de estudio: ⚡ Rápido (30 días): 30 días: semana 1, alfabeto y pronunciación; semanas 2-4, una hora diaria con las 15 palabras clave, las 20 frases y los sufijos básicos de presente. Al final podrás presentarte, pedir comida y moverte por 
+- 4/ Más idiomas: WhatsApp X Facebook Telegram Copiar enlace
+- Todo el detalle: https://linguaturbo.com/turco.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+
+## aleman.html
+- 🇩🇪 Aprende Alemán rápido y gratis 🧵
+- 1/ 🚀 Empieza gratis hoy: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta.
+- 2/ Por qué aprender Alemán: El alemán es la lengua materna más hablada de la Unión Europea y un idioma clave en industria, ingeniería y ciencia. Lo hablan aproximadamente 130 millones de personas (cifra aproximada). Su pronunciación es bastante regular, y lo más exigente para u
+- 3/ Cómo aprender Alemán desde cero: plan de estudio: ⚡ Rápido (30 días): Plan intensivo de 30 días con 1,5-2 horas al día. Semana 1: pronunciación, saludos y los 15 verbos clave; semana 2: artículos der/die/das y el verbo en segunda posición; semana 3: el Perfekt (pasado hablad
+- 4/ Más idiomas: WhatsApp X Facebook Telegram Copiar enlace
+- Todo el detalle: https://linguaturbo.com/aleman.html?utm_source=x&utm_medium=social&utm_campaign=hilo
+
+## arabe.html
+- 🇸🇦 Aprende Árabe (estándar moderno) rápido y gratis 🧵
+- 1/ 🚀 Empieza gratis hoy: Gratis para siempre: los 15 idiomas, retos con rachas, entrenador con repaso inteligente, test con reloj y resúmenes de exámenes oficiales. Sin tarjeta.
+- 2/ Por qué aprender Árabe (estándar moderno): El árabe es lengua oficial en más de 20 países y una de las seis lenguas oficiales de la ONU. El árabe estándar moderno se usa en prensa, libros y discursos, mientras que en la calle se habla cada dialecto local. El español tiene mi
+- 3/ Cómo aprender Árabe (estándar moderno) desde cero: plan de estudio: ⚡ Rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semanas 1–2, el alfabeto y sus formas; semana 3, las 20 frases y los números; semana 4, los 15 verbos clave y frases básicas en presente.
+- 4/ Más idiomas: WhatsApp X Facebook Telegram Copiar enlace
+- Todo el detalle: https://linguaturbo.com/arabe.html?utm_source=x&utm_medium=social&utm_campaign=hilo
 

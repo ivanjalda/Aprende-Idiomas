@@ -1,44 +1,44 @@
 # Grupos de contenido
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## ejemplos (90 páginas)
-Eje sugerido: guias/estructuras/donde-esta-ojo-en-griego-el-signo-en-griego.html
+## ejemplos (105 páginas)
+Eje sugerido: guias/estructuras/sujeto-lugar-verbo-en-chino-mandarin.html
 
-## examples (90 páginas)
-Eje sugerido: guides/patterns/hay-sustantivo-in-spanish.html
+## examples (105 páginas)
+Eje sugerido: guides/patterns/es-gibt-akkusativ-in-german.html
 
-## significado (60 páginas)
-Eje sugerido: guias/verbos/ir-en-frances.html
+## significado (70 páginas)
+Eje sugerido: guias/verbos/futuro-auxiliar-en-neerlandes.html
 
-## pronunciación (60 páginas)
-Eje sugerido: guias/verbos/ir-en-frances.html
+## pronunciación (70 páginas)
+Eje sugerido: guias/verbos/futuro-auxiliar-en-neerlandes.html
 
-## pronunciation (60 páginas)
-Eje sugerido: guides/verbs/can-to-be-able-to-in-dutch.html
+## pronunciation (70 páginas)
+Eje sugerido: guides/verbs/can-to-be-able-to-in-greek.html
 
-## meaning (60 páginas)
-Eje sugerido: guides/verbs/can-to-be-able-to-in-dutch.html
+## meaning (70 páginas)
+Eje sugerido: guides/verbs/can-to-be-able-to-in-greek.html
 
 ## language (36 páginas)
 Eje sugerido: guides/how-to-learn-a-language.html
 
-## culture (32 páginas)
-Eje sugerido: guias/ap-spanish-language-and-culture.html
-
-## grammar (31 páginas)
+## grammar (36 páginas)
 Eje sugerido: guides/patterns/index.html
 
-## estructura (30 páginas)
-Eje sugerido: guias/estructuras/donde-esta-ojo-en-griego-el-signo-en-griego.html
+## gramatical (35 páginas)
+Eje sugerido: guias/estructuras/sujeto-lugar-verbo-en-chino-mandarin.html
 
-## gramatical (30 páginas)
-Eje sugerido: guias/estructuras/donde-esta-ojo-en-griego-el-signo-en-griego.html
+## estructura (35 páginas)
+Eje sugerido: guias/estructuras/sujeto-lugar-verbo-en-chino-mandarin.html
 
-## pattern (30 páginas)
-Eje sugerido: guides/patterns/hay-sustantivo-in-spanish.html
+## pattern (35 páginas)
+Eje sugerido: guides/patterns/es-gibt-akkusativ-in-german.html
+
+## culture (32 páginas)
+Eje sugerido: guias/ap-spanish-language-and-culture.html
 
 ## Páginas huérfanas (0)
 

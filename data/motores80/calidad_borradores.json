@@ -14,14 +14,7 @@
    "f": "propuestas/comunidad/foros.md",
    "promesas": [],
    "puntos": 31,
-   "repeticiones": 14
-  },
-  {
-   "cifras": [],
-   "f": "propuestas/comunidad/quora.md",
-   "promesas": [],
-   "puntos": 26,
-   "repeticiones": 7
+   "repeticiones": 12
   },
   {
    "cifras": [
@@ -38,8 +31,8 @@
    "cifras": [],
    "f": "propuestas/contenido/senales_confianza.md",
    "promesas": [],
-   "puntos": 54,
-   "repeticiones": 56
+   "puntos": 55,
+   "repeticiones": 57
   },
   {
    "cifras": [],
@@ -50,16 +43,9 @@
   },
   {
    "cifras": [],
-   "f": "propuestas/cro/siguiente_paso.md",
-   "promesas": [],
-   "puntos": 28,
-   "repeticiones": 25
-  },
-  {
-   "cifras": [],
    "f": "propuestas/email/bienvenida.md",
    "promesas": [],
-   "puntos": 25,
+   "puntos": 26,
    "repeticiones": 9
   },
   {
@@ -220,6 +206,28 @@
    "cifras": [
     "100%"
    ],
+   "f": "propuestas/landings/comparar-es-de-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-es-de-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
    "f": "propuestas/landings/comparar-es-fr-en.html",
    "promesas": [
     "100%"
@@ -276,6 +284,28 @@
     "100%"
    ],
    "f": "propuestas/landings/comparar-es-pt-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-es-ru-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-es-ru-es.html",
    "promesas": [
     "100%"
    ],
@@ -1548,11 +1578,55 @@
    "repeticiones": 0
   },
   {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/que-examen-ja-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/que-examen-ja-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/que-examen-zh-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/que-examen-zh-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
    "cifras": [],
    "f": "propuestas/marketplace/fichas.md",
    "promesas": [],
-   "puntos": 35,
-   "repeticiones": 28
+   "puntos": 33,
+   "repeticiones": 24
   },
   {
    "cifras": [],
@@ -1562,6 +1636,6 @@
    "repeticiones": 27
   }
  ],
- "fecha": "2026-12-18",
- "revisados": 227
+ "fecha": "2026-12-19",
+ "revisados": 235
 }

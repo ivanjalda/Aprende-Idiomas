@@ -1,6 +1,6 @@
 # Evolución de los motores
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Propone, no ejecuta: ningún motor se borra ni se apaga solo. El director decide.
 

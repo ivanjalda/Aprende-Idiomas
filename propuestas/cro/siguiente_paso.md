@@ -1,65 +1,65 @@
 # Bloque «siguiente paso»
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo enlaza a páginas de esta marca.
 
-## guides/cambridge-c2-proficiency.html
+## guides/verbs/do-in-hindi.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/actfl-opi-opic.html">ACTFL OPI and OPIc preparation: complete guide</a></li><li><a href="/guides/ap-chinese-language-and-culture.html">AP Chinese Language and Culture preparation: complete guide</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-hindi.html">होना in Hindi: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/come-in-hindi.html">आना in Hindi: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## hindi.html
+## guides/verbs/do-to-make-in-italian.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/aleman.html">🇩🇪 Aprende Alemán rápido y gratis</a></li><li><a href="/arabe.html">🇸🇦 Aprende Árabe (estándar moderno) rápido y gratis</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-italian.html">essere in Italian: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/can-to-be-able-to-in-italian.html">potere in Italian: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## turco.html
+## guides/verbs/go-in-hindi.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/aleman.html">🇩🇪 Aprende Alemán rápido y gratis</a></li><li><a href="/arabe.html">🇸🇦 Aprende Árabe (estándar moderno) rápido y gratis</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-hindi.html">होना in Hindi: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/come-in-hindi.html">आना in Hindi: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guias/eoi-certificado.html
+## guides/verbs/have-in-french.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/actfl-opi-opic.html">Preparación del ACTFL OPI y OPIc: guía completa</a></li><li><a href="/guias/ap-chinese-language-and-culture.html">Preparación del AP Chinese Language and Culture: guía completa</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-french.html">être in French: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/do-to-make-in-french.html">faire in French: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guias/comparar/ap-spanish-language-and-culture-vs-actfl-opi-opic.html
+## guides/verbs/say-in-french.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/comparar/dele-b2-vs-ap-spanish-language-and-culture.html">DELE B2 vs AP Spanish Language and Culture</a></li><li><a href="/guias/comparar/eoi-certificado-vs-ap-spanish-language-and-culture.html">Certificado EOI (B1, B2, C1, C2) vs AP Spanish Language and Culture</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-french.html">être in French: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/do-to-make-in-french.html">faire in French: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guias/comparar/eoi-certificado-vs-actfl-opi-opic.html
+## guides/verbs/be-in-hindi.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/comparar/ap-spanish-language-and-culture-vs-actfl-opi-opic.html">AP Spanish Language and Culture vs ACTFL OPI y OPIc</a></li><li><a href="/guias/comparar/dele-b2-vs-actfl-opi-opic.html">DELE B2 vs ACTFL OPI y OPIc</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/come-in-hindi.html">आना in Hindi: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/do-in-hindi.html">करना in Hindi: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/compare/ap-spanish-language-and-culture-vs-actfl-opi-opic.html
+## guides/verbs/can-to-be-able-to-in-italian.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/compare/dele-b2-vs-ap-spanish-language-and-culture.html">DELE B2 vs AP Spanish Language and Culture</a></li><li><a href="/guides/compare/eoi-certificado-vs-ap-spanish-language-and-culture.html">Spain&#x27;s EOI Certificate (B1, B2, C1, C2) vs AP Spanish Language and Culture</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-italian.html">essere in Italian: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/do-to-make-in-italian.html">fare in Italian: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/compare/eoi-certificado-vs-actfl-opi-opic.html
+## guides/verbs/do-to-make-in-french.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/compare/ap-spanish-language-and-culture-vs-actfl-opi-opic.html">AP Spanish Language and Culture vs ACTFL OPI and OPIc</a></li><li><a href="/guides/compare/dele-b2-vs-actfl-opi-opic.html">DELE B2 vs ACTFL OPI and OPIc</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-french.html">être in French: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/go-in-french.html">aller in French: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guias/dalf-c1.html
+## guides/numbers/numbers-in-korean.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/actfl-opi-opic.html">Preparación del ACTFL OPI y OPIc: guía completa</a></li><li><a href="/guias/ap-chinese-language-and-culture.html">Preparación del AP Chinese Language and Culture: guía completa</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/learn-korean.html">Learn Korean fast</a></li><li><a href="/guides/patterns/a-is-b-in-korean.html">&quot;[N]은/는 [N]이에요/예요&quot; in Korean: grammar pattern and examples</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/cambridge-b1-preliminary.html
+## guides/say/how-to-say-good-night-in-greek.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/actfl-opi-opic.html">ACTFL OPI and OPIc preparation: complete guide</a></li><li><a href="/guides/ap-chinese-language-and-culture.html">AP Chinese Language and Culture preparation: complete guide</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-good-evening-good-night-in-portuguese.html">How to say &quot;Good evening / Good night&quot; in Portuguese</a></li><li><a href="/guides/say/how-to-say-good-evening-in-greek.html">How to say &quot;Good evening&quot; in Greek</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guias/cambridge-b1-preliminary.html
+## guides/say/how-to-say-hi-bye-in-italian.html
 ```html
-<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/actfl-opi-opic.html">Preparación del ACTFL OPI y OPIc: guía completa</a></li><li><a href="/guias/ap-chinese-language-and-culture.html">Preparación del AP Chinese Language and Culture: guía completa</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-good-evening-in-italian.html">How to say &quot;Good evening&quot; in Italian</a></li><li><a href="/guides/say/how-to-say-good-morning-in-italian.html">How to say &quot;Good morning&quot; in Italian</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/eoi-certificado.html
+## guides/say/how-to-say-thank-you-in-korean.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/actfl-opi-opic.html">ACTFL OPI and OPIc preparation: complete guide</a></li><li><a href="/guides/ap-chinese-language-and-culture.html">AP Chinese Language and Culture preparation: complete guide</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-hello-in-korean.html">How to say &quot;Hello&quot; in Korean</a></li><li><a href="/guides/say/how-to-say-i-m-sorry-formal-in-korean.html">How to say &quot;I&#x27;m sorry (formal)&quot; in Korean</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```

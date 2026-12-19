@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-18
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (es) IELTS preparación precio
-- (es) IELTS preparación mejor
-- (es) IELTS preparación pdf
-- (es) IELTS preparación ejemplos
-- (es) examen DELE paso a paso
-- (es) examen DELE para principiantes
-- (es) examen DELE precio
 - (es) examen DELE mejor
 - (es) examen DELE pdf
 - (es) examen DELE ejemplos
@@ -44,3 +37,10 @@
 - (en) DELE exam pdf
 - (en) DELE exam examples
 - (en) most used spanish phrases common mistakes
+- (en) learn french from scratch common mistakes
+- (en) learn german for beginners common mistakes
+- (en) learn japanese step by step
+- (en) learn japanese price
+- (en) learn japanese best
+- (en) learn japanese pdf
+- (en) learn japanese examples

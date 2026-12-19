@@ -1,22 +1,25 @@
 {
  "motor": "palabra_dia_archivo",
- "fecha": "2026-12-18",
- "generado": "2026-12-18 14:13 UTC",
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 11:59 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "dias_archivados",
-  "valor": 6
+  "valor": 7
  },
  "detalle": {
-  "hoy": "2026-12-18",
-  "creadas_hoy": [],
+  "hoy": "2026-12-19",
+  "creadas_hoy": [
+   "guides/word-of-the-day/2026-12-19.html",
+   "guias/palabra-del-dia/2026-12-19.html"
+  ],
   "paginas_de_indice": 1,
   "indices_reescritos": [
    "guides/word-of-the-day/index.html",
    "guias/palabra-del-dia/index.html"
   ],
-  "anadidas_al_sitemap": 0,
+  "anadidas_al_sitemap": 2,
   "nota": null,
   "fuente": "la misma que imagen_diaria (verbo del día de hoy.json) y frase_del_dia de pin_diario",
   "dias": [
@@ -67,6 +70,14 @@
     "pron": "zài",
     "es": "estar en (un lugar)",
     "en": "to be at/in"
+   },
+   {
+    "fecha": "2026-12-19",
+    "idioma": "ja",
+    "w": "行く",
+    "pron": "iku",
+    "es": "ir",
+    "en": "to go"
    }
   ]
  }

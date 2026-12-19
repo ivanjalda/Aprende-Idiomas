@@ -1,0 +1,144 @@
+{
+ "fecha": "2026-12-19",
+ "idioma": "ja",
+ "nombre": {
+  "es": "Japonés",
+  "en": "Japanese"
+ },
+ "frase": {
+  "w": "ごめんなさい",
+  "pron": "gomen nasai",
+  "es": "Lo siento",
+  "en": "I'm sorry"
+ },
+ "verbo_de_apoyo": {
+  "w": "行く",
+  "pron": "iku",
+  "es": "ir",
+  "en": "to go",
+  "ex": "明日東京に行きます。(Ashita Tōkyō ni ikimasu.)",
+  "ex_es": "Mañana voy a Tokio.",
+  "ex_en": "I'm going to Tokyo tomorrow."
+ },
+ "audio": "audios/ja/a4b6ee78a8.mp3",
+ "guiones": {
+  "es": {
+   "idioma_del_guion": "es",
+   "titulo": "Cómo se dice «Lo siento» en Japonés",
+   "duracion_estimada_s": 23,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "¿Cómo se dice «Lo siento» en Japonés?",
+     "pantalla": "Lo siento",
+     "segundos": 4,
+     "desde_s": 0,
+     "hasta_s": 4
+    },
+    {
+     "paso": "frase",
+     "voz": "Se dice: ごめんなさい.",
+     "pantalla": "ごめんなさい",
+     "segundos": 4,
+     "desde_s": 4,
+     "hasta_s": 8
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Se pronuncia así: gomen nasai.",
+     "pantalla": "[gomen nasai]",
+     "segundos": 4,
+     "desde_s": 8,
+     "hasta_s": 12
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "Y un verbo clave: 行く significa ir. Ejemplo: 明日東京に行きます。(Ashita Tōkyō ni ikimasu.) Es decir: Mañana voy a Tokio.",
+     "pantalla": "行く = ir\n明日東京に行きます。(Ashita Tōkyō ni ikimasu.)",
+     "segundos": 8,
+     "desde_s": 12,
+     "hasta_s": 20
+    },
+    {
+     "paso": "llamada",
+     "voz": "Más frases gratis en linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 20,
+     "hasta_s": 23
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#AprendeJapones",
+    "#AprenderIdiomas"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  },
+  "en": {
+   "idioma_del_guion": "en",
+   "titulo": "How to say \"I'm sorry\" in Japanese",
+   "duracion_estimada_s": 25,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "How do you say \"I'm sorry\" in Japanese?",
+     "pantalla": "I'm sorry",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "It is: ごめんなさい.",
+     "pantalla": "ごめんなさい",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Say it like this: gomen nasai.",
+     "pantalla": "[gomen nasai]",
+     "segundos": 4,
+     "desde_s": 9,
+     "hasta_s": 13
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "And a key verb: 行く means to go. Example: 明日東京に行きます。(Ashita Tōkyō ni ikimasu.) That is: I'm going to Tokyo tomorrow.",
+     "pantalla": "行く = to go\n明日東京に行きます。(Ashita Tōkyō ni ikimasu.)",
+     "segundos": 9,
+     "desde_s": 13,
+     "hasta_s": 22
+    },
+    {
+     "paso": "llamada",
+     "voz": "More free phrases at linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 22,
+     "hasta_s": 25
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#LearnJapanese",
+    "#LanguageLearning"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  }
+ },
+ "omitidos": {},
+ "nota": "Solo es el guion: no se publica nada. Los datos salen de lang_ja.json."
+}

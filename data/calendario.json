@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18",
+ "generado": "2026-12-19",
  "dias_planificados": 30,
  "temas_de_la_semana": [
   "palabras",
@@ -13,42 +13,6 @@
  "fuente": "motor.py (contenido_del_dia y tema_del_dia): lo mismo que publicarán preparar, imagen_diaria y podcast",
  "red_principal": "la recomendación de data/viralidad.json si ya hay datos; si no, rotación por día de la semana",
  "dias": [
-  {
-   "fecha": "2026-12-18",
-   "dia_semana": "Friday",
-   "idioma": "zh",
-   "nombre": {
-    "es": "Chino mandarín",
-    "en": "Mandarin Chinese"
-   },
-   "frase": {
-    "w": "太贵了",
-    "pron": "tài guì le",
-    "es": "Es demasiado caro",
-    "en": "It's too expensive"
-   },
-   "verbo": {
-    "w": "在",
-    "pron": "zài",
-    "es": "estar en (un lugar)",
-    "en": "to be at/in"
-   },
-   "tema": "falsos",
-   "tema_texto_es": "⚠️ Trampa en Chino mandarín: «妈 mā / 马 mǎ / 骂 mà» parece «Son la misma palabra 'ma' dicha con distinta emoción», pero significa El tono cambia el significado: madre / caballo / regañar.",
-   "tema_texto_en": "⚠️ Mandarin Chinese trap: «妈 mā / 马 mǎ / 骂 mà» looks like «Son la misma palabra 'ma' dicha con distinta emoción», but it means Tone changes the meaning: mother / horse / to scold.",
-   "enlace_es": "https://linguaturbo.com/guias/",
-   "enlace_en": "https://linguaturbo.com/guides/",
-   "red_principal": "x",
-   "pieza_principal": "texto corto de publicaciones.json",
-   "tambien_sale": [
-    "píldora (Telegram)",
-    "imagen (imagen_diaria)",
-    "pin (pin_diario)",
-    "vídeo (video_diario)",
-    "podcast (podcast)",
-    "palabra del día (palabra_dia_archivo)"
-   ]
-  },
   {
    "fecha": "2026-12-19",
    "dia_semana": "Saturday",
@@ -142,8 +106,8 @@
     "en": "to know"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 do = hacer (y auxiliar de preguntas)\n🇪🇸 Me duele la cabeza desde ayer. = Describir un síntoma médico.\n🇫🇷 pouvoir = poder\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Il conto, per favore = La cuenta, por favor\n🇵🇹 Como você se chama? = ¿Cómo te llamas?\n🇨🇳 去 = ir\n🇯🇵 これを",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 do = to do\n🇪🇸 Me duele la cabeza desde ayer. = My head has been hurting since yesterday.\n🇫🇷 pouvoir = can / to be able to\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Il conto, per favore = The bill, please\n🇵🇹 Como você se chama? = What's your name?\n🇨🇳 去 = to go\n🇯🇵 これ",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 do = hacer (y auxiliar de preguntas)\n🇪🇸 Me duele la cabeza desde ayer. = Describir un síntoma médico.\n🇫🇷 Comment ça va ? = ¿Qué tal?\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Il conto, per favore = La cuenta, por favor\n🇵🇹 Como você se chama? = ¿Cómo te llamas?\n🇨🇳 去",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 do = to do\n🇪🇸 Me duele la cabeza desde ayer. = My head has been hurting since yesterday.\n🇫🇷 Comment ça va ? = How are you?\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Il conto, per favore = The bill, please\n🇵🇹 Como você se chama? = What's your name?\n🇨🇳 去 = to go\n🇯🇵 こ",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -178,10 +142,10 @@
     "en": "to understand"
    },
    "tema": "examen",
-   "tema_texto_es": "🎓 Así es el B2 First (FCE) (209 min). Peso oficial: Reading and Use of English 40%, Writing 20%, Listening 20%, Speaking 20%.\nGuía completa gratis 👇",
-   "tema_texto_en": "🎓 This is the B2 First (FCE) (209 min). Official weight: Reading and Use of English 40%, Writing 20%, Listening 20%, Speaking 20%.\nFree full guide 👇",
-   "enlace_es": "https://linguaturbo.com/guias/cambridge-b2-first.html",
-   "enlace_en": "https://linguaturbo.com/guides/cambridge-b2-first.html",
+   "tema_texto_es": "🎓 Así es el CILS UNO-B1 (225 min).\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the CILS UNO-B1 (225 min).\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/cils-uno-b1.html",
+   "enlace_en": "https://linguaturbo.com/guides/cils-uno-b1.html",
    "red_principal": "tiktok",
    "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
    "tambien_sale": [
@@ -214,8 +178,8 @@
     "en": "to do"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇳🇱: ¿qué significa «Alsjeblieft» (álsheblift)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇳🇱: what does «Alsjeblieft» (AHL-suh-bleeft) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇬🇷: ¿qué significa «πίνω» (píno)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇬🇷: what does «πίνω» (PEE-no) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -394,8 +358,8 @@
     "en": "to give"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 go = ir\n🇪🇸 Buenos días = Buenos días\n🇫🇷 De rien = De nada\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Ciao = Hola / Adiós (informal)\n🇵🇹 ver = ver\n🇨🇳 你好 = Hola\n🇯🇵 食べる = comer",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 go = to go\n🇪🇸 Buenos días = Good morning\n🇫🇷 De rien = You're welcome\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Ciao = Hi / Bye\n🇵🇹 ver = to see\n🇨🇳 你好 = Hello\n🇯🇵 食べる = to eat",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 go = ir\n🇪🇸 Buenos días = Buenos días\n🇫🇷 savoir = saber\n🇩🇪 Was kostet das? = ¿Cuánto cuesta?\n🇮🇹 Ciao = Hola / Adiós (informal)\n🇵🇹 ver = ver\n🇨🇳 你好 = Hola\n🇯🇵 食べる = comer",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 go = to go\n🇪🇸 Buenos días = Good morning\n🇫🇷 savoir = to know\n🇩🇪 Was kostet das? = How much is it?\n🇮🇹 Ciao = Hi / Bye\n🇵🇹 ver = to see\n🇨🇳 你好 = Hello\n🇯🇵 食べる = to eat",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -418,10 +382,10 @@
     "en": "French"
    },
    "frase": {
-    "w": "Où sont les toilettes ?",
-    "pron": "u son le tualét",
-    "es": "¿Dónde están los servicios?",
-    "en": "Where is the toilet?"
+    "w": "De rien",
+    "pron": "de rián",
+    "es": "De nada",
+    "en": "You're welcome"
    },
    "verbo": {
     "w": "parler",
@@ -430,10 +394,10 @@
     "en": "to speak"
    },
    "tema": "examen",
-   "tema_texto_es": "🎓 Así es el C1 Advanced (CAE) (235 min). Peso oficial: Reading and Use of English 40%, Writing 20%, Listening 20%, Speaking 20%.\nGuía completa gratis 👇",
-   "tema_texto_en": "🎓 This is the C1 Advanced (CAE) (235 min). Official weight: Reading and Use of English 40%, Writing 20%, Listening 20%, Speaking 20%.\nFree full guide 👇",
-   "enlace_es": "https://linguaturbo.com/guias/cambridge-c1-advanced.html",
-   "enlace_en": "https://linguaturbo.com/guides/cambridge-c1-advanced.html",
+   "tema_texto_es": "🎓 Así es el JLPT N3 (140 min). Peso oficial: Conocimientos de la lengua (vocabulario y gramática) 33%, Lectura 33%, Comprensión auditiva 33%.\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the JLPT N3 (140 min). Official weight: Language knowledge (vocabulary and grammar) 33%, Reading 33%, Listening 33%.\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/jlpt-n3.html",
+   "enlace_en": "https://linguaturbo.com/guides/jlpt-n3.html",
    "red_principal": "tiktok",
    "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
    "tambien_sale": [
@@ -466,8 +430,8 @@
     "en": "to have"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇳🇱: ¿qué significa «Alsjeblieft» (álsheblift)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇳🇱: what does «Alsjeblieft» (AHL-suh-bleeft) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇬🇷: ¿qué significa «πίνω» (píno)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇬🇷: what does «πίνω» (PEE-no) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -646,8 +610,8 @@
     "en": "there is; to have; to be (somewhere)"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 know = saber / conocer\n🇪🇸 Me duele la cabeza desde ayer. = Describir un síntoma médico.\n🇫🇷 être = ser / estar\n🇩🇪 gehen = ir (a pie)\n🇮🇹 andare = ir\n🇵🇹 Fala espanhol? = ¿Habla español?\n🇨🇳 很高兴认识你 = Encantado de conocerte\n🇯🇵 もう一度お願いします = Otra vez, por favor",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 know = to know\n🇪🇸 Me duele la cabeza desde ayer. = My head has been hurting since yesterday.\n🇫🇷 être = to be\n🇩🇪 gehen = to go\n🇮🇹 andare = to go\n🇵🇹 Fala espanhol? = Do you speak Spanish?\n🇨🇳 很高兴认识你 = Nice to meet you\n🇯🇵 もう一度お願いします = Once more, please",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 know = saber / conocer\n🇪🇸 Me duele la cabeza desde ayer. = Describir un síntoma médico.\n🇫🇷 devoir = deber / tener que\n🇩🇪 gehen = ir (a pie)\n🇮🇹 andare = ir\n🇵🇹 Fala espanhol? = ¿Habla español?\n🇨🇳 很高兴认识你 = Encantado de conocerte\n🇯🇵 もう一度お願いします = Otra vez, por favor",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 know = to know\n🇪🇸 Me duele la cabeza desde ayer. = My head has been hurting since yesterday.\n🇫🇷 devoir = must / to have to\n🇩🇪 gehen = to go\n🇮🇹 andare = to go\n🇵🇹 Fala espanhol? = Do you speak Spanish?\n🇨🇳 很高兴认识你 = Nice to meet you\n🇯🇵 もう一度お願いします = Once more, please",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -682,10 +646,10 @@
     "en": "to love, to like"
    },
    "tema": "examen",
-   "tema_texto_es": "🎓 Así es el IELTS Academic (165 min). Peso oficial: Listening 25%, Reading 25%, Writing 25%, Speaking 25%.\nGuía completa gratis 👇",
-   "tema_texto_en": "🎓 This is the IELTS Academic (165 min). Official weight: Listening 25%, Reading 25%, Writing 25%, Speaking 25%.\nFree full guide 👇",
-   "enlace_es": "https://linguaturbo.com/guias/ielts-academic.html",
-   "enlace_en": "https://linguaturbo.com/guides/ielts-academic.html",
+   "tema_texto_es": "🎓 Así es el HSK 4 (formato HSK 3.0) (80 min).\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the HSK 4 (formato HSK 3.0) (80 min).\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/hsk-4-hsk30.html",
+   "enlace_en": "https://linguaturbo.com/guides/hsk-4-hsk30.html",
    "red_principal": "tiktok",
    "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
    "tambien_sale": [
@@ -718,8 +682,8 @@
     "en": "to speak / to say"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇳🇱: ¿qué significa «Alsjeblieft» (álsheblift)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇳🇱: what does «Alsjeblieft» (AHL-suh-bleeft) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇬🇷: ¿qué significa «πίνω» (píno)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇬🇷: what does «πίνω» (PEE-no) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -898,8 +862,8 @@
     "en": "to use"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 know = saber / conocer\n🇪🇸 De nada = De nada\n🇫🇷 devoir = deber / tener que\n🇩🇪 Die Rechnung, bitte = La cuenta, por favor\n🇮🇹 volere = querer\n🇵🇹 poder = poder\n🇨🇳 要 = querer; necesitar\n🇯🇵 なる = convertirse en, llegar a ser",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 know = to know\n🇪🇸 De nada = You're welcome\n🇫🇷 devoir = must / to have to\n🇩🇪 Die Rechnung, bitte = The bill, please\n🇮🇹 volere = to want\n🇵🇹 poder = can, to be able to\n🇨🇳 要 = to want; to need\n🇯🇵 なる = to become",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 know = saber / conocer\n🇪🇸 De nada = De nada\n🇫🇷 pouvoir = poder\n🇩🇪 Die Rechnung, bitte = La cuenta, por favor\n🇮🇹 volere = querer\n🇵🇹 poder = poder\n🇨🇳 要 = querer; necesitar\n🇯🇵 なる = convertirse en, llegar a ser",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 know = to know\n🇪🇸 De nada = You're welcome\n🇫🇷 pouvoir = can / to be able to\n🇩🇪 Die Rechnung, bitte = The bill, please\n🇮🇹 volere = to want\n🇵🇹 poder = can, to be able to\n🇨🇳 要 = to want; to need\n🇯🇵 なる = to become",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -934,10 +898,10 @@
     "en": "to have"
    },
    "tema": "examen",
-   "tema_texto_es": "🎓 Así es el TOEFL iBT (formato 2026) (90 min). Peso oficial: Reading 25%, Listening 25%, Writing 25%, Speaking 25%.\nGuía completa gratis 👇",
-   "tema_texto_en": "🎓 This is the TOEFL iBT (formato 2026) (90 min). Official weight: Reading 25%, Listening 25%, Writing 25%, Speaking 25%.\nFree full guide 👇",
-   "enlace_es": "https://linguaturbo.com/guias/toefl-ibt.html",
-   "enlace_en": "https://linguaturbo.com/guides/toefl-ibt.html",
+   "tema_texto_es": "🎓 Así es el TOPIK II (180 min). Peso oficial: Escucha (듣기) 33%, Escritura (쓰기) 33%, Lectura (읽기) 33%.\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the TOPIK II (180 min). Official weight: Listening (듣기) 33%, Writing (쓰기) 33%, Reading (읽기) 33%.\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/topik-ii.html",
+   "enlace_en": "https://linguaturbo.com/guides/topik-ii.html",
    "red_principal": "tiktok",
    "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
    "tambien_sale": [
@@ -958,10 +922,10 @@
     "en": "French"
    },
    "frase": {
-    "w": "L'addition, s'il vous plaît",
-    "pron": "ladisión, sil vu plé",
-    "es": "La cuenta, por favor",
-    "en": "The bill, please"
+    "w": "Vous parlez espagnol ?",
+    "pron": "vu parlé españól",
+    "es": "¿Habla usted español?",
+    "en": "Do you speak Spanish?"
    },
    "verbo": {
     "w": "parler",
@@ -970,8 +934,8 @@
     "en": "to speak"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇳🇱: ¿qué significa «Alsjeblieft» (álsheblift)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇳🇱: what does «Alsjeblieft» (AHL-suh-bleeft) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇬🇷: ¿qué significa «πίνω» (píno)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇬🇷: what does «πίνω» (PEE-no) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -1084,6 +1048,42 @@
    "enlace_en": "https://linguaturbo.com/?lang=en#premium",
    "red_principal": "instagram",
    "pieza_principal": "imagen cuadrada (imagen_diaria)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-17",
+   "dia_semana": "Sunday",
+   "idioma": "zh",
+   "nombre": {
+    "es": "Chino mandarín",
+    "en": "Mandarin Chinese"
+   },
+   "frase": {
+    "w": "我叫…",
+    "pron": "wǒ jiào…",
+    "es": "Me llamo...",
+    "en": "My name is..."
+   },
+   "verbo": {
+    "w": "会",
+    "pron": "huì",
+    "es": "saber (hacer algo aprendido); ir a (futuro)",
+    "en": "can (learned skill); will"
+   },
+   "tema": "premium",
+   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
+   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
+   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
+   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
+   "red_principal": "telegram",
+   "pieza_principal": "píldora diaria",
    "tambien_sale": [
     "píldora (Telegram)",
     "imagen (imagen_diaria)",

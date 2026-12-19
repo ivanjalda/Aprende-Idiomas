@@ -1,7 +1,7 @@
 {
  "motor": "guion_video",
- "fecha": "2026-12-18",
- "generado": "2026-12-18 14:13 UTC",
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 11:59 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,15 +9,15 @@
   "valor": 2
  },
  "detalle": {
-  "archivo": "data/guiones/2026-12-18.json",
-  "idioma": "zh",
-  "frase": "太贵了",
+  "archivo": "data/guiones/2026-12-19.json",
+  "idioma": "ja",
+  "frase": "ごめんなさい",
   "duracion_estimada_s": {
-   "es": 25,
-   "en": 24
+   "es": 23,
+   "en": 25
   },
   "fuera_de_15_30_s": {},
   "omitidos": {},
-  "guiones_guardados": 6
+  "guiones_guardados": 7
  }
 }

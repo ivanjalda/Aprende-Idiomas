@@ -1,23 +1,18 @@
 {
  "motor": "accesibilidad",
- "fecha": "2026-12-18",
- "generado": "2026-12-18 14:12 UTC",
- "ok": false,
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 11:58 UTC",
+ "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "problemas_de_accesibilidad",
-  "valor": 1
+  "valor": 0
  },
  "detalle": {
   "imagenes_sin_alt": 0,
   "botones_sin_texto": 0,
-  "paginas_sin_lang": 1,
-  "paginas": 641,
-  "paginas_con_problemas": [
-   {
-    "pagina": "propuestas/cro/exit_intent.html",
-    "html_sin_lang": true
-   }
-  ]
+  "paginas_sin_lang": 0,
+  "paginas": 553,
+  "paginas_con_problemas": []
  }
 }

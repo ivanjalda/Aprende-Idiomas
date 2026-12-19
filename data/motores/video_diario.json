@@ -1,34 +1,35 @@
 {
  "motor": "video_diario",
- "fecha": "2026-12-18",
- "generado": "2026-12-18 14:13 UTC",
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 11:59 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "videos_guardados",
-  "valor": 6
+  "valor": 7
  },
  "detalle": {
-  "video": "video/diario/2026-12-18.mp4",
+  "video": "video/diario/2026-12-19.mp4",
   "ancho": 1080,
   "alto": 1920,
   "duracion_s": 6.96,
-  "bytes": 130898,
+  "bytes": 126234,
   "codecs": "H.264 (-preset veryfast) + AAC",
-  "audio": "audios/zh/8c9110d90c.mp3",
+  "audio": "audios/ja/a4b6ee78a8.mp3",
   "audio_segundos": 1.87,
   "repeticiones_del_audio": 2,
   "imagen": "img/pin (lote 2)",
-  "idioma": "zh",
-  "frase": "太贵了",
-  "pronunciacion": "tài guì le",
+  "idioma": "ja",
+  "frase": "ごめんなさい",
+  "pronunciacion": "gomen nasai",
   "conservados": [
    "2026-12-08.mp4",
    "2026-12-09.mp4",
    "2026-12-10.mp4",
    "2026-12-16.mp4",
    "2026-12-17.mp4",
-   "2026-12-18.mp4"
+   "2026-12-18.mp4",
+   "2026-12-19.mp4"
   ],
   "borrados": [],
   "pesos_bytes": {
@@ -37,7 +38,8 @@
    "2026-12-10.mp4": 113759,
    "2026-12-16.mp4": 119170,
    "2026-12-17.mp4": 123971,
-   "2026-12-18.mp4": 130898
+   "2026-12-18.mp4": 130898,
+   "2026-12-19.mp4": 126234
   },
   "limite_bytes": 2097152,
   "nota": "No publica nada: el video queda en el repositorio."

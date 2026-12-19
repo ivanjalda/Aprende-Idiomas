@@ -1,31 +1,44 @@
 {
  "motor": "podcast",
- "fecha": "2026-12-18",
- "generado": "2026-12-18 14:12 UTC",
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 11:58 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "episodios_en_el_feed",
-  "valor": 6
+  "valor": 7
  },
  "detalle": {
   "episodio_de_hoy": {
-   "fecha": "2026-12-18",
-   "guid": "linguaturbo-daily-pill-2026-12-18",
-   "idioma": "zh",
+   "fecha": "2026-12-19",
+   "guid": "linguaturbo-daily-pill-2026-12-19",
+   "idioma": "ja",
    "tipo": "verbo",
-   "w": "在",
-   "titulo": "Daily Pill 2026-12-18 · Mandarin Chinese verb: 在 = to be at/in / estar en (un lugar)",
-   "descripcion_en": "Mandarin Chinese verb of the day: 在 (zài) means \"to be at/in\". Example: 我在家。(Wǒ zài jiā.) (I'm at home.)",
-   "descripcion_es": "Verbo del día en chino mandarín: 在 (zài) significa \"estar en (un lugar)\". Ejemplo: 我在家。(Wǒ zài jiā.) (Estoy en casa.)",
-   "audio": "audios/zh/686b703f41.mp3",
+   "w": "行く",
+   "titulo": "Daily Pill 2026-12-19 · Japanese verb: 行く = to go / ir",
+   "descripcion_en": "Japanese verb of the day: 行く (iku) means \"to go\". Example: 明日東京に行きます。(Ashita Tōkyō ni ikimasu.) (I'm going to Tokyo tomorrow.)",
+   "descripcion_es": "Verbo del día en japonés: 行く (iku) significa \"ir\". Ejemplo: 明日東京に行きます。(Ashita Tōkyō ni ikimasu.) (Mañana voy a Tokio.)",
+   "audio": "audios/ja/638c386a4d.mp3",
    "bytes": 11232,
-   "enlace": "https://linguaturbo.com/guides/learn-mandarin-chinese.html"
+   "enlace": "https://linguaturbo.com/guides/learn-japanese.html"
   },
   "imagen": "https://linguaturbo.com/img/podcast-1400.png",
   "imagen_1400": "ya existe",
   "nota": null,
   "episodios": [
+   {
+    "fecha": "2026-12-19",
+    "guid": "linguaturbo-daily-pill-2026-12-19",
+    "idioma": "ja",
+    "tipo": "verbo",
+    "w": "行く",
+    "titulo": "Daily Pill 2026-12-19 · Japanese verb: 行く = to go / ir",
+    "descripcion_en": "Japanese verb of the day: 行く (iku) means \"to go\". Example: 明日東京に行きます。(Ashita Tōkyō ni ikimasu.) (I'm going to Tokyo tomorrow.)",
+    "descripcion_es": "Verbo del día en japonés: 行く (iku) significa \"ir\". Ejemplo: 明日東京に行きます。(Ashita Tōkyō ni ikimasu.) (Mañana voy a Tokio.)",
+    "audio": "audios/ja/638c386a4d.mp3",
+    "bytes": 11232,
+    "enlace": "https://linguaturbo.com/guides/learn-japanese.html"
+   },
    {
     "fecha": "2026-12-18",
     "guid": "linguaturbo-daily-pill-2026-12-18",

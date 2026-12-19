@@ -1,7 +1,7 @@
 {
  "motor": "boletin",
- "fecha": "2026-12-18",
- "generado": "2026-12-18 14:13 UTC",
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 11:59 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -31,9 +31,9 @@
    },
    {
     "idioma": "fr",
-    "frase": "Où sont les toilettes ?",
-    "es": "¿Dónde están los servicios?",
-    "en": "Where is the toilet?"
+    "frase": "De rien",
+    "es": "De nada",
+    "en": "You're welcome"
    },
    {
     "idioma": "de",

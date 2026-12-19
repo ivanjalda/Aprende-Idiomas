@@ -1,18 +1,18 @@
 {
  "motor": "huecos",
- "fecha": "2026-12-18",
- "generado": "2026-12-18 14:13 UTC",
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 11:59 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "huecos",
-  "valor": 13
+  "valor": 12
  },
  "detalle": {
   "idiomas": 15,
   "media": {
    "verbs": 15.0,
-   "phrases": 20.67,
+   "phrases": 21.0,
    "patterns": 6.0,
    "ejemplos": 21.0,
    "pron_vacias": 0.0
@@ -23,7 +23,6 @@
     "ar",
     "de",
     "el",
-    "fr",
     "hi",
     "it",
     "ja",
@@ -55,7 +54,7 @@
    },
    "fr": {
     "verbs": 15,
-    "phrases": 20,
+    "phrases": 25,
     "patterns": 6,
     "ejemplos": 21,
     "pron_vacias": 0

@@ -1,7 +1,7 @@
 {
  "motor": "cobertura_audio",
- "fecha": "2026-12-18",
- "generado": "2026-12-18 14:17 UTC",
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 12:01 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,8 +9,8 @@
   "valor": 99.3
  },
  "detalle": {
-  "textos_totales": 756,
-  "con_audio": 751,
+  "textos_totales": 761,
+  "con_audio": 756,
   "faltan": 5,
   "por_idioma": {
    "en": {
@@ -38,9 +38,32 @@
    },
    "es": {
     "total": 55,
-    "con_audio": 50,
+    "con_audio": 55,
+    "faltan": 0,
+    "pct": 100.0,
+    "por_tipo": {
+     "verbos": {
+      "total": 15,
+      "con_audio": 15,
+      "pct": 100.0
+     },
+     "frases": {
+      "total": 25,
+      "con_audio": 25,
+      "pct": 100.0
+     },
+     "ejemplos": {
+      "total": 15,
+      "con_audio": 15,
+      "pct": 100.0
+     }
+    }
+   },
+   "fr": {
+    "total": 54,
+    "con_audio": 49,
     "faltan": 5,
-    "pct": 90.9,
+    "pct": 90.7,
     "por_tipo": {
      "verbos": {
       "total": 15,
@@ -51,29 +74,6 @@
       "total": 25,
       "con_audio": 20,
       "pct": 80.0
-     },
-     "ejemplos": {
-      "total": 15,
-      "con_audio": 15,
-      "pct": 100.0
-     }
-    }
-   },
-   "fr": {
-    "total": 49,
-    "con_audio": 49,
-    "faltan": 0,
-    "pct": 100.0,
-    "por_tipo": {
-     "verbos": {
-      "total": 15,
-      "con_audio": 15,
-      "pct": 100.0
-     },
-     "frases": {
-      "total": 20,
-      "con_audio": 20,
-      "pct": 100.0
      },
      "ejemplos": {
       "total": 15,
@@ -360,12 +360,12 @@
    }
   },
   "prioridad": [
-   "es"
+   "fr"
   ],
   "archivo_de_prioridad": "data/audio_prioridad.json",
   "audio_py_la_lee": "orden_idiomas() en audio.py",
   "menos_cubiertos": [
-   "es"
+   "fr"
   ]
  }
 }

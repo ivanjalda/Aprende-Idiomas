@@ -1,22 +1,22 @@
 {
  "motor": "ortografia",
- "fecha": "2026-12-18",
- "generado": "2026-12-18 14:13 UTC",
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 11:59 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "avisos",
-  "valor": 25
+  "valor": 36
  },
  "detalle": {
   "revisados": {
    "textos_js": 477,
-   "paginas": 494,
-   "textos_pagina": 10332
+   "paginas": 578,
+   "textos_pagina": 11959
   },
   "por_tipo": {
    "espacio antes de signo": 6,
-   "signo ¿ ? sin cerrar": 19
+   "signo ¿ ? sin cerrar": 30
   },
   "lista": [
    {
@@ -70,6 +70,21 @@
     "texto": "Can I pay by card?"
    },
    {
+    "donde": "guias/estructuras/es-gibt-akkusativ-en-aleman.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Equivale a §. Ejemplo en alemán: Gibt es hier ein Restaurant? Gratis c"
+   },
+   {
+    "donde": "guias/estructuras/es-gibt-akkusativ-en-aleman.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Equivale a §. Ejemplo: Gibt es hier ein Restaurant?"
+   },
+   {
+    "donde": "guias/estructuras/es-gibt-akkusativ-en-aleman.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Gibt es hier ein Restaurant?"
+   },
+   {
     "donde": "guias/estructuras/il-y-a-nom-en-frances.html",
     "tipo": "espacio antes de signo",
     "texto": "ie près d'ici ? Grati"
@@ -98,6 +113,26 @@
     "donde": "guias/estructuras/il-y-a-nom-en-frances.html",
     "tipo": "signo ¿ ? sin cerrar",
     "texto": "Il y a une pharmacie près d'ici ?"
+   },
+   {
+    "donde": "guias/estructuras/posso-infinito-en-italiano.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Para pedir permiso (§). Ejemplo en italiano: Posso pagare con la carta"
+   },
+   {
+    "donde": "guias/estructuras/posso-infinito-en-italiano.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Posso + infinito?"
+   },
+   {
+    "donde": "guias/estructuras/posso-infinito-en-italiano.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Para pedir permiso (§). Ejemplo: Posso pagare con la carta?"
+   },
+   {
+    "donde": "guias/estructuras/posso-infinito-en-italiano.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Posso pagare con la carta?"
    },
    {
     "donde": "guias/estructuras/pregunta-de-si-no-se-anade-ma-al-en-chino-mandarin.html",
@@ -143,6 +178,26 @@
     "donde": "guias/estructuras/pregunta-se-anade-ka-al-final-en-japones.html",
     "tipo": "signo ¿ ? sin cerrar",
     "texto": "これは何ですか。(Kore wa nan desu ka?)"
+   },
+   {
+    "donde": "guias/estructuras/voce-pode-infinitivo-en-portugues.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "¿Puede(s) + [infinitivo]? Ejemplo en portugués: Você pode me ajudar? G"
+   },
+   {
+    "donde": "guias/estructuras/voce-pode-infinitivo-en-portugues.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Você pode + [infinitivo]?"
+   },
+   {
+    "donde": "guias/estructuras/voce-pode-infinitivo-en-portugues.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "¿Puede(s) + [infinitivo]? Ejemplo: Você pode me ajudar?"
+   },
+   {
+    "donde": "guias/estructuras/voce-pode-infinitivo-en-portugues.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Você pode me ajudar?"
    }
   ],
   "lista_completa": true,

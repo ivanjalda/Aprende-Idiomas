@@ -1,7 +1,7 @@
 {
  "motor": "comparativas_examenes",
- "fecha": "2026-12-18",
- "generado": "2026-12-18 15:01 UTC",
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 11:59 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,16 +10,11 @@
  },
  "detalle": {
   "paginas_html": 76,
-  "nuevas": [
-   "guides/compare/delf-b2-vs-dalf-c1.html",
-   "guias/comparar/delf-b2-vs-dalf-c1.html",
-   "guides/compare/ap-french-language-and-culture-vs-dalf-c1.html",
-   "guias/comparar/ap-french-language-and-culture-vs-dalf-c1.html"
-  ],
-  "nuevas_en_esta_ejecucion": 4,
-  "ya_existian": 71,
+  "nuevas": [],
+  "nuevas_en_esta_ejecucion": 0,
+  "ya_existian": 75,
   "regla": "solo entre exámenes del mismo idioma de examenes_resumen.json; ielts-vs-toefl ya existía y no se duplica",
-  "anadidas_al_sitemap": 4,
+  "anadidas_al_sitemap": 0,
   "comparativas": [
    {
     "a": "cambridge-b2-first",

@@ -1,34 +1,34 @@
 {
  "motor": "paginas_estructuras",
- "fecha": "2026-12-18",
- "generado": "2026-12-18 14:13 UTC",
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 11:59 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 60
+  "valor": 70
  },
  "detalle": {
   "nuevas_hoy": 10,
-  "nuevas_en_esta_ejecucion": 0,
+  "nuevas_en_esta_ejecucion": 10,
   "maximo_por_dia": 10,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-18",
+   "fecha": "2026-12-19",
    "n": 10
   },
-  "pendientes_por_crear": 57,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 52,
+  "anadidas_al_sitemap": 10,
   "nuevas": [
-   "guides/patterns/istiyorum-in-turkish.html",
-   "guias/estructuras/istiyorum-en-turco.html",
-   "guides/patterns/ik-wil-infinitivo-in-dutch.html",
-   "guias/estructuras/ik-wil-infinitivo-en-neerlandes.html",
-   "guides/patterns/where-is-note-the-greek-question-in-greek.html",
-   "guias/estructuras/donde-esta-ojo-en-griego-el-signo-en-griego.html",
-   "guias/estructuras/i-m-going-to-verb-en-ingles.html",
-   "guides/patterns/hay-sustantivo-in-spanish.html",
-   "guides/patterns/il-y-a-nom-in-french.html",
-   "guias/estructuras/il-y-a-nom-en-frances.html"
+   "guides/patterns/es-gibt-akkusativ-in-german.html",
+   "guias/estructuras/es-gibt-akkusativ-en-aleman.html",
+   "guides/patterns/posso-infinito-in-italian.html",
+   "guias/estructuras/posso-infinito-en-italiano.html",
+   "guides/patterns/voce-pode-infinitivo-in-portuguese.html",
+   "guias/estructuras/voce-pode-infinitivo-en-portugues.html",
+   "guides/patterns/sujeto-lugar-verbo-in-mandarin-chinese.html",
+   "guias/estructuras/sujeto-lugar-verbo-en-chino-mandarin.html",
+   "guides/patterns/sustantivo-in-japanese.html",
+   "guias/estructuras/sustantivo-en-japones.html"
   ],
   "paginas": [
    {
@@ -327,6 +327,51 @@
     "es": "guias/estructuras/il-y-a-nom-en-frances.html",
     "txt_en": "Il y a + nom",
     "txt_es": "Il y a + nom"
+   },
+   {
+    "k": "de:Es gibt + Akkusativ",
+    "lang": "de",
+    "w": "Es gibt + Akkusativ",
+    "en": "guides/patterns/es-gibt-akkusativ-in-german.html",
+    "es": "guias/estructuras/es-gibt-akkusativ-en-aleman.html",
+    "txt_en": "Es gibt + Akkusativ",
+    "txt_es": "Es gibt + Akkusativ"
+   },
+   {
+    "k": "it:Posso + infinito?",
+    "lang": "it",
+    "w": "Posso + infinito?",
+    "en": "guides/patterns/posso-infinito-in-italian.html",
+    "es": "guias/estructuras/posso-infinito-en-italiano.html",
+    "txt_en": "Posso + infinito?",
+    "txt_es": "Posso + infinito?"
+   },
+   {
+    "k": "pt:Você pode + [infinitivo]?",
+    "lang": "pt",
+    "w": "Você pode + [infinitivo]?",
+    "en": "guides/patterns/voce-pode-infinitivo-in-portuguese.html",
+    "es": "guias/estructuras/voce-pode-infinitivo-en-portugues.html",
+    "txt_en": "Você pode + [infinitivo]?",
+    "txt_es": "Você pode + [infinitivo]?"
+   },
+   {
+    "k": "zh:Sujeto + 在 + lugar + verbo",
+    "lang": "zh",
+    "w": "Sujeto + 在 + lugar + verbo",
+    "en": "guides/patterns/sujeto-lugar-verbo-in-mandarin-chinese.html",
+    "es": "guias/estructuras/sujeto-lugar-verbo-en-chino-mandarin.html",
+    "txt_en": "Sujeto + 在 + lugar + verbo",
+    "txt_es": "Sujeto + 在 + lugar + verbo"
+   },
+   {
+    "k": "ja:[sustantivo] をください",
+    "lang": "ja",
+    "w": "[sustantivo] をください",
+    "en": "guides/patterns/sustantivo-in-japanese.html",
+    "es": "guias/estructuras/sustantivo-en-japones.html",
+    "txt_en": "[sustantivo] をください",
+    "txt_es": "[sustantivo] をください"
    }
   ],
   "indices": [

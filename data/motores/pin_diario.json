@@ -1,7 +1,7 @@
 {
  "motor": "pin_diario",
- "fecha": "2026-12-18",
- "generado": "2026-12-18 14:13 UTC",
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 11:59 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -13,22 +13,23 @@
   "fuente": "NotoSansCJK-Bold.ttc",
   "frase_dibujada": true,
   "logo": true,
-  "imagen": "img/pin/2026-12-18.png",
+  "imagen": "img/pin/2026-12-19.png",
   "ancho": 1000,
   "alto": 1500,
-  "bytes": 74327,
-  "idioma": "zh",
-  "frase": "太贵了",
-  "pronunciacion": "tài guì le",
-  "es": "Es demasiado caro",
-  "en": "It's too expensive",
+  "bytes": 83181,
+  "idioma": "ja",
+  "frase": "ごめんなさい",
+  "pronunciacion": "gomen nasai",
+  "es": "Lo siento",
+  "en": "I'm sorry",
   "conservadas": [
    "2026-12-08.png",
    "2026-12-09.png",
    "2026-12-10.png",
    "2026-12-16.png",
    "2026-12-17.png",
-   "2026-12-18.png"
+   "2026-12-18.png",
+   "2026-12-19.png"
   ],
   "borradas": []
  }

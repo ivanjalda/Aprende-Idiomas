@@ -138,5 +138,18 @@
   "motivo": "rotación para aprender (aún sin datos suficientes)",
   "redes": {},
   "nota": "Pasó el veto pero no hay cuenta/token de Meta configurado; no se publicó."
+ },
+ {
+  "id": "2026-12-18",
+  "origen": null,
+  "fecha": "2026-12-19",
+  "es": "⚠️ Trampa en Chino mandarín: «妈 mā / 马 mǎ / 骂 mà» parece «Son la misma palabra 'ma' dicha con distinta emoción», pero significa El tono cambia el significado: madre / caballo / regañar.\n\nhttps://linguaturbo.com/guias/?utm_source=redes&utm_campaign=2026-12-18",
+  "en": "⚠️ Mandarin Chinese trap: «妈 mā / 马 mǎ / 骂 mà» looks like «Son la misma palabra 'ma' dicha con distinta emoción», but it means Tone changes the meaning: mother / horse / to scold.\n\nhttps://linguaturbo.com/guides/?utm_source=redes&utm_campaign=2026-12-18",
+  "gancho": "afirmacion",
+  "hora_utc": 10,
+  "salir_a": "2026-12-19T10:33+00:00",
+  "estado": "en_veto",
+  "motivo": "rotación para aprender (aún sin datos suficientes)",
+  "redes": {}
  }
 ]

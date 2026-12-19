@@ -162,7 +162,12 @@
 "C'est combien ?": "audios/fr/2796f8dfe2.mp3",
 "Où sont les toilettes ?": "audios/fr/d0b0e97c79.mp3",
 "L'addition, s'il vous plaît": "audios/fr/f871f250cd.mp3",
-"J'ai besoin d'aide": "audios/fr/da46979b83.mp3"
+"J'ai besoin d'aide": "audios/fr/da46979b83.mp3",
+"Pourriez-vous répéter, s'il vous plaît ?": "audios/fr/85e1d95566.mp3",
+"Je cherche une pharmacie ouverte.": "audios/fr/0ba50458ea.mp3",
+"Est-ce qu'on peut payer par carte ?": "audios/fr/7ecc51059c.mp3",
+"Je voudrais un café à emporter, s'il vous plaît.": "audios/fr/9d5f0de444.mp3",
+"Désolé pour le retard !": "audios/fr/8626a288a5.mp3"
 },
 "de": {
 "sein": "audios/de/acdc21e7d5.mp3",

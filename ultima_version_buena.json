@@ -1383,6 +1383,36 @@
     "es": "Necesito ayuda",
     "en": "I need help",
     "pron_en": "zhay buh-ZWAHN DEHD"
+   },
+   {
+    "w": "Pourriez-vous répéter, s'il vous plaît ?",
+    "pron": "Purriá-vu repeté, sil vu ple?",
+    "es": "¿Podría repetir, por favor?",
+    "en": "Could you repeat, please?"
+   },
+   {
+    "w": "Je cherche une pharmacie ouverte.",
+    "pron": "Yá shersh un farmasí uvert.",
+    "es": "Busco una farmacia abierta.",
+    "en": "I am looking for an open pharmacy."
+   },
+   {
+    "w": "Est-ce qu'on peut payer par carte ?",
+    "pron": "Es-k_on pu peyé par cart?",
+    "es": "¿Se puede pagar con tarjeta?",
+    "en": "Can we pay by card?"
+   },
+   {
+    "w": "Je voudrais un café à emporter, s'il vous plaît.",
+    "pron": "Yá vudré un café a onporté, sil vu ple.",
+    "es": "Quisiera un café para llevar, por favor.",
+    "en": "I would like a coffee to go, please."
+   },
+   {
+    "w": "Désolé pour le retard !",
+    "pron": "Dezolé pur le rutard!",
+    "es": "¡Perdón por la retraso!",
+    "en": "Sorry for the delay!"
    }
   ],
   "patterns": [

@@ -1,20 +1,28 @@
 {
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "ideas": [
+  "Publicar en grupos de Facebook de estudiantes de idiomas una mini-guía gratuita con trucos para aprobar exámenes oficiales a cambio de su email.",
+  "Lanzar un hilo en Twitter/X analizando los errores más comunes al practicar para un examen oficial y enlazar al plan gratuito de LinguaTurbo.",
+  "Ofrecer en LinkedIn una prueba exclusiva de 7 días del entrenador avanzado para profesionales que necesitan certificar un idioma este mes.",
   "Ampliar las frases de Inglés (ahora 25)",
   "Ampliar las frases de Español (ahora 25)",
-  "Ampliar las frases de Francés (ahora 20)",
+  "Ampliar las frases de Francés (ahora 25)",
   "Ampliar las frases de Alemán (ahora 20)",
   "Ampliar las frases de Italiano (ahora 20)",
   "Ampliar las frases de Portugués (ahora 20)",
   "Ampliar las frases de Chino mandarín (ahora 20)",
   "Ampliar las frases de Japonés (ahora 20)",
-  "Ampliar las frases de Coreano (ahora 20)",
-  "Ampliar las frases de Árabe (estándar moderno) (ahora 20)",
-  "Ampliar las frases de Ruso (ahora 20)",
-  "Ampliar las frases de Hindi (ahora 20)"
+  "Ampliar las frases de Coreano (ahora 20)"
  ],
  "hechas": [
+  {
+   "fecha": "2026-12-19",
+   "hecho": [
+    "5 frases nuevas de Francés",
+    "Reto del día nuevo (5 preguntas)",
+    "Artículo nuevo escrito por IA"
+   ]
+  },
   {
    "fecha": "2026-12-18",
    "hecho": [
@@ -190,12 +198,6 @@
   },
   {
    "fecha": "2026-12-09",
-   "hecho": [
-    "Reto del día nuevo (5 preguntas)"
-   ]
-  },
-  {
-   "fecha": "2026-12-08",
    "hecho": [
     "Reto del día nuevo (5 preguntas)"
    ]
@@ -429,6 +431,10 @@
   {
    "fecha": "2026-12-18",
    "articulos": 23
+  },
+  {
+   "fecha": "2026-12-19",
+   "articulos": 25
   }
  ]
 }

@@ -1,96 +1,15 @@
 {
- "fecha": "2026-12-18",
- "idioma": "nl",
- "flag": "🇳🇱",
+ "fecha": "2026-12-19",
+ "idioma": "el",
+ "flag": "🇬🇷",
  "nombre": {
-  "es": "Neerlandés",
-  "en": "Dutch"
+  "es": "Griego",
+  "en": "Greek"
  },
  "preguntas": [
   {
-   "w": "Alsjeblieft",
-   "pron": "álsheblift",
-   "opciones": [
-    {
-     "es": "¡Que aproveche!",
-     "en": "Enjoy your meal",
-     "ok": false
-    },
-    {
-     "es": "ver",
-     "en": "to see",
-     "ok": false
-    },
-    {
-     "es": "Por favor / Aquí tienes",
-     "en": "Please / Here you are",
-     "ok": true
-    },
-    {
-     "es": "¿Puede repetirlo?",
-     "en": "Could you repeat that?",
-     "ok": false
-    }
-   ],
-   "pron_en": "AHL-suh-bleeft"
-  },
-  {
-   "w": "zien",
-   "pron": "zin",
-   "opciones": [
-    {
-     "es": "¿Dónde está el baño?",
-     "en": "Where is the toilet?",
-     "ok": false
-    },
-    {
-     "es": "ver",
-     "en": "to see",
-     "ok": true
-    },
-    {
-     "es": "No lo entiendo",
-     "en": "I don't understand",
-     "ok": false
-    },
-    {
-     "es": "futuro (auxiliar)",
-     "en": "shall / will",
-     "ok": false
-    }
-   ],
-   "pron_en": "ZEEN"
-  },
-  {
-   "w": "Waar is het toilet?",
-   "pron": "waar is et tualét",
-   "opciones": [
-    {
-     "es": "¡Que aproveche!",
-     "en": "Enjoy your meal",
-     "ok": false
-    },
-    {
-     "es": "¿Dónde está el baño?",
-     "en": "Where is the toilet?",
-     "ok": true
-    },
-    {
-     "es": "Perdón / Disculpe",
-     "en": "Excuse me / Sorry",
-     "ok": false
-    },
-    {
-     "es": "saber",
-     "en": "to know",
-     "ok": false
-    }
-   ],
-   "pron_en": "vahr is uht too-ah-LET"
-  },
-  {
-   "w": "Help!",
-   "pron": "help",
+   "w": "πίνω",
+   "pron": "píno",
    "opciones": [
     {
      "es": "decir",
@@ -98,49 +17,130 @@
      "ok": false
     },
     {
-     "es": "Por favor / Aquí tienes",
-     "en": "Please / Here you are",
+     "es": "¿Habla inglés?",
+     "en": "Do you speak English?",
      "ok": false
     },
     {
-     "es": "No lo entiendo",
-     "en": "I don't understand",
+     "es": "Por favor / De nada",
+     "en": "Please / You're welcome",
      "ok": false
     },
     {
-     "es": "¡Ayuda!",
-     "en": "Help!",
+     "es": "beber",
+     "en": "to drink",
      "ok": true
     }
    ],
-   "pron_en": "HELP"
+   "pron_en": "PEE-no"
   },
   {
-   "w": "weten",
-   "pron": "wéten",
+   "w": "Βοήθεια!",
+   "pron": "voízia",
    "opciones": [
+    {
+     "es": "¿Dónde está el baño?",
+     "en": "Where is the toilet?",
+     "ok": false
+    },
+    {
+     "es": "querer",
+     "en": "to want",
+     "ok": false
+    },
+    {
+     "es": "¡Ayuda!",
+     "en": "Help!",
+     "ok": true
+    },
+    {
+     "es": "tener",
+     "en": "to have",
+     "ok": false
+    }
+   ],
+   "pron_en": "vo-EE-thee-ah"
+  },
+  {
+   "w": "Παρακαλώ",
+   "pron": "parakaló",
+   "opciones": [
+    {
+     "es": "saber",
+     "en": "to know",
+     "ok": false
+    },
+    {
+     "es": "hacer",
+     "en": "to do / to make",
+     "ok": false
+    },
+    {
+     "es": "Por favor / De nada",
+     "en": "Please / You're welcome",
+     "ok": true
+    },
+    {
+     "es": "Buenas tardes",
+     "en": "Good evening",
+     "ok": false
+    }
+   ],
+   "pron_en": "pah-rah-kah-LO"
+  },
+  {
+   "w": "είμαι",
+   "pron": "íme",
+   "opciones": [
+    {
+     "es": "ser / estar",
+     "en": "to be",
+     "ok": true
+    },
     {
      "es": "¡Ayuda!",
      "en": "Help!",
      "ok": false
     },
     {
-     "es": "saber",
-     "en": "to know",
-     "ok": true
+     "es": "¿Habla inglés?",
+     "en": "Do you speak English?",
+     "ok": false
     },
     {
      "es": "Buenos días",
      "en": "Good morning",
      "ok": false
-    },
-    {
-     "es": "tener / haber",
-     "en": "to have",
-     "ok": false
     }
    ],
-   "pron_en": "VAY-ten"
+   "pron_en": "EE-meh"
+  },
+  {
+   "w": "Καλημέρα",
+   "pron": "kaliméra",
+   "opciones": [
+    {
+     "es": "ser / estar",
+     "en": "to be",
+     "ok": false
+    },
+    {
+     "es": "venir",
+     "en": "to come",
+     "ok": false
+    },
+    {
+     "es": "Perdón / Disculpe",
+     "en": "Sorry / Excuse me",
+     "ok": false
+    },
+    {
+     "es": "Buenos días",
+     "en": "Good morning",
+     "ok": true
+    }
+   ],
+   "pron_en": "kah-lee-MEH-rah"
   }
  ]
 }

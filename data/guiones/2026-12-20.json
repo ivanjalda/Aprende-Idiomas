@@ -1,0 +1,144 @@
+{
+ "fecha": "2026-12-20",
+ "idioma": "ko",
+ "nombre": {
+  "es": "Coreano",
+  "en": "Korean"
+ },
+ "frase": {
+  "w": "저는 …입니다",
+  "pron": "jeoneun … imnida",
+  "es": "Yo soy...",
+  "en": "I am..."
+ },
+ "verbo_de_apoyo": {
+  "w": "되다",
+  "pron": "doeda",
+  "es": "convertirse en, llegar a ser",
+  "en": "to become",
+  "ex": "의사가 되고 싶어요. (Uisaga doego sipeoyo.)",
+  "ex_es": "Quiero ser médico.",
+  "ex_en": "I want to become a doctor."
+ },
+ "audio": "audios/ko/d1b056d38e.mp3",
+ "guiones": {
+  "es": {
+   "idioma_del_guion": "es",
+   "titulo": "Cómo se dice «Yo soy...» en Coreano",
+   "duracion_estimada_s": 25,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "¿Cómo se dice «Yo soy...» en Coreano?",
+     "pantalla": "Yo soy...",
+     "segundos": 4,
+     "desde_s": 0,
+     "hasta_s": 4
+    },
+    {
+     "paso": "frase",
+     "voz": "Se dice: 저는 …입니다.",
+     "pantalla": "저는 …입니다",
+     "segundos": 4,
+     "desde_s": 4,
+     "hasta_s": 8
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Se pronuncia así: jeoneun … imnida.",
+     "pantalla": "[jeoneun … imnida]",
+     "segundos": 4,
+     "desde_s": 8,
+     "hasta_s": 12
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "Y un verbo clave: 되다 significa convertirse en, llegar a ser. Ejemplo: 의사가 되고 싶어요. (Uisaga doego sipeoyo.) Es decir: Quiero ser médico.",
+     "pantalla": "되다 = convertirse en, llegar a ser\n의사가 되고 싶어요. (Uisaga doego sipeoyo.)",
+     "segundos": 10,
+     "desde_s": 12,
+     "hasta_s": 22
+    },
+    {
+     "paso": "llamada",
+     "voz": "Más frases gratis en linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 22,
+     "hasta_s": 25
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#AprendeCoreano",
+    "#AprenderIdiomas"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  },
+  "en": {
+   "idioma_del_guion": "en",
+   "titulo": "How to say \"I am...\" in Korean",
+   "duracion_estimada_s": 26,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "How do you say \"I am...\" in Korean?",
+     "pantalla": "I am...",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "It is: 저는 …입니다.",
+     "pantalla": "저는 …입니다",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Say it like this: jeoneun … imnida.",
+     "pantalla": "[jeoneun … imnida]",
+     "segundos": 4,
+     "desde_s": 9,
+     "hasta_s": 13
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "And a key verb: 되다 means to become. Example: 의사가 되고 싶어요. (Uisaga doego sipeoyo.) That is: I want to become a doctor.",
+     "pantalla": "되다 = to become\n의사가 되고 싶어요. (Uisaga doego sipeoyo.)",
+     "segundos": 10,
+     "desde_s": 13,
+     "hasta_s": 23
+    },
+    {
+     "paso": "llamada",
+     "voz": "More free phrases at linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 23,
+     "hasta_s": 26
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#LearnKorean",
+    "#LanguageLearning"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  }
+ },
+ "omitidos": {},
+ "nota": "Solo es el guion: no se publica nada. Los datos salen de lang_ko.json."
+}

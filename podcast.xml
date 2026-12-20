@@ -7,7 +7,7 @@
   <language>en-us</language>
   <copyright>© 2026 Community16 LLC</copyright>
   <description>A tiny daily language pill: one real verb or phrase from LinguaTurbo's 15 languages, spoken by a native-quality neural voice. Una píldora diaria de idiomas: un verbo o frase real de los 15 idiomas de LinguaTurbo, con voz neuronal.</description>
-  <lastBuildDate>Sat, 19 Dec 2026 13:29:33 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 12:05:45 +0000</lastBuildDate>
   <itunes:author>LinguaTurbo</itunes:author>
   <itunes:summary>A tiny daily language pill: one real verb or phrase from LinguaTurbo's 15 languages, spoken by a native-quality neural voice. Una píldora diaria de idiomas: un verbo o frase real de los 15 idiomas de LinguaTurbo, con voz neuronal.</itunes:summary>
   <itunes:subtitle>One verb or phrase a day / Un verbo o frase al día</itunes:subtitle>
@@ -17,6 +17,22 @@
   <itunes:image href="https://linguaturbo.com/img/podcast-1400.png"/>
   <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
   <image><url>https://linguaturbo.com/img/podcast-1400.png</url><title>LinguaTurbo Daily Pill</title><link>https://linguaturbo.com/</link></image>
+  <item>
+   <title>Daily Pill 2026-12-20 · Korean verb: 되다 = to become / convertirse en, llegar a ser</title>
+   <link>https://linguaturbo.com/guides/learn-korean.html</link>
+   <guid isPermaLink="false">linguaturbo-daily-pill-2026-12-20</guid>
+   <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+   <description>Korean verb of the day: 되다 (doeda) means "to become". Example: 의사가 되고 싶어요. (Uisaga doego sipeoyo.) (I want to become a doctor.)
+
+Verbo del día en coreano: 되다 (doeda) significa "convertirse en, llegar a ser". Ejemplo: 의사가 되고 싶어요. (Uisaga doego sipeoyo.) (Quiero ser médico.)</description>
+   <enclosure url="https://linguaturbo.com/audios/ko/8652bd24c2.mp3" length="11376" type="audio/mpeg"/>
+   <itunes:title>Daily Pill 2026-12-20 · Korean verb: 되다 = to become / convertirse en, llegar a ser</itunes:title>
+   <itunes:summary>Korean verb of the day: 되다 (doeda) means "to become". Example: 의사가 되고 싶어요. (Uisaga doego sipeoyo.) (I want to become a doctor.)
+
+Verbo del día en coreano: 되다 (doeda) significa "convertirse en, llegar a ser". Ejemplo: 의사가 되고 싶어요. (Uisaga doego sipeoyo.) (Quiero ser médico.)</itunes:summary>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Daily Pill 2026-12-19 · Japanese verb: 行く = to go / ir</title>
    <link>https://linguaturbo.com/guides/learn-japanese.html</link>

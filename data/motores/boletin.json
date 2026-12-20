@@ -1,7 +1,7 @@
 {
  "motor": "boletin",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 13:29 UTC",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:06 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -37,15 +37,15 @@
    },
    {
     "idioma": "de",
-    "frase": "Hallo",
-    "es": "Hola",
-    "en": "Hello"
+    "frase": "Wie geht's?",
+    "es": "¿Qué tal?",
+    "en": "How are you?"
    },
    {
     "idioma": "it",
-    "frase": "Arrivederci",
-    "es": "Adiós",
-    "en": "Goodbye"
+    "frase": "Piacere",
+    "es": "Encantado",
+    "en": "Nice to meet you"
    }
   ],
   "total_boletines_guardados": 4,

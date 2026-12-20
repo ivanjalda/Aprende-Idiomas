@@ -1,22 +1,22 @@
 {
  "motor": "ortografia",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 13:30 UTC",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:06 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "avisos",
-  "valor": 36
+  "valor": 44
  },
  "detalle": {
   "revisados": {
    "textos_js": 477,
-   "paginas": 578,
-   "textos_pagina": 11959
+   "paginas": 630,
+   "textos_pagina": 12935
   },
   "por_tipo": {
    "espacio antes de signo": 6,
-   "signo ¿ ? sin cerrar": 30
+   "signo ¿ ? sin cerrar": 38
   },
   "lista": [
    {
@@ -70,6 +70,31 @@
     "texto": "Can I pay by card?"
    },
    {
+    "donde": "guias/estructuras/donde-esta-en-hindi.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "§ Ejemplo en hindi: स्टेशन कहाँ है? Gratis con LinguaTurbo."
+   },
+   {
+    "donde": "guias/estructuras/donde-esta-en-hindi.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "§ Ejemplo: स्टेशन कहाँ है?"
+   },
+   {
+    "donde": "guias/estructuras/donde-esta-en-hindi.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "स्टेशन कहाँ है?"
+   },
+   {
+    "donde": "guias/estructuras/donde-esta-sin-verbo-estar-en-ruso.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "§ Sin verbo §. Ejemplo en ruso: Где метро? Gratis con LinguaTurbo."
+   },
+   {
+    "donde": "guias/estructuras/donde-esta-sin-verbo-estar-en-ruso.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "§ Sin verbo §. Ejemplo: Где метро?"
+   },
+   {
     "donde": "guias/estructuras/es-gibt-akkusativ-en-aleman.html",
     "tipo": "signo ¿ ? sin cerrar",
     "texto": "Equivale a §. Ejemplo en alemán: Gibt es hier ein Restaurant? Gratis c"
@@ -113,6 +138,21 @@
     "donde": "guias/estructuras/il-y-a-nom-en-frances.html",
     "tipo": "signo ¿ ? sin cerrar",
     "texto": "Il y a une pharmacie près d'ici ?"
+   },
+   {
+    "donde": "guias/estructuras/nerede-en-turco.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "§ Ejemplo en turco: Otel nerede? Gratis con LinguaTurbo."
+   },
+   {
+    "donde": "guias/estructuras/nerede-en-turco.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "§ Ejemplo: Otel nerede?"
+   },
+   {
+    "donde": "guias/estructuras/nerede-en-turco.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Otel nerede?"
    },
    {
     "donde": "guias/estructuras/posso-infinito-en-italiano.html",

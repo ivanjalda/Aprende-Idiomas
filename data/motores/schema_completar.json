@@ -1,24 +1,56 @@
 {
  "motor": "schema_completar",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 22:36 UTC",
- "ok": true,
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:06 UTC",
+ "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "campos_completados",
   "valor": 0
  },
  "detalle": {
-  "articulos_revisados": 478,
-  "paginas_modificadas": 0,
+  "articulos_revisados": 530,
+  "paginas_modificadas": 52,
   "por_campo": {
    "author": 0,
    "datePublished": 0,
    "dateModified": 0
   },
-  "fechas_actualizadas": 0,
-  "sin_fecha_por_falta_de_git": [],
-  "ejemplos": [],
+  "fechas_actualizadas": 52,
+  "sin_fecha_por_falta_de_git": [
+   "guias/decir/como-se-dice-de-nada-en-portugues.html",
+   "guias/decir/como-se-dice-esta-bien-no-pasa-nada-en-coreano.html",
+   "guias/decir/como-se-dice-gracias-en-arabe-estandar-moderno.html",
+   "guias/decir/como-se-dice-gracias-en-ingles.html",
+   "guias/decir/como-se-dice-hasta-luego-en-aleman.html",
+   "guias/decir/como-se-dice-lo-siento-en-japones.html",
+   "guias/decir/como-se-dice-no-pasa-nada-en-chino-mandarin.html",
+   "guias/decir/como-se-dice-por-favor-en-frances.html",
+   "guias/decir/como-se-dice-por-favor-en-italiano.html",
+   "guias/decir/como-se-dice-si-en-ruso.html",
+   "guides/say/how-to-say-i-m-sorry-in-japanese.html",
+   "guides/say/how-to-say-it-s-okay-in-korean.html",
+   "guides/say/how-to-say-it-s-okay-no-problem-in-mandarin-chinese.html",
+   "guides/say/how-to-say-please-in-french.html",
+   "guides/say/how-to-say-please-in-italian.html",
+   "guides/say/how-to-say-please-in-spanish.html",
+   "guides/say/how-to-say-see-you-later-in-german.html",
+   "guides/say/how-to-say-thank-you-in-arabic-modern-standard.html",
+   "guides/say/how-to-say-yes-in-russian.html",
+   "guides/say/how-to-say-you-re-welcome-in-portuguese.html"
+  ],
+  "ejemplos": [
+   "guides/patterns/es-gibt-akkusativ-in-german.html",
+   "guides/patterns/posso-infinito-in-italian.html",
+   "guides/patterns/sujeto-lugar-verbo-in-mandarin-chinese.html",
+   "guides/patterns/sustantivo-in-japanese.html",
+   "guides/patterns/voce-pode-infinitivo-in-portuguese.html",
+   "guides/say/how-to-say-excuse-me-sorry-in-japanese.html",
+   "guides/say/how-to-say-good-evening-in-arabic-modern-standard.html",
+   "guides/say/how-to-say-good-night-in-greek.html",
+   "guides/say/how-to-say-i-m-sorry-in-mandarin-chinese.html",
+   "guides/say/how-to-say-no-in-hindi.html"
+  ],
   "registro": "data/fechas_paginas.json",
   "regla": "Solo se rellena lo que falta en los JSON-LD Article: author (Organization LinguaTurbo), datePublished (primer commit de la página en git) y dateModified (último commit; después, el día en que cambia el contenido). Course no recibe offers."
  }

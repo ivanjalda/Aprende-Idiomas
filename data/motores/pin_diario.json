@@ -1,7 +1,7 @@
 {
  "motor": "pin_diario",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 13:29 UTC",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:06 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -13,15 +13,15 @@
   "fuente": "NotoSansCJK-Bold.ttc",
   "frase_dibujada": true,
   "logo": true,
-  "imagen": "img/pin/2026-12-19.png",
+  "imagen": "img/pin/2026-12-20.png",
   "ancho": 1000,
   "alto": 1500,
-  "bytes": 83181,
-  "idioma": "ja",
-  "frase": "ごめんなさい",
-  "pronunciacion": "gomen nasai",
-  "es": "Lo siento",
-  "en": "I'm sorry",
+  "bytes": 65471,
+  "idioma": "ko",
+  "frase": "저는 …입니다",
+  "pronunciacion": "jeoneun … imnida",
+  "es": "Yo soy...",
+  "en": "I am...",
   "conservadas": [
    "2026-12-08.png",
    "2026-12-09.png",
@@ -29,7 +29,8 @@
    "2026-12-16.png",
    "2026-12-17.png",
    "2026-12-18.png",
-   "2026-12-19.png"
+   "2026-12-19.png",
+   "2026-12-20.png"
   ],
   "borradas": []
  }

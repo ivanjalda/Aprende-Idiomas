@@ -37,6 +37,11 @@ Was kostet das?;¿Cuánto cuesta?<br>[vas kóstet das];linguaturbo de frase
 Wo ist die Toilette?;¿Dónde está el baño?<br>[vo ist di toaléte];linguaturbo de frase
 Die Rechnung, bitte;La cuenta, por favor<br>[di réjnung, bíte];linguaturbo de frase
 Ich brauche Hilfe;Necesito ayuda<br>[ij bráuje jílfe];linguaturbo de frase
+Könnten Sie das bitte kurz wiederholen?;¿Podría repetir eso brevemente, por favor?<br>[Kónten si das bite kurtz viderholen?];linguaturbo de frase
+Ich hätte gerne einen Kaffee zum Mitnehmen.;Quisiera un café para llevar, por favor.<br>[Ij jete gerne einen kafe tsum mitnemen.];linguaturbo de frase
+Tut mir leid, ich stehe im Stau und komme fünf Minuten später.;Lo siento, estoy en un atascamiento y llegaré cinco minutos tarde.<br>[Tut mir leid, ij stehe im shtau und kome fünf minuten spéter.];linguaturbo de frase
+Entschuldigen Sie, wo finde ich hier die nächste Apotheke?;Disculpe, ¿dónde encuentro aquí la farmacia más cercana?<br>[Entshuldigen si, wo finde ij hier die nexte apoteke?];linguaturbo de frase
+Passt es dir morgen um 18 Uhr?;¿Te viene bien mañana a las 18:00?<br>[Past es dir morgen um ajtzehn ur?];linguaturbo de frase
 Ich möchte + Akkusativ / Infinitiv;"Forma educada de pedir algo (""quisiera""); si hay otro verbo, va al final.<br>Ich möchte einen Kaffee, bitte.";linguaturbo de estructura
 Modalverb + ... + Infinitiv (al final);Con können, müssen, wollen... el segundo verbo va al final de la frase.<br>Ich muss heute arbeiten.;linguaturbo de estructura
 Es gibt + Akkusativ;"Equivale a ""hay"".<br>Gibt es hier ein Restaurant?";linguaturbo de estructura

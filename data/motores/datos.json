@@ -1,7 +1,7 @@
 {
  "motor": "datos",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 13:29 UTC",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:05 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -32,13 +32,13 @@
     "problemas": 0,
     "lista": [],
     "verbos": 15,
-    "frases": 20
+    "frases": 25
    },
    "it": {
     "problemas": 0,
     "lista": [],
     "verbos": 15,
-    "frases": 20
+    "frases": 25
    },
    "pt": {
     "problemas": 0,

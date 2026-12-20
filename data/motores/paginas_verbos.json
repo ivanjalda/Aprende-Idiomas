@@ -1,44 +1,44 @@
 {
  "motor": "paginas_verbos",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 13:30 UTC",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:06 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 140
+  "valor": 160
  },
  "detalle": {
   "nuevas_hoy": 20,
-  "nuevas_en_esta_ejecucion": 0,
+  "nuevas_en_esta_ejecucion": 20,
   "maximo_por_dia": 20,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-20",
    "n": 20
   },
-  "pendientes_por_crear": 150,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 139,
+  "anadidas_al_sitemap": 20,
   "nuevas": [
-   "guides/verbs/do-to-make-in-portuguese.html",
-   "guias/verbos/hacer-en-portugues.html",
-   "guides/verbs/come-in-mandarin-chinese.html",
-   "guias/verbos/venir-en-chino-mandarin.html",
-   "guides/verbs/go-in-japanese.html",
-   "guias/verbos/ir-en-japones.html",
-   "guides/verbs/go-in-korean.html",
-   "guias/verbos/ir-en-coreano.html",
-   "guides/verbs/want-in-arabic-modern-standard.html",
-   "guias/verbos/querer-en-arabe-estandar-moderno.html",
-   "guides/verbs/want-in-russian.html",
-   "guias/verbos/querer-en-ruso.html",
-   "guides/verbs/give-in-hindi.html",
-   "guias/verbos/dar-en-hindi.html",
-   "guides/verbs/come-in-turkish.html",
-   "guias/verbos/venir-en-turco.html",
-   "guides/verbs/shall-will-in-dutch.html",
-   "guias/verbos/futuro-auxiliar-en-neerlandes.html",
-   "guides/verbs/can-to-be-able-to-in-greek.html",
-   "guias/verbos/poder-en-griego.html"
+   "guias/verbos/conseguir-obtener-llegar-en-ingles.html",
+   "guides/verbs/say-to-tell-in-spanish.html",
+   "guides/verbs/can-to-be-able-to-in-french.html",
+   "guias/verbos/poder-en-frances.html",
+   "guides/verbs/say-in-german.html",
+   "guias/verbos/decir-en-aleman.html",
+   "guides/verbs/want-in-italian.html",
+   "guias/verbos/querer-en-italiano.html",
+   "guides/verbs/go-in-portuguese.html",
+   "guias/verbos/ir-en-portugues.html",
+   "guides/verbs/speak-to-say-in-mandarin-chinese.html",
+   "guias/verbos/hablar-decir-en-chino-mandarin.html",
+   "guides/verbs/come-in-japanese.html",
+   "guias/verbos/venir-en-japones.html",
+   "guides/verbs/come-in-korean.html",
+   "guias/verbos/venir-en-coreano.html",
+   "guides/verbs/know-in-arabic-modern-standard.html",
+   "guias/verbos/saber-conocer-en-arabe-estandar-moderno.html",
+   "guides/verbs/do-to-make-in-russian.html",
+   "guias/verbos/hacer-en-ruso.html"
   ],
   "paginas": [
    {
@@ -715,6 +715,105 @@
     "es": "guias/verbos/poder-en-griego.html",
     "txt_en": "μπορώ: can / to be able to",
     "txt_es": "μπορώ: poder"
+   },
+   {
+    "k": "en:get",
+    "lang": "en",
+    "w": "get",
+    "en": null,
+    "es": "guias/verbos/conseguir-obtener-llegar-en-ingles.html",
+    "txt_en": "get: to get",
+    "txt_es": "get: conseguir / obtener / llegar"
+   },
+   {
+    "k": "es:decir",
+    "lang": "es",
+    "w": "decir",
+    "en": "guides/verbs/say-to-tell-in-spanish.html",
+    "es": null,
+    "txt_en": "decir: to say / to tell",
+    "txt_es": "decir: decir"
+   },
+   {
+    "k": "fr:pouvoir",
+    "lang": "fr",
+    "w": "pouvoir",
+    "en": "guides/verbs/can-to-be-able-to-in-french.html",
+    "es": "guias/verbos/poder-en-frances.html",
+    "txt_en": "pouvoir: can / to be able to",
+    "txt_es": "pouvoir: poder"
+   },
+   {
+    "k": "de:sagen",
+    "lang": "de",
+    "w": "sagen",
+    "en": "guides/verbs/say-in-german.html",
+    "es": "guias/verbos/decir-en-aleman.html",
+    "txt_en": "sagen: to say",
+    "txt_es": "sagen: decir"
+   },
+   {
+    "k": "it:volere",
+    "lang": "it",
+    "w": "volere",
+    "en": "guides/verbs/want-in-italian.html",
+    "es": "guias/verbos/querer-en-italiano.html",
+    "txt_en": "volere: to want",
+    "txt_es": "volere: querer"
+   },
+   {
+    "k": "pt:ir",
+    "lang": "pt",
+    "w": "ir",
+    "en": "guides/verbs/go-in-portuguese.html",
+    "es": "guias/verbos/ir-en-portugues.html",
+    "txt_en": "ir: to go",
+    "txt_es": "ir: ir"
+   },
+   {
+    "k": "zh:说",
+    "lang": "zh",
+    "w": "说",
+    "en": "guides/verbs/speak-to-say-in-mandarin-chinese.html",
+    "es": "guias/verbos/hablar-decir-en-chino-mandarin.html",
+    "txt_en": "说: to speak; to say",
+    "txt_es": "说: hablar; decir"
+   },
+   {
+    "k": "ja:来る",
+    "lang": "ja",
+    "w": "来る",
+    "en": "guides/verbs/come-in-japanese.html",
+    "es": "guias/verbos/venir-en-japones.html",
+    "txt_en": "来る: to come",
+    "txt_es": "来る: venir"
+   },
+   {
+    "k": "ko:오다",
+    "lang": "ko",
+    "w": "오다",
+    "en": "guides/verbs/come-in-korean.html",
+    "es": "guias/verbos/venir-en-coreano.html",
+    "txt_en": "오다: to come",
+    "txt_es": "오다: venir"
+   },
+   {
+    "k": "ar:عَرَفَ",
+    "lang": "ar",
+    "w": "عَرَفَ",
+    "en": "guides/verbs/know-in-arabic-modern-standard.html",
+    "es": "guias/verbos/saber-conocer-en-arabe-estandar-moderno.html",
+    "txt_en": "عَرَفَ: to know",
+    "txt_es": "عَرَفَ: saber, conocer"
+   },
+   {
+    "k": "ru:делать",
+    "lang": "ru",
+    "w": "делать",
+    "en": "guides/verbs/do-to-make-in-russian.html",
+    "es": "guias/verbos/hacer-en-ruso.html",
+    "txt_en": "делать: to do / to make",
+    "txt_es": "делать: hacer"
    }
   ],
   "indices": [

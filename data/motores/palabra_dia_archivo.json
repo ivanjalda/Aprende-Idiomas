@@ -1,22 +1,25 @@
 {
  "motor": "palabra_dia_archivo",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 13:30 UTC",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:06 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "dias_archivados",
-  "valor": 7
+  "valor": 8
  },
  "detalle": {
-  "hoy": "2026-12-19",
-  "creadas_hoy": [],
+  "hoy": "2026-12-20",
+  "creadas_hoy": [
+   "guides/word-of-the-day/2026-12-20.html",
+   "guias/palabra-del-dia/2026-12-20.html"
+  ],
   "paginas_de_indice": 1,
   "indices_reescritos": [
    "guides/word-of-the-day/index.html",
    "guias/palabra-del-dia/index.html"
   ],
-  "anadidas_al_sitemap": 0,
+  "anadidas_al_sitemap": 2,
   "nota": null,
   "fuente": "la misma que imagen_diaria (verbo del día de hoy.json) y frase_del_dia de pin_diario",
   "dias": [
@@ -75,6 +78,14 @@
     "pron": "iku",
     "es": "ir",
     "en": "to go"
+   },
+   {
+    "fecha": "2026-12-20",
+    "idioma": "ko",
+    "w": "되다",
+    "pron": "doeda",
+    "es": "convertirse en, llegar a ser",
+    "en": "to become"
    }
   ]
  }

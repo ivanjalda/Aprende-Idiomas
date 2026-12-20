@@ -1,44 +1,44 @@
 {
  "motor": "como_se_dice",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 13:29 UTC",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:05 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 140
+  "valor": 160
  },
  "detalle": {
   "nuevas_hoy": 20,
-  "nuevas_en_esta_ejecucion": 0,
+  "nuevas_en_esta_ejecucion": 20,
   "maximo_por_dia": 20,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-20",
    "n": 20
   },
-  "pendientes_por_crear": 240,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 239,
+  "anadidas_al_sitemap": 20,
   "nuevas": [
-   "guides/say/how-to-say-thank-you-said-by-a-man-a-woman-in-portuguese.html",
-   "guias/decir/como-se-dice-gracias-lo-dice-un-hombre-una-mujer-en-portugues.html",
-   "guides/say/how-to-say-i-m-sorry-in-mandarin-chinese.html",
-   "guias/decir/como-se-dice-lo-siento-perdon-en-chino-mandarin.html",
-   "guides/say/how-to-say-excuse-me-sorry-in-japanese.html",
-   "guias/decir/como-se-dice-perdone-disculpe-en-japones.html",
-   "guides/say/how-to-say-yes-no-in-korean.html",
-   "guias/decir/como-se-dice-si-no-en-coreano.html",
-   "guides/say/how-to-say-good-evening-in-arabic-modern-standard.html",
-   "guias/decir/como-se-dice-buenas-tardes-noches-en-arabe-estandar-moderno.html",
-   "guides/say/how-to-say-please-you-re-welcome-in-russian.html",
-   "guias/decir/como-se-dice-por-favor-de-nada-en-ruso.html",
-   "guides/say/how-to-say-no-in-hindi.html",
-   "guias/decir/como-se-dice-no-en-hindi.html",
-   "guides/say/how-to-say-yes-in-turkish.html",
-   "guias/decir/como-se-dice-si-en-turco.html",
-   "guides/say/how-to-say-yes-in-dutch.html",
-   "guias/decir/como-se-dice-si-en-neerlandes.html",
-   "guides/say/how-to-say-good-night-in-greek.html",
-   "guias/decir/como-se-dice-buenas-noches-al-despedirse-en-griego.html"
+   "guias/decir/como-se-dice-gracias-en-ingles.html",
+   "guides/say/how-to-say-please-in-spanish.html",
+   "guides/say/how-to-say-please-in-french.html",
+   "guias/decir/como-se-dice-por-favor-en-frances.html",
+   "guides/say/how-to-say-see-you-later-in-german.html",
+   "guias/decir/como-se-dice-hasta-luego-en-aleman.html",
+   "guides/say/how-to-say-please-in-italian.html",
+   "guias/decir/como-se-dice-por-favor-en-italiano.html",
+   "guides/say/how-to-say-you-re-welcome-in-portuguese.html",
+   "guias/decir/como-se-dice-de-nada-en-portugues.html",
+   "guides/say/how-to-say-it-s-okay-no-problem-in-mandarin-chinese.html",
+   "guias/decir/como-se-dice-no-pasa-nada-en-chino-mandarin.html",
+   "guides/say/how-to-say-i-m-sorry-in-japanese.html",
+   "guias/decir/como-se-dice-lo-siento-en-japones.html",
+   "guides/say/how-to-say-it-s-okay-in-korean.html",
+   "guias/decir/como-se-dice-esta-bien-no-pasa-nada-en-coreano.html",
+   "guides/say/how-to-say-thank-you-in-arabic-modern-standard.html",
+   "guias/decir/como-se-dice-gracias-en-arabe-estandar-moderno.html",
+   "guides/say/how-to-say-yes-in-russian.html",
+   "guias/decir/como-se-dice-si-en-ruso.html"
   ],
   "paginas": [
    {
@@ -565,6 +565,83 @@
     "w": "Καληνύχτα",
     "en": "guides/say/how-to-say-good-night-in-greek.html",
     "es": "guias/decir/como-se-dice-buenas-noches-al-despedirse-en-griego.html"
+   },
+   {
+    "k": "en:Thank you",
+    "lang": "en",
+    "w": "Thank you",
+    "en": null,
+    "es": "guias/decir/como-se-dice-gracias-en-ingles.html"
+   },
+   {
+    "k": "es:Por favor",
+    "lang": "es",
+    "w": "Por favor",
+    "en": "guides/say/how-to-say-please-in-spanish.html",
+    "es": null
+   },
+   {
+    "k": "fr:S'il vous plaît",
+    "lang": "fr",
+    "w": "S'il vous plaît",
+    "en": "guides/say/how-to-say-please-in-french.html",
+    "es": "guias/decir/como-se-dice-por-favor-en-frances.html"
+   },
+   {
+    "k": "de:Bis später",
+    "lang": "de",
+    "w": "Bis später",
+    "en": "guides/say/how-to-say-see-you-later-in-german.html",
+    "es": "guias/decir/como-se-dice-hasta-luego-en-aleman.html"
+   },
+   {
+    "k": "it:Per favore",
+    "lang": "it",
+    "w": "Per favore",
+    "en": "guides/say/how-to-say-please-in-italian.html",
+    "es": "guias/decir/como-se-dice-por-favor-en-italiano.html"
+   },
+   {
+    "k": "pt:De nada",
+    "lang": "pt",
+    "w": "De nada",
+    "en": "guides/say/how-to-say-you-re-welcome-in-portuguese.html",
+    "es": "guias/decir/como-se-dice-de-nada-en-portugues.html"
+   },
+   {
+    "k": "zh:没关系",
+    "lang": "zh",
+    "w": "没关系",
+    "en": "guides/say/how-to-say-it-s-okay-no-problem-in-mandarin-chinese.html",
+    "es": "guias/decir/como-se-dice-no-pasa-nada-en-chino-mandarin.html"
+   },
+   {
+    "k": "ja:ごめんなさい",
+    "lang": "ja",
+    "w": "ごめんなさい",
+    "en": "guides/say/how-to-say-i-m-sorry-in-japanese.html",
+    "es": "guias/decir/como-se-dice-lo-siento-en-japones.html"
+   },
+   {
+    "k": "ko:괜찮아요",
+    "lang": "ko",
+    "w": "괜찮아요",
+    "en": "guides/say/how-to-say-it-s-okay-in-korean.html",
+    "es": "guias/decir/como-se-dice-esta-bien-no-pasa-nada-en-coreano.html"
+   },
+   {
+    "k": "ar:شكرًا",
+    "lang": "ar",
+    "w": "شكرًا",
+    "en": "guides/say/how-to-say-thank-you-in-arabic-modern-standard.html",
+    "es": "guias/decir/como-se-dice-gracias-en-arabe-estandar-moderno.html"
+   },
+   {
+    "k": "ru:Да",
+    "lang": "ru",
+    "w": "Да",
+    "en": "guides/say/how-to-say-yes-in-russian.html",
+    "es": "guias/decir/como-se-dice-si-en-ruso.html"
    }
   ],
   "indices": [

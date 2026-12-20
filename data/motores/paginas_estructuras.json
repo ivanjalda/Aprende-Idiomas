@@ -1,34 +1,34 @@
 {
  "motor": "paginas_estructuras",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 13:30 UTC",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:06 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 70
+  "valor": 80
  },
  "detalle": {
   "nuevas_hoy": 10,
-  "nuevas_en_esta_ejecucion": 0,
+  "nuevas_en_esta_ejecucion": 10,
   "maximo_por_dia": 10,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-20",
    "n": 10
   },
-  "pendientes_por_crear": 52,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 47,
+  "anadidas_al_sitemap": 10,
   "nuevas": [
-   "guides/patterns/es-gibt-akkusativ-in-german.html",
-   "guias/estructuras/es-gibt-akkusativ-en-aleman.html",
-   "guides/patterns/posso-infinito-in-italian.html",
-   "guias/estructuras/posso-infinito-en-italiano.html",
-   "guides/patterns/voce-pode-infinitivo-in-portuguese.html",
-   "guias/estructuras/voce-pode-infinitivo-en-portugues.html",
-   "guides/patterns/sujeto-lugar-verbo-in-mandarin-chinese.html",
-   "guias/estructuras/sujeto-lugar-verbo-en-chino-mandarin.html",
-   "guides/patterns/sustantivo-in-japanese.html",
-   "guias/estructuras/sustantivo-en-japones.html"
+   "guides/patterns/n-please-in-korean.html",
+   "guias/estructuras/deme-n-por-favor-en-coreano.html",
+   "guides/patterns/verbo-in-arabic-modern-standard.html",
+   "guias/estructuras/verbo-en-arabe-estandar-moderno.html",
+   "guides/patterns/where-is-no-verb-to-be-needed-in-russian.html",
+   "guias/estructuras/donde-esta-sin-verbo-estar-en-ruso.html",
+   "guides/patterns/where-is-in-hindi.html",
+   "guias/estructuras/donde-esta-en-hindi.html",
+   "guides/patterns/nerede-in-turkish.html",
+   "guias/estructuras/nerede-en-turco.html"
   ],
   "paginas": [
    {
@@ -372,6 +372,51 @@
     "es": "guias/estructuras/sustantivo-en-japones.html",
     "txt_en": "[sustantivo] をください",
     "txt_es": "[sustantivo] をください"
+   },
+   {
+    "k": "ko:[N] 주세요",
+    "lang": "ko",
+    "w": "[N] 주세요",
+    "en": "guides/patterns/n-please-in-korean.html",
+    "es": "guias/estructuras/deme-n-por-favor-en-coreano.html",
+    "txt_en": "[N] 주세요",
+    "txt_es": "[N] 주세요"
+   },
+   {
+    "k": "ar:أريد أن + [verbo]",
+    "lang": "ar",
+    "w": "أريد أن + [verbo]",
+    "en": "guides/patterns/verbo-in-arabic-modern-standard.html",
+    "es": "guias/estructuras/verbo-en-arabe-estandar-moderno.html",
+    "txt_en": "أريد أن + [verbo]",
+    "txt_es": "أريد أن + [verbo]"
+   },
+   {
+    "k": "ru:Где …?",
+    "lang": "ru",
+    "w": "Где …?",
+    "en": "guides/patterns/where-is-no-verb-to-be-needed-in-russian.html",
+    "es": "guias/estructuras/donde-esta-sin-verbo-estar-en-ruso.html",
+    "txt_en": "Где …?",
+    "txt_es": "Где …?"
+   },
+   {
+    "k": "hi:… कहाँ है?",
+    "lang": "hi",
+    "w": "… कहाँ है?",
+    "en": "guides/patterns/where-is-in-hindi.html",
+    "es": "guias/estructuras/donde-esta-en-hindi.html",
+    "txt_en": "… कहाँ है?",
+    "txt_es": "… कहाँ है?"
+   },
+   {
+    "k": "tr:… nerede?",
+    "lang": "tr",
+    "w": "… nerede?",
+    "en": "guides/patterns/nerede-in-turkish.html",
+    "es": "guias/estructuras/nerede-en-turco.html",
+    "txt_en": "… nerede?",
+    "txt_es": "… nerede?"
    }
   ],
   "indices": [

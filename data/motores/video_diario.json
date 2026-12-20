@@ -1,7 +1,7 @@
 {
  "motor": "video_diario",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 13:30 UTC",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:06 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,37 +9,39 @@
   "valor": 7
  },
  "detalle": {
-  "video": "video/diario/2026-12-19.mp4",
+  "video": "video/diario/2026-12-20.mp4",
   "ancho": 1080,
   "alto": 1920,
-  "duracion_s": 6.96,
-  "bytes": 126234,
+  "duracion_s": 7.72,
+  "bytes": 124285,
   "codecs": "H.264 (-preset veryfast) + AAC",
-  "audio": "audios/ja/a4b6ee78a8.mp3",
-  "audio_segundos": 1.87,
+  "audio": "audios/ko/d1b056d38e.mp3",
+  "audio_segundos": 2.26,
   "repeticiones_del_audio": 2,
   "imagen": "img/pin (lote 2)",
-  "idioma": "ja",
-  "frase": "ごめんなさい",
-  "pronunciacion": "gomen nasai",
+  "idioma": "ko",
+  "frase": "저는 …입니다",
+  "pronunciacion": "jeoneun … imnida",
   "conservados": [
-   "2026-12-08.mp4",
    "2026-12-09.mp4",
    "2026-12-10.mp4",
    "2026-12-16.mp4",
    "2026-12-17.mp4",
    "2026-12-18.mp4",
-   "2026-12-19.mp4"
+   "2026-12-19.mp4",
+   "2026-12-20.mp4"
   ],
-  "borrados": [],
+  "borrados": [
+   "2026-12-08.mp4"
+  ],
   "pesos_bytes": {
-   "2026-12-08.mp4": 134582,
    "2026-12-09.mp4": 133527,
    "2026-12-10.mp4": 113759,
    "2026-12-16.mp4": 119170,
    "2026-12-17.mp4": 123971,
    "2026-12-18.mp4": 130898,
-   "2026-12-19.mp4": 126234
+   "2026-12-19.mp4": 126234,
+   "2026-12-20.mp4": 124285
   },
   "limite_bytes": 2097152,
   "nota": "No publica nada: el video queda en el repositorio."

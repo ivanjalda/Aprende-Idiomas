@@ -1,20 +1,20 @@
 {
  "motor": "hreflang_pares",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 22:36 UTC",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:06 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "pares_correctos",
-  "valor": 275
+  "valor": 298
  },
  "detalle": {
-  "pares_en_total": 275,
-  "pares_correctos_antes": 275,
+  "pares_en_total": 298,
+  "pares_correctos_antes": 298,
   "pares_arreglados": 0,
   "paginas_modificadas": [],
   "paginas_con_pareja_rota": [],
-  "sin_pareja_total": 28,
+  "sin_pareja_total": 32,
   "sin_pareja": [
    "guides/numbers/numbers-in-spanish.html",
    "guides/patterns/hay-sustantivo-in-spanish.html",
@@ -24,14 +24,17 @@
    "guides/say/how-to-say-good-morning-in-spanish.html",
    "guides/say/how-to-say-goodbye-in-spanish.html",
    "guides/say/how-to-say-hello-in-spanish.html",
+   "guides/say/how-to-say-please-in-spanish.html",
    "guides/say/how-to-say-see-you-later-in-spanish.html",
    "guides/verbs/be-identity-origin-in-spanish.html",
    "guides/verbs/be-state-location-in-spanish.html",
    "guides/verbs/can-to-be-able-to-in-spanish.html",
    "guides/verbs/do-to-make-in-spanish.html",
    "guides/verbs/have-in-spanish.html",
+   "guides/verbs/say-to-tell-in-spanish.html",
    "guias/decir/como-se-dice-adios-en-ingles.html",
    "guias/decir/como-se-dice-buenos-dias-en-ingles.html",
+   "guias/decir/como-se-dice-gracias-en-ingles.html",
    "guias/decir/como-se-dice-hasta-luego-en-ingles.html",
    "guias/decir/como-se-dice-hola-en-ingles.html",
    "guias/decir/como-se-dice-por-favor-en-ingles.html",
@@ -39,14 +42,15 @@
    "guias/estructuras/i-m-going-to-verb-en-ingles.html",
    "guias/estructuras/i-want-to-verb-en-ingles.html",
    "guias/numeros/los-numeros-en-ingles.html",
+   "guias/verbos/conseguir-obtener-llegar-en-ingles.html",
    "guias/verbos/decir-en-ingles.html",
    "guias/verbos/hacer-y-auxiliar-de-preguntas-en-ingles.html",
    "guias/verbos/ir-en-ingles.html",
    "guias/verbos/ser-estar-en-ingles.html",
    "guias/verbos/tener-haber-en-ingles.html"
   ],
-  "paginas_en": 289,
-  "paginas_es": 274,
+  "paginas_en": 314,
+  "paginas_es": 299,
   "nota": "Sin pareja = esa página solo existe en un idioma (p. ej. una frase en inglés no tiene versión EN)."
  }
 }

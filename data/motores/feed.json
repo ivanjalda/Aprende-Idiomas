@@ -1,7 +1,7 @@
 {
  "motor": "feed",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 13:30 UTC",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:06 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,14 +9,14 @@
   "valor": 30
  },
  "detalle": {
-  "paginas_candidatas": 543,
+  "paginas_candidatas": 563,
   "origen_de_las_fechas": {
    "git": 543,
    "feed_anterior": 0,
-   "archivo": 0
+   "archivo": 20
   },
   "portadas_con_enlace_al_feed": 2,
-  "mas_reciente": "guides/word-of-the-day/2026-12-19.html",
-  "actualizado": "2026-12-19T12:01:47Z"
+  "mas_reciente": "guides/say/how-to-say-you-re-welcome-in-portuguese.html",
+  "actualizado": "2026-12-20T12:06:10Z"
  }
 }

@@ -1,7 +1,7 @@
 {
  "motor": "tarjetas_repaso",
- "fecha": "2026-12-19",
- "generado": "2026-12-19 13:30 UTC",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 12:06 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,15 +9,20 @@
   "valor": 28
  },
  "detalle": {
-  "tarjetas_totales": 1168,
-  "regeneradas": [],
-  "sin_cambios": 28,
+  "tarjetas_totales": 1188,
+  "regeneradas": [
+   "descargas/tarjetas/de-es.csv",
+   "descargas/tarjetas/de-en.csv",
+   "descargas/tarjetas/it-es.csv",
+   "descargas/tarjetas/it-en.csv"
+  ],
+  "sin_cambios": 24,
   "huellas": {
    "en": "c9cedab868ca292f",
    "es": "84e563ef4853d207",
    "fr": "9aef730bf506a808",
-   "de": "fcb772bf653eb5c9",
-   "it": "147a7da942f4ea8f",
+   "de": "6c56aa40c1157c33",
+   "it": "fb022c422d711b32",
    "pt": "34c11bc62427144f",
    "zh": "36366aa255c87202",
    "ja": "e6059fda86008e3d",
@@ -59,25 +64,25 @@
    "de": {
     "es": {
      "ruta": "descargas/tarjetas/de-es.csv",
-     "tarjetas": 41,
-     "bytes": 4046
+     "tarjetas": 46,
+     "bytes": 4900
     },
     "en": {
      "ruta": "descargas/tarjetas/de-en.csv",
-     "tarjetas": 41,
-     "bytes": 4012
+     "tarjetas": 46,
+     "bytes": 4839
     }
    },
    "it": {
     "es": {
      "ruta": "descargas/tarjetas/it-es.csv",
-     "tarjetas": 41,
-     "bytes": 3497
+     "tarjetas": 46,
+     "bytes": 4013
     },
     "en": {
      "ruta": "descargas/tarjetas/it-en.csv",
-     "tarjetas": 41,
-     "bytes": 3559
+     "tarjetas": 46,
+     "bytes": 4059
     }
    },
    "pt": {

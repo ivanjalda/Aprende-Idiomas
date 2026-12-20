@@ -1,20 +1,28 @@
 {
  "fecha": "2026-12-20",
  "ideas": [
-  "Crea un minicuestionario de 3 minutos en Instagram Stories para diagnosticar el nivel real de idioma y regala un mes Premium a los 10 mejores resultados.",
-  "Publica en LinkedIn un recurso gratuito descargable tipo \"Checklist definitivo para aprobar el examen oficial B2\" a cambio del correo electrónico.",
-  "Suma un banner flotante en las entradas del blog con más tráfico que ofrezca acceso gratuito al entrenador diario durante 7 días sin tarjeta de crédito.",
+  "Crea un miniexamen oficial gratuito en la web con resultados instantáneos y captura de email al final.",
+  "Publica en TikTok/Reels fragmentos de 15 segundos corrigiendo errores comunes de los 3 idiomas más buscados.",
+  "Contacta con blogs de expatriados y ofréceles acceso Premium gratis a cambio de una reseña honesta.",
   "Ampliar las frases de Inglés (ahora 25)",
   "Ampliar las frases de Español (ahora 25)",
   "Ampliar las frases de Francés (ahora 25)",
   "Ampliar las frases de Alemán (ahora 25)",
   "Ampliar las frases de Italiano (ahora 25)",
-  "Ampliar las frases de Portugués (ahora 20)",
+  "Ampliar las frases de Portugués (ahora 25)",
   "Ampliar las frases de Chino mandarín (ahora 20)",
   "Ampliar las frases de Japonés (ahora 20)",
   "Ampliar las frases de Coreano (ahora 20)"
  ],
  "hechas": [
+  {
+   "fecha": "2026-12-20",
+   "hecho": [
+    "5 frases nuevas de Portugués",
+    "Reto del día nuevo (5 preguntas)",
+    "Artículo nuevo escrito por IA"
+   ]
+  },
   {
    "fecha": "2026-12-20",
    "hecho": [
@@ -198,19 +206,9 @@
    "hecho": [
     "Reto del día nuevo (5 preguntas)"
    ]
-  },
-  {
-   "fecha": "2026-12-09",
-   "hecho": [
-    "Reto del día nuevo (5 preguntas)"
-   ]
   }
  ],
  "crecimiento": [
-  {
-   "fecha": "2026-11-29",
-   "articulos": 1
-  },
   {
    "fecha": "2026-11-29",
    "articulos": 1
@@ -446,6 +444,10 @@
   {
    "fecha": "2026-12-20",
    "articulos": 27
+  },
+  {
+   "fecha": "2026-12-20",
+   "articulos": 28
   }
  ]
 }

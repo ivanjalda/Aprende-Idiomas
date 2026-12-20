@@ -42,7 +42,7 @@ const T = {
   blogT:"Blog y novedades",leerMas:"Leer más",volver:"← Volver",
   planesT:"Planes",gratis:"Gratis",gratisP:"Para siempre",premium:"Premium",premiumP:"al mes",quieroPremium:"Quiero Premium",
   gratisL:["Los 15 idiomas completos","Verbos, frases y estructuras con audio","Exámenes oficiales por país","Técnicas de memoria y lectura rápida","Entrenador con repaso inteligente","Mi espacio con favoritos y progreso","Asistente en la web"],
-  premiumL:["Todo lo gratis","Telegram Premium diario: 10 frases extra con pronunciación","Plan personal según tu nivel y tu examen","Simulacros de examen y correcciones","Correo semanal con tu progreso"],
+  premiumL:["Todo lo gratis","Telegram Premium diario: 10 extra frases con pronunciación","Plan personal según tu nivel y tu examen","Simulacros de examen y correcciones","Correo semanal con tu progreso"],
   comoT:"¿Cómo funciona LinguaTurbo?",
   comoL:[["1. Elige idioma","Abre cualquiera de los 15 idiomas y empieza por la pestaña «Empieza aquí»."],["2. Elige velocidad","Rápido, medio, tranquilo o directo: cada idioma trae su plan."],["3. Aprende lo que más se usa","Verbos clave, frases y estructuras con audio para copiar la pronunciación."],["4. Entrena cada día","El Entrenador te enseña solo lo que toca repasar hoy."],["5. Prepara tu examen","Cambridge, EOI, DELE, DELF, Goethe, JLPT, HSK… con su web oficial."],["6. Todo se actualiza solo","Nuestro motor revisa la web y prepara contenido nuevo cada día."]],
   cuentaT:"Mi espacio",tuNombre:"Tu nombre",tuCorreo:"Tu correo",crear:"Entrar / crear mi espacio",salir:"Salir",cambiar:"Cambiar de perfil",idiomaObj:"Idioma que quiero aprender",miVel:"Mi velocidad",guardar:"Guardar",
@@ -65,7 +65,7 @@ const T = {
   planRapido:"Fast plan (30 days)",planMedio:"Medium plan (90 days)",planLento:"Relaxed plan (6 months)",
   directoPasos:["Learn 3 key verbs and say them aloud.","Make 3 sentences of your own with a structure from the list.","Review 10 cards in the Trainer. Done: 15 minutes."],
   escuchar:"Listen",favorito:"Save to favourites",parece:"Looks like",realmente:"Actually",
-  region:"Region",todas:"All",espana:"Spain",eeuu:"USA",internacional:"International",idioma:"Language",todos:"All",nombre:"Exam",entidad:"Body",niveles:"Levels",web:"Official site",
+  region:"Region",todas:"All",espana:"Spain",eeuu:"USA",internacional:"International",idioma:"Language",todos:"All",nombre:"Exam",entidad:"Body",levels:"Levels",web:"Official site",
   mcerT:"Common European Framework levels (CEFR)",mcerP:"Almost all official exams use this scale, so it helps compare certificates across countries.",
   homologT:"Recognition and validity",homologP:"Cambridge, DELE, DELF/DALF, Goethe and similar certificates are recognised internationally. In Spain, the Official Language School (EOI) certificate is official nationwide. In the US, universities and employers usually ask for TOEFL, IELTS, the Duolingo English Test or, for other languages, AP exams and ACTFL tests. Always check on the official site the level your university, exam or employer requires.",
   metodosT:"Study methods at your pace",semana:"Your typical week",cerebroT:"Boost your brain: memory and speed reading",lectorT:"Speed-reading trainer",lectorP:"Paste a text, pick a speed and read word by word without moving your eyes.",ppm:"words per minute",iniciar:"Start",parar:"Stop",pasos:"How to do it",ciencia:"Why it works",
@@ -89,7 +89,6 @@ const T = {
 
 /* ====== ESTADO ====== */
 let L = (new URLSearchParams(location.search).get("lang")) || localStorage.getItem("ai:ui") || ((navigator.language || "es").startsWith("es") ? "es" : "en");
-// Pronunciación según el idioma de la web: en inglés, la escrita para angloparlantes (pron_en) si existe
 const pr = x => ((L !== "es" && x && x.pron_en) || (x && x.pron) || "");
 if (!T[L]) L = "es";
 const DB = { lang: {} };
@@ -99,27 +98,39 @@ const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp
 const $ = s => document.querySelector(s);
 const HOY = new Date().toISOString().slice(0, 10);
 
-// Datos de exámenes: en inglés se usan name_en/body_en/levels_en si existen (lang_*.json).
 function exT(e, k) { return (L !== "es" && e[k + "_en"]) || e[k] || ""; }
 async function j(u, def) { try { const r = await fetch(u + "?v=" + HOY); if (!r.ok) throw 0; return await r.json(); } catch (e) { return def; } }
 async function idioma(c) { if (!DB.lang[c]) DB.lang[c] = await j("lang_" + c + ".json", null); return DB.lang[c]; }
 async function todos() { await Promise.all(CODES.map(idioma)); return CODES.map(c => DB.lang[c]).filter(Boolean); }
 
-/* ====== PERFILES (cada persona su espacio) ====== */
-const P = {
-  lista() { try { return JSON.parse(localStorage.getItem("ai:perfiles") || "[]"); } catch (e) { return []; } },
-  actual() { const id = localStorage.getItem("ai:actual"); return P.lista().find(p => p.id === id) || null; },
-  id() { const a = P.actual(); return a ? a.id : "invitado"; },
-  get(k, d) { try { const v = localStorage.getItem("ai:" + P.id() + ":" + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
-  set(k, v) { try { localStorage.setItem("ai:" + P.id() + ":" + k, JSON.stringify(v)); } catch (e) {} },
-  entrar(nombre, email) {
-    email = (email || "").trim().toLowerCase(); const id = email || ("u" + Date.now());
-    const l = P.lista().filter(p => p.id !== id); const p = { id, nombre: (nombre || "").trim(), email, creado: HOY };
-    l.push(p); localStorage.setItem("ai:perfiles", JSON.stringify(l)); localStorage.setItem("ai:actual", id); return p;
+/* ====== MÓDULO EXTERNO DE FUNCIONES Y UTILIDADES ====== */
+const C16Mod = {
+  perfiles: {
+    lista() { try { return JSON.parse(localStorage.getItem("ai:perfiles") || "[]"); } catch (e) { return []; } },
+    actual() { const id = localStorage.getItem("ai:actual"); return C16Mod.perfiles.lista().find(p => p.id === id) || null; },
+    id() { const a = C16Mod.perfiles.actual(); return a ? a.id : "invitado"; },
+    get(k, d) { try { const v = localStorage.getItem("ai:" + C16Mod.perfiles.id() + ":" + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem("ai:" + C16Mod.perfiles.id() + ":" + k, JSON.stringify(v)); } catch (e) {} },
+    entrar(nombre, email) {
+      email = (email || "").trim().toLowerCase(); const id = email || ("u" + Date.now());
+      const l = C16Mod.perfiles.lista().filter(p => p.id !== id); const p = { id, nombre: (nombre || "").trim(), email, creado: HOY };
+      l.push(p); localStorage.setItem("ai:perfiles", JSON.stringify(l)); localStorage.setItem("ai:actual", id); return p;
+    },
+    salir() { localStorage.removeItem("ai:actual"); },
+    esAdmin() { const a = C16Mod.perfiles.actual(); return !!(a && CFG.admin.includes(a.email)); }
   },
-  salir() { localStorage.removeItem("ai:actual"); },
-  esAdmin() { const a = P.actual(); return !!(a && CFG.admin.includes(a.email)); }
+  hablar(texto, code) {
+    if (!("speechSynthesis" in window)) return;
+    speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(texto); u.lang = VOZ[code] || code; u.rate = .9; speechSynthesis.speak(u);
+  },
+  copiar(txt) { (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast(t("copiado")), () => toast("✖")); }
 };
+
+/* ====== ENLACES CON EL ESTADO PRINCIPAL ====== */
+const P = C16Mod.perfiles;
+function hablar(texto, code) { C16Mod.hablar(texto, code); }
+function copiar(txt) { C16Mod.copiar(txt); }
+
 function marcarDia() {
   const s = P.get("stats", { racha: 0, ultimo: "", repasos: 0 });
   if (s.ultimo !== HOY) {
@@ -136,15 +147,9 @@ function togFav(item) {
   P.set("favs", f);
 }
 
-/* ====== UTILIDADES ====== */
 function toast(m) { const e = $("#toast"); e.textContent = m; e.style.display = "block"; clearTimeout(e._t); e._t = setTimeout(() => e.style.display = "none", 1800); }
-function hablar(texto, code) {
-  if (!("speechSynthesis" in window)) return;
-  speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(texto); u.lang = VOZ[code] || code; u.rate = .9; speechSynthesis.speak(u);
-}
 function dots(n) { n = n || 0; return "●".repeat(n) + "○".repeat(Math.max(0, 5 - n)); }
 function regionTag(r) { return r === "ES" ? '<span class="tag es">🇪🇸 ' + t("espana") + "</span>" : r === "US" ? '<span class="tag us">🇺🇸 ' + t("eeuu") + "</span>" : '<span class="tag int">🌍 ' + t("internacional") + "</span>"; }
-function copiar(txt) { (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast(t("copiado")), () => toast("✖")); }
 
 /* ====== CABECERA, PIE Y TEXTOS ====== */
 function cabecera() {

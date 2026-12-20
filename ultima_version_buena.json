@@ -1930,6 +1930,36 @@
     "es": "Necesito ayuda",
     "en": "I need help",
     "pron_en": "ikh BROW-kheh HIL-feh"
+   },
+   {
+    "w": "Könnten Sie das bitte kurz wiederholen?",
+    "pron": "Kónten si das bite kurtz viderholen?",
+    "es": "¿Podría repetir eso brevemente, por favor?",
+    "en": "Could you please repeat that briefly?"
+   },
+   {
+    "w": "Ich hätte gerne einen Kaffee zum Mitnehmen.",
+    "pron": "Ij jete gerne einen kafe tsum mitnemen.",
+    "es": "Quisiera un café para llevar, por favor.",
+    "en": "I'd like a coffee to go, please."
+   },
+   {
+    "w": "Tut mir leid, ich stehe im Stau und komme fünf Minuten später.",
+    "pron": "Tut mir leid, ij stehe im shtau und kome fünf minuten spéter.",
+    "es": "Lo siento, estoy en un atascamiento y llegaré cinco minutos tarde.",
+    "en": "I'm sorry, I'm stuck in traffic and will be five minutes late."
+   },
+   {
+    "w": "Entschuldigen Sie, wo finde ich hier die nächste Apotheke?",
+    "pron": "Entshuldigen si, wo finde ij hier die nexte apoteke?",
+    "es": "Disculpe, ¿dónde encuentro aquí la farmacia más cercana?",
+    "en": "Excuse me, where can I find the nearest pharmacy here?"
+   },
+   {
+    "w": "Passt es dir morgen um 18 Uhr?",
+    "pron": "Past es dir morgen um ajtzehn ur?",
+    "es": "¿Te viene bien mañana a las 18:00?",
+    "en": "Does tomorrow at 6 PM suit you?"
    }
   ],
   "patterns": [

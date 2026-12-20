@@ -1,161 +1,161 @@
 {
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "pildora": {
-  "idioma": "ja",
-  "flag": "🇯🇵",
+  "idioma": "ko",
+  "flag": "🇰🇷",
   "nombre": {
-   "es": "Japonés",
-   "en": "Japanese"
+   "es": "Coreano",
+   "en": "Korean"
   },
   "verbo": {
-   "w": "行く",
-   "pron": "iku",
-   "es": "ir",
-   "en": "to go",
-   "ex": "明日東京に行きます。(Ashita Tōkyō ni ikimasu.)",
-   "ex_es": "Mañana voy a Tokio.",
-   "ex_en": "I'm going to Tokyo tomorrow.",
-   "pron_en": "i-ku"
+   "w": "되다",
+   "pron": "doeda",
+   "es": "convertirse en, llegar a ser",
+   "en": "to become",
+   "ex": "의사가 되고 싶어요. (Uisaga doego sipeoyo.)",
+   "ex_es": "Quiero ser médico.",
+   "ex_en": "I want to become a doctor.",
+   "pron_en": "dweh-dah"
   },
   "frase": {
-   "w": "ごめんなさい",
-   "pron": "gomen nasai",
-   "es": "Lo siento",
-   "en": "I'm sorry",
-   "pron_en": "goh-men nah-sah-ee"
+   "w": "저는 …입니다",
+   "pron": "jeoneun … imnida",
+   "es": "Yo soy...",
+   "en": "I am...",
+   "pron_en": "juh-neun ... eem-nee-dah"
   },
   "truco": {
-   "es": "Acostúmbrate al orden sujeto–objeto–verbo y a las partículas は, が, を y に: son la clave de la gramática.",
-   "en": "Get used to subject–object–verb order and the particles は, が, を and に: they are the key to the grammar."
+   "es": "Aprende el hangul en tu primera semana: cada letra representa un sonido y la forma de las consonantes imita la posición de la boca.",
+   "en": "Learn Hangul in your first week: each letter stands for one sound, and consonant shapes mimic the position of the mouth."
   },
   "tecnica": {
-   "id": "repeticion-espaciada",
+   "id": "frecuencia",
    "titulo": {
-    "es": "Repetición espaciada",
-    "en": "Spaced repetition"
+    "es": "Lo más usado primero (80/20)",
+    "en": "Most frequent first (80/20)"
    },
    "resumen": {
-    "es": "Repasa cada palabra justo antes de olvidarla: al día siguiente, a los 3 días, a la semana y al mes.",
-    "en": "Review each word right before you forget it: the next day, after 3 days, a week and a month."
+    "es": "Unas pocas palabras forman la mayor parte de lo que se dice cada día. Apréndelas primero y entenderás mucho muy rápido.",
+    "en": "A few words make up most of what people say every day. Learn them first and you'll understand a lot very fast."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "see",
-   "pron": "sii",
-   "es": "ver",
-   "en": "to see"
+   "w": "say",
+   "pron": "séi",
+   "es": "decir",
+   "en": "to say"
   },
   "es": {
-   "w": "De nada",
-   "pron": "deh NAH-dah",
-   "es": "De nada",
-   "en": "You're welcome"
+   "w": "ser",
+   "pron": "sehr",
+   "es": "ser (identidad, origen)",
+   "en": "to be (identity, origin)"
   },
   "fr": {
-   "w": "avoir",
-   "pron": "avuár",
-   "es": "tener / haber",
-   "en": "to have",
-   "pron_en": "ah-VWAHR"
+   "w": "C'est combien ?",
+   "pron": "se combián",
+   "es": "¿Cuánto es?",
+   "en": "How much is it?",
+   "pron_en": "say kohm-BYAN"
   },
   "de": {
-   "w": "Sprechen Sie Spanisch?",
-   "pron": "shpréjen si shpánish",
-   "es": "¿Habla usted español?",
-   "en": "Do you speak Spanish?",
-   "pron_en": "SHPREH-khen zee SHPAH-nish"
+   "w": "Die Rechnung, bitte",
+   "pron": "di réjnung, bíte",
+   "es": "La cuenta, por favor",
+   "en": "The bill, please",
+   "pron_en": "dee REKH-noong, BIT-teh"
   },
   "it": {
-   "w": "venire",
-   "pron": "veníre",
-   "es": "venir",
-   "en": "to come",
-   "pron_en": "veh-NEE-reh"
+   "w": "Dov'è il bagno?",
+   "pron": "dové il baño",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the bathroom?",
+   "pron_en": "doh-VEH eel BAH-nyo"
   },
   "pt": {
-   "w": "Não entendo",
-   "pron": "nãu entêndu (nasal)",
-   "es": "No entiendo",
-   "en": "I don't understand",
-   "pron_en": "NOWN en-TEN-doo"
+   "w": "ir",
+   "pron": "ir",
+   "es": "ir",
+   "en": "to go",
+   "pron_en": "EER"
   },
   "zh": {
-   "w": "来",
-   "pron": "lái",
-   "es": "venir",
-   "en": "to come",
-   "pron_en": "lai"
+   "w": "请再说一遍",
+   "pron": "qǐng zài shuō yí biàn",
+   "es": "Repita, por favor",
+   "en": "Please say it again",
+   "pron_en": "ching dzai shwoh ee byen"
   },
   "ja": {
-   "w": "こんにちは",
-   "pron": "konnichiwa",
-   "es": "Hola / Buenas tardes",
-   "en": "Hello / Good afternoon",
-   "pron_en": "kon-nee-chee-wah"
-  },
-  "ko": {
-   "w": "죄송합니다",
-   "pron": "joesonghamnida",
-   "es": "Lo siento (formal)",
-   "en": "I'm sorry (formal)",
-   "pron_en": "jweh-song-hahm-nee-dah"
-  },
-  "ar": {
-   "w": "إن شاء الله",
-   "pron": "in shaa' allaah",
-   "es": "Si Dios quiere / Ojalá",
-   "en": "God willing / Hopefully",
-   "pron_en": "in SHAH-ah-llah"
-  },
-  "ru": {
-   "w": "Меня зовут…",
-   "pron": "miniá zavút",
-   "es": "Me llamo…",
-   "en": "My name is…",
-   "pron_en": "mee-NYAH zah-VOOT"
-  },
-  "hi": {
-   "w": "माफ़ कीजिए",
-   "pron": "maaf kíijie",
+   "w": "すみません",
+   "pron": "sumimasen",
    "es": "Perdone / Disculpe",
    "en": "Excuse me / Sorry",
-   "pron_en": "MAHF kee-JEE-yeh"
+   "pron_en": "soo-mee-mah-sen"
+  },
+  "ko": {
+   "w": "주다",
+   "pron": "juda",
+   "es": "dar",
+   "en": "to give",
+   "pron_en": "joo-dah"
+  },
+  "ar": {
+   "w": "مرحبًا",
+   "pron": "marhaban",
+   "es": "Hola",
+   "en": "Hi",
+   "pron_en": "MAR-hah-bahn"
+  },
+  "ru": {
+   "w": "мочь",
+   "pron": "moch",
+   "es": "poder",
+   "en": "can / to be able to",
+   "pron_en": "MOHCH"
+  },
+  "hi": {
+   "w": "आप कैसे हैं?",
+   "pron": "aap kéise hain",
+   "es": "¿Cómo está usted? (a un hombre; a una mujer: कैसी, kéisii)",
+   "en": "How are you? (to a man; to a woman: कैसी, kaisī)",
+   "pron_en": "AHP KAY-seh HAYN"
   },
   "tr": {
-   "w": "Memnun oldum",
-   "pron": "memnún oldúm",
-   "es": "Encantado / Encantada",
-   "en": "Nice to meet you",
-   "pron_en": "mem-NOON ol-DOOM"
+   "w": "İyiyim, teşekkürler",
+   "pron": "iyiyím, teshekkiurlér",
+   "es": "Bien, gracias",
+   "en": "I'm fine, thanks",
+   "pron_en": "ee-yee-YEEM, teh-shek-kewr-LEHR"
   },
   "nl": {
-   "w": "maken",
-   "pron": "máken",
-   "es": "hacer / fabricar",
-   "en": "to make",
-   "pron_en": "MAH-ken"
+   "w": "Doei",
+   "pron": "dui",
+   "es": "Chao (informal)",
+   "en": "Bye (informal)",
+   "pron_en": "DOOY"
   },
   "el": {
-   "w": "είμαι",
-   "pron": "íme",
-   "es": "ser / estar",
-   "en": "to be",
-   "pron_en": "EE-meh"
+   "w": "πίνω",
+   "pron": "píno",
+   "es": "beber",
+   "en": "to drink",
+   "pron_en": "PEE-no"
   }
  },
  "articulo": {
-  "fecha": "2026-12-19",
-  "idioma": "ja",
-  "flag": "🇯🇵",
+  "fecha": "2026-12-20",
+  "idioma": "ko",
+  "flag": "🇰🇷",
   "titulo": {
-   "es": "Japonés en 3 velocidades: tu plan para empezar hoy",
-   "en": "Japanese at 3 speeds: your plan to start today"
+   "es": "Coreano en 3 velocidades: tu plan para empezar hoy",
+   "en": "Korean at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇯🇵 Hoy toca Japonés. El japonés es la lengua de Japón y la puerta al anime, el manga, la tecnología y una cultura milenaria. Su pronunciación es muy fácil para hispanohablantes, porque tiene las mismas cinco vocales. El reto está en la escritura y en el orden de la frase, con el verbo al final.\n\nEmpieza por los verbos que más se usan: する, ある, いる, なる, 行く. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, hiragana; semana 2, katakana; semanas 3–4, las 20 frases clave, los 15 verbos en forma -masu y diálogos de viaje.\n\nPlan medio (90 días): 90 días: 45 minutos al día. Primer mes, los dos silabarios y frases; segundo mes, partículas, verbos y los primeros 100 kanji; tercer mes, lectura sencilla y preparación del JLPT N5.\n\nPlan tranquilo (6 meses): 6 meses: 20–30 minutos al día. Avanza un punto de gramática por semana, aprende unos 3 kanji al día con repaso espaciado y escucha audio a diario; al final podrás preparar el JLPT N4.\n\nExámenes oficiales: JLPT (Japanese-Language Proficiency Test / 日本語能力試験), Certificado de la Escuela Oficial de Idiomas (EOI), AP Japanese Language and Culture, ACTFL OPI / OPIc / WPT.",
-   "en": "🇯🇵 Today's language is Japanese. Japanese is the language of Japan and the gateway to anime, manga, technology and an ancient culture. Its pronunciation is easy for Spanish speakers, since it has the same five vowels. The challenge lies in the writing system and in word order, with the verb at the end.\n\nStart with the most used verbs: する, ある, いる, なる, 行く. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 intensive days: 1–2 hours daily. Week 1, hiragana; week 2, katakana; weeks 3–4, the 20 key phrases, the 15 verbs in -masu form and travel dialogues.\n\nMedium plan (90 days): 90 days: 45 minutes a day. Month one, both syllabaries and phrases; month two, particles, verbs and the first 100 kanji; month three, simple reading and JLPT N5 preparation.\n\nRelaxed plan (6 months): 6 months: 20–30 minutes a day. Cover one grammar point per week, learn about 3 kanji a day with spaced review and listen to audio daily; by the end you can prepare for JLPT N4.\n\nOfficial exams: JLPT (Japanese-Language Proficiency Test / 日本語能力試験), Certificado de la Escuela Oficial de Idiomas (EOI), AP Japanese Language and Culture, ACTFL OPI / OPIc / WPT."
+   "es": "🇰🇷 Hoy toca Coreano. El coreano es la lengua de Corea del Sur y Corea del Norte, y vive un auge mundial gracias al K-pop, los K-dramas y la tecnología coreana. Su alfabeto, el hangul, es tan lógico que se puede aprender a leer en pocos días. La gramática, con el verbo al final y distintos niveles de cortesía, requiere más práctica.\n\nEmpieza por los verbos que más se usan: 하다, 있다, 없다, 이다, 가다. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, hangul completo; semanas 2–3, las 20 frases y los 15 verbos en forma -요; semana 4, números, diálogos de viaje y nivel TOPIK I básico.\n\nPlan medio (90 días): 90 días: 45 minutos al día. Primer mes, hangul y frases; segundo mes, partículas, conjugación en presente y pasado; tercer mes, conversación sencilla y preparación del TOPIK I nivel 1.\n\nPlan tranquilo (6 meses): 6 meses: 20–30 minutos al día. Un punto de gramática por semana, vocabulario con repaso espaciado y un episodio de K-drama semanal; al final podrás preparar el TOPIK I nivel 2.\n\nExámenes oficiales: TOPIK (Test of Proficiency in Korean / 한국어능력시험), Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT.",
+   "en": "🇰🇷 Today's language is Korean. Korean is the language of South and North Korea, and it is booming worldwide thanks to K-pop, K-dramas and Korean technology. Its alphabet, Hangul, is so logical that you can learn to read it in a few days. The grammar, with the verb at the end and different politeness levels, takes more practice.\n\nStart with the most used verbs: 하다, 있다, 없다, 이다, 가다. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 intensive days: 1–2 hours daily. Week 1, all of Hangul; weeks 2–3, the 20 phrases and 15 verbs in -요 form; week 4, numbers, travel dialogues and basic TOPIK I level.\n\nMedium plan (90 days): 90 days: 45 minutes a day. Month one, Hangul and phrases; month two, particles and present/past conjugation; month three, simple conversation and TOPIK I level 1 preparation.\n\nRelaxed plan (6 months): 6 months: 20–30 minutes a day. One grammar point per week, vocabulary with spaced review and one K-drama episode weekly; by the end you can prepare for TOPIK I level 2.\n\nOfficial exams: TOPIK (Test of Proficiency in Korean / 한국어능력시험), Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT."
   }
  }
 }

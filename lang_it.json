@@ -323,6 +323,36 @@
    "es": "La cuenta, por favor",
    "en": "The bill, please",
    "pron_en": "eel KOHN-to, per fah-VOH-reh"
+  },
+  {
+   "w": "Potrebbe farmi un🎟️ sconto?",
+   "pron": "PotrébBE fArmi un skOnto?",
+   "es": "¿Podría hacerme un descuento?",
+   "en": "Could you give me a discount?"
+  },
+  {
+   "w": "A che ora parte il treno?",
+   "pron": "A ke Ora pArte il trEno?",
+   "es": "¿A qué hora sale el tren?",
+   "en": "What time does the train leave?"
+  },
+  {
+   "w": "Mi fa male qui.",
+   "pron": "Mi fA mAle kwi.",
+   "es": "Me duele aquí.",
+   "en": "It hurts me here."
+  },
+  {
+   "w": "Ci sentiamo più tardi.",
+   "pron": "Chi sentIamo pliU tArdi.",
+   "es": "Hablamos más tarde (entre amigos).",
+   "en": "Talk to you later."
+  },
+  {
+   "w": "Posso pagare con la carta?",
+   "pron": "Pósso pagAre kon la kArta?",
+   "es": "¿Puedo pagar con tarjeta?",
+   "en": "Can I pay by card?"
   }
  ],
  "patterns": [

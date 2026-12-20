@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-12-19 21:40 UTC",
+ "ultima_ejecucion": "2026-12-20 12:02 UTC",
  "web": "https://linguaturbo.com/",
  "motores": [
   {
@@ -14,14 +14,14 @@
    "es": "Revisor y autocorrección",
    "en": "Checker and self-repair",
    "ok": true,
-   "dato": "5 avisos"
+   "dato": "6 avisos"
   },
   {
    "id": "pildora",
    "es": "Píldora y artículo del día",
    "en": "Daily pill and article",
    "ok": true,
-   "dato": "2026-12-19"
+   "dato": "2026-12-20"
   },
   {
    "id": "redes",
@@ -49,7 +49,7 @@
    "es": "Mejora diaria",
    "en": "Daily improvement",
    "ok": true,
-   "dato": "5 frases nuevas de Alemán, Reto del día nuevo (5 preguntas)"
+   "dato": "5 frases nuevas de Italiano, Reto del día nuevo (5 preguntas), Artículo nuevo escrito por IA"
   },
   {
    "id": "seo",
@@ -61,17 +61,17 @@
  ],
  "totales": {
   "verbos": 225,
-  "frases": 315,
+  "frases": 320,
   "estructuras": 90,
   "examenes": 64,
   "trucos": 75,
   "idiomas": 15,
   "tecnicas": 12,
   "recursos": 16,
-  "articulos": 25
+  "articulos": 26
  },
  "telegram": {
-  "fecha": "2026-12-19",
+  "fecha": "2026-12-20",
   "es": null,
   "en": null,
   "premium": null
@@ -101,9 +101,19 @@
    "nivel": "pendiente",
    "idioma": "-",
    "texto": "enlace que no responde: https://www.unistrapg.it"
+  },
+  {
+   "nivel": "pendiente",
+   "idioma": "-",
+   "texto": "Telegram aun sin conectar (faltan las llaves del bot)"
   }
  ],
  "ejecuciones": [
+  {
+   "cuando": "2026-12-20 12:02 UTC",
+   "ok": true,
+   "avisos": 6
+  },
   {
    "cuando": "2026-12-19 21:40 UTC",
    "ok": true,
@@ -246,11 +256,6 @@
   },
   {
    "cuando": "2026-12-09 10:26 UTC",
-   "ok": true,
-   "avisos": 3
-  },
-  {
-   "cuando": "2026-12-09 03:57 UTC",
    "ok": true,
    "avisos": 3
   }

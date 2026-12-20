@@ -13,7 +13,7 @@
    "cifras": [],
    "f": "propuestas/comunidad/foros.md",
    "promesas": [],
-   "puntos": 31,
+   "puntos": 33,
    "repeticiones": 12
   },
   {
@@ -45,7 +45,7 @@
    "cifras": [],
    "f": "propuestas/email/bienvenida.md",
    "promesas": [],
-   "puntos": 26,
+   "puntos": 27,
    "repeticiones": 9
   },
   {
@@ -272,6 +272,28 @@
    "cifras": [
     "100%"
    ],
+   "f": "propuestas/landings/comparar-es-ja-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-es-ja-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
    "f": "propuestas/landings/comparar-es-pt-en.html",
    "promesas": [
     "100%"
@@ -306,6 +328,28 @@
     "100%"
    ],
    "f": "propuestas/landings/comparar-es-ru-es.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-hi-ar-en.html",
+   "promesas": [
+    "100%"
+   ],
+   "puntos": 30,
+   "repeticiones": 0
+  },
+  {
+   "cifras": [
+    "100%"
+   ],
+   "f": "propuestas/landings/comparar-hi-ar-es.html",
    "promesas": [
     "100%"
    ],
@@ -1636,6 +1680,6 @@
    "repeticiones": 27
   }
  ],
- "fecha": "2026-12-19",
- "revisados": 235
+ "fecha": "2026-12-20",
+ "revisados": 239
 }

@@ -1,15 +1,15 @@
 # Artículos de invitado
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Temas
-- Tema: «How to say "Good evening" in Greek» → enlazar a https://linguaturbo.com/guides/say/how-to-say-good-evening-in-greek.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «How to say "Good morning" in Greek» → enlazar a https://linguaturbo.com/guides/say/how-to-say-good-morning-in-greek.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Cómo se dice «Adiós» en inglés» → enlazar a https://linguaturbo.com/guias/decir/como-se-dice-adios-en-ingles.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Cómo se dice «Hola (informal)» en ruso» → enlazar a https://linguaturbo.com/guias/decir/como-se-dice-hola-informal-en-ruso.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
-- Tema: «Cómo se dice «Por favor» en turco» → enlazar a https://linguaturbo.com/guias/decir/como-se-dice-por-favor-en-turco.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «B2 First (FCE) vs TOEFL iBT (2026 format)» → enlazar a https://linguaturbo.com/guides/compare/cambridge-b2-first-vs-toefl-ibt.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «C1 Advanced (CAE) vs TOEFL iBT (formato 2026)» → enlazar a https://linguaturbo.com/guias/comparar/cambridge-c1-advanced-vs-toefl-ibt.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «B2 First (FCE) vs C2 Proficiency (CPE)» → enlazar a https://linguaturbo.com/guias/comparar/cambridge-b2-first-vs-cambridge-c2-proficiency.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «B2 First (FCE) vs C2 Proficiency (CPE)» → enlazar a https://linguaturbo.com/guides/compare/cambridge-b2-first-vs-cambridge-c2-proficiency.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
+- Tema: «C1 Advanced (CAE) vs TOEFL iBT (2026 format)» → enlazar a https://linguaturbo.com/guides/compare/cambridge-c1-advanced-vs-toefl-ibt.html?utm_source=guest&utm_medium=social&utm_campaign=articulo
 
 ## Dónde buscar
 - [Escribe para nosotros: aprender inglés rápido](https://www.google.com/search?q=%22escribe+para+nosotros%22+aprender+ingl%C3%A9s+r%C3%A1pido)

@@ -1,65 +1,65 @@
 # Bloque «siguiente paso»
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo enlaza a páginas de esta marca.
 
-## guides/verbs/do-in-hindi.html
+## guias/decir/como-se-dice-buenos-dias-en-portugues.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-hindi.html">होना in Hindi: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/come-in-hindi.html">आना in Hindi: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/decir/como-se-dice-buenos-dias-buenas-tardes-en-aleman.html">Cómo se dice «Buenos días / Buenas tardes» en alemán</a></li><li><a href="/guias/decir/como-se-dice-buenos-dias-en-aleman.html">Cómo se dice «Buenos días» en alemán</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guides/verbs/do-to-make-in-italian.html
+## guias/decir/como-se-dice-hola-en-arabe-estandar-moderno.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-italian.html">essere in Italian: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/can-to-be-able-to-in-italian.html">potere in Italian: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/decir/como-se-dice-hola-la-paz-sea-con-vosotros-en-arabe-estandar-moderno.html">Cómo se dice «Hola (la paz sea con vosotros)» en árabe (estándar moderno)</a></li><li><a href="/guias/decir/como-se-dice-buenas-tardes-noches-en-arabe-estandar-moderno.html">Cómo se dice «Buenas tardes / noches» en árabe (estándar moderno)</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guides/verbs/go-in-hindi.html
+## guides/say/how-to-say-good-evening-in-french.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-hindi.html">होना in Hindi: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/come-in-hindi.html">आना in Hindi: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-good-evening-good-night-in-portuguese.html">How to say &quot;Good evening / Good night&quot; in Portuguese</a></li><li><a href="/guides/say/how-to-say-good-evening-in-arabic-modern-standard.html">How to say &quot;Good evening&quot; in Arabic (Modern Standard)</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/verbs/have-in-french.html
+## guides/say/how-to-say-good-morning-in-portuguese.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-french.html">être in French: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/do-to-make-in-french.html">faire in French: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-good-afternoon-in-portuguese.html">How to say &quot;Good afternoon&quot; in Portuguese</a></li><li><a href="/guides/say/how-to-say-good-evening-good-night-in-portuguese.html">How to say &quot;Good evening / Good night&quot; in Portuguese</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/verbs/say-in-french.html
+## guides/say/how-to-say-please-in-french.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-french.html">être in French: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/do-to-make-in-french.html">faire in French: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-good-evening-in-french.html">How to say &quot;Good evening&quot; in French</a></li><li><a href="/guides/say/how-to-say-goodbye-in-french.html">How to say &quot;Goodbye&quot; in French</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/verbs/be-in-hindi.html
+## guides/say/how-to-say-yes-in-dutch.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/come-in-hindi.html">आना in Hindi: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/do-in-hindi.html">करना in Hindi: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-good-morning-in-dutch.html">How to say &quot;Good morning&quot; in Dutch</a></li><li><a href="/guides/say/how-to-say-hello-in-dutch.html">How to say &quot;Hello&quot; in Dutch</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/verbs/can-to-be-able-to-in-italian.html
+## guides/verbs/become-and-future-auxiliary-in-german.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-italian.html">essere in Italian: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/do-to-make-in-italian.html">fare in Italian: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-german.html">sein in German: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/can-to-be-able-to-in-german.html">können in German: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/verbs/do-to-make-in-french.html
+## guides/verbs/have-in-spanish.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-in-french.html">être in French: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/go-in-french.html">aller in French: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/verbs/be-identity-origin-in-spanish.html">ser in Spanish: meaning, examples and pronunciation</a></li><li><a href="/guides/verbs/be-state-location-in-spanish.html">estar in Spanish: meaning, examples and pronunciation</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/numbers/numbers-in-korean.html
+## guias/decir/como-se-dice-si-en-hindi.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/learn-korean.html">Learn Korean fast</a></li><li><a href="/guides/patterns/a-is-b-in-korean.html">&quot;[N]은/는 [N]이에요/예요&quot; in Korean: grammar pattern and examples</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Siguiente paso</h2><ul><li><a href="/guias/decir/como-se-dice-gracias-coloquial-en-hindi.html">Cómo se dice «Gracias (coloquial)» en hindi</a></li><li><a href="/guias/decir/como-se-dice-gracias-en-hindi.html">Cómo se dice «Gracias» en hindi</a></li></ul><p>Premium incluye: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">Ver planes</a></p></aside>
 ```
 
-## guides/say/how-to-say-good-night-in-greek.html
+## guides/patterns/voy-a-infinitivo-in-spanish.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-good-evening-good-night-in-portuguese.html">How to say &quot;Good evening / Good night&quot; in Portuguese</a></li><li><a href="/guides/say/how-to-say-good-evening-in-greek.html">How to say &quot;Good evening&quot; in Greek</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/patterns/quiero-infinitivo-in-spanish.html">&quot;Quiero + infinitivo&quot; in Spanish: grammar pattern and examples</a></li><li><a href="/guides/patterns/eu-quero-infinitivo-sustantivo-in-portuguese.html">&quot;Eu quero + [infinitivo/sustantivo]&quot; in Portuguese: grammar pattern and examples</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/say/how-to-say-hi-bye-in-italian.html
+## guides/say/how-to-say-good-morning-in-mandarin-chinese.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-good-evening-in-italian.html">How to say &quot;Good evening&quot; in Italian</a></li><li><a href="/guides/say/how-to-say-good-morning-in-italian.html">How to say &quot;Good morning&quot; in Italian</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-good-morning-in-arabic-modern-standard.html">How to say &quot;Good morning&quot; in Arabic (Modern Standard)</a></li><li><a href="/guides/say/how-to-say-good-morning-in-dutch.html">How to say &quot;Good morning&quot; in Dutch</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```
 
-## guides/say/how-to-say-thank-you-in-korean.html
+## guides/say/index.html
 ```html
-<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/say/how-to-say-hello-in-korean.html">How to say &quot;Hello&quot; in Korean</a></li><li><a href="/guides/say/how-to-say-i-m-sorry-formal-in-korean.html">How to say &quot;I&#x27;m sorry (formal)&quot; in Korean</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
+<aside class="siguiente"><h2>Next step</h2><ul><li><a href="/guides/patterns/index.html">Grammar patterns in 15 languages</a></li><li><a href="/guides/verbs/index.html">Key verbs in 15 languages</a></li></ul><p>Premium includes: Guías PDF de los 15 idiomas; Audios propios; Resúmenes y planes de exámenes <a href="/index.html?utm_source=web&amp;utm_medium=web&amp;utm_campaign=siguiente_paso#cuenta">See plans</a></p></aside>
 ```

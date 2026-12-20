@@ -1,18 +1,9 @@
 # Asuntos A/B
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- 2026-12-18:aleman
-  - A: 🇩🇪 Aprende Alemán rápido y gratis: lo esencial en 2 minutos
-  - B: ¿Sabes qué falla casi siempre en 🇩🇪 Aprende Alemán rápido y gratis?
-- 2026-12-18:arabe
-  - A: 🇸🇦 Aprende Árabe (estándar moderno) rápido y gratis: lo esencial en 2 minutos
-  - B: ¿Sabes qué falla casi siempre en 🇸🇦 Aprende Árabe (estándar moderno)?
-- 2026-12-18:chino
-  - A: 🇨🇳 Aprende Chino mandarín rápido y gratis: lo esencial en 2 minutos
-  - B: ¿Sabes qué falla casi siempre en 🇨🇳 Aprende Chino mandarín rápido y ?
 - 2026-12-19:aleman
   - A: 🇩🇪 Aprende Alemán rápido y gratis: lo esencial en 2 minutos
   - B: ¿Sabes qué falla casi siempre en 🇩🇪 Aprende Alemán rápido y gratis?
@@ -20,6 +11,15 @@
   - A: 🇸🇦 Aprende Árabe (estándar moderno) rápido y gratis: lo esencial en 2 minutos
   - B: ¿Sabes qué falla casi siempre en 🇸🇦 Aprende Árabe (estándar moderno)?
 - 2026-12-19:chino
+  - A: 🇨🇳 Aprende Chino mandarín rápido y gratis: lo esencial en 2 minutos
+  - B: ¿Sabes qué falla casi siempre en 🇨🇳 Aprende Chino mandarín rápido y ?
+- 2026-12-20:aleman
+  - A: 🇩🇪 Aprende Alemán rápido y gratis: lo esencial en 2 minutos
+  - B: ¿Sabes qué falla casi siempre en 🇩🇪 Aprende Alemán rápido y gratis?
+- 2026-12-20:arabe
+  - A: 🇸🇦 Aprende Árabe (estándar moderno) rápido y gratis: lo esencial en 2 minutos
+  - B: ¿Sabes qué falla casi siempre en 🇸🇦 Aprende Árabe (estándar moderno)?
+- 2026-12-20:chino
   - A: 🇨🇳 Aprende Chino mandarín rápido y gratis: lo esencial en 2 minutos
   - B: ¿Sabes qué falla casi siempre en 🇨🇳 Aprende Chino mandarín rápido y ?
 

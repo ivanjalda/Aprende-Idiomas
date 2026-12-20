@@ -1,12 +1,12 @@
 # Reactivación de rachas
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## Día 2 sin reto
 Asunto: Tu racha te echa de menos
-Cuerpo: Hoy solo son 3 minutos. Tu palabra: 行く = ir. Vuelve al reto: /index.html?utm_source=linguaturbo&utm_medium=email&utm_campaign=racha_dia2#cuenta
+Cuerpo: Hoy solo son 3 minutos. Tu palabra: 되다 = convertirse en, llegar a ser. Vuelve al reto: /index.html?utm_source=linguaturbo&utm_medium=email&utm_campaign=racha_dia2#cuenta
 Telegram: misma idea en 2 líneas, botón «🚫 No enviar»
 
 ## Día 5

@@ -1,16 +1,9 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- (es) examen DELE mejor
-- (es) examen DELE pdf
-- (es) examen DELE ejemplos
-- (es) frases más usadas en inglés errores comunes
-- (es) aprender francés desde cero errores comunes
-- (es) aprender alemán para principiantes errores comunes
-- (es) aprender japonés paso a paso
 - (es) aprender japonés precio
 - (es) aprender japonés mejor
 - (es) aprender japonés pdf
@@ -44,3 +37,10 @@
 - (en) learn japanese best
 - (en) learn japanese pdf
 - (en) learn japanese examples
+- (en) how to think in another language common mistakes
+- (es) aprender inglés rápido errores comunes
+- (es) cómo aprender idiomas errores comunes
+- (es) IELTS preparación paso a paso
+- (es) IELTS preparación para principiantes
+- (es) IELTS preparación precio
+- (es) IELTS preparación mejor

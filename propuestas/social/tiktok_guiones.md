@@ -1,47 +1,47 @@
 # Guiones cortos (TikTok, Reels, Shorts)
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Día 1 · sein en alemán: significado, ejemplos y pronunciación
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre sein en alemán: significado, ejemplos y pronunciación
-- Puntos: Significado; Ejemplo; Más verbos de alemán
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/verbos/ser-estar-en-aleman.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 1 · Los números en árabe (estándar moderno)
+- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Los números en árabe (estándar moderno)
+- Puntos: Del 1 al 10; Preguntas frecuentes
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/numeros/los-numeros-en-arabe-estandar-moderno.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 2 · olmak en turco: significado, ejemplos y pronunciación
-- Gancho (0-3 s): 3 errores con olmak en turco: significado, ejemplos y pronunciación que te cuestan tiempo
-- Puntos: Significado; Ejemplo; Más verbos de turco
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/verbos/ser-estar-llegar-a-ser-en-turco.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 2 · Política de privacidad / Privacy policy
+- Gancho (0-3 s): 3 errores con Política de privacidad / Privacy policy que te cuestan tiempo
+- Puntos: Responsable; Qué datos tratamos; Correo y Telegram
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/privacidad.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 3 · haben en alemán: significado, ejemplos y pronunciación
-- Gancho (0-3 s): haben en alemán: significado, ejemplos y pronunciación: explicado en 30 segundos
-- Puntos: Significado; Ejemplo; Más verbos de alemán
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/verbos/tener-haber-en-aleman.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 3 · Idiomas más fáciles de aprender
+- Gancho (0-3 s): Idiomas más fáciles de aprender: explicado en 30 segundos
+- Puntos: Ordenados por dificultad para hispanohablantes; Preguntas frecuentes
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/idiomas-mas-faciles.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 4 · How to say "Thank you" in Russian
-- Gancho (0-3 s): If you do this with How to say "Thank you" in Russian, stop now
-- Puntos: The answer; More everyday Russian phrases; Frequently asked questions
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/say/how-to-say-thank-you-in-russian.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 4 · Numbers in Japanese
+- Gancho (0-3 s): If you do this with Numbers in Japanese, stop now
+- Puntos: 1 to 10; Frequently asked questions
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/numbers/numbers-in-japanese.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 5 · θέλω in Greek: meaning, examples and pronunciation
-- Gancho (0-3 s): The simplest way to understand θέλω in Greek: meaning, examples and pronunciation
-- Puntos: Meaning; Example; More Greek verbs
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/verbs/want-in-greek.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 5 · Los números en japonés
+- Gancho (0-3 s): La forma más sencilla de entender Los números en japonés
+- Puntos: Del 1 al 10; Preguntas frecuentes
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/numeros/los-numeros-en-japones.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 6 · Cómo se dice «Adiós (informal)» en alemán
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Cómo se dice «Adiós (informal)» en alemán
-- Puntos: La respuesta; Más frases de alemán de cada día; Preguntas frecuentes
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/decir/como-se-dice-adios-informal-en-aleman.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 6 · Aviso legal / Legal notice
+- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Aviso legal / Legal notice
+- Puntos: Titular; Uso de la web; Propiedad intelectual
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/legal.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.
 
-## Día 7 · Cómo se dice «Hola» en portugués
-- Gancho (0-3 s): 3 errores con Cómo se dice «Hola» en portugués que te cuestan tiempo
-- Puntos: La respuesta; Más frases de portugués de cada día; Preguntas frecuentes
-- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guias/decir/como-se-dice-hola-en-portugues.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 7 · Numbers in Mandarin Chinese
+- Gancho (0-3 s): 3 mistakes with Numbers in Mandarin Chinese that cost you time
+- Puntos: 1 to 10; Frequently asked questions
+- Cierre: «Más en linguaturbo.com»  ·  Enlace: https://linguaturbo.com/guides/numbers/numbers-in-mandarin-chinese.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de LinguaTurbo.

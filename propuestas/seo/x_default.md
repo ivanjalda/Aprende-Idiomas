@@ -1,10 +1,10 @@
 # Hreflang x-default
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-Páginas con hreflang: 551; sin x-default: 550
+Páginas con hreflang: 599; sin x-default: 598
 
 - aleman.html
 - arabe.html
@@ -91,18 +91,18 @@ Páginas con hreflang: 551; sin x-default: 550
 - guias/decir/como-se-dice-buenos-dias-en-turco.html
 - guias/decir/como-se-dice-buenos-dias-hola-en-frances.html
 - guias/decir/como-se-dice-de-nada-en-chino-mandarin.html
+- guias/decir/como-se-dice-de-nada-en-portugues.html
+- guias/decir/como-se-dice-esta-bien-no-pasa-nada-en-coreano.html
 - guias/decir/como-se-dice-gracias-coloquial-en-hindi.html
+- guias/decir/como-se-dice-gracias-en-arabe-estandar-moderno.html
 - guias/decir/como-se-dice-gracias-en-chino-mandarin.html
 - guias/decir/como-se-dice-gracias-en-coreano.html
 - guias/decir/como-se-dice-gracias-en-hindi.html
 - guias/decir/como-se-dice-gracias-en-ruso.html
 - guias/decir/como-se-dice-gracias-en-turco.html
 - guias/decir/como-se-dice-gracias-lo-dice-un-hombre-una-mujer-en-portugues.html
+- guias/decir/como-se-dice-hasta-luego-en-aleman.html
 - guias/decir/como-se-dice-hasta-luego-en-italiano.html
 - guias/decir/como-se-dice-hasta-pronto-en-frances.html
 - guias/decir/como-se-dice-hola-adios-en-hindi.html
 - guias/decir/como-se-dice-hola-adios-formal-o-a-varios-en-griego.html
-- guias/decir/como-se-dice-hola-adios-informal-en-griego.html
-- guias/decir/como-se-dice-hola-adios-informal-en-italiano.html
-- guias/decir/como-se-dice-hola-buenas-tardes-en-japones.html
-- guias/decir/como-se-dice-hola-en-aleman.html

@@ -1,15 +1,15 @@
 # Resumen de una línea
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- aleman.html: `<p class="resumen"><strong>En una línea:</strong> Alemán desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (Goethe-Zertifikat, TestDaF, telc Deutsch).</p>`
+- aleman.html: `<p class="resumen"><strong>En una línea:</strong> Alemán desde cero: 15 verbos clave y 25 frases con pronunciación, plan de estudio y exámenes oficiales (Goethe-Zertifikat, TestDaF, telc Deutsch).</p>`
 - arabe.html: `<p class="resumen"><strong>En una línea:</strong> Árabe (estándar moderno) desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales.</p>`
 - chino.html: `<p class="resumen"><strong>En una línea:</strong> Chino mandarín desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (HSK, HSKK).</p>`
 - coreano.html: `<p class="resumen"><strong>En una línea:</strong> Coreano desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (TOPIK, Certificado de la Escuela Oficial de Idiomas).</p>`
 - espanol.html: `<p class="resumen"><strong>En una línea:</strong> Español desde cero: 15 verbos clave y 25 frases con pronunciación, plan de estudio y exámenes oficiales (DELE, SIELE).</p>`
-- frances.html: `<p class="resumen"><strong>En una línea:</strong> Francés desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (DELF, DALF, TCF).</p>`
+- frances.html: `<p class="resumen"><strong>En una línea:</strong> Francés desde cero: 15 verbos clave y 25 frases con pronunciación, plan de estudio y exámenes oficiales (DELF, DALF, TCF).</p>`
 - griego.html: `<p class="resumen"><strong>En una línea:</strong> Griego desde cero: 15 verbos clave y 20 frases con pronunciación, plan de estudio y exámenes oficiales (Certificado de Griego).</p>`
 - guias/actfl-opi-opic.html: `<p class="resumen"><strong>En una línea:</strong> Cómo preparar el ACTFL OPI y OPIc de ACTFL (administra LTI, Language Testing International): cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan </p>`
 - guias/ap-chinese-language-and-culture.html: `<p class="resumen"><strong>En una línea:</strong> Cómo preparar el AP Chinese Language and Culture de College Board: cada parte y su peso oficial, tiempos, puntuación, errores típicos y un plan de 4 semanas para aprobar.</p>`

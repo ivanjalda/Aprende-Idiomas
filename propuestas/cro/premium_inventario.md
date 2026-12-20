@@ -1,11 +1,11 @@
 # Premium: inventario real
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 - Guías PDF de los 15 idiomas: 28 PDF (ES+EN por idioma) (objetivo 30) → INCOMPLETO
-- Audios propios: 756 audios (objetivo 300) → completo
+- Audios propios: 766 audios (objetivo 300) → completo
 - Resúmenes y planes de exámenes: 25 resúmenes de examen (objetivo 15) → completo
 - Plan por idioma: 15 idiomas con plan (objetivo 15) → completo
 

@@ -1,6 +1,6 @@
 # Alianzas y afiliados
 
-— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-19
+— Equipo Babel, LinguaTurbo (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Nada se envía solo; sin inventar nombres: usa estas búsquedas para encontrar candidatos reales.
 

@@ -1,12 +1,12 @@
 {
  "motor": "vigilancia_examenes",
  "fecha": "2026-12-20",
- "generado": "2026-12-20 12:06 UTC",
+ "generado": "2026-12-20 13:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "cambios_detectados",
-  "valor": 1
+  "valor": 2
  },
  "detalle": {
   "fuentes": {
@@ -54,9 +54,9 @@
     "id": "duolingo-english-test",
     "nombre": "Duolingo English Test (DET)",
     "url": "https://englishtest.duolingo.com/",
-    "hash": "a1ab52c3aea08df47b3664d1df80803432006437c6939143cfd046a0c0359cf7",
-    "hash_estable": "a6dd1686767374f39c6f2e1f4365d3ba532af4ad95c7bb2e3a53d5d683a69475",
-    "longitud": 5145,
+    "hash": "686433e4e3350a315b0dc0caeb18f9fb0b75e8473439e97a9c5a017cbf866ae4",
+    "hash_estable": "74cac2bc5280cca16add965f2095f0142f09b2e973f3917be0fd3cce7a2088d8",
+    "longitud": 4883,
     "visto": "2026-12-20",
     "estado": "ok",
     "cambio": true
@@ -69,7 +69,8 @@
     "hash_estable": "0e54c2dbc9dcfc614eef82ce93087989558300de3f1440a2dbe28c47726136e1",
     "longitud": 36414,
     "visto": "2026-12-20",
-    "estado": "ok"
+    "estado": "sin_red",
+    "error": "<urlopen error timed out>"
    },
    "dele-b2": {
     "id": "dele-b2",
@@ -146,7 +147,8 @@
     "hash_estable": "2d9f88258ab39546c4634bd1c2652d6977b9e07c054b9eea459afeca864d7298",
     "longitud": 13,
     "visto": "2026-12-20",
-    "estado": "ok"
+    "estado": "sin_red",
+    "error": "<urlopen error timed out>"
    },
    "celpe-bras": {
     "id": "celpe-bras",
@@ -219,11 +221,12 @@
     "id": "actfl-opi-opic",
     "nombre": "ACTFL OPI y OPIc",
     "url": "https://www.actfl.org/assessments/postsecondary-assessments/oral-proficiency-interview-computer-opic",
-    "hash": "fb212a7f5123144a7303e0da1c2f264adff75b334c0821fbfe183175014cac23",
-    "hash_estable": "ec615bf2ac58c9cc01411ed8b6100cda909fe8f1c417417cc9ad20a72e59c208",
-    "longitud": 6206,
+    "hash": "ecaa88e0a49f3d10908334de274692c46cb6f08691f195956f3c7e7993f8b7a3",
+    "hash_estable": "2580276b720808f40bc05e7b0ada2238ac9105c84b4778d055ecd48cb18760d2",
+    "longitud": 73,
     "visto": "2026-12-20",
-    "estado": "ok"
+    "estado": "ok",
+    "cambio": true
    },
    "cambridge-b1-preliminary": {
     "id": "cambridge-b1-preliminary",
@@ -257,14 +260,21 @@
    }
   },
   "fuentes_totales": 25,
-  "fuentes_leidas_hoy": 23,
-  "errores": 2,
+  "fuentes_leidas_hoy": 21,
+  "errores": 4,
   "cambios": [
    {
     "fecha": "2026-12-20",
     "id": "duolingo-english-test",
     "url": "https://englishtest.duolingo.com/",
-    "visto_antes": "2026-12-19",
+    "visto_antes": "2026-12-20",
+    "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
+   },
+   {
+    "fecha": "2026-12-20",
+    "id": "actfl-opi-opic",
+    "url": "https://www.actfl.org/assessments/postsecondary-assessments/oral-proficiency-interview-computer-opic",
+    "visto_antes": "2026-12-20",
     "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
    }
   ],
@@ -386,6 +396,20 @@
     "id": "duolingo-english-test",
     "url": "https://englishtest.duolingo.com/",
     "visto_antes": "2026-12-19",
+    "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
+   },
+   {
+    "fecha": "2026-12-20",
+    "id": "duolingo-english-test",
+    "url": "https://englishtest.duolingo.com/",
+    "visto_antes": "2026-12-20",
+    "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
+   },
+   {
+    "fecha": "2026-12-20",
+    "id": "actfl-opi-opic",
+    "url": "https://www.actfl.org/assessments/postsecondary-assessments/oral-proficiency-interview-computer-opic",
+    "visto_antes": "2026-12-20",
     "aviso": "El texto de la fuente oficial ha cambiado: revisar el resumen del examen."
    }
   ],

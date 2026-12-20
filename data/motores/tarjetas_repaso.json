@@ -1,7 +1,7 @@
 {
  "motor": "tarjetas_repaso",
  "fecha": "2026-12-20",
- "generado": "2026-12-20 12:06 UTC",
+ "generado": "2026-12-20 13:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,13 +10,8 @@
  },
  "detalle": {
   "tarjetas_totales": 1188,
-  "regeneradas": [
-   "descargas/tarjetas/de-es.csv",
-   "descargas/tarjetas/de-en.csv",
-   "descargas/tarjetas/it-es.csv",
-   "descargas/tarjetas/it-en.csv"
-  ],
-  "sin_cambios": 24,
+  "regeneradas": [],
+  "sin_cambios": 28,
   "huellas": {
    "en": "c9cedab868ca292f",
    "es": "84e563ef4853d207",

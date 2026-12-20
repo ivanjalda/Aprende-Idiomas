@@ -324,10 +324,25 @@
   "modificada": "2026-12-17",
   "huella": "18d5744985aaba51"
  },
+ "guias/decir/como-se-dice-de-nada-en-portugues.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "23b7864f715a6256"
+ },
+ "guias/decir/como-se-dice-esta-bien-no-pasa-nada-en-coreano.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "f9b0e9fe37d13ff1"
+ },
  "guias/decir/como-se-dice-gracias-coloquial-en-hindi.html": {
   "publicada": "2026-12-16",
   "modificada": "2026-12-16",
   "huella": "2221c7b6578783a6"
+ },
+ "guias/decir/como-se-dice-gracias-en-arabe-estandar-moderno.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "7dcdd89b0276139d"
  },
  "guias/decir/como-se-dice-gracias-en-chino-mandarin.html": {
   "publicada": "2026-12-16",
@@ -344,6 +359,11 @@
   "modificada": "2026-12-10",
   "huella": "8156f0d3c2ccbf2e"
  },
+ "guias/decir/como-se-dice-gracias-en-ingles.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "873c84d25a39e93b"
+ },
  "guias/decir/como-se-dice-gracias-en-ruso.html": {
   "publicada": "2026-12-18",
   "modificada": "2026-12-19",
@@ -358,6 +378,11 @@
   "publicada": "2026-12-19",
   "modificada": "2026-12-20",
   "huella": "ec8d2498377b4ed3"
+ },
+ "guias/decir/como-se-dice-hasta-luego-en-aleman.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "316b733fe7571fb3"
  },
  "guias/decir/como-se-dice-hasta-luego-en-ingles.html": {
   "publicada": "2026-12-17",
@@ -459,6 +484,11 @@
   "modificada": "2026-12-09",
   "huella": "feb3fdb066ce12f8"
  },
+ "guias/decir/como-se-dice-lo-siento-en-japones.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "7ae5694614594b7c"
+ },
  "guias/decir/como-se-dice-lo-siento-formal-en-coreano.html": {
   "publicada": "2026-12-16",
   "modificada": "2026-12-16",
@@ -484,6 +514,11 @@
   "modificada": "2026-12-20",
   "huella": "304fd34bb2d6a720"
  },
+ "guias/decir/como-se-dice-no-pasa-nada-en-chino-mandarin.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "8a846511d95391c5"
+ },
  "guias/decir/como-se-dice-perdon-menos-formal-en-coreano.html": {
   "publicada": "2026-12-17",
   "modificada": "2026-12-17",
@@ -504,10 +539,20 @@
   "modificada": "2026-12-20",
   "huella": "6c38d88ef5e803d7"
  },
+ "guias/decir/como-se-dice-por-favor-en-frances.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "2e71fb3d44d81980"
+ },
  "guias/decir/como-se-dice-por-favor-en-ingles.html": {
   "publicada": "2026-12-18",
   "modificada": "2026-12-19",
   "huella": "2fa453eeaaa361ec"
+ },
+ "guias/decir/como-se-dice-por-favor-en-italiano.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "1408bead4796c12f"
  },
  "guias/decir/como-se-dice-por-favor-en-turco.html": {
   "publicada": "2026-12-18",
@@ -528,6 +573,11 @@
   "publicada": "2026-12-19",
   "modificada": "2026-12-20",
   "huella": "4f11c630d76c1cd0"
+ },
+ "guias/decir/como-se-dice-si-en-ruso.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "7185052f1510425c"
  },
  "guias/decir/como-se-dice-si-en-turco.html": {
   "publicada": "2026-12-19",
@@ -564,10 +614,25 @@
   "modificada": "2026-12-10",
   "huella": "df61dfa27c9abb9e"
  },
+ "guias/estructuras/deme-n-por-favor-en-coreano.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "1e7d09a4b4f49d76"
+ },
+ "guias/estructuras/donde-esta-en-hindi.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "36922f9f1293bddb"
+ },
  "guias/estructuras/donde-esta-ojo-en-griego-el-signo-en-griego.html": {
   "publicada": "2026-12-18",
   "modificada": "2026-12-19",
   "huella": "d89e9e3a53bfe168"
+ },
+ "guias/estructuras/donde-esta-sin-verbo-estar-en-ruso.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "b0533f699b3f32a4"
  },
  "guias/estructuras/es-gibt-akkusativ-en-aleman.html": {
   "publicada": "2026-12-19",
@@ -644,6 +709,11 @@
   "modificada": "2026-12-17",
   "huella": "312d2f40c6904a01"
  },
+ "guias/estructuras/nerede-en-turco.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "ebaca7ef394d337c"
+ },
  "guias/estructuras/posso-infinito-en-italiano.html": {
   "publicada": "2026-12-19",
   "modificada": "2026-12-20",
@@ -693,6 +763,11 @@
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
   "huella": "3245de5f605a0b43"
+ },
+ "guias/estructuras/verbo-en-arabe-estandar-moderno.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "da328ddbd5e9ca11"
  },
  "guias/estructuras/verbo-en-griego.html": {
   "publicada": "2026-12-10",
@@ -829,6 +904,11 @@
   "modificada": "2026-12-20",
   "huella": "d5db40d299b3109c"
  },
+ "guias/palabra-del-dia/2026-12-20.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "ca7ee674007ec0fb"
+ },
  "guias/pensar-en-otro-idioma.html": {
   "publicada": "2026-12-06",
   "modificada": "2026-12-17",
@@ -844,6 +924,11 @@
   "modificada": "2026-12-20",
   "huella": "9ec10f264f524c7c"
  },
+ "guias/verbos/conseguir-obtener-llegar-en-ingles.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "4937efe8032b36ea"
+ },
  "guias/verbos/convertirse-en-llegar-a-ser-en-japones.html": {
   "publicada": "2026-12-17",
   "modificada": "2026-12-17",
@@ -853,6 +938,11 @@
   "publicada": "2026-12-19",
   "modificada": "2026-12-20",
   "huella": "95e5c233d1710e65"
+ },
+ "guias/verbos/decir-en-aleman.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "cfd1071477aa3af8"
  },
  "guias/verbos/decir-en-arabe-estandar-moderno.html": {
   "publicada": "2026-12-10",
@@ -909,6 +999,11 @@
   "modificada": "2026-12-10",
   "huella": "c55ca5435a0fe830"
  },
+ "guias/verbos/hablar-decir-en-chino-mandarin.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "fc657c3000538a11"
+ },
  "guias/verbos/hablar-decir-en-ruso.html": {
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
@@ -948,6 +1043,11 @@
   "publicada": "2026-12-17",
   "modificada": "2026-12-20",
   "huella": "7350e6406da1d1b9"
+ },
+ "guias/verbos/hacer-en-ruso.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "1457a13567458d51"
  },
  "guias/verbos/hacer-en-turco.html": {
   "publicada": "2026-12-10",
@@ -999,6 +1099,11 @@
   "modificada": "2026-12-20",
   "huella": "2c02c89e4a2214c2"
  },
+ "guias/verbos/ir-en-portugues.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "2a2605de7281ea48"
+ },
  "guias/verbos/ir-en-turco.html": {
   "publicada": "2026-12-18",
   "modificada": "2026-12-19",
@@ -1013,6 +1118,11 @@
   "publicada": "2026-12-16",
   "modificada": "2026-12-16",
   "huella": "34ac08e1770d3914"
+ },
+ "guias/verbos/poder-en-frances.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "6ae2003986d4ef51"
  },
  "guias/verbos/poder-en-griego.html": {
   "publicada": "2026-12-19",
@@ -1049,10 +1159,20 @@
   "modificada": "2026-12-19",
   "huella": "281c824a8d3a0932"
  },
+ "guias/verbos/querer-en-italiano.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "2761da86c3ee9ea3"
+ },
  "guias/verbos/querer-en-ruso.html": {
   "publicada": "2026-12-19",
   "modificada": "2026-12-20",
   "huella": "bc9e163063dbd066"
+ },
+ "guias/verbos/saber-conocer-en-arabe-estandar-moderno.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "e9fa77bada0c32f0"
  },
  "guias/verbos/saber-conocer-en-ruso.html": {
   "publicada": "2026-12-16",
@@ -1179,10 +1299,20 @@
   "modificada": "2026-12-20",
   "huella": "6241cf4abcbd1488"
  },
+ "guias/verbos/venir-en-coreano.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "0fc13f49e944a24a"
+ },
  "guias/verbos/venir-en-hindi.html": {
   "publicada": "2026-12-18",
   "modificada": "2026-12-19",
   "huella": "61709729c885fe8d"
+ },
+ "guias/verbos/venir-en-japones.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "33ad3d40679600ae"
  },
  "guias/verbos/venir-en-turco.html": {
   "publicada": "2026-12-19",
@@ -1559,6 +1689,16 @@
   "modificada": "2026-12-16",
   "huella": "d92b141b94149562"
  },
+ "guides/patterns/n-please-in-korean.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "b255fcc9382b9762"
+ },
+ "guides/patterns/nerede-in-turkish.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "c051c9c4f976c4b5"
+ },
  "guides/patterns/posso-infinito-in-italian.html": {
   "publicada": "2026-12-19",
   "modificada": "2026-12-20",
@@ -1609,6 +1749,11 @@
   "modificada": "2026-12-10",
   "huella": "b44d8690b8ab0047"
  },
+ "guides/patterns/verbo-in-arabic-modern-standard.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "6599487930f1b29c"
+ },
  "guides/patterns/verbo-in-greek.html": {
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
@@ -1628,6 +1773,16 @@
   "publicada": "2026-12-10",
   "modificada": "2026-12-10",
   "huella": "6f30767845a23e6d"
+ },
+ "guides/patterns/where-is-in-hindi.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "067feb9284cf909b"
+ },
+ "guides/patterns/where-is-no-verb-to-be-needed-in-russian.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "eec011edc208e9fa"
  },
  "guides/patterns/where-is-note-the-greek-question-in-greek.html": {
   "publicada": "2026-12-18",
@@ -1884,10 +2039,25 @@
   "modificada": "2026-12-16",
   "huella": "cc65af884d5c9703"
  },
+ "guides/say/how-to-say-i-m-sorry-in-japanese.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "bd10dee3e91e7135"
+ },
  "guides/say/how-to-say-i-m-sorry-in-mandarin-chinese.html": {
   "publicada": "2026-12-19",
   "modificada": "2026-12-20",
   "huella": "d4c87d45bb184836"
+ },
+ "guides/say/how-to-say-it-s-okay-in-korean.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "7f174bb917573371"
+ },
+ "guides/say/how-to-say-it-s-okay-no-problem-in-mandarin-chinese.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "cad70ffe9c24da88"
  },
  "guides/say/how-to-say-no-in-hindi.html": {
   "publicada": "2026-12-19",
@@ -1898,6 +2068,21 @@
   "publicada": "2026-12-18",
   "modificada": "2026-12-19",
   "huella": "00ed503480ac9bf7"
+ },
+ "guides/say/how-to-say-please-in-french.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "1435674c587106eb"
+ },
+ "guides/say/how-to-say-please-in-italian.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "555da9306aefb3c5"
+ },
+ "guides/say/how-to-say-please-in-spanish.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "cd76df813bb866ad"
  },
  "guides/say/how-to-say-please-in-turkish.html": {
   "publicada": "2026-12-18",
@@ -1913,6 +2098,11 @@
   "publicada": "2026-12-10",
   "modificada": "2026-12-15",
   "huella": "90c18b0063ab402d"
+ },
+ "guides/say/how-to-say-see-you-later-in-german.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "dbcd71ce9d0551d2"
  },
  "guides/say/how-to-say-see-you-later-in-italian.html": {
   "publicada": "2026-12-18",
@@ -1933,6 +2123,11 @@
   "publicada": "2026-12-17",
   "modificada": "2026-12-17",
   "huella": "db3048cf8a2839e4"
+ },
+ "guides/say/how-to-say-thank-you-in-arabic-modern-standard.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "ff6db87d2d827db5"
  },
  "guides/say/how-to-say-thank-you-in-hindi.html": {
   "publicada": "2026-12-10",
@@ -1989,6 +2184,11 @@
   "modificada": "2026-12-19",
   "huella": "9276287d95cf2a7b"
  },
+ "guides/say/how-to-say-yes-in-russian.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "38cbad759e534f13"
+ },
  "guides/say/how-to-say-yes-in-turkish.html": {
   "publicada": "2026-12-19",
   "modificada": "2026-12-20",
@@ -2003,6 +2203,11 @@
   "publicada": "2026-12-17",
   "modificada": "2026-12-17",
   "huella": "6a3ebcef1f97c4ac"
+ },
+ "guides/say/how-to-say-you-re-welcome-in-portuguese.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "010d42de15dec99c"
  },
  "guides/verbs/be-at-in-in-mandarin-chinese.html": {
   "publicada": "2026-12-16",
@@ -2104,6 +2309,11 @@
   "modificada": "2026-12-19",
   "huella": "faa3b9ea6a0f4dc3"
  },
+ "guides/verbs/can-to-be-able-to-in-french.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "8c38daa42294f9bb"
+ },
  "guides/verbs/can-to-be-able-to-in-german.html": {
   "publicada": "2026-12-17",
   "modificada": "2026-12-17",
@@ -2138,6 +2348,16 @@
   "publicada": "2026-12-18",
   "modificada": "2026-12-19",
   "huella": "eee332f9dfcd1582"
+ },
+ "guides/verbs/come-in-japanese.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "a4133909e00bf912"
+ },
+ "guides/verbs/come-in-korean.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "41255ac812813287"
  },
  "guides/verbs/come-in-mandarin-chinese.html": {
   "publicada": "2026-12-19",
@@ -2188,6 +2408,11 @@
   "publicada": "2026-12-19",
   "modificada": "2026-12-20",
   "huella": "6c7316cb535a9f86"
+ },
+ "guides/verbs/do-to-make-in-russian.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "1033acd575ef1c23"
  },
  "guides/verbs/do-to-make-in-spanish.html": {
   "publicada": "2026-12-17",
@@ -2244,6 +2469,11 @@
   "modificada": "2026-12-17",
   "huella": "8596974e5f330ab5"
  },
+ "guides/verbs/go-in-portuguese.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "5ee2e7811a51f45c"
+ },
  "guides/verbs/go-in-turkish.html": {
   "publicada": "2026-12-18",
   "modificada": "2026-12-19",
@@ -2289,6 +2519,11 @@
   "modificada": "2026-12-16",
   "huella": "2a8e2c832761b2f5"
  },
+ "guides/verbs/know-in-arabic-modern-standard.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "4ef7e0b5aa348500"
+ },
  "guides/verbs/know-in-russian.html": {
   "publicada": "2026-12-16",
   "modificada": "2026-12-16",
@@ -2309,15 +2544,30 @@
   "modificada": "2026-12-17",
   "huella": "66dab54e77bd4119"
  },
+ "guides/verbs/say-in-german.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "e42aa119d25217f2"
+ },
  "guides/verbs/say-in-italian.html": {
   "publicada": "2026-12-17",
   "modificada": "2026-12-17",
   "huella": "2f3fff6e6b4fbaab"
  },
+ "guides/verbs/say-to-tell-in-spanish.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "24cf756a33a9c826"
+ },
  "guides/verbs/shall-will-in-dutch.html": {
   "publicada": "2026-12-19",
   "modificada": "2026-12-20",
   "huella": "432de85e4e6a5bf5"
+ },
+ "guides/verbs/speak-to-say-in-mandarin-chinese.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "514c94122f249f63"
  },
  "guides/verbs/speak-to-say-in-russian.html": {
   "publicada": "2026-12-10",
@@ -2348,6 +2598,11 @@
   "publicada": "2026-12-18",
   "modificada": "2026-12-19",
   "huella": "b2bd35c016480afd"
+ },
+ "guides/verbs/want-in-italian.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "5eda039efa1df240"
  },
  "guides/verbs/want-in-russian.html": {
   "publicada": "2026-12-19",
@@ -2388,5 +2643,10 @@
   "publicada": "2026-12-19",
   "modificada": "2026-12-20",
   "huella": "b07e3dc8bdb6bb67"
+ },
+ "guides/word-of-the-day/2026-12-20.html": {
+  "publicada": "2026-12-20",
+  "modificada": "2026-12-20",
+  "huella": "7ecf45b6a554ecc4"
  }
 }

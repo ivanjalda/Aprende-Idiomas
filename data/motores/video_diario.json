@@ -1,7 +1,7 @@
 {
  "motor": "video_diario",
  "fecha": "2026-12-20",
- "generado": "2026-12-20 12:06 UTC",
+ "generado": "2026-12-20 13:40 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -31,9 +31,7 @@
    "2026-12-19.mp4",
    "2026-12-20.mp4"
   ],
-  "borrados": [
-   "2026-12-08.mp4"
-  ],
+  "borrados": [],
   "pesos_bytes": {
    "2026-12-09.mp4": 133527,
    "2026-12-10.mp4": 113759,

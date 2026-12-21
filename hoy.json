@@ -1,161 +1,160 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "pildora": {
-  "idioma": "ko",
-  "flag": "🇰🇷",
+  "idioma": "ar",
+  "flag": "🇸🇦",
   "nombre": {
-   "es": "Coreano",
-   "en": "Korean"
+   "es": "Árabe (estándar moderno)",
+   "en": "Arabic (Modern Standard)"
   },
   "verbo": {
-   "w": "되다",
-   "pron": "doeda",
-   "es": "convertirse en, llegar a ser",
-   "en": "to become",
-   "ex": "의사가 되고 싶어요. (Uisaga doego sipeoyo.)",
-   "ex_es": "Quiero ser médico.",
-   "ex_en": "I want to become a doctor.",
-   "pron_en": "dweh-dah"
+   "w": "عَرَفَ",
+   "pron": "'arafa",
+   "es": "saber, conocer",
+   "en": "to know",
+   "ex": "لا أعرف. (laa a'rif.)",
+   "ex_es": "No sé.",
+   "ex_en": "I don't know.",
+   "pron_en": "AH-rah-fah"
   },
   "frase": {
-   "w": "저는 …입니다",
-   "pron": "jeoneun … imnida",
-   "es": "Yo soy...",
-   "en": "I am...",
-   "pron_en": "juh-neun ... eem-nee-dah"
+   "w": "من فضلك",
+   "pron": "min fadlak (a un hombre) / min fadlik (a una mujer)",
+   "es": "Por favor",
+   "en": "Please",
+   "pron_en": "min FAHD-lak"
   },
   "truco": {
-   "es": "Aprende el hangul en tu primera semana: cada letra representa un sonido y la forma de las consonantes imita la posición de la boca.",
-   "en": "Learn Hangul in your first week: each letter stands for one sound, and consonant shapes mimic the position of the mouth."
+   "es": "Aprovecha las palabras que el español tomó del árabe: aceite (az-zayt), azúcar (as-sukkar), almohada, ojalá. Te darán confianza desde el principio.",
+   "en": "Use the words Spanish borrowed from Arabic: aceite (az-zayt, oil), azúcar (as-sukkar, sugar), almohada (pillow), ojalá (hopefully). They build confidence from the start."
   },
   "tecnica": {
-   "id": "frecuencia",
+   "id": "lectura-graduada",
    "titulo": {
-    "es": "Lo más usado primero (80/20)",
-    "en": "Most frequent first (80/20)"
+    "es": "Lecturas graduadas",
+    "en": "Graded readers"
    },
    "resumen": {
-    "es": "Unas pocas palabras forman la mayor parte de lo que se dice cada día. Apréndelas primero y entenderás mucho muy rápido.",
-    "en": "A few words make up most of what people say every day. Learn them first and you'll understand a lot very fast."
+    "es": "Lee textos a tu nivel donde entiendas casi todo. Aprenderás palabras nuevas por el contexto sin diccionario.",
+    "en": "Read texts at your level where you understand almost everything. You'll learn new words from context without a dictionary."
    }
   }
  },
  "palabras": {
   "en": {
-   "w": "say",
-   "pron": "séi",
-   "es": "decir",
-   "en": "to say"
+   "w": "do",
+   "pron": "du",
+   "es": "hacer (y auxiliar de preguntas)",
+   "en": "to do"
   },
   "es": {
-   "w": "ser",
-   "pron": "sehr",
-   "es": "ser (identidad, origen)",
-   "en": "to be (identity, origin)"
+   "w": "Me duele la cabeza desde ayer.",
+   "pron": "Me dwele la kabesa desde ayer.",
+   "es": "Describir un síntoma médico.",
+   "en": "My head has been hurting since yesterday."
   },
   "fr": {
-   "w": "C'est combien ?",
-   "pron": "se combián",
-   "es": "¿Cuánto es?",
-   "en": "How much is it?",
-   "pron_en": "say kohm-BYAN"
+   "w": "Comment ça va ?",
+   "pron": "comán sa va",
+   "es": "¿Qué tal?",
+   "en": "How are you?",
+   "pron_en": "koh-mahn sah-VAH"
   },
   "de": {
-   "w": "Die Rechnung, bitte",
-   "pron": "di réjnung, bíte",
-   "es": "La cuenta, por favor",
-   "en": "The bill, please",
-   "pron_en": "dee REKH-noong, BIT-teh"
+   "w": "sehen",
+   "pron": "séen",
+   "es": "ver",
+   "en": "to see",
+   "pron_en": "ZAY-en"
   },
   "it": {
-   "w": "Scusi",
-   "pron": "skúsi",
-   "es": "Disculpe",
-   "en": "Excuse me",
-   "pron_en": "SKOO-zee"
+   "w": "Parli spagnolo?",
+   "pron": "párli spañólo",
+   "es": "¿Hablas español?",
+   "en": "Do you speak Spanish?",
+   "pron_en": "PAR-lee spah-NYO-lo"
   },
   "pt": {
-   "w": "ir",
-   "pron": "ir",
-   "es": "ir",
-   "en": "to go",
-   "pron_en": "EER"
+   "w": "Tem Wi-Fi aqui?",
+   "pron": "Chen wi-fái aquí?",
+   "es": "¿Hay Wi-Fi aquí?",
+   "en": "Is there Wi-Fi here?"
   },
   "zh": {
-   "w": "请再说一遍",
-   "pron": "qǐng zài shuō yí biàn",
-   "es": "Repita, por favor",
-   "en": "Please say it again",
-   "pron_en": "ching dzai shwoh ee byen"
+   "w": "去",
+   "pron": "qù",
+   "es": "ir",
+   "en": "to go",
+   "pron_en": "chyoo"
   },
   "ja": {
-   "w": "すみません",
-   "pron": "sumimasen",
-   "es": "Perdone / Disculpe",
-   "en": "Excuse me / Sorry",
-   "pron_en": "soo-mee-mah-sen"
+   "w": "これをください",
+   "pron": "kore o kudasai",
+   "es": "Deme esto, por favor",
+   "en": "This one, please",
+   "pron_en": "koh-reh oh koo-dah-sah-ee"
   },
   "ko": {
-   "w": "주다",
-   "pron": "juda",
-   "es": "dar",
-   "en": "to give",
-   "pron_en": "joo-dah"
+   "w": "있다",
+   "pron": "itda",
+   "es": "haber; tener; estar (en un lugar)",
+   "en": "there is; to have; to be (somewhere)",
+   "pron_en": "it-dah"
   },
   "ar": {
-   "w": "مرحبًا",
-   "pron": "marhaban",
-   "es": "Hola",
-   "en": "Hi",
-   "pron_en": "MAR-hah-bahn"
+   "w": "قَرَأَ",
+   "pron": "qara'a",
+   "es": "leer",
+   "en": "to read",
+   "pron_en": "KAH-rah-ah"
   },
   "ru": {
-   "w": "мочь",
-   "pron": "moch",
-   "es": "poder",
-   "en": "can / to be able to",
-   "pron_en": "MOHCH"
+   "w": "работать",
+   "pron": "rabótat",
+   "es": "trabajar",
+   "en": "to work",
+   "pron_en": "rah-BOH-tat"
   },
   "hi": {
-   "w": "आप कैसे हैं?",
-   "pron": "aap kéise hain",
-   "es": "¿Cómo está usted? (a un hombre; a una mujer: कैसी, kéisii)",
-   "en": "How are you? (to a man; to a woman: कैसी, kaisī)",
-   "pron_en": "AHP KAY-seh HAYN"
+   "w": "फिर मिलेंगे",
+   "pron": "phir milenge",
+   "es": "Hasta luego / Nos vemos",
+   "en": "See you again",
+   "pron_en": "fir mi-LEN-geh"
   },
   "tr": {
-   "w": "İyiyim, teşekkürler",
-   "pron": "iyiyím, teshekkiurlér",
-   "es": "Bien, gracias",
-   "en": "I'm fine, thanks",
-   "pron_en": "ee-yee-YEEM, teh-shek-kewr-LEHR"
+   "w": "görmek",
+   "pron": "görmék (ö como «eu» francesa)",
+   "es": "ver",
+   "en": "to see",
+   "pron_en": "gur-MEHK (o-umlaut: say 'eh' with rounded lips)"
   },
   "nl": {
-   "w": "Doei",
-   "pron": "dui",
-   "es": "Chao (informal)",
-   "en": "Bye (informal)",
-   "pron_en": "DOOY"
+   "w": "Alsjeblieft",
+   "pron": "álsheblift",
+   "es": "Por favor / Aquí tienes",
+   "en": "Please / Here you are",
+   "pron_en": "AHL-suh-bleeft"
   },
   "el": {
-   "w": "πίνω",
-   "pron": "píno",
-   "es": "beber",
-   "en": "to drink",
-   "pron_en": "PEE-no"
+   "w": "Παρακαλώ",
+   "pron": "parakaló",
+   "es": "Por favor / De nada",
+   "en": "Please / You're welcome",
+   "pron_en": "pah-rah-kah-LO"
   }
  },
  "articulo": {
-  "fecha": "2026-12-20",
-  "idioma": "ko",
-  "flag": "🇰🇷",
+  "fecha": "2026-12-21",
+  "idioma": "ar",
+  "flag": "🇸🇦",
   "titulo": {
-   "es": "Coreano en 3 velocidades: tu plan para empezar hoy",
-   "en": "Korean at 3 speeds: your plan to start today"
+   "es": "Árabe (estándar moderno) en 3 velocidades: tu plan para empezar hoy",
+   "en": "Arabic (Modern Standard) at 3 speeds: your plan to start today"
   },
   "texto": {
-   "es": "🇰🇷 Hoy toca Coreano. El coreano es la lengua de Corea del Sur y Corea del Norte, y vive un auge mundial gracias al K-pop, los K-dramas y la tecnología coreana. Su alfabeto, el hangul, es tan lógico que se puede aprender a leer en pocos días. La gramática, con el verbo al final y distintos niveles de cortesía, requiere más práctica.\n\nEmpieza por los verbos que más se usan: 하다, 있다, 없다, 이다, 가다. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semana 1, hangul completo; semanas 2–3, las 20 frases y los 15 verbos en forma -요; semana 4, números, diálogos de viaje y nivel TOPIK I básico.\n\nPlan medio (90 días): 90 días: 45 minutos al día. Primer mes, hangul y frases; segundo mes, partículas, conjugación en presente y pasado; tercer mes, conversación sencilla y preparación del TOPIK I nivel 1.\n\nPlan tranquilo (6 meses): 6 meses: 20–30 minutos al día. Un punto de gramática por semana, vocabulario con repaso espaciado y un episodio de K-drama semanal; al final podrás preparar el TOPIK I nivel 2.\n\nExámenes oficiales: TOPIK (Test of Proficiency in Korean / 한국어능력시험), Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT.",
-   "en": "🇰🇷 Today's language is Korean. Korean is the language of South and North Korea, and it is booming worldwide thanks to K-pop, K-dramas and Korean technology. Its alphabet, Hangul, is so logical that you can learn to read it in a few days. The grammar, with the verb at the end and different politeness levels, takes more practice.\n\nStart with the most used verbs: 하다, 있다, 없다, 이다, 가다. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 intensive days: 1–2 hours daily. Week 1, all of Hangul; weeks 2–3, the 20 phrases and 15 verbs in -요 form; week 4, numbers, travel dialogues and basic TOPIK I level.\n\nMedium plan (90 days): 90 days: 45 minutes a day. Month one, Hangul and phrases; month two, particles and present/past conjugation; month three, simple conversation and TOPIK I level 1 preparation.\n\nRelaxed plan (6 months): 6 months: 20–30 minutes a day. One grammar point per week, vocabulary with spaced review and one K-drama episode weekly; by the end you can prepare for TOPIK I level 2.\n\nOfficial exams: TOPIK (Test of Proficiency in Korean / 한국어능력시험), Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT."
+   "es": "🇸🇦 Hoy toca Árabe (estándar moderno). El árabe es lengua oficial en más de 20 países y una de las seis lenguas oficiales de la ONU. El árabe estándar moderno se usa en prensa, libros y discursos, mientras que en la calle se habla cada dialecto local. El español tiene miles de palabras de origen árabe, como 'aceite', 'azúcar' u 'ojalá'.\n\nEmpieza por los verbos que más se usan: كَانَ, قَالَ, ذَهَبَ, جَاءَ, أَرَادَ. Con ellos ya puedes construir cientos de frases.\n\nPlan rápido (30 días): 30 días intensivos: 1–2 horas diarias. Semanas 1–2, el alfabeto y sus formas; semana 3, las 20 frases y los números; semana 4, los 15 verbos clave y frases básicas en presente.\n\nPlan medio (90 días): 90 días: 45 minutos al día. Primer mes, alfabeto y lectura con vocales; segundo mes, raíces, pronombres y presente; tercer mes, pasado, diálogos cotidianos y escucha de noticias sencillas.\n\nPlan tranquilo (6 meses): 6 meses: 20–30 minutos al día. Un tema por semana, vocabulario por raíces con repaso espaciado y una conversación semanal; al final podrás leer textos sencillos y preparar el nivel A2 de la EOI.\n\nExámenes oficiales: Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT.",
+   "en": "🇸🇦 Today's language is Arabic (Modern Standard). Arabic is an official language in more than 20 countries and one of the six official UN languages. Modern Standard Arabic is used in news, books and speeches, while each local dialect is spoken on the street. Spanish has thousands of words of Arabic origin, such as 'aceite' (oil), 'azúcar' (sugar) and 'ojalá' (hopefully).\n\nStart with the most used verbs: كَانَ, قَالَ, ذَهَبَ, جَاءَ, أَرَادَ. With them you can already build hundreds of sentences.\n\nFast plan (30 days): 30 intensive days: 1–2 hours daily. Weeks 1–2, the alphabet and its forms; week 3, the 20 phrases and numbers; week 4, the 15 key verbs and basic present-tense sentences.\n\nMedium plan (90 days): 90 days: 45 minutes a day. Month one, alphabet and reading with vowel marks; month two, roots, pronouns and present tense; month three, past tense, everyday dialogues and simple news listening.\n\nRelaxed plan (6 months): 6 months: 20–30 minutes a day. One topic per week, root-based vocabulary with spaced review and one weekly conversation; by the end you can read simple texts and prepare for the EOI A2 level.\n\nOfficial exams: Certificado de la Escuela Oficial de Idiomas (EOI), ACTFL OPI / OPIc / WPT."
   }
  }
 }

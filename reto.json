@@ -1,133 +1,128 @@
 {
- "fecha": "2026-12-20",
- "idioma": "en",
- "flag": "🇬🇧",
+ "fecha": "2026-12-21",
+ "idioma": "es",
+ "flag": "🇪🇸",
  "nombre": {
-  "es": "Inglés",
-  "en": "English"
+  "es": "Español",
+  "en": "Spanish"
  },
  "preguntas": [
   {
-   "w": "Nice to meet you",
-   "pron": "náis tu mít iu",
+   "w": "hacer",
+   "pron": "ah-SEHR",
    "opciones": [
     {
-     "es": "ser / estar",
-     "en": "to be",
+     "es": "querer",
+     "en": "to want / to love",
      "ok": false
     },
     {
-     "es": "¿Podría hablar más despacio, por favor?",
-     "en": "Could you speak more slowly, please?",
-     "ok": false
-    },
-    {
-     "es": "¿Cuánto cuesta?",
-     "en": "How much is it?",
-     "ok": false
-    },
-    {
-     "es": "Encantado de conocerte",
+     "es": "Mucho gusto / Encantado",
      "en": "Nice to meet you",
-     "ok": true
-    }
-   ]
-  },
-  {
-   "w": "You're welcome",
-   "pron": "iur uélcam",
-   "opciones": [
-    {
-     "es": "Hasta luego",
-     "en": "See you later",
      "ok": false
     },
     {
-     "es": "De nada",
-     "en": "You're welcome",
+     "es": "hacer",
+     "en": "to do / to make",
      "ok": true
     },
     {
-     "es": "ver",
-     "en": "to see",
-     "ok": false
-    },
-    {
-     "es": "Por favor",
-     "en": "Please",
+     "es": "dar",
+     "en": "to give",
      "ok": false
     }
    ]
   },
   {
-   "w": "know",
-   "pron": "nóu",
+   "w": "pasar",
+   "pron": "pah-SAR",
    "opciones": [
     {
-     "es": "ser / estar",
-     "en": "to be",
+     "es": "poder",
+     "en": "can / to be able to",
      "ok": false
     },
     {
-     "es": "saber / conocer",
-     "en": "to know",
+     "es": "pasar",
+     "en": "to happen / to pass / to spend (time)",
      "ok": true
     },
     {
-     "es": "¿Me trae la cuenta, por favor? (en EE. UU. se dice \"check\")",
-     "en": "Can I have the bill, please? (\"check\" in the US)",
+     "es": "hacer",
+     "en": "to do / to make",
      "ok": false
     },
     {
-     "es": "hacer / fabricar / preparar",
-     "en": "to make",
+     "es": "dar",
+     "en": "to give",
      "ok": false
     }
    ]
   },
   {
-   "w": "I need help",
-   "pron": "ai níid jelp",
+   "w": "ser",
+   "pron": "sehr",
    "opciones": [
     {
-     "es": "¿Dónde está el baño?",
-     "en": "Where is the bathroom?",
+     "es": "Hola",
+     "en": "Hello",
      "ok": false
     },
     {
-     "es": "Necesito ayuda",
-     "en": "I need help",
+     "es": "ser (identidad, origen)",
+     "en": "to be (identity, origin)",
      "ok": true
-    },
-    {
-     "es": "conseguir / obtener / llegar",
-     "en": "to get",
-     "ok": false
     }
    ]
   },
   {
-   "w": "make",
-   "pron": "méik",
+   "w": "deber",
+   "pron": "deh-BEHR",
    "opciones": [
     {
-     "es": "decir",
-     "en": "to say",
+     "es": "Avisar que vas tarde al trabajo o a una cita.",
+     "en": "I'm running a little late.",
      "ok": false
     },
     {
-     "es": "ver",
-     "en": "to see",
+     "es": "poner",
+     "en": "to put",
      "ok": false
     },
     {
-     "es": "¿Podría cobrarme esto, por favor?",
-     "en": "Could you please ring that up?",
+     "es": "Buenos días",
+     "en": "Good morning",
      "ok": false
     },
     {
-     "es": "hacer / fabricar / preparar",
-     "en": "to make",
+     "es": "deber",
+     "en": "must / should / to owe",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "w": "Gracias",
+   "pron": "GRAH-syahs",
+   "opciones": [
+    {
+     "es": "ir",
+     "en": "to go",
+     "ok": false
+    },
+    {
+     "es": "Avisar que vas tarde al trabajo o a una cita.",
+     "en": "I'm running a little late.",
+     "ok": false
+    },
+    {
+     "es": "pasar",
+     "en": "to happen / to pass / to spend (time)",
+     "ok": false
+    },
+    {
+     "es": "Gracias",
+     "en": "Thank you",
      "ok": true
     }
    ]

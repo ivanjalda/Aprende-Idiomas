@@ -1,9 +1,9 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "ideas": [
-  "Crea un miniexamen oficial gratuito en la web con resultados instantáneos y captura de email al final.",
-  "Publica en TikTok/Reels fragmentos de 15 segundos corrigiendo errores comunes de los 3 idiomas más buscados.",
-  "Contacta con blogs de expatriados y ofréceles acceso Premium gratis a cambio de una reseña honesta.",
+  "Lanza un test de nivel gratuito en LinkedIn o grupos de Facebook que ofrezca un diagnóstico instantáneo a cambio del email.",
+  "Publica un artículo en el blog sobre \"Cómo aprobar el examen oficial de [Idioma] en tiempo récord\" incluyendo una checklist descargable en PDF gratis.",
+  "Abre un canal de Telegram diario con píldoras de 1 minuto y un enlace fijo para registrarse en el plan gratuito de LinguaTurbo.",
   "Ampliar las frases de Inglés (ahora 25)",
   "Ampliar las frases de Español (ahora 25)",
   "Ampliar las frases de Francés (ahora 25)",
@@ -15,6 +15,12 @@
   "Ampliar las frases de Coreano (ahora 20)"
  ],
  "hechas": [
+  {
+   "fecha": "2026-12-21",
+   "hecho": [
+    "Reto del día nuevo (5 preguntas)"
+   ]
+  },
   {
    "fecha": "2026-12-20",
    "hecho": [
@@ -200,19 +206,9 @@
    "hecho": [
     "Reto del día nuevo (5 preguntas)"
    ]
-  },
-  {
-   "fecha": "2026-12-09",
-   "hecho": [
-    "Reto del día nuevo (5 preguntas)"
-   ]
   }
  ],
  "crecimiento": [
-  {
-   "fecha": "2026-11-29",
-   "articulos": 1
-  },
   {
    "fecha": "2026-11-29",
    "articulos": 1
@@ -448,6 +444,10 @@
   {
    "fecha": "2026-12-20",
    "articulos": 28
+  },
+  {
+   "fecha": "2026-12-21",
+   "articulos": 29
   }
  ]
 }

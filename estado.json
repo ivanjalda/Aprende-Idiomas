@@ -1,5 +1,5 @@
 {
- "ultima_ejecucion": "2026-12-20 21:55 UTC",
+ "ultima_ejecucion": "2026-12-21 14:59 UTC",
  "web": "https://linguaturbo.com/",
  "motores": [
   {
@@ -14,14 +14,14 @@
    "es": "Revisor y autocorrección",
    "en": "Checker and self-repair",
    "ok": true,
-   "dato": "5 avisos"
+   "dato": "3 avisos"
   },
   {
    "id": "pildora",
    "es": "Píldora y artículo del día",
    "en": "Daily pill and article",
    "ok": true,
-   "dato": "2026-12-20"
+   "dato": "2026-12-21"
   },
   {
    "id": "redes",
@@ -49,7 +49,7 @@
    "es": "Mejora diaria",
    "en": "Daily improvement",
    "ok": true,
-   "dato": "5 frases nuevas de Portugués, Reto del día nuevo (5 preguntas), Artículo nuevo escrito por IA"
+   "dato": "Reto del día nuevo (5 preguntas)"
   },
   {
    "id": "seo",
@@ -61,17 +61,17 @@
  ],
  "totales": {
   "verbos": 225,
-  "frases": 325,
+  "frases": 330,
   "estructuras": 90,
   "examenes": 64,
   "trucos": 75,
   "idiomas": 15,
   "tecnicas": 12,
   "recursos": 16,
-  "articulos": 27
+  "articulos": 29
  },
  "telegram": {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "es": null,
   "en": null,
   "premium": null
@@ -85,25 +85,20 @@
   {
    "nivel": "pendiente",
    "idioma": "-",
-   "texto": "enlace que no responde: https://www.cervantes.es"
-  },
-  {
-   "nivel": "pendiente",
-   "idioma": "-",
-   "texto": "enlace que no responde: https://www.cnavt.org"
-  },
-  {
-   "nivel": "pendiente",
-   "idioma": "-",
-   "texto": "enlace que no responde: https://www.trinitycollege.com"
-  },
-  {
-   "nivel": "pendiente",
-   "idioma": "-",
    "texto": "enlace que no responde: https://www.unistrapg.it"
+  },
+  {
+   "nivel": "pendiente",
+   "idioma": "-",
+   "texto": "Telegram aun sin conectar (faltan las llaves del bot)"
   }
  ],
  "ejecuciones": [
+  {
+   "cuando": "2026-12-21 14:59 UTC",
+   "ok": true,
+   "avisos": 3
+  },
   {
    "cuando": "2026-12-20 21:55 UTC",
    "ok": true,
@@ -248,11 +243,6 @@
    "cuando": "2026-12-10 07:54 UTC",
    "ok": true,
    "avisos": 4
-  },
-  {
-   "cuando": "2026-12-09 20:46 UTC",
-   "ok": true,
-   "avisos": 3
   }
  ]
 }

@@ -3029,6 +3029,36 @@
     "es": "Adiós / Hasta luego",
     "en": "Bye / See you later",
     "pron_en": "CHOW, ah-TEH LOH-goo"
+   },
+   {
+    "w": "Tem Wi-Fi aqui?",
+    "pron": "Chen wi-fái aquí?",
+    "es": "¿Hay Wi-Fi aquí?",
+    "en": "Is there Wi-Fi here?"
+   },
+   {
+    "w": "Pode me ajudar, por favor?",
+    "pron": "Pode me ayudar, por favor?",
+    "es": "¿Me puede ayudar, por favor?",
+    "en": "Can you help me, please?"
+   },
+   {
+    "w": "Estou com dor de cabeça.",
+    "pron": "Estoy con dor de cabésa.",
+    "es": "Tengo dolor de cabeza.",
+    "en": "I have a headache."
+   },
+   {
+    "w": "Aceita cartão?",
+    "pron": "Aséita cartão?",
+    "es": "¿Acepta tarjeta?",
+    "en": "Do you accept card?"
+   },
+   {
+    "w": "A gente se vê depois.",
+    "pron": "A zhénte se vé depóis.",
+    "es": "Nos vemos luego.",
+    "en": "See you later."
    }
   ],
   "patterns": [

@@ -1,13 +1,10 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "revisado": 41,
  "arreglado": [],
  "pendiente": [],
  "enlaces_rotos": [
   "https://www.britishcouncil.org",
-  "https://www.cervantes.es",
-  "https://www.cnavt.org",
-  "https://www.trinitycollege.com",
   "https://www.unistrapg.it"
  ],
  "web_en_linea": true

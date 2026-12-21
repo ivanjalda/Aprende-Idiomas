@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-21",
- "motores_sanos": 40,
+ "motores_sanos": 41,
  "motores_total": 42,
  "en_peligro": [],
  "regla": "en peligro = 2 fallos seguidos o 2 días sin ejecutarse",
@@ -746,11 +746,11 @@
    }
   },
   "schema_completar": {
-   "estado": "con_aviso",
+   "estado": "sano",
    "ultima_ejecucion": "2026-12-21",
-   "ok_ultima": false,
-   "dias_ok_seguidos": 0,
-   "dias_fallo_seguidos": 1,
+   "ok_ultima": true,
+   "dias_ok_seguidos": 5,
+   "dias_fallo_seguidos": 0,
    "dias_sin_ejecutar": 0,
    "motivos": [],
    "primera_vez_visto": "2026-12-08",
@@ -763,7 +763,7 @@
     "2026-12-18": true,
     "2026-12-19": true,
     "2026-12-20": true,
-    "2026-12-21": false
+    "2026-12-21": true
    }
   },
   "ortografia": {

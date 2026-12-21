@@ -1,17 +1,17 @@
 {
  "motor": "enlaces",
  "fecha": "2026-12-21",
- "generado": "2026-12-21 15:07 UTC",
+ "generado": "2026-12-21 17:06 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "enlaces_revisados",
-  "valor": 20073
+  "valor": 21241
  },
  "detalle": {
-  "paginas": 657,
+  "paginas": 691,
   "enlaces_rotos": 0,
   "rotos": [],
-  "externos_sin_comprobar": 2414
+  "externos_sin_comprobar": 2990
  }
 }

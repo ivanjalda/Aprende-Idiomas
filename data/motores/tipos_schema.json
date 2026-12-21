@@ -1,7 +1,7 @@
 {
  "motor": "tipos_schema",
  "fecha": "2026-12-21",
- "generado": "2026-12-21 15:08 UTC",
+ "generado": "2026-12-21 17:07 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,13 +9,13 @@
   "valor": 0
  },
  "detalle": {
-  "paginas_revisadas": 687,
-  "paginas_con_jsonld": 685,
-  "bloques_jsonld": 689,
+  "paginas_revisadas": 691,
+  "paginas_con_jsonld": 689,
+  "bloques_jsonld": 693,
   "tipos": {
-   "BreadcrumbList": 669,
-   "FAQPage": 650,
-   "Article": 580,
+   "BreadcrumbList": 673,
+   "FAQPage": 654,
+   "Article": 584,
    "Course": 82,
    "CollectionPage": 21,
    "WebSite": 4,

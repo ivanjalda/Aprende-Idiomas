@@ -1,26 +1,26 @@
 {
  "motor": "tamano_repo",
  "fecha": "2026-12-21",
- "generado": "2026-12-21 15:08 UTC",
+ "generado": "2026-12-21 17:07 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "mb_totales",
-  "valor": 27.03
+  "valor": 27.52
  },
  "detalle": {
   "carpetas_mb": {
    "audios": 9.83,
    "img": 2.35,
-   "guides": 3.11,
-   "guias": 2.93,
-   "data": 0.63
+   "guides": 3.35,
+   "guias": 3.15,
+   "data": 0.65
   },
   "presupuesto_mb": 800.0,
   "limite_github_pages_mb": 1024.0,
   "uso_del_presupuesto_pct": 3.4,
-  "crecimiento_mb_por_dia": 1.0492,
-  "dias_hasta_el_limite": 736,
+  "crecimiento_mb_por_dia": 1.0869,
+  "dias_hasta_el_limite": 710,
   "aviso": null,
   "historial": [
    {
@@ -57,7 +57,7 @@
    },
    {
     "fecha": "2026-12-21",
-    "total_mb": 27.03
+    "total_mb": 27.52
    }
   ]
  }

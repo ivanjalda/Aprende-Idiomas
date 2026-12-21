@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20",
+ "generado": "2026-12-21",
  "dias_planificados": 30,
  "temas_de_la_semana": [
   "palabras",
@@ -13,42 +13,6 @@
  "fuente": "motor.py (contenido_del_dia y tema_del_dia): lo mismo que publicarán preparar, imagen_diaria y podcast",
  "red_principal": "la recomendación de data/viralidad.json si ya hay datos; si no, rotación por día de la semana",
  "dias": [
-  {
-   "fecha": "2026-12-20",
-   "dia_semana": "Sunday",
-   "idioma": "ko",
-   "nombre": {
-    "es": "Coreano",
-    "en": "Korean"
-   },
-   "frase": {
-    "w": "저는 …입니다",
-    "pron": "jeoneun … imnida",
-    "es": "Yo soy...",
-    "en": "I am..."
-   },
-   "verbo": {
-    "w": "되다",
-    "pron": "doeda",
-    "es": "convertirse en, llegar a ser",
-    "en": "to become"
-   },
-   "tema": "premium",
-   "tema_texto_es": "📄 Descarga gratis la muestra de nuestra guía Premium: verbos, frases, plan de estudio y examen oficial, con gráficos.",
-   "tema_texto_en": "📄 Download the free sample of our Premium guide: verbs, phrases, study plan and official exam, with charts.",
-   "enlace_es": "https://linguaturbo.com/?lang=es#premium",
-   "enlace_en": "https://linguaturbo.com/?lang=en#premium",
-   "red_principal": "telegram",
-   "pieza_principal": "píldora diaria",
-   "tambien_sale": [
-    "píldora (Telegram)",
-    "imagen (imagen_diaria)",
-    "pin (pin_diario)",
-    "vídeo (video_diario)",
-    "podcast (podcast)",
-    "palabra del día (palabra_dia_archivo)"
-   ]
-  },
   {
    "fecha": "2026-12-21",
    "dia_semana": "Monday",
@@ -70,8 +34,8 @@
     "en": "to know"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 do = hacer (y auxiliar de preguntas)\n🇪🇸 Me duele la cabeza desde ayer. = Describir un síntoma médico.\n🇫🇷 Comment ça va ? = ¿Qué tal?\n🇩🇪 sehen = ver\n🇮🇹 Parli spagnolo? = ¿Hablas español?\n🇵🇹 Como você se chama? = ¿Cómo te llamas?\n🇨🇳 去 = ir\n🇯🇵 これをください = Deme esto, p",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 do = to do\n🇪🇸 Me duele la cabeza desde ayer. = My head has been hurting since yesterday.\n🇫🇷 Comment ça va ? = How are you?\n🇩🇪 sehen = to see\n🇮🇹 Parli spagnolo? = Do you speak Spanish?\n🇵🇹 Como você se chama? = What's your name?\n🇨🇳 去 = to go\n🇯🇵 これをください = This one, ",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 do = hacer (y auxiliar de preguntas)\n🇪🇸 Me duele la cabeza desde ayer. = Describir un síntoma médico.\n🇫🇷 Comment ça va ? = ¿Qué tal?\n🇩🇪 sehen = ver\n🇮🇹 Parli spagnolo? = ¿Hablas español?\n🇵🇹 Tem Wi-Fi aqui? = ¿Hay Wi-Fi aquí?\n🇨🇳 去 = ir\n🇯🇵 これをください = Deme esto, por f",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 do = to do\n🇪🇸 Me duele la cabeza desde ayer. = My head has been hurting since yesterday.\n🇫🇷 Comment ça va ? = How are you?\n🇩🇪 sehen = to see\n🇮🇹 Parli spagnolo? = Do you speak Spanish?\n🇵🇹 Tem Wi-Fi aqui? = Is there Wi-Fi here?\n🇨🇳 去 = to go\n🇯🇵 これをください = This one, p",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -142,8 +106,8 @@
     "en": "to do"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇬🇧: ¿qué significa «Nice to meet you» (náis tu mít iu)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇬🇧: what does «Nice to meet you» (náis tu mít iu) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇪🇸: ¿qué significa «hacer» (ah-SEHR)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇪🇸: what does «hacer» (ah-SEHR) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -322,8 +286,8 @@
     "en": "to give"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 go = ir\n🇪🇸 Buenos días = Buenos días\n🇫🇷 savoir = saber\n🇩🇪 Bitte = Por favor / De nada\n🇮🇹 Per favore = Por favor\n🇵🇹 ver = ver\n🇨🇳 你好 = Hola\n🇯🇵 食べる = comer",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 go = to go\n🇪🇸 Buenos días = Good morning\n🇫🇷 savoir = to know\n🇩🇪 Bitte = Please / You're welcome\n🇮🇹 Per favore = Please\n🇵🇹 ver = to see\n🇨🇳 你好 = Hello\n🇯🇵 食べる = to eat",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 go = ir\n🇪🇸 Buenos días = Buenos días\n🇫🇷 savoir = saber\n🇩🇪 Bitte = Por favor / De nada\n🇮🇹 Per favore = Por favor\n🇵🇹 Tudo bem? = ¿Qué tal? / ¿Todo bien?\n🇨🇳 你好 = Hola\n🇯🇵 食べる = comer",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 go = to go\n🇪🇸 Buenos días = Good morning\n🇫🇷 savoir = to know\n🇩🇪 Bitte = Please / You're welcome\n🇮🇹 Per favore = Please\n🇵🇹 Tudo bem? = How are you? / All good?\n🇨🇳 你好 = Hello\n🇯🇵 食べる = to eat",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -394,8 +358,8 @@
     "en": "to have"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇬🇧: ¿qué significa «Nice to meet you» (náis tu mít iu)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇬🇧: what does «Nice to meet you» (náis tu mít iu) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇪🇸: ¿qué significa «hacer» (ah-SEHR)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇪🇸: what does «hacer» (ah-SEHR) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -454,10 +418,10 @@
     "en": "Portuguese"
    },
    "frase": {
-    "w": "Não entendo",
-    "pron": "nãu entêndu (nasal)",
-    "es": "No entiendo",
-    "en": "I don't understand"
+    "w": "Aceita cartão?",
+    "pron": "Aséita cartão?",
+    "es": "¿Acepta tarjeta?",
+    "en": "Do you accept card?"
    },
    "verbo": {
     "w": "querer",
@@ -646,8 +610,8 @@
     "en": "to speak / to say"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇬🇧: ¿qué significa «Nice to meet you» (náis tu mít iu)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇬🇧: what does «Nice to meet you» (náis tu mít iu) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇪🇸: ¿qué significa «hacer» (ah-SEHR)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇪🇸: what does «hacer» (ah-SEHR) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -826,8 +790,8 @@
     "en": "to use"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 know = saber / conocer\n🇪🇸 De nada = De nada\n🇫🇷 pouvoir = poder\n🇩🇪 kommen = venir\n🇮🇹 volere = querer\n🇵🇹 poder = poder\n🇨🇳 要 = querer; necesitar\n🇯🇵 なる = convertirse en, llegar a ser",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 know = to know\n🇪🇸 De nada = You're welcome\n🇫🇷 pouvoir = can / to be able to\n🇩🇪 kommen = to come\n🇮🇹 volere = to want\n🇵🇹 poder = can, to be able to\n🇨🇳 要 = to want; to need\n🇯🇵 なる = to become",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 know = saber / conocer\n🇪🇸 De nada = De nada\n🇫🇷 pouvoir = poder\n🇩🇪 kommen = venir\n🇮🇹 volere = querer\n🇵🇹 querer = querer\n🇨🇳 要 = querer; necesitar\n🇯🇵 なる = convertirse en, llegar a ser",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 know = to know\n🇪🇸 De nada = You're welcome\n🇫🇷 pouvoir = can / to be able to\n🇩🇪 kommen = to come\n🇮🇹 volere = to want\n🇵🇹 querer = to want\n🇨🇳 要 = to want; to need\n🇯🇵 なる = to become",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
@@ -898,8 +862,8 @@
     "en": "to speak"
    },
    "tema": "reto",
-   "tema_texto_es": "🏆 Reto del día 🇬🇧: ¿qué significa «Nice to meet you» (náis tu mít iu)? Responde en comentarios; mañana la solución.",
-   "tema_texto_en": "🏆 Daily challenge 🇬🇧: what does «Nice to meet you» (náis tu mít iu) mean? Answer in the comments; solution tomorrow.",
+   "tema_texto_es": "🏆 Reto del día 🇪🇸: ¿qué significa «hacer» (ah-SEHR)? Responde en comentarios; mañana la solución.",
+   "tema_texto_en": "🏆 Daily challenge 🇪🇸: what does «hacer» (ah-SEHR) mean? Answer in the comments; solution tomorrow.",
    "enlace_es": "https://linguaturbo.com/?lang=es",
    "enlace_en": "https://linguaturbo.com/?lang=en",
    "red_principal": "pinterest",
@@ -994,10 +958,10 @@
     "en": "Portuguese"
    },
    "frase": {
-    "w": "Quanto custa?",
-    "pron": "kuántu kústa",
-    "es": "¿Cuánto cuesta?",
-    "en": "How much is it?"
+    "w": "Meu nome é...",
+    "pron": "méu nóme é",
+    "es": "Me llamo...",
+    "en": "My name is..."
    },
    "verbo": {
     "w": "fazer",
@@ -1078,12 +1042,48 @@
     "en": "to come"
    },
    "tema": "palabras",
-   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 How much is it? = ¿Cuánto cuesta?\n🇪🇸 ¿Hablas inglés? = ¿Hablas inglés?\n🇫🇷 Oui / Non = Sí / No\n🇩🇪 Tut mir leid, ich stehe im Stau und komme fünf Minuten später. = Lo siento, estoy en un atascamiento y llegaré cinco minutos tarde.\n🇮🇹 avere = tener / haber\n🇵🇹 querer",
-   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 How much is it? = How much is it?\n🇪🇸 ¿Hablas inglés? = Do you speak English?\n🇫🇷 Oui / Non = Yes / No\n🇩🇪 Tut mir leid, ich stehe im Stau und komme fünf Minuten später. = I'm sorry, I'm stuck in traffic and will be five minutes late.\n🇮🇹 avere = to have\n🇵🇹 querer = ",
+   "tema_texto_es": "🌍 «Palabra del día» en 8 idiomas:\n🇬🇧 How much is it? = ¿Cuánto cuesta?\n🇪🇸 ¿Hablas inglés? = ¿Hablas inglés?\n🇫🇷 Oui / Non = Sí / No\n🇩🇪 Tut mir leid, ich stehe im Stau und komme fünf Minuten später. = Lo siento, estoy en un atascamiento y llegaré cinco minutos tarde.\n🇮🇹 avere = tener / haber\n🇵🇹 Por fa",
+   "tema_texto_en": "🌍 Word of the day in 8 languages:\n🇬🇧 How much is it? = How much is it?\n🇪🇸 ¿Hablas inglés? = Do you speak English?\n🇫🇷 Oui / Non = Yes / No\n🇩🇪 Tut mir leid, ich stehe im Stau und komme fünf Minuten später. = I'm sorry, I'm stuck in traffic and will be five minutes late.\n🇮🇹 avere = to have\n🇵🇹 Por favor",
    "enlace_es": "https://linguaturbo.com/guias/",
    "enlace_en": "https://linguaturbo.com/guides/",
    "red_principal": "instagram",
    "pieza_principal": "imagen cuadrada (imagen_diaria)",
+   "tambien_sale": [
+    "píldora (Telegram)",
+    "imagen (imagen_diaria)",
+    "pin (pin_diario)",
+    "vídeo (video_diario)",
+    "podcast (podcast)",
+    "palabra del día (palabra_dia_archivo)"
+   ]
+  },
+  {
+   "fecha": "2027-01-19",
+   "dia_semana": "Tuesday",
+   "idioma": "ko",
+   "nombre": {
+    "es": "Coreano",
+    "en": "Korean"
+   },
+   "frase": {
+    "w": "저는 …입니다",
+    "pron": "jeoneun … imnida",
+    "es": "Yo soy...",
+    "en": "I am..."
+   },
+   "verbo": {
+    "w": "마시다",
+    "pron": "masida",
+    "es": "beber",
+    "en": "to drink"
+   },
+   "tema": "examen",
+   "tema_texto_es": "🎓 Así es el Celpe-Bras (200 min).\nGuía completa gratis 👇",
+   "tema_texto_en": "🎓 This is the Celpe-Bras (200 min).\nFree full guide 👇",
+   "enlace_es": "https://linguaturbo.com/guias/celpe-bras.html",
+   "enlace_en": "https://linguaturbo.com/guides/celpe-bras.html",
+   "red_principal": "tiktok",
+   "pieza_principal": "vídeo vertical (video_diario) y guion (guion_video)",
    "tambien_sale": [
     "píldora (Telegram)",
     "imagen (imagen_diaria)",

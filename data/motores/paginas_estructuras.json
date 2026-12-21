@@ -1,34 +1,34 @@
 {
  "motor": "paginas_estructuras",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:40 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:08 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 80
+  "valor": 90
  },
  "detalle": {
   "nuevas_hoy": 10,
-  "nuevas_en_esta_ejecucion": 0,
+  "nuevas_en_esta_ejecucion": 10,
   "maximo_por_dia": 10,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-21",
    "n": 10
   },
-  "pendientes_por_crear": 47,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 41,
+  "anadidas_al_sitemap": 10,
   "nuevas": [
-   "guides/patterns/n-please-in-korean.html",
-   "guias/estructuras/deme-n-por-favor-en-coreano.html",
-   "guides/patterns/verbo-in-arabic-modern-standard.html",
-   "guias/estructuras/verbo-en-arabe-estandar-moderno.html",
-   "guides/patterns/where-is-no-verb-to-be-needed-in-russian.html",
-   "guias/estructuras/donde-esta-sin-verbo-estar-en-ruso.html",
-   "guides/patterns/where-is-in-hindi.html",
-   "guias/estructuras/donde-esta-en-hindi.html",
-   "guides/patterns/nerede-in-turkish.html",
-   "guias/estructuras/nerede-en-turco.html"
+   "guides/patterns/waar-is-in-dutch.html",
+   "guias/estructuras/waar-is-en-neerlandes.html",
+   "guides/patterns/i-like-built-like-spanish-me-gusta-in-greek.html",
+   "guias/estructuras/me-gusta-igual-que-en-espanol-en-en-griego.html",
+   "guias/estructuras/there-is-there-are-en-ingles.html",
+   "guides/patterns/me-gusta-me-gustan-in-spanish.html",
+   "guides/patterns/est-ce-que-frase-in-french.html",
+   "guias/estructuras/est-ce-que-frase-en-frances.html",
+   "guides/patterns/verbo-en-segunda-posicion-in-german.html",
+   "guias/estructuras/verbo-en-segunda-posicion-en-aleman.html"
   ],
   "paginas": [
    {
@@ -417,6 +417,60 @@
     "es": "guias/estructuras/nerede-en-turco.html",
     "txt_en": "… nerede?",
     "txt_es": "… nerede?"
+   },
+   {
+    "k": "nl:Waar is …?",
+    "lang": "nl",
+    "w": "Waar is …?",
+    "en": "guides/patterns/waar-is-in-dutch.html",
+    "es": "guias/estructuras/waar-is-en-neerlandes.html",
+    "txt_en": "Waar is …?",
+    "txt_es": "Waar is …?"
+   },
+   {
+    "k": "el:Μου αρέσει …",
+    "lang": "el",
+    "w": "Μου αρέσει …",
+    "en": "guides/patterns/i-like-built-like-spanish-me-gusta-in-greek.html",
+    "es": "guias/estructuras/me-gusta-igual-que-en-espanol-en-en-griego.html",
+    "txt_en": "Μου αρέσει …",
+    "txt_es": "Μου αρέσει …"
+   },
+   {
+    "k": "en:There is / There are",
+    "lang": "en",
+    "w": "There is / There are",
+    "en": null,
+    "es": "guias/estructuras/there-is-there-are-en-ingles.html",
+    "txt_en": "There is / There are",
+    "txt_es": "There is / There are"
+   },
+   {
+    "k": "es:Me gusta / Me gustan",
+    "lang": "es",
+    "w": "Me gusta / Me gustan",
+    "en": "guides/patterns/me-gusta-me-gustan-in-spanish.html",
+    "es": null,
+    "txt_en": "Me gusta / Me gustan",
+    "txt_es": "Me gusta / Me gustan"
+   },
+   {
+    "k": "fr:Est-ce que + frase ?",
+    "lang": "fr",
+    "w": "Est-ce que + frase ?",
+    "en": "guides/patterns/est-ce-que-frase-in-french.html",
+    "es": "guias/estructuras/est-ce-que-frase-en-frances.html",
+    "txt_en": "Est-ce que + frase ?",
+    "txt_es": "Est-ce que + frase ?"
+   },
+   {
+    "k": "de:Verbo en segunda posición",
+    "lang": "de",
+    "w": "Verbo en segunda posición",
+    "en": "guides/patterns/verbo-en-segunda-posicion-in-german.html",
+    "es": "guias/estructuras/verbo-en-segunda-posicion-en-aleman.html",
+    "txt_en": "Verbo en segunda posición",
+    "txt_es": "Verbo en segunda posición"
    }
   ],
   "indices": [

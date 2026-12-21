@@ -1,44 +1,44 @@
 {
  "motor": "paginas_verbos",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:40 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:08 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "paginas_totales",
-  "valor": 160
+  "valor": 180
  },
  "detalle": {
   "nuevas_hoy": 20,
-  "nuevas_en_esta_ejecucion": 0,
+  "nuevas_en_esta_ejecucion": 20,
   "maximo_por_dia": 20,
   "creadas_en_el_dia": {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-21",
    "n": 20
   },
-  "pendientes_por_crear": 139,
-  "anadidas_al_sitemap": 0,
+  "pendientes_por_crear": 128,
+  "anadidas_al_sitemap": 20,
   "nuevas": [
-   "guias/verbos/conseguir-obtener-llegar-en-ingles.html",
-   "guides/verbs/say-to-tell-in-spanish.html",
-   "guides/verbs/can-to-be-able-to-in-french.html",
-   "guias/verbos/poder-en-frances.html",
-   "guides/verbs/say-in-german.html",
-   "guias/verbos/decir-en-aleman.html",
-   "guides/verbs/want-in-italian.html",
-   "guias/verbos/querer-en-italiano.html",
-   "guides/verbs/go-in-portuguese.html",
-   "guias/verbos/ir-en-portugues.html",
-   "guides/verbs/speak-to-say-in-mandarin-chinese.html",
-   "guias/verbos/hablar-decir-en-chino-mandarin.html",
-   "guides/verbs/come-in-japanese.html",
-   "guias/verbos/venir-en-japones.html",
-   "guides/verbs/come-in-korean.html",
-   "guias/verbos/venir-en-coreano.html",
-   "guides/verbs/know-in-arabic-modern-standard.html",
-   "guias/verbos/saber-conocer-en-arabe-estandar-moderno.html",
-   "guides/verbs/do-to-make-in-russian.html",
-   "guias/verbos/hacer-en-ruso.html"
+   "guides/verbs/take-in-hindi.html",
+   "guias/verbos/tomar-coger-en-hindi.html",
+   "guides/verbs/say-to-mean-in-turkish.html",
+   "guias/verbos/decir-significar-en-turco.html",
+   "guides/verbs/must-to-have-to-in-dutch.html",
+   "guias/verbos/tener-que-deber-en-neerlandes.html",
+   "guides/verbs/go-in-greek.html",
+   "guias/verbos/ir-en-griego.html",
+   "guias/verbos/hacer-fabricar-preparar-en-ingles.html",
+   "guides/verbs/go-in-spanish.html",
+   "guides/verbs/want-in-french.html",
+   "guias/verbos/querer-en-frances.html",
+   "guides/verbs/do-to-make-in-german.html",
+   "guias/verbos/hacer-en-aleman.html",
+   "guides/verbs/know-in-italian.html",
+   "guias/verbos/saber-en-italiano.html",
+   "guides/verbs/can-to-be-able-to-in-portuguese.html",
+   "guias/verbos/poder-en-portugues.html",
+   "guides/verbs/want-to-need-in-mandarin-chinese.html",
+   "guias/verbos/querer-necesitar-en-chino-mandarin.html"
   ],
   "paginas": [
    {
@@ -814,6 +814,105 @@
     "es": "guias/verbos/hacer-en-ruso.html",
     "txt_en": "делать: to do / to make",
     "txt_es": "делать: hacer"
+   },
+   {
+    "k": "hi:लेना",
+    "lang": "hi",
+    "w": "लेना",
+    "en": "guides/verbs/take-in-hindi.html",
+    "es": "guias/verbos/tomar-coger-en-hindi.html",
+    "txt_en": "लेना: to take",
+    "txt_es": "लेना: tomar / coger"
+   },
+   {
+    "k": "tr:demek",
+    "lang": "tr",
+    "w": "demek",
+    "en": "guides/verbs/say-to-mean-in-turkish.html",
+    "es": "guias/verbos/decir-significar-en-turco.html",
+    "txt_en": "demek: to say / to mean",
+    "txt_es": "demek: decir / significar"
+   },
+   {
+    "k": "nl:moeten",
+    "lang": "nl",
+    "w": "moeten",
+    "en": "guides/verbs/must-to-have-to-in-dutch.html",
+    "es": "guias/verbos/tener-que-deber-en-neerlandes.html",
+    "txt_en": "moeten: must / to have to",
+    "txt_es": "moeten: tener que / deber"
+   },
+   {
+    "k": "el:πάω",
+    "lang": "el",
+    "w": "πάω",
+    "en": "guides/verbs/go-in-greek.html",
+    "es": "guias/verbos/ir-en-griego.html",
+    "txt_en": "πάω: to go",
+    "txt_es": "πάω: ir"
+   },
+   {
+    "k": "en:make",
+    "lang": "en",
+    "w": "make",
+    "en": null,
+    "es": "guias/verbos/hacer-fabricar-preparar-en-ingles.html",
+    "txt_en": "make: to make",
+    "txt_es": "make: hacer / fabricar / preparar"
+   },
+   {
+    "k": "es:ir",
+    "lang": "es",
+    "w": "ir",
+    "en": "guides/verbs/go-in-spanish.html",
+    "es": null,
+    "txt_en": "ir: to go",
+    "txt_es": "ir: ir"
+   },
+   {
+    "k": "fr:vouloir",
+    "lang": "fr",
+    "w": "vouloir",
+    "en": "guides/verbs/want-in-french.html",
+    "es": "guias/verbos/querer-en-frances.html",
+    "txt_en": "vouloir: to want",
+    "txt_es": "vouloir: querer"
+   },
+   {
+    "k": "de:machen",
+    "lang": "de",
+    "w": "machen",
+    "en": "guides/verbs/do-to-make-in-german.html",
+    "es": "guias/verbos/hacer-en-aleman.html",
+    "txt_en": "machen: to do / to make",
+    "txt_es": "machen: hacer"
+   },
+   {
+    "k": "it:sapere",
+    "lang": "it",
+    "w": "sapere",
+    "en": "guides/verbs/know-in-italian.html",
+    "es": "guias/verbos/saber-en-italiano.html",
+    "txt_en": "sapere: to know",
+    "txt_es": "sapere: saber"
+   },
+   {
+    "k": "pt:poder",
+    "lang": "pt",
+    "w": "poder",
+    "en": "guides/verbs/can-to-be-able-to-in-portuguese.html",
+    "es": "guias/verbos/poder-en-portugues.html",
+    "txt_en": "poder: can, to be able to",
+    "txt_es": "poder: poder"
+   },
+   {
+    "k": "zh:要",
+    "lang": "zh",
+    "w": "要",
+    "en": "guides/verbs/want-to-need-in-mandarin-chinese.html",
+    "es": "guias/verbos/querer-necesitar-en-chino-mandarin.html",
+    "txt_en": "要: to want; to need",
+    "txt_es": "要: querer; necesitar"
    }
   ],
   "indices": [

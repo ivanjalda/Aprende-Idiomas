@@ -1,7 +1,7 @@
 {
  "motor": "embudo_cta",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 22:54 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:08 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,14 +9,25 @@
   "valor": 100.0
  },
  "detalle": {
-  "paginas": 630,
-  "con_llamada_antes": 431,
-  "pct_antes": 68.4,
-  "con_llamada_despues": 630,
-  "bloques_anadidos": 0,
+  "paginas": 684,
+  "con_llamada_antes": 465,
+  "pct_antes": 68.0,
+  "con_llamada_despues": 684,
+  "bloques_anadidos": 59,
   "bloques_actualizados": 0,
   "sin_estructura": [],
-  "anadidas_ejemplo": [],
+  "anadidas_ejemplo": [
+   "guides/easiest-languages-to-learn.html",
+   "guides/how-to-think-in-another-language.html",
+   "guides/ielts-vs-toefl.html",
+   "guides/index.html",
+   "guides/learn-arabic-modern-standard.html",
+   "guides/learn-dutch.html",
+   "guides/learn-english.html",
+   "guides/learn-french.html",
+   "guides/learn-german.html",
+   "guides/learn-greek.html"
+  ],
   "regla": "Una página cuenta si enlaza a #cuenta (registro gratis) y a #simulacro (test con reloj). Si falta algo se añade <!-- cta --> ... <!-- /cta --> sin precios."
  }
 }

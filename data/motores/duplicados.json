@@ -1,7 +1,7 @@
 {
  "motor": "duplicados",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:40 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:08 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,7 +9,7 @@
   "valor": 0
  },
  "detalle": {
-  "paginas_revisadas": 637,
+  "paginas_revisadas": 657,
   "grupos": [],
   "grupos_totales": 0,
   "iguales": 0,

@@ -1,7 +1,7 @@
 {
  "motor": "pin_diario",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:40 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:07 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -10,18 +10,18 @@
  },
  "detalle": {
   "motor_grafico": "Pillow",
-  "fuente": "NotoSansCJK-Bold.ttc",
+  "fuente": "NotoSansArabic-Bold.ttf",
   "frase_dibujada": true,
   "logo": true,
-  "imagen": "img/pin/2026-12-20.png",
+  "imagen": "img/pin/2026-12-21.png",
   "ancho": 1000,
   "alto": 1500,
-  "bytes": 65471,
-  "idioma": "ko",
-  "frase": "저는 …입니다",
-  "pronunciacion": "jeoneun … imnida",
-  "es": "Yo soy...",
-  "en": "I am...",
+  "bytes": 82147,
+  "idioma": "ar",
+  "frase": "من فضلك",
+  "pronunciacion": "min fadlak (a un hombre) / min fadlik (a una mujer)",
+  "es": "Por favor",
+  "en": "Please",
   "conservadas": [
    "2026-12-08.png",
    "2026-12-09.png",
@@ -30,7 +30,8 @@
    "2026-12-17.png",
    "2026-12-18.png",
    "2026-12-19.png",
-   "2026-12-20.png"
+   "2026-12-20.png",
+   "2026-12-21.png"
   ],
   "borradas": []
  }

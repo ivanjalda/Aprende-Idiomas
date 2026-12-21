@@ -1,7 +1,7 @@
 {
  "motor": "pdf_gancho",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:40 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:08 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,7 +9,7 @@
   "valor": 28
  },
  "detalle": {
-  "semana": "2026-W51",
+  "semana": "2026-W52",
   "regenerados": [],
   "sin_cambios": 28,
   "huellas": {

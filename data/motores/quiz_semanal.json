@@ -1,21 +1,25 @@
 {
  "motor": "quiz_semanal",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:40 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:08 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "quizzes_publicados",
-  "valor": 4
+  "valor": 6
  },
  "detalle": {
-  "semana_de_hoy": "2026-W51",
+  "semana_de_hoy": "2026-W52",
   "semanas_publicadas": [
+   "2026-W52",
    "2026-W51",
    "2026-W50"
   ],
-  "creadas_hoy": [],
-  "sin_cambios": 2,
+  "creadas_hoy": [
+   "guides/quiz/2026-W52.html",
+   "guias/test/2026-W52.html"
+  ],
+  "sin_cambios": 0,
   "indices_reescritos": [
    "guides/quiz/index.html",
    "guias/test/index.html"
@@ -25,18 +29,18 @@
    "es": 10
   },
   "idiomas_de_la_semana": [
-   "tr",
-   "el",
-   "hi",
-   "it",
-   "ru",
    "zh",
-   "ja",
+   "pt",
    "de",
-   "ar",
-   "nl"
+   "ja",
+   "fr",
+   "tr",
+   "it",
+   "nl",
+   "el",
+   "ar"
   ],
-  "anadidas_al_sitemap": 0,
+  "anadidas_al_sitemap": 2,
   "problemas": [],
   "regla": "10 preguntas de opción múltiple con verbos y frases reales de 13 idiomas (sin inglés ni español, que son los de la interfaz)."
  }

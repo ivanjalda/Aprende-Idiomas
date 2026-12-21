@@ -1,31 +1,44 @@
 {
  "motor": "podcast",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:39 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:07 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "episodios_en_el_feed",
-  "valor": 8
+  "valor": 9
  },
  "detalle": {
   "episodio_de_hoy": {
-   "fecha": "2026-12-20",
-   "guid": "linguaturbo-daily-pill-2026-12-20",
-   "idioma": "ko",
+   "fecha": "2026-12-21",
+   "guid": "linguaturbo-daily-pill-2026-12-21",
+   "idioma": "ar",
    "tipo": "verbo",
-   "w": "되다",
-   "titulo": "Daily Pill 2026-12-20 · Korean verb: 되다 = to become / convertirse en, llegar a ser",
-   "descripcion_en": "Korean verb of the day: 되다 (doeda) means \"to become\". Example: 의사가 되고 싶어요. (Uisaga doego sipeoyo.) (I want to become a doctor.)",
-   "descripcion_es": "Verbo del día en coreano: 되다 (doeda) significa \"convertirse en, llegar a ser\". Ejemplo: 의사가 되고 싶어요. (Uisaga doego sipeoyo.) (Quiero ser médico.)",
-   "audio": "audios/ko/8652bd24c2.mp3",
-   "bytes": 11376,
-   "enlace": "https://linguaturbo.com/guides/learn-korean.html"
+   "w": "عَرَفَ",
+   "titulo": "Daily Pill 2026-12-21 · Arabic (Modern Standard) verb: عَرَفَ = to know / saber, conocer",
+   "descripcion_en": "Arabic (Modern Standard) verb of the day: عَرَفَ ('arafa) means \"to know\". Example: لا أعرف. (laa a'rif.) (I don't know.)",
+   "descripcion_es": "Verbo del día en árabe (estándar moderno): عَرَفَ ('arafa) significa \"saber, conocer\". Ejemplo: لا أعرف. (laa a'rif.) (No sé.)",
+   "audio": "audios/ar/1db12710ab.mp3",
+   "bytes": 11232,
+   "enlace": "https://linguaturbo.com/guides/learn-arabic-modern-standard.html"
   },
   "imagen": "https://linguaturbo.com/img/podcast-1400.png",
   "imagen_1400": "ya existe",
   "nota": null,
   "episodios": [
+   {
+    "fecha": "2026-12-21",
+    "guid": "linguaturbo-daily-pill-2026-12-21",
+    "idioma": "ar",
+    "tipo": "verbo",
+    "w": "عَرَفَ",
+    "titulo": "Daily Pill 2026-12-21 · Arabic (Modern Standard) verb: عَرَفَ = to know / saber, conocer",
+    "descripcion_en": "Arabic (Modern Standard) verb of the day: عَرَفَ ('arafa) means \"to know\". Example: لا أعرف. (laa a'rif.) (I don't know.)",
+    "descripcion_es": "Verbo del día en árabe (estándar moderno): عَرَفَ ('arafa) significa \"saber, conocer\". Ejemplo: لا أعرف. (laa a'rif.) (No sé.)",
+    "audio": "audios/ar/1db12710ab.mp3",
+    "bytes": 11232,
+    "enlace": "https://linguaturbo.com/guides/learn-arabic-modern-standard.html"
+   },
    {
     "fecha": "2026-12-20",
     "guid": "linguaturbo-daily-pill-2026-12-20",

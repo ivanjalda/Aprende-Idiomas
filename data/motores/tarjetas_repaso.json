@@ -1,7 +1,7 @@
 {
  "motor": "tarjetas_repaso",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:40 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:08 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,16 +9,19 @@
   "valor": 28
  },
  "detalle": {
-  "tarjetas_totales": 1188,
-  "regeneradas": [],
-  "sin_cambios": 28,
+  "tarjetas_totales": 1198,
+  "regeneradas": [
+   "descargas/tarjetas/pt-es.csv",
+   "descargas/tarjetas/pt-en.csv"
+  ],
+  "sin_cambios": 26,
   "huellas": {
    "en": "c9cedab868ca292f",
    "es": "84e563ef4853d207",
    "fr": "9aef730bf506a808",
    "de": "6c56aa40c1157c33",
    "it": "fb022c422d711b32",
-   "pt": "34c11bc62427144f",
+   "pt": "5a42aad2e001ef87",
    "zh": "36366aa255c87202",
    "ja": "e6059fda86008e3d",
    "ko": "3a82ce441d35f76d",
@@ -83,13 +86,13 @@
    "pt": {
     "es": {
      "ruta": "descargas/tarjetas/pt-es.csv",
-     "tarjetas": 41,
-     "bytes": 3724
+     "tarjetas": 46,
+     "bytes": 4185
     },
     "en": {
      "ruta": "descargas/tarjetas/pt-en.csv",
-     "tarjetas": 41,
-     "bytes": 3805
+     "tarjetas": 46,
+     "bytes": 4264
     }
    },
    "zh": {

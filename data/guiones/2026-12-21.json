@@ -1,0 +1,144 @@
+{
+ "fecha": "2026-12-21",
+ "idioma": "ar",
+ "nombre": {
+  "es": "Árabe (estándar moderno)",
+  "en": "Arabic (Modern Standard)"
+ },
+ "frase": {
+  "w": "من فضلك",
+  "pron": "min fadlak (a un hombre) / min fadlik (a una mujer)",
+  "es": "Por favor",
+  "en": "Please"
+ },
+ "verbo_de_apoyo": {
+  "w": "عَرَفَ",
+  "pron": "'arafa",
+  "es": "saber, conocer",
+  "en": "to know",
+  "ex": "لا أعرف. (laa a'rif.)",
+  "ex_es": "No sé.",
+  "ex_en": "I don't know."
+ },
+ "audio": "audios/ar/307d852ab0.mp3",
+ "guiones": {
+  "es": {
+   "idioma_del_guion": "es",
+   "titulo": "Cómo se dice «Por favor» en Árabe (estándar moderno)",
+   "duracion_estimada_s": 27,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "¿Cómo se dice «Por favor» en Árabe (estándar moderno)?",
+     "pantalla": "Por favor",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "Se dice: من فضلك.",
+     "pantalla": "من فضلك",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Se pronuncia así: min fadlak (a un hombre) / min fadlik (a una mujer).",
+     "pantalla": "[min fadlak (a un hombre) / min fadlik (a una mujer)]",
+     "segundos": 7,
+     "desde_s": 9,
+     "hasta_s": 16
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "Y un verbo clave: عَرَفَ significa saber, conocer. Ejemplo: لا أعرف. (laa a'rif.) Es decir: No sé.",
+     "pantalla": "عَرَفَ = saber, conocer\nلا أعرف. (laa a'rif.)",
+     "segundos": 8,
+     "desde_s": 16,
+     "hasta_s": 24
+    },
+    {
+     "paso": "llamada",
+     "voz": "Más frases gratis en linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 24,
+     "hasta_s": 27
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#AprendeArabeEstandarModerno",
+    "#AprenderIdiomas"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  },
+  "en": {
+   "idioma_del_guion": "en",
+   "titulo": "How to say \"Please\" in Arabic (Modern Standard)",
+   "duracion_estimada_s": 27,
+   "pasos": [
+    {
+     "paso": "gancho",
+     "voz": "How do you say \"Please\" in Arabic (Modern Standard)?",
+     "pantalla": "Please",
+     "segundos": 5,
+     "desde_s": 0,
+     "hasta_s": 5
+    },
+    {
+     "paso": "frase",
+     "voz": "It is: من فضلك.",
+     "pantalla": "من فضلك",
+     "segundos": 4,
+     "desde_s": 5,
+     "hasta_s": 9
+    },
+    {
+     "paso": "pronunciacion",
+     "voz": "Say it like this: min fadlak (a un hombre) / min fadlik (a una mujer).",
+     "pantalla": "[min fadlak (a un hombre) / min fadlik (a una mujer)]",
+     "segundos": 7,
+     "desde_s": 9,
+     "hasta_s": 16
+    },
+    {
+     "paso": "ejemplo",
+     "voz": "And a key verb: عَرَفَ means to know. Example: لا أعرف. (laa a'rif.) That is: I don't know.",
+     "pantalla": "عَرَفَ = to know\nلا أعرف. (laa a'rif.)",
+     "segundos": 8,
+     "desde_s": 16,
+     "hasta_s": 24
+    },
+    {
+     "paso": "llamada",
+     "voz": "More free phrases at linguaturbo.com.",
+     "pantalla": "linguaturbo.com",
+     "segundos": 3,
+     "desde_s": 24,
+     "hasta_s": 27
+    }
+   ],
+   "hashtags": [
+    "#LinguaTurbo",
+    "#LearnArabicModernStandard",
+    "#LanguageLearning"
+   ],
+   "plataformas": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts"
+   ],
+   "publicado": false
+  }
+ },
+ "omitidos": {},
+ "nota": "Solo es el guion: no se publica nada. Los datos salen de lang_ar.json."
+}

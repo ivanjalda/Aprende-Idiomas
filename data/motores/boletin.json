@@ -1,7 +1,7 @@
 {
  "motor": "boletin",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:40 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:07 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,46 +9,46 @@
   "valor": 2
  },
  "detalle": {
-  "semana": "2026-W51",
-  "creado_hoy": false,
-  "es_lunes": false,
+  "semana": "2026-W52",
+  "creado_hoy": true,
+  "es_lunes": true,
   "archivos": [
-   "data/boletin/2026-W51-es.html",
-   "data/boletin/2026-W51-en.html"
+   "data/boletin/2026-W52-es.html",
+   "data/boletin/2026-W52-en.html"
   ],
   "frases": [
    {
-    "idioma": "en",
-    "frase": "Good morning",
-    "es": "Buenos días",
-    "en": "Good morning"
+    "idioma": "pt",
+    "frase": "Boa tarde",
+    "es": "Buenas tardes",
+    "en": "Good afternoon"
    },
    {
-    "idioma": "es",
-    "frase": "Hasta luego",
-    "es": "Hasta luego",
-    "en": "See you later"
+    "idioma": "zh",
+    "frase": "多少钱？",
+    "es": "¿Cuánto cuesta?",
+    "en": "How much is it?"
    },
    {
-    "idioma": "fr",
-    "frase": "De rien",
-    "es": "De nada",
-    "en": "You're welcome"
+    "idioma": "ja",
+    "frase": "いただきます",
+    "es": "Se dice antes de comer (≈ ¡que aproveche!)",
+    "en": "Said before eating"
    },
    {
-    "idioma": "de",
-    "frase": "Wie geht's?",
-    "es": "¿Qué tal?",
-    "en": "How are you?"
+    "idioma": "ko",
+    "frase": "감사합니다",
+    "es": "Gracias",
+    "en": "Thank you"
    },
    {
-    "idioma": "it",
-    "frase": "Piacere",
-    "es": "Encantado",
-    "en": "Nice to meet you"
+    "idioma": "ar",
+    "frase": "مساء الخير",
+    "es": "Buenas tardes / noches",
+    "en": "Good evening"
    }
   ],
-  "total_boletines_guardados": 4,
+  "total_boletines_guardados": 6,
   "nota": "No se envía: el envío por Brevo lo autoriza el dueño."
  }
 }

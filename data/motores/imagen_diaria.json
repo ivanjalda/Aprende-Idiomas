@@ -1,26 +1,26 @@
 {
  "motor": "imagen_diaria",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:39 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:07 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "imagenes_guardadas",
-  "valor": 8
+  "valor": 9
  },
  "detalle": {
   "motor_grafico": "Pillow",
-  "fuente": "NotoSansCJK-Bold.ttc",
+  "fuente": "NotoSansArabic-Bold.ttf",
   "palabra_dibujada": true,
-  "imagen": "img/diaria/2026-12-20.png",
+  "imagen": "img/diaria/2026-12-21.png",
   "ancho": 1080,
   "alto": 1080,
-  "bytes": 60590,
-  "idioma": "ko",
-  "palabra": "되다",
-  "pronunciacion": "doeda",
-  "es": "convertirse en, llegar a ser",
-  "en": "to become",
+  "bytes": 70305,
+  "idioma": "ar",
+  "palabra": "عَرَفَ",
+  "pronunciacion": "'arafa",
+  "es": "saber, conocer",
+  "en": "to know",
   "borradas": [],
   "conservadas": [
    "2026-12-08.png",
@@ -30,7 +30,8 @@
    "2026-12-17.png",
    "2026-12-18.png",
    "2026-12-19.png",
-   "2026-12-20.png"
+   "2026-12-20.png",
+   "2026-12-21.png"
   ]
  }
 }

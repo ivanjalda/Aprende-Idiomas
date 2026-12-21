@@ -1,18 +1,22 @@
 {
  "motor": "claves_traduccion",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:40 UTC",
- "ok": true,
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:08 UTC",
+ "ok": false,
  "seco": false,
  "metrica": {
   "nombre": "claves_que_faltan",
-  "valor": 0
+  "valor": 2
  },
  "detalle": {
   "claves_es": 291,
   "claves_en": 291,
-  "faltan_en_ingles": [],
-  "faltan_en_espanol": [],
+  "faltan_en_ingles": [
+   "niveles"
+  ],
+  "faltan_en_espanol": [
+   "levels"
+  ],
   "por_archivo": {
    "app.js": {
     "trozos": 2,

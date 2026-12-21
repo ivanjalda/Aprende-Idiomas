@@ -1,7 +1,7 @@
 {
  "motor": "tipos_schema",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 22:54 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:08 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,13 +9,13 @@
   "valor": 0
  },
  "detalle": {
-  "paginas_revisadas": 637,
-  "paginas_con_jsonld": 635,
-  "bloques_jsonld": 639,
+  "paginas_revisadas": 687,
+  "paginas_con_jsonld": 685,
+  "bloques_jsonld": 689,
   "tipos": {
-   "BreadcrumbList": 619,
-   "FAQPage": 600,
-   "Article": 530,
+   "BreadcrumbList": 669,
+   "FAQPage": 650,
+   "Article": 580,
    "Course": 82,
    "CollectionPage": 21,
    "WebSite": 4,
@@ -35,7 +35,8 @@
   "campos_obligatorios_que_faltan_total": 0,
   "campos_recomendados_que_faltan": {
    "Course: offers": 17,
-   "Organization: logo": 3
+   "Organization: logo": 3,
+   "Article: datePublished": 20
   },
   "obligatorios_que_se_comprueban": {
    "Article": [

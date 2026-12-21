@@ -1,7 +1,7 @@
 {
  "motor": "feed",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:40 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:08 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,14 +9,14 @@
   "valor": 30
  },
  "detalle": {
-  "paginas_candidatas": 595,
+  "paginas_candidatas": 615,
   "origen_de_las_fechas": {
    "git": 595,
    "feed_anterior": 0,
-   "archivo": 0
+   "archivo": 20
   },
   "portadas_con_enlace_al_feed": 2,
-  "mas_reciente": "guides/word-of-the-day/2026-12-20.html",
-  "actualizado": "2026-12-20T12:08:55Z"
+  "mas_reciente": "guides/say/how-to-say-thank-you-in-spanish.html",
+  "actualizado": "2026-12-21T15:08:00Z"
  }
 }

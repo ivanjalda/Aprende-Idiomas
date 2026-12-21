@@ -1,7 +1,7 @@
 {
  "motor": "guion_video",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:40 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:08 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
@@ -9,15 +9,15 @@
   "valor": 2
  },
  "detalle": {
-  "archivo": "data/guiones/2026-12-20.json",
-  "idioma": "ko",
-  "frase": "저는 …입니다",
+  "archivo": "data/guiones/2026-12-21.json",
+  "idioma": "ar",
+  "frase": "من فضلك",
   "duracion_estimada_s": {
-   "es": 25,
-   "en": 26
+   "es": 27,
+   "en": 27
   },
   "fuera_de_15_30_s": {},
   "omitidos": {},
-  "guiones_guardados": 8
+  "guiones_guardados": 9
  }
 }

@@ -1,24 +1,44 @@
 {
  "motor": "ortografia",
- "fecha": "2026-12-20",
- "generado": "2026-12-20 13:41 UTC",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 15:08 UTC",
  "ok": true,
  "seco": false,
  "metrica": {
   "nombre": "avisos",
-  "valor": 44
+  "valor": 60
  },
  "detalle": {
   "revisados": {
    "textos_js": 477,
-   "paginas": 630,
-   "textos_pagina": 12935
+   "paginas": 684,
+   "textos_pagina": 14035
   },
   "por_tipo": {
-   "espacio antes de signo": 6,
-   "signo ¿ ? sin cerrar": 38
+   "espacio antes de signo": 14,
+   "signo ¿ ? sin cerrar": 46
   },
   "lista": [
+   {
+    "donde": "guides/patterns/est-ce-que-frase-in-french.html",
+    "tipo": "espacio antes de signo",
+    "texto": "z une chambre ? Free"
+   },
+   {
+    "donde": "guides/patterns/est-ce-que-frase-in-french.html",
+    "tipo": "espacio antes de signo",
+    "texto": "e que + frase ?"
+   },
+   {
+    "donde": "guides/patterns/est-ce-que-frase-in-french.html",
+    "tipo": "espacio antes de signo",
+    "texto": "z une chambre ?"
+   },
+   {
+    "donde": "guides/patterns/est-ce-que-frase-in-french.html",
+    "tipo": "espacio antes de signo",
+    "texto": "z une chambre ?"
+   },
    {
     "donde": "guides/patterns/il-y-a-nom-in-french.html",
     "tipo": "espacio antes de signo",
@@ -108,6 +128,46 @@
     "donde": "guias/estructuras/es-gibt-akkusativ-en-aleman.html",
     "tipo": "signo ¿ ? sin cerrar",
     "texto": "Gibt es hier ein Restaurant?"
+   },
+   {
+    "donde": "guias/estructuras/est-ce-que-frase-en-frances.html",
+    "tipo": "espacio antes de signo",
+    "texto": "z une chambre ? Grati"
+   },
+   {
+    "donde": "guias/estructuras/est-ce-que-frase-en-frances.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Convierte cualquier frase en pregunta sin cambiar el orden. Ejemplo en"
+   },
+   {
+    "donde": "guias/estructuras/est-ce-que-frase-en-frances.html",
+    "tipo": "espacio antes de signo",
+    "texto": "e que + frase ?"
+   },
+   {
+    "donde": "guias/estructuras/est-ce-que-frase-en-frances.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Est-ce que + frase ?"
+   },
+   {
+    "donde": "guias/estructuras/est-ce-que-frase-en-frances.html",
+    "tipo": "espacio antes de signo",
+    "texto": "z une chambre ?"
+   },
+   {
+    "donde": "guias/estructuras/est-ce-que-frase-en-frances.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Convierte cualquier frase en pregunta sin cambiar el orden. Ejemplo: E"
+   },
+   {
+    "donde": "guias/estructuras/est-ce-que-frase-en-frances.html",
+    "tipo": "espacio antes de signo",
+    "texto": "z une chambre ?"
+   },
+   {
+    "donde": "guias/estructuras/est-ce-que-frase-en-frances.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Est-ce que vous avez une chambre ?"
    },
    {
     "donde": "guias/estructuras/il-y-a-nom-en-frances.html",
@@ -238,6 +298,26 @@
     "donde": "guias/estructuras/voce-pode-infinitivo-en-portugues.html",
     "tipo": "signo ¿ ? sin cerrar",
     "texto": "Você pode me ajudar?"
+   },
+   {
+    "donde": "guias/estructuras/waar-is-en-neerlandes.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "§ Ejemplo en neerlandés: Waar is het station? Gratis con LinguaTurbo."
+   },
+   {
+    "donde": "guias/estructuras/waar-is-en-neerlandes.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "§ Ejemplo: Waar is het station?"
+   },
+   {
+    "donde": "guias/estructuras/waar-is-en-neerlandes.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Waar is het station?"
+   },
+   {
+    "donde": "guias/test/2026-W52.html",
+    "tipo": "signo ¿ ? sin cerrar",
+    "texto": "Pronunciación (aproximada): maa ismuk?"
    }
   ],
   "lista_completa": true,
